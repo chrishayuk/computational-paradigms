@@ -29,7 +29,10 @@ repository, packed as one tar file with a 128-bit nonce (`0-NONCE`), by
 
     eed639961517e7eb8e43ee75b46d09b1563575f1e12e79059ae9f23e499ed9b3
 
-When the wave is opened, the tar is published here, and anyone can check
+**Opened on 28 November 2026**, after every primary program and result of
+wave 1 was committed (`1dc72b4`), on the owner's approval. The tar is
+published as `wave-1b/variants-wave-1b.tar`, unchanged; its SHA-256 was
+checked against `wave-1b/SHA256` before it was opened. Anyone can check
 it:
 
     shasum -a 256 variants-wave-1b.tar    # must equal wave-1b/SHA256
