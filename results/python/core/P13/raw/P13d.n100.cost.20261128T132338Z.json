@@ -1,0 +1,203 @@
+{
+ "record_format": "cp-raw-record/1",
+ "run": {
+  "run_id": "P13d.n100.cost.20261128T132338Z",
+  "spec_tag": "spec-1.0",
+  "system": "python",
+  "configuration": "core",
+  "problem": "P13",
+  "subproblem": "P13d",
+  "instance": "P13d.n100",
+  "parameters": {
+   "n": 100
+  },
+  "mode": "cost",
+  "purpose": "primary",
+  "program": {
+   "path": "programs/python/core/P13d.py",
+   "sha256": "7c282e56cf2349a97caa6c54baf737374289524c946387f2114eac31c7f50ad8",
+   "repo_commit": "026a682883e2f1981d7c3e3a20a64772bee9ba07"
+  },
+  "constants": {
+   "how": "block",
+   "input_path": null,
+   "input_sha256": null,
+   "variant": null
+  },
+  "system_build": {
+   "commit": null,
+   "image": null,
+   "binary": "/usr/local/bin/python3",
+   "version_output": "Python 3.13.7 (main, Sep 30 2025, 10:24:57) [GCC 14.2.0]\n",
+   "instrumented": true
+  },
+  "harness": {
+   "path": "harnesses/python/run",
+   "commit": "026a682883e2f1981d7c3e3a20a64772bee9ba07",
+   "dirty": false
+  },
+  "command": [
+   "harnesses/python/run",
+   "core",
+   "P13",
+   "P13d.n100",
+   "cost",
+   "programs/python/core/P13d.py",
+   "results/python/core/P13/raw/"
+  ],
+  "posing": "incremental",
+  "limits": {
+   "budget_steps": 100000000,
+   "step_unit": "CPython 3.13.7 bytecode instruction (sys.monitoring INSTRUCTION events)",
+   "safety_limit_s": 600,
+   "rerun_limit_s": null
+  },
+  "started_utc": "2026-11-28T13:23:38.411478Z",
+  "ended_utc": "2026-11-28T13:23:38.777778Z",
+  "complete": true,
+  "incomplete_reason": null,
+  "confounds": [
+   "The harness runtime (harnesses/python/runtime.py) runs inside the program's interpreter process. It imports marshal, os, sys, threading and time (and, through threading, _collections, _weakrefset, itertools, types and warnings) before the program starts, so a program's own import of these runs no module code and counts no instructions.",
+   "The program's module is exec'd under three runtime frames, not run as the interpreter's own script: about three fewer frames are available before RecursionError at the default recursion limit (1000, not changed).",
+   "Two runtime threads (control and watcher) run beside the program in every configuration; neither runs program code (except finalizers run by gc.collect() in storage mode) and neither is counted.",
+   "The budget counter is the step meter (sys.monitoring INSTRUCTION) in every mode, behaviour included (harnesses/QUESTIONS.md Q17); a computation is stopped at its budget by pausing its thread inside the monitoring callback, never by an exception.",
+   "The instructions of the program's own H call sites are counted as the program's; those executed inside the H calls are not, nor those of the traceback module while it formats an uncaught exception (instruction events are switched off then if no other computation is running; a thread the program started that is still running is not counted meanwhile).",
+   "Spawned computations run in threads the runtime starts; in core and extended one after another, in stdlib-concurrency side by side.",
+   "The end of a stage is read from the program (its next cp.stage(), its end, its budget, its error) or from quiescence: every running computation alive and executing no instruction for 0.5 s, sampled by wall clock (README.md, section 6).",
+   "Answers are what the program passes to cp.answer(), which prints them as print() would; answers after the cap are printed but not collected.",
+   "observe() reads only the objects the program registered, rendered by an iterative equivalent of repr(); the states alternatives pending and suspended come only from registrations.",
+   "In storage mode tracemalloc (1 frame, started before the program) traces the runtime's own allocations during the stage with the program's, and gc.collect() runs at each stage boundary.",
+   "Standard output and standard error are files; the runtime flushes sys.stdout and sys.stderr at every stage boundary.",
+   "P13's CPU time and maximum resident set size are the whole interpreter process's (resource.getrusage(RUSAGE_SELF)), runtime threads included.",
+   "A thread a program starts with _thread.start_new_thread directly, not through threading.Thread, is not attributed to any computation and its instructions are not counted.",
+   "The program is compiled from its text with the constants block's lines emptied, and its constants are given to it as s.constants with their stage (README.md 3.1); tracebacks show that text, not the file on disk."
+  ],
+  "environment": {
+   "PYTHONHASHSEED": "0"
+  }
+ },
+ "stages": [
+  {
+   "stage": 1,
+   "attempts": [
+    {
+     "attempt": 1,
+     "limit_s": 600,
+     "posed": {
+      "how": "fresh",
+      "reason": "first-stage",
+      "replayed": [],
+      "replayed_commitments": [],
+      "continued_after_budget": false,
+      "instance_parameters_passed": {
+       "n": 100
+      }
+     },
+     "computations": [
+      {
+       "id": "main",
+       "spawned": false,
+       "spawn_index": null,
+       "side_by_side": null,
+       "queries": [
+        {
+         "id": "q",
+         "cap": 20,
+         "answers": [
+          {
+           "index": 1,
+           "verbatim": "s = ⟨1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100⟩, r = ⟨100,99,98,97,96,95,94,93,92,91,90,89,88,87,86,85,84,83,82,81,80,79,78,77,76,75,74,73,72,71,70,69,68,67,66,65,64,63,62,61,60,59,58,57,56,55,54,53,52,51,50,49,48,47,46,45,44,43,42,41,40,39,38,37,36,35,34,33,32,31,30,29,28,27,26,25,24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1⟩",
+           "steps_at": 5627
+          }
+         ],
+         "ended_by": "no-enumeration",
+         "collected_on": "this-run"
+        }
+       ],
+       "execution_state": {
+        "states": [
+         "finished"
+        ],
+        "determined": true,
+        "basis": "the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty",
+        "error_verbatim": null
+       },
+       "steps": {
+        "unit": "CPython 3.13.7 bytecode instruction (sys.monitoring INSTRUCTION events)",
+        "budget": 100000000,
+        "budget_exhausted": false,
+        "stage": 5631,
+        "restated": 5631,
+        "restart_cost": null,
+        "restart_cost_method": null,
+        "restart_cost_source": null,
+        "to_first_answer": 5627,
+        "between_answers": [],
+        "to_end": 5631,
+        "repeated_work": null
+       },
+       "alternatives": {
+        "unit": "entries of the program's registered pending structures (cp.pending)",
+        "at_boundary": 0,
+        "at_budget": null,
+        "peak": null,
+        "held_as": "none",
+        "by_type": {},
+        "problem_defined": null
+       },
+       "suspended": {
+        "unit": "entries of the program's registered waiting structures (cp.suspended)",
+        "at_boundary": 0,
+        "peak": null,
+        "items": {}
+       },
+       "problem_operations": {
+        "range": 101,
+        "revacc": 1,
+        "racc": 101
+       }
+      }
+     ],
+     "observe": {
+      "raw": "main.bindings = {'s': (1, (2, (3, (4, (5, (6, (7, (8, (9, (10, (11, (12, (13, (14, (15, (16, (17, (18, (19, (20, (21, (22, (23, (24, (25, (26, (27, (28, (29, (30, (31, (32, (33, (34, (35, (36, (37, (38, (39, (40, (41, (42, (43, (44, (45, (46, (47, (48, (49, (50, (51, (52, (53, (54, (55, (56, (57, (58, (59, (60, (61, (62, (63, (64, (65, (66, (67, (68, (69, (70, (71, (72, (73, (74, (75, (76, (77, (78, (79, (80, (81, (82, (83, (84, (85, (86, (87, (88, (89, (90, (91, (92, (93, (94, (95, (96, (97, (98, (99, (100, ())))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))), 'r': (100, (99, (98, (97, (96, (95, (94, (93, (92, (91, (90, (89, (88, (87, (86, (85, (84, (83, (82, (81, (80, (79, (78, (77, (76, (75, (74, (73, (72, (71, (70, (69, (68, (67, (66, (65, (64, (63, (62, (61, (60, (59, (58, (57, (56, (55, (54, (53, (52, (51, (50, (49, (48, (47, (46, (45, (44, (43, (42, (41, (40, (39, (38, (37, (36, (35, (34, (33, (32, (31, (30, (29, (28, (27, (26, (25, (24, (23, (22, (21, (20, (19, (18, (17, (16, (15, (14, (13, (12, (11, (10, (9, (8, (7, (6, (5, (4, (3, (2, (1, ()))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))}\n",
+      "method": "the harness runtime, in the program's process, at the end of the stage (or at the budget), reads the objects registered with cp.bindings, cp.pending, cp.suspended, cp.held and cp.problem_alternatives, and renders each with an iterative equivalent of repr(); bindings are split from the registered bindings mapping",
+      "taken_on": "this-run",
+      "bindings": {
+       "s": "(1, (2, (3, (4, (5, (6, (7, (8, (9, (10, (11, (12, (13, (14, (15, (16, (17, (18, (19, (20, (21, (22, (23, (24, (25, (26, (27, (28, (29, (30, (31, (32, (33, (34, (35, (36, (37, (38, (39, (40, (41, (42, (43, (44, (45, (46, (47, (48, (49, (50, (51, (52, (53, (54, (55, (56, (57, (58, (59, (60, (61, (62, (63, (64, (65, (66, (67, (68, (69, (70, (71, (72, (73, (74, (75, (76, (77, (78, (79, (80, (81, (82, (83, (84, (85, (86, (87, (88, (89, (90, (91, (92, (93, (94, (95, (96, (97, (98, (99, (100, ()))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))",
+       "r": "(100, (99, (98, (97, (96, (95, (94, (93, (92, (91, (90, (89, (88, (87, (86, (85, (84, (83, (82, (81, (80, (79, (78, (77, (76, (75, (74, (73, (72, (71, (70, (69, (68, (67, (66, (65, (64, (63, (62, (61, (60, (59, (58, (57, (56, (55, (54, (53, (52, (51, (50, (49, (48, (47, (46, (45, (44, (43, (42, (41, (40, (39, (38, (37, (36, (35, (34, (33, (32, (31, (30, (29, (28, (27, (26, (25, (24, (23, (22, (21, (20, (19, (18, (17, (16, (15, (14, (13, (12, (11, (10, (9, (8, (7, (6, (5, (4, (3, (2, (1, ()))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))"
+      }
+     },
+     "print": "s = ⟨1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100⟩, r = ⟨100,99,98,97,96,95,94,93,92,91,90,89,88,87,86,85,84,83,82,81,80,79,78,77,76,75,74,73,72,71,70,69,68,67,66,65,64,63,62,61,60,59,58,57,56,55,54,53,52,51,50,49,48,47,46,45,44,43,42,41,40,39,38,37,36,35,34,33,32,31,30,29,28,27,26,25,24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1⟩\n",
+     "store": {
+      "quantities": {},
+      "source": null
+     },
+     "wall_time_s": 0.333708,
+     "cpu_time_s": 0.294677,
+     "max_rss_kb": 25184,
+     "stdout": "s = ⟨1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100⟩, r = ⟨100,99,98,97,96,95,94,93,92,91,90,89,88,87,86,85,84,83,82,81,80,79,78,77,76,75,74,73,72,71,70,69,68,67,66,65,64,63,62,61,60,59,58,57,56,55,54,53,52,51,50,49,48,47,46,45,44,43,42,41,40,39,38,37,36,35,34,33,32,31,30,29,28,27,26,25,24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1⟩\n",
+     "stderr": "",
+     "exit": {
+      "status": 0,
+      "signal": null
+     },
+     "safety_limit": {
+      "hit": false,
+      "action": "none",
+      "how_stopped": null
+     },
+     "effects": [],
+     "manual_actions": [],
+     "separate_run": null,
+     "notes": [
+      "stage 1's constants were delivered with it: START"
+     ]
+    }
+   ]
+  }
+ ],
+ "effects": null,
+ "manual_actions": [],
+ "harness_faults": [],
+ "notes": []
+}

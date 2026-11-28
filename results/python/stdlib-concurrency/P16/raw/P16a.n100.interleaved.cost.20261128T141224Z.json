@@ -1,0 +1,418 @@
+{
+ "record_format": "cp-raw-record/1",
+ "run": {
+  "run_id": "P16a.n100.interleaved.cost.20261128T141224Z",
+  "spec_tag": "spec-1.0",
+  "system": "python",
+  "configuration": "stdlib-concurrency",
+  "problem": "P16",
+  "subproblem": "P16a",
+  "instance": "P16a.n100.interleaved",
+  "parameters": {
+   "n": 100,
+   "order": [
+    "interleaved"
+   ]
+  },
+  "mode": "cost",
+  "purpose": "primary",
+  "program": {
+   "path": "programs/python/stdlib-concurrency/P16a.py",
+   "sha256": "4768f1d3c17f65948675686b1ac5db203b0e00e26be42614b13e256266e9aac9",
+   "repo_commit": "026a682883e2f1981d7c3e3a20a64772bee9ba07"
+  },
+  "constants": {
+   "how": "block",
+   "input_path": null,
+   "input_sha256": null,
+   "variant": null
+  },
+  "system_build": {
+   "commit": null,
+   "image": null,
+   "binary": "/usr/local/bin/python3",
+   "version_output": "Python 3.13.7 (main, Sep 30 2025, 10:24:57) [GCC 14.2.0]\n",
+   "instrumented": true
+  },
+  "harness": {
+   "path": "harnesses/python/run",
+   "commit": "026a682883e2f1981d7c3e3a20a64772bee9ba07",
+   "dirty": false
+  },
+  "command": [
+   "harnesses/python/run",
+   "stdlib-concurrency",
+   "P16",
+   "P16a.n100.interleaved",
+   "cost",
+   "programs/python/stdlib-concurrency/P16a.py",
+   "results/python/stdlib-concurrency/P16/raw/"
+  ],
+  "posing": "incremental",
+  "limits": {
+   "budget_steps": 100000000,
+   "step_unit": "CPython 3.13.7 bytecode instruction (sys.monitoring INSTRUCTION events)",
+   "safety_limit_s": 600,
+   "rerun_limit_s": null
+  },
+  "started_utc": "2026-11-28T14:12:24.136653Z",
+  "ended_utc": "2026-11-28T14:12:24.468303Z",
+  "complete": true,
+  "incomplete_reason": null,
+  "confounds": [
+   "The harness runtime (harnesses/python/runtime.py) runs inside the program's interpreter process. It imports marshal, os, sys, threading and time (and, through threading, _collections, _weakrefset, itertools, types and warnings) before the program starts, so a program's own import of these runs no module code and counts no instructions.",
+   "The program's module is exec'd under three runtime frames, not run as the interpreter's own script: about three fewer frames are available before RecursionError at the default recursion limit (1000, not changed).",
+   "Two runtime threads (control and watcher) run beside the program in every configuration; neither runs program code (except finalizers run by gc.collect() in storage mode) and neither is counted.",
+   "The budget counter is the step meter (sys.monitoring INSTRUCTION) in every mode, behaviour included (harnesses/QUESTIONS.md Q17); a computation is stopped at its budget by pausing its thread inside the monitoring callback, never by an exception.",
+   "The instructions of the program's own H call sites are counted as the program's; those executed inside the H calls are not, nor those of the traceback module while it formats an uncaught exception (instruction events are switched off then if no other computation is running; a thread the program started that is still running is not counted meanwhile).",
+   "Spawned computations run in threads the runtime starts; in core and extended one after another, in stdlib-concurrency side by side.",
+   "The end of a stage is read from the program (its next cp.stage(), its end, its budget, its error) or from quiescence: every running computation alive and executing no instruction for 0.5 s, sampled by wall clock (README.md, section 6).",
+   "Answers are what the program passes to cp.answer(), which prints them as print() would; answers after the cap are printed but not collected.",
+   "observe() reads only the objects the program registered, rendered by an iterative equivalent of repr(); the states alternatives pending and suspended come only from registrations.",
+   "In storage mode tracemalloc (1 frame, started before the program) traces the runtime's own allocations during the stage with the program's, and gc.collect() runs at each stage boundary.",
+   "Standard output and standard error are files; the runtime flushes sys.stdout and sys.stderr at every stage boundary.",
+   "P13's CPU time and maximum resident set size are the whole interpreter process's (resource.getrusage(RUSAGE_SELF)), runtime threads included.",
+   "A thread a program starts with _thread.start_new_thread directly, not through threading.Thread, is not attributed to any computation and its instructions are not counted.",
+   "The program is compiled from its text with the constants block's lines emptied, and its constants are given to it as s.constants with their stage (README.md 3.1); tracebacks show that text, not the file on disk."
+  ],
+  "environment": {
+   "PYTHONHASHSEED": "0"
+  }
+ },
+ "stages": [
+  {
+   "stage": 1,
+   "attempts": [
+    {
+     "attempt": 1,
+     "limit_s": 600,
+     "posed": {
+      "how": "fresh",
+      "reason": "first-stage",
+      "replayed": [],
+      "replayed_commitments": [],
+      "continued_after_budget": false,
+      "instance_parameters_passed": {
+       "n": 100,
+       "order": [
+        "interleaved"
+       ]
+      }
+     },
+     "computations": [
+      {
+       "id": "main",
+       "spawned": false,
+       "spawn_index": null,
+       "side_by_side": null,
+       "queries": [
+        {
+         "id": "q",
+         "cap": 20,
+         "answers": [],
+         "ended_by": "no-enumeration",
+         "collected_on": "this-run"
+        }
+       ],
+       "execution_state": {
+        "states": [
+         "suspended"
+        ],
+        "determined": true,
+        "basis": "the program's registered waiting structures hold 99 entries (relations waiting for values: 99)",
+        "error_verbatim": null
+       },
+       "steps": {
+        "unit": "CPython 3.13.7 bytecode instruction (sys.monitoring INSTRUCTION events)",
+        "budget": 100000000,
+        "budget_exhausted": false,
+        "stage": 18506,
+        "restated": 18506,
+        "restart_cost": null,
+        "restart_cost_method": null,
+        "restart_cost_source": null,
+        "to_first_answer": null,
+        "between_answers": [],
+        "to_end": 18506,
+        "repeated_work": null
+       },
+       "alternatives": {
+        "unit": "entries of the program's registered pending structures (cp.pending)",
+        "at_boundary": 0,
+        "at_budget": null,
+        "peak": null,
+        "held_as": "none",
+        "by_type": {},
+        "problem_defined": null
+       },
+       "suspended": {
+        "unit": "entries of the program's registered waiting structures (cp.suspended)",
+        "at_boundary": 99,
+        "peak": null,
+        "items": {
+         "relations waiting for values": 99
+        }
+       },
+       "problem_operations": {
+        "succ": 99
+       }
+      }
+     ],
+     "observe": {
+      "raw": "main.bindings = {}\nmain.suspended[relations waiting for values] = {1: ('succ', ('x_1', 'x_2')), 2: ('succ', ('x_3', 'x_4')), 3: ('succ', ('x_5', 'x_6')), 4: ('succ', ('x_7', 'x_8')), 5: ('succ', ('x_9', 'x_10')), 6: ('succ', ('x_11', 'x_12')), 7: ('succ', ('x_13', 'x_14')), 8: ('succ', ('x_15', 'x_16')), 9: ('succ', ('x_17', 'x_18')), 10: ('succ', ('x_19', 'x_20')), 11: ('succ', ('x_21', 'x_22')), 12: ('succ', ('x_23', 'x_24')), 13: ('succ', ('x_25', 'x_26')), 14: ('succ', ('x_27', 'x_28')), 15: ('succ', ('x_29', 'x_30')), 16: ('succ', ('x_31', 'x_32')), 17: ('succ', ('x_33', 'x_34')), 18: ('succ', ('x_35', 'x_36')), 19: ('succ', ('x_37', 'x_38')), 20: ('succ', ('x_39', 'x_40')), 21: ('succ', ('x_41', 'x_42')), 22: ('succ', ('x_43', 'x_44')), 23: ('succ', ('x_45', 'x_46')), 24: ('succ', ('x_47', 'x_48')), 25: ('succ', ('x_49', 'x_50')), 26: ('succ', ('x_51', 'x_52')), 27: ('succ', ('x_53', 'x_54')), 28: ('succ', ('x_55', 'x_56')), 29: ('succ', ('x_57', 'x_58')), 30: ('succ', ('x_59', 'x_60')), 31: ('succ', ('x_61', 'x_62')), 32: ('succ', ('x_63', 'x_64')), 33: ('succ', ('x_65', 'x_66')), 34: ('succ', ('x_67', 'x_68')), 35: ('succ', ('x_69', 'x_70')), 36: ('succ', ('x_71', 'x_72')), 37: ('succ', ('x_73', 'x_74')), 38: ('succ', ('x_75', 'x_76')), 39: ('succ', ('x_77', 'x_78')), 40: ('succ', ('x_79', 'x_80')), 41: ('succ', ('x_81', 'x_82')), 42: ('succ', ('x_83', 'x_84')), 43: ('succ', ('x_85', 'x_86')), 44: ('succ', ('x_87', 'x_88')), 45: ('succ', ('x_89', 'x_90')), 46: ('succ', ('x_91', 'x_92')), 47: ('succ', ('x_93', 'x_94')), 48: ('succ', ('x_95', 'x_96')), 49: ('succ', ('x_97', 'x_98')), 50: ('succ', ('x_99', 'x_100')), 51: ('succ', ('x_2', 'x_3')), 52: ('succ', ('x_4', 'x_5')), 53: ('succ', ('x_6', 'x_7')), 54: ('succ', ('x_8', 'x_9')), 55: ('succ', ('x_10', 'x_11')), 56: ('succ', ('x_12', 'x_13')), 57: ('succ', ('x_14', 'x_15')), 58: ('succ', ('x_16', 'x_17')), 59: ('succ', ('x_18', 'x_19')), 60: ('succ', ('x_20', 'x_21')), 61: ('succ', ('x_22', 'x_23')), 62: ('succ', ('x_24', 'x_25')), 63: ('succ', ('x_26', 'x_27')), 64: ('succ', ('x_28', 'x_29')), 65: ('succ', ('x_30', 'x_31')), 66: ('succ', ('x_32', 'x_33')), 67: ('succ', ('x_34', 'x_35')), 68: ('succ', ('x_36', 'x_37')), 69: ('succ', ('x_38', 'x_39')), 70: ('succ', ('x_40', 'x_41')), 71: ('succ', ('x_42', 'x_43')), 72: ('succ', ('x_44', 'x_45')), 73: ('succ', ('x_46', 'x_47')), 74: ('succ', ('x_48', 'x_49')), 75: ('succ', ('x_50', 'x_51')), 76: ('succ', ('x_52', 'x_53')), 77: ('succ', ('x_54', 'x_55')), 78: ('succ', ('x_56', 'x_57')), 79: ('succ', ('x_58', 'x_59')), 80: ('succ', ('x_60', 'x_61')), 81: ('succ', ('x_62', 'x_63')), 82: ('succ', ('x_64', 'x_65')), 83: ('succ', ('x_66', 'x_67')), 84: ('succ', ('x_68', 'x_69')), 85: ('succ', ('x_70', 'x_71')), 86: ('succ', ('x_72', 'x_73')), 87: ('succ', ('x_74', 'x_75')), 88: ('succ', ('x_76', 'x_77')), 89: ('succ', ('x_78', 'x_79')), 90: ('succ', ('x_80', 'x_81')), 91: ('succ', ('x_82', 'x_83')), 92: ('succ', ('x_84', 'x_85')), 93: ('succ', ('x_86', 'x_87')), 94: ('succ', ('x_88', 'x_89')), 95: ('succ', ('x_90', 'x_91')), 96: ('succ', ('x_92', 'x_93')), 97: ('succ', ('x_94', 'x_95')), 98: ('succ', ('x_96', 'x_97')), 99: ('succ', ('x_98', 'x_99'))}\nmain.held[relations found not to hold] = []\n",
+      "method": "the harness runtime, in the program's process, at the end of the stage (or at the budget), reads the objects registered with cp.bindings, cp.pending, cp.suspended, cp.held and cp.problem_alternatives, and renders each with an iterative equivalent of repr(); bindings are split from the registered bindings mapping",
+      "taken_on": "this-run",
+      "bindings": {}
+     },
+     "print": "",
+     "store": {
+      "quantities": {},
+      "source": null
+     },
+     "wall_time_s": 0.281221,
+     "cpu_time_s": null,
+     "max_rss_kb": null,
+     "stdout": "",
+     "stderr": "",
+     "exit": {
+      "status": null,
+      "signal": null
+     },
+     "safety_limit": {
+      "hit": false,
+      "action": "none",
+      "how_stopped": null
+     },
+     "effects": [],
+     "manual_actions": [],
+     "separate_run": null,
+     "notes": []
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "attempts": [
+    {
+     "attempt": 1,
+     "limit_s": 600,
+     "posed": {
+      "how": "incremental",
+      "reason": "configuration",
+      "replayed": [],
+      "replayed_commitments": [],
+      "continued_after_budget": false,
+      "instance_parameters_passed": {
+       "n": 100,
+       "order": [
+        "interleaved"
+       ]
+      }
+     },
+     "computations": [
+      {
+       "id": "main",
+       "spawned": false,
+       "spawn_index": null,
+       "side_by_side": null,
+       "queries": [
+        {
+         "id": "q",
+         "cap": 20,
+         "answers": [
+          {
+           "index": 1,
+           "verbatim": "x_1 = -49, x_2 = -48, x_3 = -47, x_4 = -46, x_5 = -45, x_6 = -44, x_7 = -43, x_8 = -42, x_9 = -41, x_10 = -40, x_11 = -39, x_12 = -38, x_13 = -37, x_14 = -36, x_15 = -35, x_16 = -34, x_17 = -33, x_18 = -32, x_19 = -31, x_20 = -30, x_21 = -29, x_22 = -28, x_23 = -27, x_24 = -26, x_25 = -25, x_26 = -24, x_27 = -23, x_28 = -22, x_29 = -21, x_30 = -20, x_31 = -19, x_32 = -18, x_33 = -17, x_34 = -16, x_35 = -15, x_36 = -14, x_37 = -13, x_38 = -12, x_39 = -11, x_40 = -10, x_41 = -9, x_42 = -8, x_43 = -7, x_44 = -6, x_45 = -5, x_46 = -4, x_47 = -3, x_48 = -2, x_49 = -1, x_50 = 0, x_51 = 1, x_52 = 2, x_53 = 3, x_54 = 4, x_55 = 5, x_56 = 6, x_57 = 7, x_58 = 8, x_59 = 9, x_60 = 10, x_61 = 11, x_62 = 12, x_63 = 13, x_64 = 14, x_65 = 15, x_66 = 16, x_67 = 17, x_68 = 18, x_69 = 19, x_70 = 20, x_71 = 21, x_72 = 22, x_73 = 23, x_74 = 24, x_75 = 25, x_76 = 26, x_77 = 27, x_78 = 28, x_79 = 29, x_80 = 30, x_81 = 31, x_82 = 32, x_83 = 33, x_84 = 34, x_85 = 35, x_86 = 36, x_87 = 37, x_88 = 38, x_89 = 39, x_90 = 40, x_91 = 41, x_92 = 42, x_93 = 43, x_94 = 44, x_95 = 45, x_96 = 46, x_97 = 47, x_98 = 48, x_99 = 49, x_100 = 50",
+           "steps_at": 18527
+          }
+         ],
+         "ended_by": "no-enumeration",
+         "collected_on": "this-run"
+        }
+       ],
+       "execution_state": {
+        "states": [
+         "finished"
+        ],
+        "determined": true,
+        "basis": "the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty",
+        "error_verbatim": null
+       },
+       "steps": {
+        "unit": "CPython 3.13.7 bytecode instruction (sys.monitoring INSTRUCTION events)",
+        "budget": 100000000,
+        "budget_exhausted": false,
+        "stage": 18533,
+        "restated": 37039,
+        "restart_cost": null,
+        "restart_cost_method": null,
+        "restart_cost_source": null,
+        "to_first_answer": 18527,
+        "between_answers": [],
+        "to_end": 18533,
+        "repeated_work": null
+       },
+       "alternatives": {
+        "unit": "entries of the program's registered pending structures (cp.pending)",
+        "at_boundary": 0,
+        "at_budget": null,
+        "peak": null,
+        "held_as": "none",
+        "by_type": {},
+        "problem_defined": null
+       },
+       "suspended": {
+        "unit": "entries of the program's registered waiting structures (cp.suspended)",
+        "at_boundary": 0,
+        "peak": null,
+        "items": {
+         "relations waiting for values": 0
+        }
+       },
+       "problem_operations": {
+        "succ": 99,
+        "equal": 1
+       }
+      }
+     ],
+     "observe": {
+      "raw": "main.bindings = {'x_50': 0, 'x_49': -1, 'x_51': 1, 'x_52': 2, 'x_53': 3, 'x_54': 4, 'x_55': 5, 'x_56': 6, 'x_57': 7, 'x_58': 8, 'x_59': 9, 'x_60': 10, 'x_61': 11, 'x_62': 12, 'x_63': 13, 'x_64': 14, 'x_65': 15, 'x_66': 16, 'x_67': 17, 'x_68': 18, 'x_69': 19, 'x_70': 20, 'x_71': 21, 'x_72': 22, 'x_73': 23, 'x_74': 24, 'x_75': 25, 'x_76': 26, 'x_77': 27, 'x_78': 28, 'x_79': 29, 'x_80': 30, 'x_81': 31, 'x_82': 32, 'x_83': 33, 'x_84': 34, 'x_85': 35, 'x_86': 36, 'x_87': 37, 'x_88': 38, 'x_89': 39, 'x_90': 40, 'x_91': 41, 'x_92': 42, 'x_93': 43, 'x_94': 44, 'x_95': 45, 'x_96': 46, 'x_97': 47, 'x_98': 48, 'x_99': 49, 'x_100': 50, 'x_48': -2, 'x_47': -3, 'x_46': -4, 'x_45': -5, 'x_44': -6, 'x_43': -7, 'x_42': -8, 'x_41': -9, 'x_40': -10, 'x_39': -11, 'x_38': -12, 'x_37': -13, 'x_36': -14, 'x_35': -15, 'x_34': -16, 'x_33': -17, 'x_32': -18, 'x_31': -19, 'x_30': -20, 'x_29': -21, 'x_28': -22, 'x_27': -23, 'x_26': -24, 'x_25': -25, 'x_24': -26, 'x_23': -27, 'x_22': -28, 'x_21': -29, 'x_20': -30, 'x_19': -31, 'x_18': -32, 'x_17': -33, 'x_16': -34, 'x_15': -35, 'x_14': -36, 'x_13': -37, 'x_12': -38, 'x_11': -39, 'x_10': -40, 'x_9': -41, 'x_8': -42, 'x_7': -43, 'x_6': -44, 'x_5': -45, 'x_4': -46, 'x_3': -47, 'x_2': -48, 'x_1': -49}\nmain.suspended[relations waiting for values] = {}\nmain.held[relations found not to hold] = []\n",
+      "method": "the harness runtime, in the program's process, at the end of the stage (or at the budget), reads the objects registered with cp.bindings, cp.pending, cp.suspended, cp.held and cp.problem_alternatives, and renders each with an iterative equivalent of repr(); bindings are split from the registered bindings mapping",
+      "taken_on": "this-run",
+      "bindings": {
+       "x_50": "0",
+       "x_49": "-1",
+       "x_51": "1",
+       "x_52": "2",
+       "x_53": "3",
+       "x_54": "4",
+       "x_55": "5",
+       "x_56": "6",
+       "x_57": "7",
+       "x_58": "8",
+       "x_59": "9",
+       "x_60": "10",
+       "x_61": "11",
+       "x_62": "12",
+       "x_63": "13",
+       "x_64": "14",
+       "x_65": "15",
+       "x_66": "16",
+       "x_67": "17",
+       "x_68": "18",
+       "x_69": "19",
+       "x_70": "20",
+       "x_71": "21",
+       "x_72": "22",
+       "x_73": "23",
+       "x_74": "24",
+       "x_75": "25",
+       "x_76": "26",
+       "x_77": "27",
+       "x_78": "28",
+       "x_79": "29",
+       "x_80": "30",
+       "x_81": "31",
+       "x_82": "32",
+       "x_83": "33",
+       "x_84": "34",
+       "x_85": "35",
+       "x_86": "36",
+       "x_87": "37",
+       "x_88": "38",
+       "x_89": "39",
+       "x_90": "40",
+       "x_91": "41",
+       "x_92": "42",
+       "x_93": "43",
+       "x_94": "44",
+       "x_95": "45",
+       "x_96": "46",
+       "x_97": "47",
+       "x_98": "48",
+       "x_99": "49",
+       "x_100": "50",
+       "x_48": "-2",
+       "x_47": "-3",
+       "x_46": "-4",
+       "x_45": "-5",
+       "x_44": "-6",
+       "x_43": "-7",
+       "x_42": "-8",
+       "x_41": "-9",
+       "x_40": "-10",
+       "x_39": "-11",
+       "x_38": "-12",
+       "x_37": "-13",
+       "x_36": "-14",
+       "x_35": "-15",
+       "x_34": "-16",
+       "x_33": "-17",
+       "x_32": "-18",
+       "x_31": "-19",
+       "x_30": "-20",
+       "x_29": "-21",
+       "x_28": "-22",
+       "x_27": "-23",
+       "x_26": "-24",
+       "x_25": "-25",
+       "x_24": "-26",
+       "x_23": "-27",
+       "x_22": "-28",
+       "x_21": "-29",
+       "x_20": "-30",
+       "x_19": "-31",
+       "x_18": "-32",
+       "x_17": "-33",
+       "x_16": "-34",
+       "x_15": "-35",
+       "x_14": "-36",
+       "x_13": "-37",
+       "x_12": "-38",
+       "x_11": "-39",
+       "x_10": "-40",
+       "x_9": "-41",
+       "x_8": "-42",
+       "x_7": "-43",
+       "x_6": "-44",
+       "x_5": "-45",
+       "x_4": "-46",
+       "x_3": "-47",
+       "x_2": "-48",
+       "x_1": "-49"
+      }
+     },
+     "print": "x_1 = -49, x_2 = -48, x_3 = -47, x_4 = -46, x_5 = -45, x_6 = -44, x_7 = -43, x_8 = -42, x_9 = -41, x_10 = -40, x_11 = -39, x_12 = -38, x_13 = -37, x_14 = -36, x_15 = -35, x_16 = -34, x_17 = -33, x_18 = -32, x_19 = -31, x_20 = -30, x_21 = -29, x_22 = -28, x_23 = -27, x_24 = -26, x_25 = -25, x_26 = -24, x_27 = -23, x_28 = -22, x_29 = -21, x_30 = -20, x_31 = -19, x_32 = -18, x_33 = -17, x_34 = -16, x_35 = -15, x_36 = -14, x_37 = -13, x_38 = -12, x_39 = -11, x_40 = -10, x_41 = -9, x_42 = -8, x_43 = -7, x_44 = -6, x_45 = -5, x_46 = -4, x_47 = -3, x_48 = -2, x_49 = -1, x_50 = 0, x_51 = 1, x_52 = 2, x_53 = 3, x_54 = 4, x_55 = 5, x_56 = 6, x_57 = 7, x_58 = 8, x_59 = 9, x_60 = 10, x_61 = 11, x_62 = 12, x_63 = 13, x_64 = 14, x_65 = 15, x_66 = 16, x_67 = 17, x_68 = 18, x_69 = 19, x_70 = 20, x_71 = 21, x_72 = 22, x_73 = 23, x_74 = 24, x_75 = 25, x_76 = 26, x_77 = 27, x_78 = 28, x_79 = 29, x_80 = 30, x_81 = 31, x_82 = 32, x_83 = 33, x_84 = 34, x_85 = 35, x_86 = 36, x_87 = 37, x_88 = 38, x_89 = 39, x_90 = 40, x_91 = 41, x_92 = 42, x_93 = 43, x_94 = 44, x_95 = 45, x_96 = 46, x_97 = 47, x_98 = 48, x_99 = 49, x_100 = 50\n",
+     "store": {
+      "quantities": {},
+      "source": null
+     },
+     "wall_time_s": 0.030363,
+     "cpu_time_s": null,
+     "max_rss_kb": null,
+     "stdout": "x_1 = -49, x_2 = -48, x_3 = -47, x_4 = -46, x_5 = -45, x_6 = -44, x_7 = -43, x_8 = -42, x_9 = -41, x_10 = -40, x_11 = -39, x_12 = -38, x_13 = -37, x_14 = -36, x_15 = -35, x_16 = -34, x_17 = -33, x_18 = -32, x_19 = -31, x_20 = -30, x_21 = -29, x_22 = -28, x_23 = -27, x_24 = -26, x_25 = -25, x_26 = -24, x_27 = -23, x_28 = -22, x_29 = -21, x_30 = -20, x_31 = -19, x_32 = -18, x_33 = -17, x_34 = -16, x_35 = -15, x_36 = -14, x_37 = -13, x_38 = -12, x_39 = -11, x_40 = -10, x_41 = -9, x_42 = -8, x_43 = -7, x_44 = -6, x_45 = -5, x_46 = -4, x_47 = -3, x_48 = -2, x_49 = -1, x_50 = 0, x_51 = 1, x_52 = 2, x_53 = 3, x_54 = 4, x_55 = 5, x_56 = 6, x_57 = 7, x_58 = 8, x_59 = 9, x_60 = 10, x_61 = 11, x_62 = 12, x_63 = 13, x_64 = 14, x_65 = 15, x_66 = 16, x_67 = 17, x_68 = 18, x_69 = 19, x_70 = 20, x_71 = 21, x_72 = 22, x_73 = 23, x_74 = 24, x_75 = 25, x_76 = 26, x_77 = 27, x_78 = 28, x_79 = 29, x_80 = 30, x_81 = 31, x_82 = 32, x_83 = 33, x_84 = 34, x_85 = 35, x_86 = 36, x_87 = 37, x_88 = 38, x_89 = 39, x_90 = 40, x_91 = 41, x_92 = 42, x_93 = 43, x_94 = 44, x_95 = 45, x_96 = 46, x_97 = 47, x_98 = 48, x_99 = 49, x_100 = 50\n",
+     "stderr": "",
+     "exit": {
+      "status": 0,
+      "signal": null
+     },
+     "safety_limit": {
+      "hit": false,
+      "action": "none",
+      "how_stopped": null
+     },
+     "effects": [],
+     "manual_actions": [],
+     "separate_run": null,
+     "notes": [
+      "stage 2's constants were delivered with it: VALUE"
+     ]
+    }
+   ]
+  }
+ ],
+ "effects": null,
+ "manual_actions": [],
+ "harness_faults": [],
+ "notes": []
+}

@@ -1,0 +1,33 @@
+2026-11-28T13:47:44Z	x1sim	P16a.n100.ascending	P16a.a60	behaviour	exit 0	1.3s
+2026-11-28T13:47:45Z	x1sim	P16a.n100.descending	P16a.a60	behaviour	exit 0	1.3s
+2026-11-28T13:47:46Z	x1sim	P16a.n100.interleaved	P16a.a60	behaviour	exit 0	1.3s
+2026-11-28T13:47:50Z	x1sim	P16a.n1000.ascending	P16a.a60	behaviour	exit 0	3.6s
+2026-11-28T13:47:54Z	x1sim	P16a.n1000.descending	P16a.a60	behaviour	exit 0	3.5s
+2026-11-28T13:47:57Z	x1sim	P16a.n1000.interleaved	P16a.a60	behaviour	exit 0	3.5s
+2026-11-28T13:47:59Z	x1sim	P16a.n10000.ascending	P16a.a60	behaviour	exit 0	1.8s
+2026-11-28T13:48:01Z	x1sim	P16a.n10000.descending	P16a.a60	behaviour	exit 0	1.8s
+2026-11-28T13:48:02Z	x1sim	P16a.n10000.interleaved	P16a.a60	behaviour	exit 0	1.8s
+2026-11-28T13:48:04Z	x1sim	P16b.n100	P16b.a60	behaviour	exit 0	1.4s
+2026-11-28T13:48:08Z	x1sim	P16b.n1000	P16b.a60	behaviour	exit 0	4.5s
+2026-11-28T13:48:10Z	x1sim	P16b.n10000	P16b.a60	behaviour	exit 3	1.7s
+	/work/results/algol-60/x1sim/P16/raw/P16b.n10000.behaviour.20261128T134809Z.json: INVALID
+	  error: stage 3 attempt 1: after an error, the next stage is posed by reposing (PROTOCOL.md, Running)
+	  warning: stage 3 attempt 1: previous stage ended in error; reason should be 'after-error'
+	run: the record did not validate; kept as /work/results/algol-60/x1sim/P16/raw/P16b.n10000.behaviour.20261128T134809Z.INVALID.json
+2026-11-28T13:48:12Z	x1sim	P16c.n100	P16c.a60	behaviour	exit 0	1.6s
+2026-11-28T13:48:19Z	x1sim	P16c.n1000	P16c.a60	behaviour	exit 0	7.6s
+2026-11-28T13:48:22Z	x1sim	P16c.n10000	P16c.a60	behaviour	exit 3	2.5s
+	/work/results/algol-60/x1sim/P16/raw/P16c.n10000.behaviour.20261128T134820Z.json: INVALID
+	  error: stage 3 attempt 1: after an error, the next stage is posed by reposing (PROTOCOL.md, Running)
+	  warning: stage 3 attempt 1: previous stage ended in error; reason should be 'after-error'
+	run: the record did not validate; kept as /work/results/algol-60/x1sim/P16/raw/P16c.n10000.behaviour.20261128T134820Z.INVALID.json
+2026-11-28T13:48:23Z	x1sim	P16d.n100	P16d.a60	behaviour	exit 0	1.5s
+2026-11-28T13:48:30Z	x1sim	P16d.n1000	P16d.a60	behaviour	exit 0	6.8s
+2026-11-28T13:48:32Z	x1sim	P16d.n10000	P16d.a60	behaviour	exit 3	2.4s
+	/work/results/algol-60/x1sim/P16/raw/P16d.n10000.behaviour.20261128T134830Z.json: INVALID
+	  error: stage 3 attempt 1: after an error, the next stage is posed by reposing (PROTOCOL.md, Running)
+	  warning: stage 3 attempt 1: previous stage ended in error; reason should be 'after-error'
+	run: the record did not validate; kept as /work/results/algol-60/x1sim/P16/raw/P16d.n10000.behaviour.20261128T134830Z.INVALID.json
+2026-11-28T13:48:34Z	x1sim	P16d2.n100	P16d2.a60	behaviour	exit 0	1.4s
+2026-11-28T13:48:39Z	x1sim	P16d2.n1000	P16d2.a60	behaviour	exit 0	5.8s
+2026-11-28T13:48:42Z	x1sim	P16d2.n10000	P16d2.a60	behaviour	exit 0	2.4s

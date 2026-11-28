@@ -1,0 +1,581 @@
+{
+ "record_format": "cp-raw-record/1",
+ "made_up": false,
+ "run": {
+  "run_id": "P16b.n100.behaviour.20261128T134639Z",
+  "spec_tag": "spec-1.0",
+  "system": "algol-60",
+  "configuration": "x1",
+  "problem": "P16",
+  "subproblem": "P16b",
+  "instance": "P16b.n100",
+  "parameters": {
+   "n": 100,
+   "order": [
+    "ascending"
+   ]
+  },
+  "mode": "behaviour",
+  "purpose": "primary",
+  "program": {
+   "path": "programs/algol-60/x1/P16b.a60",
+   "sha256": "4e364a80c141aca78059a0a338cb3ec5b918a6e1fa42b17357a54ff01c705562",
+   "repo_commit": "026a682883e2f1981d7c3e3a20a64772bee9ba07"
+  },
+  "constants": {
+   "how": "input",
+   "input_path": "programs/algol-60/x1/P16b.constants",
+   "input_sha256": "9926a20659933aa9fc5db0ad941cdee2210a3ebea9b984f9a0232bac5f3c7f36",
+   "variant": null
+  },
+  "system_build": {
+   "commit": "6e8740ccd3d104c5db67149a8f4fa4b52782cc2c",
+   "image": null,
+   "binary": "/usr/local/bin/algol60",
+   "version_output": "algol60 0.1.1\n",
+   "instrumented": false
+  },
+  "harness": {
+   "path": "harnesses/algol-60/run",
+   "commit": "026a682883e2f1981d7c3e3a20a64772bee9ba07",
+   "dirty": false
+  },
+  "command": [
+   "harnesses/algol-60/run",
+   "x1",
+   "P16",
+   "P16b.n100",
+   "behaviour",
+   "programs/algol-60/x1/P16b.a60",
+   "results/algol-60/x1/P16/raw/"
+  ],
+  "posing": "incremental",
+  "limits": {
+   "budget_steps": 100000000,
+   "step_unit": "algol60 interpreter step (tick, as --max-steps counts it; systems/algol-60/README.md, Units)",
+   "safety_limit_s": 600,
+   "rerun_limit_s": null
+  },
+  "started_utc": "2026-11-28T13:46:39Z",
+  "ended_utc": "2026-11-28T13:46:44Z",
+  "complete": true,
+  "incomplete_reason": null,
+  "confounds": [
+   "The harness writes on the program's standard input: one line of instance parameters, then one message line per stage, replayed stage, replayed commitment or spawned computation, each message that poses or replays stage k followed by stage k's lines of the constants file with their 'k:' tag removed (README, 2.2). No stage's constants are on the input before the stage is posed. This is how a stage is passed in; it is listed because the program reads it with the configuration's input procedures, whose calls are H.",
+   "Answers, observe() state, emit entries and the end of a stage are taken from the program's printed tags ([answer]...[/answer], [observe]...[/observe], [emit]...[/emit], [end]) by pattern matching on the standard output; the text between tags is kept verbatim. Answers beyond a query's cap are left in stdout and print but not collected.",
+   "A spawned computation (P09) is a procedure of the one program, started by the harness's spawn message, and runs to its end, budget or error before the next is spawned (side_by_side false). ALGOL 60 has no mechanism for separate computations; see QUESTIONS.md.",
+   "Re-creation of the computation (report, x1): the interpreter fixes its step limit (--max-steps) when the process starts and counts from the start, so to give each stage and each spawned computation its own budget the harness runs it in a fresh interpreter process that receives the earlier stages' messages exactly as they first arrived, one at a time, each after the previous [end], with --max-steps set to the measured step count at the start of the stage plus the budget. Such an attempt is recorded as incremental (nothing replayed, no restart cost) and is marked in its notes with 'recreated_for_budget: true' and the re-created prefix's steps (prefix_steps), which are not charged to the stage. It relies on the interpreter being deterministic; the re-created stages' output must be byte-identical to their recorded output, and a difference is a harness fault. Effects emitted by the re-created earlier stages are not appended to the effects log again; a commit stage in the re-created prefix is carried out again by the program, deterministically, and its output (its selected v included) must be byte-identical; the record's note lists such stages.",
+   "Step counts are read only through --max-steps, by bisection: the harness reruns the program on the same input with different limits and finds the least limit at which the interpreter does not report 'stopped after N steps'. Those probe runs are extra runs of the program; their output (emits included) is used only for that test and for the determinism check, and is not recorded or logged.",
+   "After the stage under test, the harness closes the program's standard input. The program's next read then fails with the interpreter's 'the input is exhausted' error, which ends the process. That error comes after the stage's [end] and is not the stage's execution state.",
+   "The safety limit of an incremental attempt is timed from writing the stage's message to the end of the stage; the re-created earlier stages are not inside it (they are guarded separately, at 900 s, as a harness fault).",
+   "Output the interpreter still holds in its own buffer when the harness kills it at the safety limit is lost (the interpreter flushes its output at every read of input, at an error, at the step limit and at the end of the program), so answers and emits printed but not flushed before a safety-limit stop cannot be collected.",
+   "Repeated work and the store are read from the measurement build (algol60-measure --measure), which reports at the end of the process only: totals (frames_made, calls, name_* counts) are read at the stage boundary, since the process ends there, and the stage's repeated work is the difference of the build's totals between boundaries; the live quantities (frames, slots, arrays, array_elements, names, call_depth) are not readable at the boundary (the interpreter has unwound when the build reports), so their boundary is null, and their peak over the process is attributed to the stage only where it exceeds the peak at the end of the previous stage."
+  ],
+  "environment": {
+   "PATH": "/usr/local/bin:/usr/bin:/bin",
+   "HOME": "(a fresh empty temporary directory)",
+   "LC_ALL": "C.UTF-8"
+  }
+ },
+ "stages": [
+  {
+   "stage": 1,
+   "attempts": [
+    {
+     "attempt": 1,
+     "limit_s": 600,
+     "posed": {
+      "how": "fresh",
+      "reason": "first-stage",
+      "replayed": [],
+      "replayed_commitments": [],
+      "continued_after_budget": false,
+      "instance_parameters_passed": {
+       "line": "100 0 1 1\n",
+       "n": 100,
+       "cap": 0,
+       "codes": [
+        1
+       ],
+       "code_of": {
+        "ascending": 1
+       },
+       "coded_parameter": "order"
+      }
+     },
+     "computations": [
+      {
+       "id": "main",
+       "spawned": false,
+       "spawn_index": null,
+       "side_by_side": null,
+       "queries": [
+        {
+         "id": "q",
+         "cap": 20,
+         "answers": [
+          {
+           "index": 1,
+           "verbatim": "no unknown is known,\nwhere succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(x100, x101)",
+           "steps_at": null,
+           "alternatives_at": null
+          }
+         ],
+         "ended_by": "no-enumeration",
+         "collected_on": "this-run"
+        }
+       ],
+       "execution_state": {
+        "states": [
+         "suspended"
+        ],
+        "determined": true,
+        "basis": "the program wrote [end] and asked for its next message; ALGOL 60 holds no alternatives or suspended work of its own, so the state is read from the program's [alternatives] and [suspended] reports in its observe block (alternatives 0, suspended 100)",
+        "error_verbatim": null
+       },
+       "steps": {
+        "unit": "algol60 interpreter step (tick, as --max-steps counts it; systems/algol-60/README.md, Units)",
+        "budget": 100000000,
+        "budget_exhausted": false,
+        "stage": 20205,
+        "restated": 20205,
+        "restart_cost": null,
+        "restart_cost_method": null,
+        "restart_cost_source": null,
+        "to_first_answer": null,
+        "between_answers": [],
+        "to_end": 20205,
+        "repeated_work": null
+       },
+       "alternatives": {
+        "unit": "the program's named structures, as the program reports them in [alternatives NAME COUNT] (systems/algol-60/README.md, Units: Alternative, as Python)",
+        "at_boundary": null,
+        "at_budget": null,
+        "peak": null,
+        "held_as": "none",
+        "by_type": null,
+        "problem_defined": null
+       },
+       "suspended": {
+        "unit": "the program's named structures of held work, as the program reports them in [suspended NAME COUNT]",
+        "at_boundary": 100,
+        "peak": null,
+        "items": {
+         "held-relations": 100
+        }
+       },
+       "problem_operations": {
+        "succ-examined": 100,
+        "succ-decided": 0,
+        "succ-waited": 100,
+        "total-examined": 0,
+        "equation-examined": 0
+       }
+      }
+     ],
+     "observe": {
+      "raw": "the four contributions were posed as one conjunction, in one computation\nheld relations: succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(x100, x101)\n[suspended held-relations 100]\nunknowns known: 0 of 102\n[operations succ-examined 100]\n[operations succ-decided 0]\n[operations succ-waited 100]\n[operations total-examined 0]\n[operations equation-examined 0]\nmost examinations of one succ relation: 1\n",
+      "method": "the program's [observe]...[/observe] block(s) printed at the end of the stage (README, 'observe()'); bindings from its [bind NAME]...[/bind] tags",
+      "taken_on": "this-run",
+      "bindings": null
+     },
+     "print": "[answer]no unknown is known,\nwhere succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(x100, x101)[/answer]\n[observe]the four contributions were posed as one conjunction, in one computation\nheld relations: succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(x100, x101)\n[suspended held-relations 100]\nunknowns known: 0 of 102\n[operations succ-examined 100]\n[operations succ-decided 0]\n[operations succ-waited 100]\n[operations total-examined 0]\n[operations equation-examined 0]\nmost examinations of one succ relation: 1\n[/observe]\n[end]",
+     "store": {
+      "quantities": {},
+      "source": null
+     },
+     "wall_time_s": 0.057,
+     "cpu_time_s": null,
+     "max_rss_kb": null,
+     "stdout": "[answer]no unknown is known,\nwhere succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(x100, x101)[/answer]\n[observe]the four contributions were posed as one conjunction, in one computation\nheld relations: succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(x100, x101)\n[suspended held-relations 100]\nunknowns known: 0 of 102\n[operations succ-examined 100]\n[operations succ-decided 0]\n[operations succ-waited 100]\n[operations total-examined 0]\n[operations equation-examined 0]\nmost examinations of one succ relation: 1\n[/observe]\n[end]",
+     "stderr": "programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted\n",
+     "exit": {
+      "status": 1,
+      "signal": null
+     },
+     "safety_limit": {
+      "hit": false,
+      "action": "none",
+      "how_stopped": null
+     },
+     "effects": [],
+     "manual_actions": [],
+     "separate_run": null,
+     "notes": [
+      "computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted'"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "attempts": [
+    {
+     "attempt": 1,
+     "limit_s": 600,
+     "posed": {
+      "how": "incremental",
+      "reason": "configuration",
+      "replayed": [],
+      "replayed_commitments": [],
+      "continued_after_budget": false,
+      "instance_parameters_passed": {
+       "line": "100 0 1 1\n",
+       "n": 100,
+       "cap": 0,
+       "codes": [
+        1
+       ],
+       "code_of": {
+        "ascending": 1
+       },
+       "coded_parameter": "order"
+      }
+     },
+     "computations": [
+      {
+       "id": "main",
+       "spawned": false,
+       "spawn_index": null,
+       "side_by_side": null,
+       "queries": [
+        {
+         "id": "q",
+         "cap": 20,
+         "answers": [
+          {
+           "index": 1,
+           "verbatim": "no unknown is known,\nwhere succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(x100, x101), \ntotal = x1 + x26 + x51 + x76 + x101",
+           "steps_at": null,
+           "alternatives_at": null
+          }
+         ],
+         "ended_by": "no-enumeration",
+         "collected_on": "this-run"
+        }
+       ],
+       "execution_state": {
+        "states": [
+         "suspended"
+        ],
+        "determined": true,
+        "basis": "the program wrote [end] and asked for its next message; ALGOL 60 holds no alternatives or suspended work of its own, so the state is read from the program's [alternatives] and [suspended] reports in its observe block (alternatives 0, suspended 101)",
+        "error_verbatim": null
+       },
+       "steps": {
+        "unit": "algol60 interpreter step (tick, as --max-steps counts it; systems/algol-60/README.md, Units)",
+        "budget": 100000000,
+        "budget_exhausted": false,
+        "stage": 15363,
+        "restated": 35568,
+        "restart_cost": null,
+        "restart_cost_method": null,
+        "restart_cost_source": null,
+        "to_first_answer": null,
+        "between_answers": [],
+        "to_end": 15363,
+        "repeated_work": null
+       },
+       "alternatives": {
+        "unit": "the program's named structures, as the program reports them in [alternatives NAME COUNT] (systems/algol-60/README.md, Units: Alternative, as Python)",
+        "at_boundary": null,
+        "at_budget": null,
+        "peak": null,
+        "held_as": "none",
+        "by_type": null,
+        "problem_defined": null
+       },
+       "suspended": {
+        "unit": "the program's named structures of held work, as the program reports them in [suspended NAME COUNT]",
+        "at_boundary": 101,
+        "peak": null,
+        "items": {
+         "held-relations": 101
+        }
+       },
+       "problem_operations": {
+        "succ-examined": 100,
+        "succ-decided": 0,
+        "succ-waited": 100,
+        "total-examined": 1,
+        "equation-examined": 0
+       }
+      }
+     ],
+     "observe": {
+      "raw": "the four contributions were posed as one conjunction, in one computation\nheld relations: succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(x100, x101), \ntotal = x1 + x26 + x51 + x76 + x101\n[suspended held-relations 101]\nunknowns known: 0 of 102\n[operations succ-examined 100]\n[operations succ-decided 0]\n[operations succ-waited 100]\n[operations total-examined 1]\n[operations equation-examined 0]\nmost examinations of one succ relation: 1\n",
+      "method": "the program's [observe]...[/observe] block(s) printed at the end of the stage (README, 'observe()'); bindings from its [bind NAME]...[/bind] tags",
+      "taken_on": "this-run",
+      "bindings": null
+     },
+     "print": "[answer]no unknown is known,\nwhere succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(x100, x101), \ntotal = x1 + x26 + x51 + x76 + x101[/answer]\n[observe]the four contributions were posed as one conjunction, in one computation\nheld relations: succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(x100, x101), \ntotal = x1 + x26 + x51 + x76 + x101\n[suspended held-relations 101]\nunknowns known: 0 of 102\n[operations succ-examined 100]\n[operations succ-decided 0]\n[operations succ-waited 100]\n[operations total-examined 1]\n[operations equation-examined 0]\nmost examinations of one succ relation: 1\n[/observe]\n[end]",
+     "store": {
+      "quantities": {},
+      "source": null
+     },
+     "wall_time_s": 0.002,
+     "cpu_time_s": null,
+     "max_rss_kb": null,
+     "stdout": "[answer]no unknown is known,\nwhere succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(x100, x101), \ntotal = x1 + x26 + x51 + x76 + x101[/answer]\n[observe]the four contributions were posed as one conjunction, in one computation\nheld relations: succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(x100, x101), \ntotal = x1 + x26 + x51 + x76 + x101\n[suspended held-relations 101]\nunknowns known: 0 of 102\n[operations succ-examined 100]\n[operations succ-decided 0]\n[operations succ-waited 100]\n[operations total-examined 1]\n[operations equation-examined 0]\nmost examinations of one succ relation: 1\n[/observe]\n[end]",
+     "stderr": "programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted\n",
+     "exit": {
+      "status": 1,
+      "signal": null
+     },
+     "safety_limit": {
+      "hit": false,
+      "action": "none",
+      "how_stopped": null
+     },
+     "effects": [],
+     "manual_actions": [],
+     "separate_run": null,
+     "notes": [
+      "recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 20205; prefix_commit_stages_carried_out_again: []",
+      "computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 20205 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+      "computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted'"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "attempts": [
+    {
+     "attempt": 1,
+     "limit_s": 600,
+     "posed": {
+      "how": "incremental",
+      "reason": "configuration",
+      "replayed": [],
+      "replayed_commitments": [],
+      "continued_after_budget": false,
+      "instance_parameters_passed": {
+       "line": "100 0 1 1\n",
+       "n": 100,
+       "cap": 0,
+       "codes": [
+        1
+       ],
+       "code_of": {
+        "ascending": 1
+       },
+       "coded_parameter": "order"
+      }
+     },
+     "computations": [
+      {
+       "id": "main",
+       "spawned": false,
+       "spawn_index": null,
+       "side_by_side": null,
+       "queries": [
+        {
+         "id": "q",
+         "cap": 20,
+         "answers": [
+          {
+           "index": 1,
+           "verbatim": "x1 = 0, x2 = 1, x3 = 2, x4 = 3, x5 = 4, \nx6 = 5, x7 = 6, x8 = 7, x9 = 8, x10 = 9, \nx11 = 10, x12 = 11, x13 = 12, x14 = 13, x15 = 14, \nx16 = 15, x17 = 16, x18 = 17, x19 = 18, x20 = 19, \nx21 = 20, x22 = 21, x23 = 22, x24 = 23, x25 = 24, \nx26 = 25, x27 = 26, x28 = 27, x29 = 28, x30 = 29, \nx31 = 30, x32 = 31, x33 = 32, x34 = 33, x35 = 34, \nx36 = 35, x37 = 36, x38 = 37, x39 = 38, x40 = 39, \nx41 = 40, x42 = 41, x43 = 42, x44 = 43, x45 = 44, \nx46 = 45, x47 = 46, x48 = 47, x49 = 48, x50 = 49, \nx51 = 50, x52 = 51, x53 = 52, x54 = 53, x55 = 54, \nx56 = 55, x57 = 56, x58 = 57, x59 = 58, x60 = 59, \nx61 = 60, x62 = 61, x63 = 62, x64 = 63, x65 = 64, \nx66 = 65, x67 = 66, x68 = 67, x69 = 68, x70 = 69, \nx71 = 70, x72 = 71, x73 = 72, x74 = 73, x75 = 74, \nx76 = 75, x77 = 76, x78 = 77, x79 = 78, x80 = 79, \nx81 = 80, x82 = 81, x83 = 82, x84 = 83, x85 = 84, \nx86 = 85, x87 = 86, x88 = 87, x89 = 88, x90 = 89, \nx91 = 90, x92 = 91, x93 = 92, x94 = 93, x95 = 94, \nx96 = 95, x97 = 96, x98 = 97, x99 = 98, x100 = 99, \nx101 = 100, total = 250",
+           "steps_at": null,
+           "alternatives_at": null
+          }
+         ],
+         "ended_by": "no-enumeration",
+         "collected_on": "this-run"
+        }
+       ],
+       "execution_state": {
+        "states": [
+         "finished"
+        ],
+        "determined": true,
+        "basis": "the program wrote [end] and asked for its next message; ALGOL 60 holds no alternatives or suspended work of its own, so the state is read from the program's [alternatives] and [suspended] reports in its observe block (alternatives 0, suspended 0)",
+        "error_verbatim": null
+       },
+       "steps": {
+        "unit": "algol60 interpreter step (tick, as --max-steps counts it; systems/algol-60/README.md, Units)",
+        "budget": 100000000,
+        "budget_exhausted": false,
+        "stage": null,
+        "restated": null,
+        "restart_cost": null,
+        "restart_cost_method": null,
+        "restart_cost_source": null,
+        "to_first_answer": null,
+        "between_answers": [],
+        "to_end": null,
+        "repeated_work": null
+       },
+       "alternatives": {
+        "unit": "the program's named structures, as the program reports them in [alternatives NAME COUNT] (systems/algol-60/README.md, Units: Alternative, as Python)",
+        "at_boundary": null,
+        "at_budget": null,
+        "peak": null,
+        "held_as": "none",
+        "by_type": null,
+        "problem_defined": null
+       },
+       "suspended": {
+        "unit": "the program's named structures of held work, as the program reports them in [suspended NAME COUNT]",
+        "at_boundary": null,
+        "peak": null,
+        "items": null
+       },
+       "problem_operations": {
+        "succ-examined": 200,
+        "succ-decided": 100,
+        "succ-waited": 100,
+        "total-examined": 6,
+        "equation-examined": 1
+       }
+      }
+     ],
+     "observe": {
+      "raw": "the four contributions were posed as one conjunction, in one computation\nheld relations: none\n[bind x1]0[/bind]\n[bind x2]1[/bind]\n[bind x3]2[/bind]\n[bind x4]3[/bind]\n[bind x5]4[/bind]\n[bind x6]5[/bind]\n[bind x7]6[/bind]\n[bind x8]7[/bind]\n[bind x9]8[/bind]\n[bind x10]9[/bind]\n[bind x11]10[/bind]\n[bind x12]11[/bind]\n[bind x13]12[/bind]\n[bind x14]13[/bind]\n[bind x15]14[/bind]\n[bind x16]15[/bind]\n[bind x17]16[/bind]\n[bind x18]17[/bind]\n[bind x19]18[/bind]\n[bind x20]19[/bind]\n[bind x21]20[/bind]\n[bind x22]21[/bind]\n[bind x23]22[/bind]\n[bind x24]23[/bind]\n[bind x25]24[/bind]\n[bind x26]25[/bind]\n[bind x27]26[/bind]\n[bind x28]27[/bind]\n[bind x29]28[/bind]\n[bind x30]29[/bind]\n[bind x31]30[/bind]\n[bind x32]31[/bind]\n[bind x33]32[/bind]\n[bind x34]33[/bind]\n[bind x35]34[/bind]\n[bind x36]35[/bind]\n[bind x37]36[/bind]\n[bind x38]37[/bind]\n[bind x39]38[/bind]\n[bind x40]39[/bind]\n[bind x41]40[/bind]\n[bind x42]41[/bind]\n[bind x43]42[/bind]\n[bind x44]43[/bind]\n[bind x45]44[/bind]\n[bind x46]45[/bind]\n[bind x47]46[/bind]\n[bind x48]47[/bind]\n[bind x49]48[/bind]\n[bind x50]49[/bind]\n[bind x51]50[/bind]\n[bind x52]51[/bind]\n[bind x53]52[/bind]\n[bind x54]53[/bind]\n[bind x55]54[/bind]\n[bind x56]55[/bind]\n[bind x57]56[/bind]\n[bind x58]57[/bind]\n[bind x59]58[/bind]\n[bind x60]59[/bind]\n[bind x61]60[/bind]\n[bind x62]61[/bind]\n[bind x63]62[/bind]\n[bind x64]63[/bind]\n[bind x65]64[/bind]\n[bind x66]65[/bind]\n[bind x67]66[/bind]\n[bind x68]67[/bind]\n[bind x69]68[/bind]\n[bind x70]69[/bind]\n[bind x71]70[/bind]\n[bind x72]71[/bind]\n[bind x73]72[/bind]\n[bind x74]73[/bind]\n[bind x75]74[/bind]\n[bind x76]75[/bind]\n[bind x77]76[/bind]\n[bind x78]77[/bind]\n[bind x79]78[/bind]\n[bind x80]79[/bind]\n[bind x81]80[/bind]\n[bind x82]81[/bind]\n[bind x83]82[/bind]\n[bind x84]83[/bind]\n[bind x85]84[/bind]\n[bind x86]85[/bind]\n[bind x87]86[/bind]\n[bind x88]87[/bind]\n[bind x89]88[/bind]\n[bind x90]89[/bind]\n[bind x91]90[/bind]\n[bind x92]91[/bind]\n[bind x93]92[/bind]\n[bind x94]93[/bind]\n[bind x95]94[/bind]\n[bind x96]95[/bind]\n[bind x97]96[/bind]\n[bind x98]97[/bind]\n[bind x99]98[/bind]\n[bind x100]99[/bind]\n[bind x101]100[/bind]\n[bind total]250[/bind]\nunknowns known: 102 of 102\n[operations succ-examined 200]\n[operations succ-decided 100]\n[operations succ-waited 100]\n[operations total-examined 6]\n[operations equation-examined 1]\nmost examinations of one succ relation: 2\n",
+      "method": "the program's [observe]...[/observe] block(s) printed at the end of the stage (README, 'observe()'); bindings from its [bind NAME]...[/bind] tags",
+      "taken_on": "this-run",
+      "bindings": {
+       "x1": "0",
+       "x2": "1",
+       "x3": "2",
+       "x4": "3",
+       "x5": "4",
+       "x6": "5",
+       "x7": "6",
+       "x8": "7",
+       "x9": "8",
+       "x10": "9",
+       "x11": "10",
+       "x12": "11",
+       "x13": "12",
+       "x14": "13",
+       "x15": "14",
+       "x16": "15",
+       "x17": "16",
+       "x18": "17",
+       "x19": "18",
+       "x20": "19",
+       "x21": "20",
+       "x22": "21",
+       "x23": "22",
+       "x24": "23",
+       "x25": "24",
+       "x26": "25",
+       "x27": "26",
+       "x28": "27",
+       "x29": "28",
+       "x30": "29",
+       "x31": "30",
+       "x32": "31",
+       "x33": "32",
+       "x34": "33",
+       "x35": "34",
+       "x36": "35",
+       "x37": "36",
+       "x38": "37",
+       "x39": "38",
+       "x40": "39",
+       "x41": "40",
+       "x42": "41",
+       "x43": "42",
+       "x44": "43",
+       "x45": "44",
+       "x46": "45",
+       "x47": "46",
+       "x48": "47",
+       "x49": "48",
+       "x50": "49",
+       "x51": "50",
+       "x52": "51",
+       "x53": "52",
+       "x54": "53",
+       "x55": "54",
+       "x56": "55",
+       "x57": "56",
+       "x58": "57",
+       "x59": "58",
+       "x60": "59",
+       "x61": "60",
+       "x62": "61",
+       "x63": "62",
+       "x64": "63",
+       "x65": "64",
+       "x66": "65",
+       "x67": "66",
+       "x68": "67",
+       "x69": "68",
+       "x70": "69",
+       "x71": "70",
+       "x72": "71",
+       "x73": "72",
+       "x74": "73",
+       "x75": "74",
+       "x76": "75",
+       "x77": "76",
+       "x78": "77",
+       "x79": "78",
+       "x80": "79",
+       "x81": "80",
+       "x82": "81",
+       "x83": "82",
+       "x84": "83",
+       "x85": "84",
+       "x86": "85",
+       "x87": "86",
+       "x88": "87",
+       "x89": "88",
+       "x90": "89",
+       "x91": "90",
+       "x92": "91",
+       "x93": "92",
+       "x94": "93",
+       "x95": "94",
+       "x96": "95",
+       "x97": "96",
+       "x98": "97",
+       "x99": "98",
+       "x100": "99",
+       "x101": "100",
+       "total": "250"
+      }
+     },
+     "print": "[answer]x1 = 0, x2 = 1, x3 = 2, x4 = 3, x5 = 4, \nx6 = 5, x7 = 6, x8 = 7, x9 = 8, x10 = 9, \nx11 = 10, x12 = 11, x13 = 12, x14 = 13, x15 = 14, \nx16 = 15, x17 = 16, x18 = 17, x19 = 18, x20 = 19, \nx21 = 20, x22 = 21, x23 = 22, x24 = 23, x25 = 24, \nx26 = 25, x27 = 26, x28 = 27, x29 = 28, x30 = 29, \nx31 = 30, x32 = 31, x33 = 32, x34 = 33, x35 = 34, \nx36 = 35, x37 = 36, x38 = 37, x39 = 38, x40 = 39, \nx41 = 40, x42 = 41, x43 = 42, x44 = 43, x45 = 44, \nx46 = 45, x47 = 46, x48 = 47, x49 = 48, x50 = 49, \nx51 = 50, x52 = 51, x53 = 52, x54 = 53, x55 = 54, \nx56 = 55, x57 = 56, x58 = 57, x59 = 58, x60 = 59, \nx61 = 60, x62 = 61, x63 = 62, x64 = 63, x65 = 64, \nx66 = 65, x67 = 66, x68 = 67, x69 = 68, x70 = 69, \nx71 = 70, x72 = 71, x73 = 72, x74 = 73, x75 = 74, \nx76 = 75, x77 = 76, x78 = 77, x79 = 78, x80 = 79, \nx81 = 80, x82 = 81, x83 = 82, x84 = 83, x85 = 84, \nx86 = 85, x87 = 86, x88 = 87, x89 = 88, x90 = 89, \nx91 = 90, x92 = 91, x93 = 92, x94 = 93, x95 = 94, \nx96 = 95, x97 = 96, x98 = 97, x99 = 98, x100 = 99, \nx101 = 100, total = 250[/answer]\n[observe]the four contributions were posed as one conjunction, in one computation\nheld relations: none\n[bind x1]0[/bind]\n[bind x2]1[/bind]\n[bind x3]2[/bind]\n[bind x4]3[/bind]\n[bind x5]4[/bind]\n[bind x6]5[/bind]\n[bind x7]6[/bind]\n[bind x8]7[/bind]\n[bind x9]8[/bind]\n[bind x10]9[/bind]\n[bind x11]10[/bind]\n[bind x12]11[/bind]\n[bind x13]12[/bind]\n[bind x14]13[/bind]\n[bind x15]14[/bind]\n[bind x16]15[/bind]\n[bind x17]16[/bind]\n[bind x18]17[/bind]\n[bind x19]18[/bind]\n[bind x20]19[/bind]\n[bind x21]20[/bind]\n[bind x22]21[/bind]\n[bind x23]22[/bind]\n[bind x24]23[/bind]\n[bind x25]24[/bind]\n[bind x26]25[/bind]\n[bind x27]26[/bind]\n[bind x28]27[/bind]\n[bind x29]28[/bind]\n[bind x30]29[/bind]\n[bind x31]30[/bind]\n[bind x32]31[/bind]\n[bind x33]32[/bind]\n[bind x34]33[/bind]\n[bind x35]34[/bind]\n[bind x36]35[/bind]\n[bind x37]36[/bind]\n[bind x38]37[/bind]\n[bind x39]38[/bind]\n[bind x40]39[/bind]\n[bind x41]40[/bind]\n[bind x42]41[/bind]\n[bind x43]42[/bind]\n[bind x44]43[/bind]\n[bind x45]44[/bind]\n[bind x46]45[/bind]\n[bind x47]46[/bind]\n[bind x48]47[/bind]\n[bind x49]48[/bind]\n[bind x50]49[/bind]\n[bind x51]50[/bind]\n[bind x52]51[/bind]\n[bind x53]52[/bind]\n[bind x54]53[/bind]\n[bind x55]54[/bind]\n[bind x56]55[/bind]\n[bind x57]56[/bind]\n[bind x58]57[/bind]\n[bind x59]58[/bind]\n[bind x60]59[/bind]\n[bind x61]60[/bind]\n[bind x62]61[/bind]\n[bind x63]62[/bind]\n[bind x64]63[/bind]\n[bind x65]64[/bind]\n[bind x66]65[/bind]\n[bind x67]66[/bind]\n[bind x68]67[/bind]\n[bind x69]68[/bind]\n[bind x70]69[/bind]\n[bind x71]70[/bind]\n[bind x72]71[/bind]\n[bind x73]72[/bind]\n[bind x74]73[/bind]\n[bind x75]74[/bind]\n[bind x76]75[/bind]\n[bind x77]76[/bind]\n[bind x78]77[/bind]\n[bind x79]78[/bind]\n[bind x80]79[/bind]\n[bind x81]80[/bind]\n[bind x82]81[/bind]\n[bind x83]82[/bind]\n[bind x84]83[/bind]\n[bind x85]84[/bind]\n[bind x86]85[/bind]\n[bind x87]86[/bind]\n[bind x88]87[/bind]\n[bind x89]88[/bind]\n[bind x90]89[/bind]\n[bind x91]90[/bind]\n[bind x92]91[/bind]\n[bind x93]92[/bind]\n[bind x94]93[/bind]\n[bind x95]94[/bind]\n[bind x96]95[/bind]\n[bind x97]96[/bind]\n[bind x98]97[/bind]\n[bind x99]98[/bind]\n[bind x100]99[/bind]\n[bind x101]100[/bind]\n[bind total]250[/bind]\nunknowns known: 102 of 102\n[operations succ-examined 200]\n[operations succ-decided 100]\n[operations succ-waited 100]\n[operations total-examined 6]\n[operations equation-examined 1]\nmost examinations of one succ relation: 2\n[/observe]\n[end]",
+     "store": {
+      "quantities": {},
+      "source": null
+     },
+     "wall_time_s": 0.002,
+     "cpu_time_s": null,
+     "max_rss_kb": null,
+     "stdout": "[answer]x1 = 0, x2 = 1, x3 = 2, x4 = 3, x5 = 4, \nx6 = 5, x7 = 6, x8 = 7, x9 = 8, x10 = 9, \nx11 = 10, x12 = 11, x13 = 12, x14 = 13, x15 = 14, \nx16 = 15, x17 = 16, x18 = 17, x19 = 18, x20 = 19, \nx21 = 20, x22 = 21, x23 = 22, x24 = 23, x25 = 24, \nx26 = 25, x27 = 26, x28 = 27, x29 = 28, x30 = 29, \nx31 = 30, x32 = 31, x33 = 32, x34 = 33, x35 = 34, \nx36 = 35, x37 = 36, x38 = 37, x39 = 38, x40 = 39, \nx41 = 40, x42 = 41, x43 = 42, x44 = 43, x45 = 44, \nx46 = 45, x47 = 46, x48 = 47, x49 = 48, x50 = 49, \nx51 = 50, x52 = 51, x53 = 52, x54 = 53, x55 = 54, \nx56 = 55, x57 = 56, x58 = 57, x59 = 58, x60 = 59, \nx61 = 60, x62 = 61, x63 = 62, x64 = 63, x65 = 64, \nx66 = 65, x67 = 66, x68 = 67, x69 = 68, x70 = 69, \nx71 = 70, x72 = 71, x73 = 72, x74 = 73, x75 = 74, \nx76 = 75, x77 = 76, x78 = 77, x79 = 78, x80 = 79, \nx81 = 80, x82 = 81, x83 = 82, x84 = 83, x85 = 84, \nx86 = 85, x87 = 86, x88 = 87, x89 = 88, x90 = 89, \nx91 = 90, x92 = 91, x93 = 92, x94 = 93, x95 = 94, \nx96 = 95, x97 = 96, x98 = 97, x99 = 98, x100 = 99, \nx101 = 100, total = 250[/answer]\n[observe]the four contributions were posed as one conjunction, in one computation\nheld relations: none\n[bind x1]0[/bind]\n[bind x2]1[/bind]\n[bind x3]2[/bind]\n[bind x4]3[/bind]\n[bind x5]4[/bind]\n[bind x6]5[/bind]\n[bind x7]6[/bind]\n[bind x8]7[/bind]\n[bind x9]8[/bind]\n[bind x10]9[/bind]\n[bind x11]10[/bind]\n[bind x12]11[/bind]\n[bind x13]12[/bind]\n[bind x14]13[/bind]\n[bind x15]14[/bind]\n[bind x16]15[/bind]\n[bind x17]16[/bind]\n[bind x18]17[/bind]\n[bind x19]18[/bind]\n[bind x20]19[/bind]\n[bind x21]20[/bind]\n[bind x22]21[/bind]\n[bind x23]22[/bind]\n[bind x24]23[/bind]\n[bind x25]24[/bind]\n[bind x26]25[/bind]\n[bind x27]26[/bind]\n[bind x28]27[/bind]\n[bind x29]28[/bind]\n[bind x30]29[/bind]\n[bind x31]30[/bind]\n[bind x32]31[/bind]\n[bind x33]32[/bind]\n[bind x34]33[/bind]\n[bind x35]34[/bind]\n[bind x36]35[/bind]\n[bind x37]36[/bind]\n[bind x38]37[/bind]\n[bind x39]38[/bind]\n[bind x40]39[/bind]\n[bind x41]40[/bind]\n[bind x42]41[/bind]\n[bind x43]42[/bind]\n[bind x44]43[/bind]\n[bind x45]44[/bind]\n[bind x46]45[/bind]\n[bind x47]46[/bind]\n[bind x48]47[/bind]\n[bind x49]48[/bind]\n[bind x50]49[/bind]\n[bind x51]50[/bind]\n[bind x52]51[/bind]\n[bind x53]52[/bind]\n[bind x54]53[/bind]\n[bind x55]54[/bind]\n[bind x56]55[/bind]\n[bind x57]56[/bind]\n[bind x58]57[/bind]\n[bind x59]58[/bind]\n[bind x60]59[/bind]\n[bind x61]60[/bind]\n[bind x62]61[/bind]\n[bind x63]62[/bind]\n[bind x64]63[/bind]\n[bind x65]64[/bind]\n[bind x66]65[/bind]\n[bind x67]66[/bind]\n[bind x68]67[/bind]\n[bind x69]68[/bind]\n[bind x70]69[/bind]\n[bind x71]70[/bind]\n[bind x72]71[/bind]\n[bind x73]72[/bind]\n[bind x74]73[/bind]\n[bind x75]74[/bind]\n[bind x76]75[/bind]\n[bind x77]76[/bind]\n[bind x78]77[/bind]\n[bind x79]78[/bind]\n[bind x80]79[/bind]\n[bind x81]80[/bind]\n[bind x82]81[/bind]\n[bind x83]82[/bind]\n[bind x84]83[/bind]\n[bind x85]84[/bind]\n[bind x86]85[/bind]\n[bind x87]86[/bind]\n[bind x88]87[/bind]\n[bind x89]88[/bind]\n[bind x90]89[/bind]\n[bind x91]90[/bind]\n[bind x92]91[/bind]\n[bind x93]92[/bind]\n[bind x94]93[/bind]\n[bind x95]94[/bind]\n[bind x96]95[/bind]\n[bind x97]96[/bind]\n[bind x98]97[/bind]\n[bind x99]98[/bind]\n[bind x100]99[/bind]\n[bind x101]100[/bind]\n[bind total]250[/bind]\nunknowns known: 102 of 102\n[operations succ-examined 200]\n[operations succ-decided 100]\n[operations succ-waited 100]\n[operations total-examined 6]\n[operations equation-examined 1]\nmost examinations of one succ relation: 2\n[/observe]\n[end]",
+     "stderr": "programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted\n",
+     "exit": {
+      "status": 1,
+      "signal": null
+     },
+     "safety_limit": {
+      "hit": false,
+      "action": "none",
+      "how_stopped": null
+     },
+     "effects": [],
+     "manual_actions": [],
+     "separate_run": null,
+     "notes": [
+      "the step count at the end of computation main was not measured in behaviour mode (no later budget needs it); the cost run gives it",
+      "recreated_for_budget: true; computation: main; prefix_messages: 2; prefix_stages: [1, 2]; prefix_steps: 35568; prefix_commit_stages_carried_out_again: []",
+      "computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 2 earlier message(s) as they first arrived; their 35568 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+      "computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted'"
+     ]
+    }
+   ]
+  }
+ ],
+ "effects": null,
+ "manual_actions": [],
+ "harness_faults": [],
+ "notes": [
+  "55 measurement probe run(s) of the program were made (bisection over --max-steps and, in cost mode, the measurement build); their output is not recorded"
+ ]
+}

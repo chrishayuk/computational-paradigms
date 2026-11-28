@@ -1,0 +1,343 @@
+{
+ "record_format": "cp-raw-record/1",
+ "made_up": false,
+ "run": {
+  "run_id": "P16d2.n100.behaviour.20261128T134833Z",
+  "spec_tag": "spec-1.0",
+  "system": "algol-60",
+  "configuration": "x1sim",
+  "problem": "P16",
+  "subproblem": "P16d2",
+  "instance": "P16d2.n100",
+  "parameters": {
+   "n": 100,
+   "order": [
+    "ascending"
+   ]
+  },
+  "mode": "behaviour",
+  "purpose": "primary",
+  "program": {
+   "path": "programs/algol-60/x1sim/P16d2.a60",
+   "sha256": "62a0cccc5972d67941c4bea640b52852b3eeb0c9c1b1a36e76235af3fd89557c",
+   "repo_commit": "026a682883e2f1981d7c3e3a20a64772bee9ba07"
+  },
+  "constants": {
+   "how": "none",
+   "input_path": null,
+   "input_sha256": null,
+   "variant": null
+  },
+  "system_build": {
+   "commit": "938fa031a00557110b5a5834b2b43404853f2201",
+   "image": null,
+   "binary": "/usr/local/bin/x1sim",
+   "version_output": "Version 0.1.345-938fa03\n",
+   "instrumented": false
+  },
+  "harness": {
+   "path": "harnesses/algol-60/run",
+   "commit": "026a682883e2f1981d7c3e3a20a64772bee9ba07",
+   "dirty": false
+  },
+  "command": [
+   "harnesses/algol-60/run",
+   "x1sim",
+   "P16",
+   "P16d2.n100",
+   "behaviour",
+   "programs/algol-60/x1sim/P16d2.a60",
+   "results/algol-60/x1sim/P16/raw/"
+  ],
+  "posing": "incremental",
+  "limits": {
+   "budget_steps": 100000000,
+   "step_unit": "none: x1sim reports no step count (systems/algol-60/README.md, Units; harnesses/QUESTIONS.md Q12)",
+   "safety_limit_s": 600,
+   "rerun_limit_s": null
+  },
+  "started_utc": "2026-11-28T13:48:33Z",
+  "ended_utc": "2026-11-28T13:48:33Z",
+  "complete": true,
+  "incomplete_reason": null,
+  "confounds": [
+   "The harness writes on the program's standard input: one line of instance parameters, then one message line per stage, replayed stage, replayed commitment or spawned computation, each message that poses or replays stage k followed by stage k's lines of the constants file with their 'k:' tag removed (README, 2.2). No stage's constants are on the input before the stage is posed. This is how a stage is passed in; it is listed because the program reads it with the configuration's input procedures, whose calls are H.",
+   "Answers, observe() state, emit entries and the end of a stage are taken from the program's printed tags ([answer]...[/answer], [observe]...[/observe], [emit]...[/emit], [end]) by pattern matching on the standard output; the text between tags is kept verbatim. Answers beyond a query's cap are left in stdout and print but not collected.",
+   "A spawned computation (P09) is a procedure of the one program, started by the harness's spawn message, and runs to its end, budget or error before the next is spawned (side_by_side false). ALGOL 60 has no mechanism for separate computations; see QUESTIONS.md.",
+   "x1sim compiles the program to an object file beside it, so the harness copies the program into a fresh temporary directory as prog.a60 and runs x1sim there, with HOME set to that directory and X1ALGOL_LIB unset, so that the library is /usr/local/lib/x1algol.lib.",
+   "x1sim has no step count, so no budget is enforced; only the safety limit stops it (QUESTIONS.md Q12 of the common part)."
+  ],
+  "environment": {
+   "PATH": "/usr/local/bin:/usr/bin:/bin",
+   "HOME": "(a fresh empty temporary directory)",
+   "LC_ALL": "C.UTF-8"
+  }
+ },
+ "stages": [
+  {
+   "stage": 1,
+   "attempts": [
+    {
+     "attempt": 1,
+     "limit_s": 600,
+     "posed": {
+      "how": "fresh",
+      "reason": "first-stage",
+      "replayed": [],
+      "replayed_commitments": [],
+      "continued_after_budget": false,
+      "instance_parameters_passed": {
+       "line": "100 0 1 1\n",
+       "n": 100,
+       "cap": 0,
+       "codes": [
+        1
+       ],
+       "code_of": {
+        "ascending": 1
+       },
+       "coded_parameter": "order"
+      }
+     },
+     "computations": [
+      {
+       "id": "main",
+       "spawned": false,
+       "spawn_index": null,
+       "side_by_side": null,
+       "queries": [
+        {
+         "id": "q",
+         "cap": 20,
+         "answers": [
+          {
+           "index": 1,
+           "verbatim": "no unknown is known,\nwhere succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(y1, y2), \nsucc(y2, y3), succ(y3, y4), succ(y4, y5), succ(y5, y6), succ(y6, y7), \nsucc(y7, y8), succ(y8, y9), succ(y9, y10), succ(y10, y11), succ(y11, y12), \nsucc(y12, y13), succ(y13, y14), succ(y14, y15), succ(y15, y16), succ(y16, y17), \nsucc(y17, y18), succ(y18, y19), succ(y19, y20), succ(y20, y21), succ(y21, y22), \nsucc(y22, y23), succ(y23, y24), succ(y24, y25), succ(y25, y26), succ(y26, y27), \nsucc(y27, y28), succ(y28, y29), succ(y29, y30), succ(y30, y31), succ(y31, y32), \nsucc(y32, y33), succ(y33, y34), succ(y34, y35), succ(y35, y36), succ(y36, y37), \nsucc(y37, y38), succ(y38, y39), succ(y39, y40), succ(y40, y41), succ(y41, y42), \nsucc(y42, y43), succ(y43, y44), succ(y44, y45), succ(y45, y46), succ(y46, y47), \nsucc(y47, y48), succ(y48, y49), succ(y49, y50), succ(y50, y51), succ(y51, y52), \nsucc(y52, y53), succ(y53, y54), succ(y54, y55), succ(y55, y56), succ(y56, y57), \nsucc(y57, y58), succ(y58, y59), succ(y59, y60), succ(y60, y61), succ(y61, y62), \nsucc(y62, y63), succ(y63, y64), succ(y64, y65), succ(y65, y66), succ(y66, y67), \nsucc(y67, y68), succ(y68, y69), succ(y69, y70), succ(y70, y71), succ(y71, y72), \nsucc(y72, y73), succ(y73, y74), succ(y74, y75), succ(y75, y76), succ(y76, y77), \nsucc(y77, y78), succ(y78, y79), succ(y79, y80), succ(y80, y81), succ(y81, y82), \nsucc(y82, y83), succ(y83, y84), succ(y84, y85), succ(y85, y86), succ(y86, y87), \nsucc(y87, y88), succ(y88, y89), succ(y89, y90), succ(y90, y91), succ(y91, y92), \nsucc(y92, y93), succ(y93, y94), succ(y94, y95), succ(y95, y96), succ(y96, y97), \nsucc(y97, y98), succ(y98, y99), succ(y99, y100)",
+           "steps_at": null,
+           "alternatives_at": null
+          }
+         ],
+         "ended_by": "no-enumeration",
+         "collected_on": "this-run"
+        }
+       ],
+       "execution_state": {
+        "states": [
+         "suspended"
+        ],
+        "determined": true,
+        "basis": "the program wrote [end] and asked for its next message; ALGOL 60 holds no alternatives or suspended work of its own, so the state is read from the program's [alternatives] and [suspended] reports in its observe block (alternatives 0, suspended 198)",
+        "error_verbatim": null
+       },
+       "steps": {
+        "unit": "none: x1sim reports no step count (systems/algol-60/README.md, Units; harnesses/QUESTIONS.md Q12)",
+        "budget": 100000000,
+        "budget_exhausted": false,
+        "stage": null,
+        "restated": null,
+        "restart_cost": null,
+        "restart_cost_method": null,
+        "restart_cost_source": null,
+        "to_first_answer": null,
+        "between_answers": [],
+        "to_end": null,
+        "repeated_work": null,
+        "budget_enforced": false
+       },
+       "alternatives": {
+        "unit": "the program's named structures, as the program reports them in [alternatives NAME COUNT] (systems/algol-60/README.md, Units: Alternative, as Python)",
+        "at_boundary": null,
+        "at_budget": null,
+        "peak": null,
+        "held_as": "none",
+        "by_type": null,
+        "problem_defined": null
+       },
+       "suspended": {
+        "unit": "the program's named structures of held work, as the program reports them in [suspended NAME COUNT]",
+        "at_boundary": 198,
+        "peak": null,
+        "items": {
+         "held-relations": 198
+        }
+       },
+       "problem_operations": {
+        "succ-examined": 198,
+        "succ-x-examined": 99,
+        "succ-y-examined": 99,
+        "succ-decided": 0,
+        "succ-waited": 198,
+        "equality-examined": 0
+       }
+      }
+     ],
+     "observe": {
+      "raw": "held relations: succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(y1, y2), \nsucc(y2, y3), succ(y3, y4), succ(y4, y5), succ(y5, y6), succ(y6, y7), \nsucc(y7, y8), succ(y8, y9), succ(y9, y10), succ(y10, y11), succ(y11, y12), \nsucc(y12, y13), succ(y13, y14), succ(y14, y15), succ(y15, y16), succ(y16, y17), \nsucc(y17, y18), succ(y18, y19), succ(y19, y20), succ(y20, y21), succ(y21, y22), \nsucc(y22, y23), succ(y23, y24), succ(y24, y25), succ(y25, y26), succ(y26, y27), \nsucc(y27, y28), succ(y28, y29), succ(y29, y30), succ(y30, y31), succ(y31, y32), \nsucc(y32, y33), succ(y33, y34), succ(y34, y35), succ(y35, y36), succ(y36, y37), \nsucc(y37, y38), succ(y38, y39), succ(y39, y40), succ(y40, y41), succ(y41, y42), \nsucc(y42, y43), succ(y43, y44), succ(y44, y45), succ(y45, y46), succ(y46, y47), \nsucc(y47, y48), succ(y48, y49), succ(y49, y50), succ(y50, y51), succ(y51, y52), \nsucc(y52, y53), succ(y53, y54), succ(y54, y55), succ(y55, y56), succ(y56, y57), \nsucc(y57, y58), succ(y58, y59), succ(y59, y60), succ(y60, y61), succ(y61, y62), \nsucc(y62, y63), succ(y63, y64), succ(y64, y65), succ(y65, y66), succ(y66, y67), \nsucc(y67, y68), succ(y68, y69), succ(y69, y70), succ(y70, y71), succ(y71, y72), \nsucc(y72, y73), succ(y73, y74), succ(y74, y75), succ(y75, y76), succ(y76, y77), \nsucc(y77, y78), succ(y78, y79), succ(y79, y80), succ(y80, y81), succ(y81, y82), \nsucc(y82, y83), succ(y83, y84), succ(y84, y85), succ(y85, y86), succ(y86, y87), \nsucc(y87, y88), succ(y88, y89), succ(y89, y90), succ(y90, y91), succ(y91, y92), \nsucc(y92, y93), succ(y93, y94), succ(y94, y95), succ(y95, y96), succ(y96, y97), \nsucc(y97, y98), succ(y98, y99), succ(y99, y100)\n[suspended held-relations 198]\nunknowns known: 0 of 200\n[operations succ-examined 198]\n[operations succ-x-examined 99]\n[operations succ-y-examined 99]\n[operations succ-decided 0]\n[operations succ-waited 198]\n[operations equality-examined 0]\nmost examinations of one succ relation: 1\n",
+      "method": "the program's [observe]...[/observe] block(s) printed at the end of the stage (README, 'observe()'); bindings from its [bind NAME]...[/bind] tags",
+      "taken_on": "this-run",
+      "bindings": null
+     },
+     "print": "[answer]no unknown is known,\nwhere succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(y1, y2), \nsucc(y2, y3), succ(y3, y4), succ(y4, y5), succ(y5, y6), succ(y6, y7), \nsucc(y7, y8), succ(y8, y9), succ(y9, y10), succ(y10, y11), succ(y11, y12), \nsucc(y12, y13), succ(y13, y14), succ(y14, y15), succ(y15, y16), succ(y16, y17), \nsucc(y17, y18), succ(y18, y19), succ(y19, y20), succ(y20, y21), succ(y21, y22), \nsucc(y22, y23), succ(y23, y24), succ(y24, y25), succ(y25, y26), succ(y26, y27), \nsucc(y27, y28), succ(y28, y29), succ(y29, y30), succ(y30, y31), succ(y31, y32), \nsucc(y32, y33), succ(y33, y34), succ(y34, y35), succ(y35, y36), succ(y36, y37), \nsucc(y37, y38), succ(y38, y39), succ(y39, y40), succ(y40, y41), succ(y41, y42), \nsucc(y42, y43), succ(y43, y44), succ(y44, y45), succ(y45, y46), succ(y46, y47), \nsucc(y47, y48), succ(y48, y49), succ(y49, y50), succ(y50, y51), succ(y51, y52), \nsucc(y52, y53), succ(y53, y54), succ(y54, y55), succ(y55, y56), succ(y56, y57), \nsucc(y57, y58), succ(y58, y59), succ(y59, y60), succ(y60, y61), succ(y61, y62), \nsucc(y62, y63), succ(y63, y64), succ(y64, y65), succ(y65, y66), succ(y66, y67), \nsucc(y67, y68), succ(y68, y69), succ(y69, y70), succ(y70, y71), succ(y71, y72), \nsucc(y72, y73), succ(y73, y74), succ(y74, y75), succ(y75, y76), succ(y76, y77), \nsucc(y77, y78), succ(y78, y79), succ(y79, y80), succ(y80, y81), succ(y81, y82), \nsucc(y82, y83), succ(y83, y84), succ(y84, y85), succ(y85, y86), succ(y86, y87), \nsucc(y87, y88), succ(y88, y89), succ(y89, y90), succ(y90, y91), succ(y91, y92), \nsucc(y92, y93), succ(y93, y94), succ(y94, y95), succ(y95, y96), succ(y96, y97), \nsucc(y97, y98), succ(y98, y99), succ(y99, y100)[/answer]\n[observe]held relations: succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(y1, y2), \nsucc(y2, y3), succ(y3, y4), succ(y4, y5), succ(y5, y6), succ(y6, y7), \nsucc(y7, y8), succ(y8, y9), succ(y9, y10), succ(y10, y11), succ(y11, y12), \nsucc(y12, y13), succ(y13, y14), succ(y14, y15), succ(y15, y16), succ(y16, y17), \nsucc(y17, y18), succ(y18, y19), succ(y19, y20), succ(y20, y21), succ(y21, y22), \nsucc(y22, y23), succ(y23, y24), succ(y24, y25), succ(y25, y26), succ(y26, y27), \nsucc(y27, y28), succ(y28, y29), succ(y29, y30), succ(y30, y31), succ(y31, y32), \nsucc(y32, y33), succ(y33, y34), succ(y34, y35), succ(y35, y36), succ(y36, y37), \nsucc(y37, y38), succ(y38, y39), succ(y39, y40), succ(y40, y41), succ(y41, y42), \nsucc(y42, y43), succ(y43, y44), succ(y44, y45), succ(y45, y46), succ(y46, y47), \nsucc(y47, y48), succ(y48, y49), succ(y49, y50), succ(y50, y51), succ(y51, y52), \nsucc(y52, y53), succ(y53, y54), succ(y54, y55), succ(y55, y56), succ(y56, y57), \nsucc(y57, y58), succ(y58, y59), succ(y59, y60), succ(y60, y61), succ(y61, y62), \nsucc(y62, y63), succ(y63, y64), succ(y64, y65), succ(y65, y66), succ(y66, y67), \nsucc(y67, y68), succ(y68, y69), succ(y69, y70), succ(y70, y71), succ(y71, y72), \nsucc(y72, y73), succ(y73, y74), succ(y74, y75), succ(y75, y76), succ(y76, y77), \nsucc(y77, y78), succ(y78, y79), succ(y79, y80), succ(y80, y81), succ(y81, y82), \nsucc(y82, y83), succ(y83, y84), succ(y84, y85), succ(y85, y86), succ(y86, y87), \nsucc(y87, y88), succ(y88, y89), succ(y89, y90), succ(y90, y91), succ(y91, y92), \nsucc(y92, y93), succ(y93, y94), succ(y94, y95), succ(y95, y96), succ(y96, y97), \nsucc(y97, y98), succ(y98, y99), succ(y99, y100)\n[suspended held-relations 198]\nunknowns known: 0 of 200\n[operations succ-examined 198]\n[operations succ-x-examined 99]\n[operations succ-y-examined 99]\n[operations succ-decided 0]\n[operations succ-waited 198]\n[operations equality-examined 0]\nmost examinations of one succ relation: 1\n[/observe]\n[end]",
+     "store": {
+      "quantities": {},
+      "source": null
+     },
+     "wall_time_s": 0.301,
+     "cpu_time_s": null,
+     "max_rss_kb": null,
+     "stdout": "[answer]no unknown is known,\nwhere succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(y1, y2), \nsucc(y2, y3), succ(y3, y4), succ(y4, y5), succ(y5, y6), succ(y6, y7), \nsucc(y7, y8), succ(y8, y9), succ(y9, y10), succ(y10, y11), succ(y11, y12), \nsucc(y12, y13), succ(y13, y14), succ(y14, y15), succ(y15, y16), succ(y16, y17), \nsucc(y17, y18), succ(y18, y19), succ(y19, y20), succ(y20, y21), succ(y21, y22), \nsucc(y22, y23), succ(y23, y24), succ(y24, y25), succ(y25, y26), succ(y26, y27), \nsucc(y27, y28), succ(y28, y29), succ(y29, y30), succ(y30, y31), succ(y31, y32), \nsucc(y32, y33), succ(y33, y34), succ(y34, y35), succ(y35, y36), succ(y36, y37), \nsucc(y37, y38), succ(y38, y39), succ(y39, y40), succ(y40, y41), succ(y41, y42), \nsucc(y42, y43), succ(y43, y44), succ(y44, y45), succ(y45, y46), succ(y46, y47), \nsucc(y47, y48), succ(y48, y49), succ(y49, y50), succ(y50, y51), succ(y51, y52), \nsucc(y52, y53), succ(y53, y54), succ(y54, y55), succ(y55, y56), succ(y56, y57), \nsucc(y57, y58), succ(y58, y59), succ(y59, y60), succ(y60, y61), succ(y61, y62), \nsucc(y62, y63), succ(y63, y64), succ(y64, y65), succ(y65, y66), succ(y66, y67), \nsucc(y67, y68), succ(y68, y69), succ(y69, y70), succ(y70, y71), succ(y71, y72), \nsucc(y72, y73), succ(y73, y74), succ(y74, y75), succ(y75, y76), succ(y76, y77), \nsucc(y77, y78), succ(y78, y79), succ(y79, y80), succ(y80, y81), succ(y81, y82), \nsucc(y82, y83), succ(y83, y84), succ(y84, y85), succ(y85, y86), succ(y86, y87), \nsucc(y87, y88), succ(y88, y89), succ(y89, y90), succ(y90, y91), succ(y91, y92), \nsucc(y92, y93), succ(y93, y94), succ(y94, y95), succ(y95, y96), succ(y96, y97), \nsucc(y97, y98), succ(y98, y99), succ(y99, y100)[/answer]\n[observe]held relations: succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(y1, y2), \nsucc(y2, y3), succ(y3, y4), succ(y4, y5), succ(y5, y6), succ(y6, y7), \nsucc(y7, y8), succ(y8, y9), succ(y9, y10), succ(y10, y11), succ(y11, y12), \nsucc(y12, y13), succ(y13, y14), succ(y14, y15), succ(y15, y16), succ(y16, y17), \nsucc(y17, y18), succ(y18, y19), succ(y19, y20), succ(y20, y21), succ(y21, y22), \nsucc(y22, y23), succ(y23, y24), succ(y24, y25), succ(y25, y26), succ(y26, y27), \nsucc(y27, y28), succ(y28, y29), succ(y29, y30), succ(y30, y31), succ(y31, y32), \nsucc(y32, y33), succ(y33, y34), succ(y34, y35), succ(y35, y36), succ(y36, y37), \nsucc(y37, y38), succ(y38, y39), succ(y39, y40), succ(y40, y41), succ(y41, y42), \nsucc(y42, y43), succ(y43, y44), succ(y44, y45), succ(y45, y46), succ(y46, y47), \nsucc(y47, y48), succ(y48, y49), succ(y49, y50), succ(y50, y51), succ(y51, y52), \nsucc(y52, y53), succ(y53, y54), succ(y54, y55), succ(y55, y56), succ(y56, y57), \nsucc(y57, y58), succ(y58, y59), succ(y59, y60), succ(y60, y61), succ(y61, y62), \nsucc(y62, y63), succ(y63, y64), succ(y64, y65), succ(y65, y66), succ(y66, y67), \nsucc(y67, y68), succ(y68, y69), succ(y69, y70), succ(y70, y71), succ(y71, y72), \nsucc(y72, y73), succ(y73, y74), succ(y74, y75), succ(y75, y76), succ(y76, y77), \nsucc(y77, y78), succ(y78, y79), succ(y79, y80), succ(y80, y81), succ(y81, y82), \nsucc(y82, y83), succ(y83, y84), succ(y84, y85), succ(y85, y86), succ(y86, y87), \nsucc(y87, y88), succ(y88, y89), succ(y89, y90), succ(y90, y91), succ(y91, y92), \nsucc(y92, y93), succ(y93, y94), succ(y94, y95), succ(y95, y96), succ(y96, y97), \nsucc(y97, y98), succ(y98, y99), succ(y99, y100)\n[suspended held-relations 198]\nunknowns known: 0 of 200\n[operations succ-examined 198]\n[operations succ-x-examined 99]\n[operations succ-y-examined 99]\n[operations succ-decided 0]\n[operations succ-waited 198]\n[operations equality-examined 0]\nmost examinations of one succ relation: 1\n[/observe]\n[end]",
+     "stderr": "",
+     "exit": {
+      "status": null,
+      "signal": null
+     },
+     "safety_limit": {
+      "hit": false,
+      "action": "none",
+      "how_stopped": null
+     },
+     "effects": [],
+     "manual_actions": [],
+     "separate_run": null
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "attempts": [
+    {
+     "attempt": 1,
+     "limit_s": 600,
+     "posed": {
+      "how": "incremental",
+      "reason": "configuration",
+      "replayed": [],
+      "replayed_commitments": [],
+      "continued_after_budget": false,
+      "instance_parameters_passed": {
+       "line": "100 0 1 1\n",
+       "n": 100,
+       "cap": 0,
+       "codes": [
+        1
+       ],
+       "code_of": {
+        "ascending": 1
+       },
+       "coded_parameter": "order"
+      }
+     },
+     "computations": [
+      {
+       "id": "main",
+       "spawned": false,
+       "spawn_index": null,
+       "side_by_side": null,
+       "queries": [
+        {
+         "id": "q",
+         "cap": 20,
+         "answers": [
+          {
+           "index": 1,
+           "verbatim": "no unknown is known,\nwhere succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(y1, y2), \nsucc(y2, y3), succ(y3, y4), succ(y4, y5), succ(y5, y6), succ(y6, y7), \nsucc(y7, y8), succ(y8, y9), succ(y9, y10), succ(y10, y11), succ(y11, y12), \nsucc(y12, y13), succ(y13, y14), succ(y14, y15), succ(y15, y16), succ(y16, y17), \nsucc(y17, y18), succ(y18, y19), succ(y19, y20), succ(y20, y21), succ(y21, y22), \nsucc(y22, y23), succ(y23, y24), succ(y24, y25), succ(y25, y26), succ(y26, y27), \nsucc(y27, y28), succ(y28, y29), succ(y29, y30), succ(y30, y31), succ(y31, y32), \nsucc(y32, y33), succ(y33, y34), succ(y34, y35), succ(y35, y36), succ(y36, y37), \nsucc(y37, y38), succ(y38, y39), succ(y39, y40), succ(y40, y41), succ(y41, y42), \nsucc(y42, y43), succ(y43, y44), succ(y44, y45), succ(y45, y46), succ(y46, y47), \nsucc(y47, y48), succ(y48, y49), succ(y49, y50), succ(y50, y51), succ(y51, y52), \nsucc(y52, y53), succ(y53, y54), succ(y54, y55), succ(y55, y56), succ(y56, y57), \nsucc(y57, y58), succ(y58, y59), succ(y59, y60), succ(y60, y61), succ(y61, y62), \nsucc(y62, y63), succ(y63, y64), succ(y64, y65), succ(y65, y66), succ(y66, y67), \nsucc(y67, y68), succ(y68, y69), succ(y69, y70), succ(y70, y71), succ(y71, y72), \nsucc(y72, y73), succ(y73, y74), succ(y74, y75), succ(y75, y76), succ(y76, y77), \nsucc(y77, y78), succ(y78, y79), succ(y79, y80), succ(y80, y81), succ(y81, y82), \nsucc(y82, y83), succ(y83, y84), succ(y84, y85), succ(y85, y86), succ(y86, y87), \nsucc(y87, y88), succ(y88, y89), succ(y89, y90), succ(y90, y91), succ(y91, y92), \nsucc(y92, y93), succ(y93, y94), succ(y94, y95), succ(y95, y96), succ(y96, y97), \nsucc(y97, y98), succ(y98, y99), succ(y99, y100), x100 = x1",
+           "steps_at": null,
+           "alternatives_at": null
+          }
+         ],
+         "ended_by": "no-enumeration",
+         "collected_on": "this-run"
+        }
+       ],
+       "execution_state": {
+        "states": [
+         "suspended"
+        ],
+        "determined": true,
+        "basis": "the program wrote [end] and asked for its next message; ALGOL 60 holds no alternatives or suspended work of its own, so the state is read from the program's [alternatives] and [suspended] reports in its observe block (alternatives 0, suspended 199)",
+        "error_verbatim": null
+       },
+       "steps": {
+        "unit": "none: x1sim reports no step count (systems/algol-60/README.md, Units; harnesses/QUESTIONS.md Q12)",
+        "budget": 100000000,
+        "budget_exhausted": false,
+        "stage": null,
+        "restated": null,
+        "restart_cost": null,
+        "restart_cost_method": null,
+        "restart_cost_source": null,
+        "to_first_answer": null,
+        "between_answers": [],
+        "to_end": null,
+        "repeated_work": null,
+        "budget_enforced": false
+       },
+       "alternatives": {
+        "unit": "the program's named structures, as the program reports them in [alternatives NAME COUNT] (systems/algol-60/README.md, Units: Alternative, as Python)",
+        "at_boundary": null,
+        "at_budget": null,
+        "peak": null,
+        "held_as": "none",
+        "by_type": null,
+        "problem_defined": null
+       },
+       "suspended": {
+        "unit": "the program's named structures of held work, as the program reports them in [suspended NAME COUNT]",
+        "at_boundary": 199,
+        "peak": null,
+        "items": {
+         "held-relations": 199
+        }
+       },
+       "problem_operations": {
+        "succ-examined": 198,
+        "succ-x-examined": 99,
+        "succ-y-examined": 99,
+        "succ-decided": 0,
+        "succ-waited": 198,
+        "equality-examined": 1
+       }
+      }
+     ],
+     "observe": {
+      "raw": "held relations: succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(y1, y2), \nsucc(y2, y3), succ(y3, y4), succ(y4, y5), succ(y5, y6), succ(y6, y7), \nsucc(y7, y8), succ(y8, y9), succ(y9, y10), succ(y10, y11), succ(y11, y12), \nsucc(y12, y13), succ(y13, y14), succ(y14, y15), succ(y15, y16), succ(y16, y17), \nsucc(y17, y18), succ(y18, y19), succ(y19, y20), succ(y20, y21), succ(y21, y22), \nsucc(y22, y23), succ(y23, y24), succ(y24, y25), succ(y25, y26), succ(y26, y27), \nsucc(y27, y28), succ(y28, y29), succ(y29, y30), succ(y30, y31), succ(y31, y32), \nsucc(y32, y33), succ(y33, y34), succ(y34, y35), succ(y35, y36), succ(y36, y37), \nsucc(y37, y38), succ(y38, y39), succ(y39, y40), succ(y40, y41), succ(y41, y42), \nsucc(y42, y43), succ(y43, y44), succ(y44, y45), succ(y45, y46), succ(y46, y47), \nsucc(y47, y48), succ(y48, y49), succ(y49, y50), succ(y50, y51), succ(y51, y52), \nsucc(y52, y53), succ(y53, y54), succ(y54, y55), succ(y55, y56), succ(y56, y57), \nsucc(y57, y58), succ(y58, y59), succ(y59, y60), succ(y60, y61), succ(y61, y62), \nsucc(y62, y63), succ(y63, y64), succ(y64, y65), succ(y65, y66), succ(y66, y67), \nsucc(y67, y68), succ(y68, y69), succ(y69, y70), succ(y70, y71), succ(y71, y72), \nsucc(y72, y73), succ(y73, y74), succ(y74, y75), succ(y75, y76), succ(y76, y77), \nsucc(y77, y78), succ(y78, y79), succ(y79, y80), succ(y80, y81), succ(y81, y82), \nsucc(y82, y83), succ(y83, y84), succ(y84, y85), succ(y85, y86), succ(y86, y87), \nsucc(y87, y88), succ(y88, y89), succ(y89, y90), succ(y90, y91), succ(y91, y92), \nsucc(y92, y93), succ(y93, y94), succ(y94, y95), succ(y95, y96), succ(y96, y97), \nsucc(y97, y98), succ(y98, y99), succ(y99, y100), x100 = x1\n[suspended held-relations 199]\nunknowns known: 0 of 200\n[operations succ-examined 198]\n[operations succ-x-examined 99]\n[operations succ-y-examined 99]\n[operations succ-decided 0]\n[operations succ-waited 198]\n[operations equality-examined 1]\nmost examinations of one succ relation: 1\n",
+      "method": "the program's [observe]...[/observe] block(s) printed at the end of the stage (README, 'observe()'); bindings from its [bind NAME]...[/bind] tags",
+      "taken_on": "this-run",
+      "bindings": null
+     },
+     "print": "[answer]no unknown is known,\nwhere succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(y1, y2), \nsucc(y2, y3), succ(y3, y4), succ(y4, y5), succ(y5, y6), succ(y6, y7), \nsucc(y7, y8), succ(y8, y9), succ(y9, y10), succ(y10, y11), succ(y11, y12), \nsucc(y12, y13), succ(y13, y14), succ(y14, y15), succ(y15, y16), succ(y16, y17), \nsucc(y17, y18), succ(y18, y19), succ(y19, y20), succ(y20, y21), succ(y21, y22), \nsucc(y22, y23), succ(y23, y24), succ(y24, y25), succ(y25, y26), succ(y26, y27), \nsucc(y27, y28), succ(y28, y29), succ(y29, y30), succ(y30, y31), succ(y31, y32), \nsucc(y32, y33), succ(y33, y34), succ(y34, y35), succ(y35, y36), succ(y36, y37), \nsucc(y37, y38), succ(y38, y39), succ(y39, y40), succ(y40, y41), succ(y41, y42), \nsucc(y42, y43), succ(y43, y44), succ(y44, y45), succ(y45, y46), succ(y46, y47), \nsucc(y47, y48), succ(y48, y49), succ(y49, y50), succ(y50, y51), succ(y51, y52), \nsucc(y52, y53), succ(y53, y54), succ(y54, y55), succ(y55, y56), succ(y56, y57), \nsucc(y57, y58), succ(y58, y59), succ(y59, y60), succ(y60, y61), succ(y61, y62), \nsucc(y62, y63), succ(y63, y64), succ(y64, y65), succ(y65, y66), succ(y66, y67), \nsucc(y67, y68), succ(y68, y69), succ(y69, y70), succ(y70, y71), succ(y71, y72), \nsucc(y72, y73), succ(y73, y74), succ(y74, y75), succ(y75, y76), succ(y76, y77), \nsucc(y77, y78), succ(y78, y79), succ(y79, y80), succ(y80, y81), succ(y81, y82), \nsucc(y82, y83), succ(y83, y84), succ(y84, y85), succ(y85, y86), succ(y86, y87), \nsucc(y87, y88), succ(y88, y89), succ(y89, y90), succ(y90, y91), succ(y91, y92), \nsucc(y92, y93), succ(y93, y94), succ(y94, y95), succ(y95, y96), succ(y96, y97), \nsucc(y97, y98), succ(y98, y99), succ(y99, y100), x100 = x1[/answer]\n[observe]held relations: succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(y1, y2), \nsucc(y2, y3), succ(y3, y4), succ(y4, y5), succ(y5, y6), succ(y6, y7), \nsucc(y7, y8), succ(y8, y9), succ(y9, y10), succ(y10, y11), succ(y11, y12), \nsucc(y12, y13), succ(y13, y14), succ(y14, y15), succ(y15, y16), succ(y16, y17), \nsucc(y17, y18), succ(y18, y19), succ(y19, y20), succ(y20, y21), succ(y21, y22), \nsucc(y22, y23), succ(y23, y24), succ(y24, y25), succ(y25, y26), succ(y26, y27), \nsucc(y27, y28), succ(y28, y29), succ(y29, y30), succ(y30, y31), succ(y31, y32), \nsucc(y32, y33), succ(y33, y34), succ(y34, y35), succ(y35, y36), succ(y36, y37), \nsucc(y37, y38), succ(y38, y39), succ(y39, y40), succ(y40, y41), succ(y41, y42), \nsucc(y42, y43), succ(y43, y44), succ(y44, y45), succ(y45, y46), succ(y46, y47), \nsucc(y47, y48), succ(y48, y49), succ(y49, y50), succ(y50, y51), succ(y51, y52), \nsucc(y52, y53), succ(y53, y54), succ(y54, y55), succ(y55, y56), succ(y56, y57), \nsucc(y57, y58), succ(y58, y59), succ(y59, y60), succ(y60, y61), succ(y61, y62), \nsucc(y62, y63), succ(y63, y64), succ(y64, y65), succ(y65, y66), succ(y66, y67), \nsucc(y67, y68), succ(y68, y69), succ(y69, y70), succ(y70, y71), succ(y71, y72), \nsucc(y72, y73), succ(y73, y74), succ(y74, y75), succ(y75, y76), succ(y76, y77), \nsucc(y77, y78), succ(y78, y79), succ(y79, y80), succ(y80, y81), succ(y81, y82), \nsucc(y82, y83), succ(y83, y84), succ(y84, y85), succ(y85, y86), succ(y86, y87), \nsucc(y87, y88), succ(y88, y89), succ(y89, y90), succ(y90, y91), succ(y91, y92), \nsucc(y92, y93), succ(y93, y94), succ(y94, y95), succ(y95, y96), succ(y96, y97), \nsucc(y97, y98), succ(y98, y99), succ(y99, y100), x100 = x1\n[suspended held-relations 199]\nunknowns known: 0 of 200\n[operations succ-examined 198]\n[operations succ-x-examined 99]\n[operations succ-y-examined 99]\n[operations succ-decided 0]\n[operations succ-waited 198]\n[operations equality-examined 1]\nmost examinations of one succ relation: 1\n[/observe]\n[end]",
+     "store": {
+      "quantities": {},
+      "source": null
+     },
+     "wall_time_s": 0.158,
+     "cpu_time_s": null,
+     "max_rss_kb": null,
+     "stdout": "[answer]no unknown is known,\nwhere succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(y1, y2), \nsucc(y2, y3), succ(y3, y4), succ(y4, y5), succ(y5, y6), succ(y6, y7), \nsucc(y7, y8), succ(y8, y9), succ(y9, y10), succ(y10, y11), succ(y11, y12), \nsucc(y12, y13), succ(y13, y14), succ(y14, y15), succ(y15, y16), succ(y16, y17), \nsucc(y17, y18), succ(y18, y19), succ(y19, y20), succ(y20, y21), succ(y21, y22), \nsucc(y22, y23), succ(y23, y24), succ(y24, y25), succ(y25, y26), succ(y26, y27), \nsucc(y27, y28), succ(y28, y29), succ(y29, y30), succ(y30, y31), succ(y31, y32), \nsucc(y32, y33), succ(y33, y34), succ(y34, y35), succ(y35, y36), succ(y36, y37), \nsucc(y37, y38), succ(y38, y39), succ(y39, y40), succ(y40, y41), succ(y41, y42), \nsucc(y42, y43), succ(y43, y44), succ(y44, y45), succ(y45, y46), succ(y46, y47), \nsucc(y47, y48), succ(y48, y49), succ(y49, y50), succ(y50, y51), succ(y51, y52), \nsucc(y52, y53), succ(y53, y54), succ(y54, y55), succ(y55, y56), succ(y56, y57), \nsucc(y57, y58), succ(y58, y59), succ(y59, y60), succ(y60, y61), succ(y61, y62), \nsucc(y62, y63), succ(y63, y64), succ(y64, y65), succ(y65, y66), succ(y66, y67), \nsucc(y67, y68), succ(y68, y69), succ(y69, y70), succ(y70, y71), succ(y71, y72), \nsucc(y72, y73), succ(y73, y74), succ(y74, y75), succ(y75, y76), succ(y76, y77), \nsucc(y77, y78), succ(y78, y79), succ(y79, y80), succ(y80, y81), succ(y81, y82), \nsucc(y82, y83), succ(y83, y84), succ(y84, y85), succ(y85, y86), succ(y86, y87), \nsucc(y87, y88), succ(y88, y89), succ(y89, y90), succ(y90, y91), succ(y91, y92), \nsucc(y92, y93), succ(y93, y94), succ(y94, y95), succ(y95, y96), succ(y96, y97), \nsucc(y97, y98), succ(y98, y99), succ(y99, y100), x100 = x1[/answer]\n[observe]held relations: succ(x1, x2), succ(x2, x3), succ(x3, x4), succ(x4, x5), succ(x5, x6), \nsucc(x6, x7), succ(x7, x8), succ(x8, x9), succ(x9, x10), succ(x10, x11), \nsucc(x11, x12), succ(x12, x13), succ(x13, x14), succ(x14, x15), succ(x15, x16), \nsucc(x16, x17), succ(x17, x18), succ(x18, x19), succ(x19, x20), succ(x20, x21), \nsucc(x21, x22), succ(x22, x23), succ(x23, x24), succ(x24, x25), succ(x25, x26), \nsucc(x26, x27), succ(x27, x28), succ(x28, x29), succ(x29, x30), succ(x30, x31), \nsucc(x31, x32), succ(x32, x33), succ(x33, x34), succ(x34, x35), succ(x35, x36), \nsucc(x36, x37), succ(x37, x38), succ(x38, x39), succ(x39, x40), succ(x40, x41), \nsucc(x41, x42), succ(x42, x43), succ(x43, x44), succ(x44, x45), succ(x45, x46), \nsucc(x46, x47), succ(x47, x48), succ(x48, x49), succ(x49, x50), succ(x50, x51), \nsucc(x51, x52), succ(x52, x53), succ(x53, x54), succ(x54, x55), succ(x55, x56), \nsucc(x56, x57), succ(x57, x58), succ(x58, x59), succ(x59, x60), succ(x60, x61), \nsucc(x61, x62), succ(x62, x63), succ(x63, x64), succ(x64, x65), succ(x65, x66), \nsucc(x66, x67), succ(x67, x68), succ(x68, x69), succ(x69, x70), succ(x70, x71), \nsucc(x71, x72), succ(x72, x73), succ(x73, x74), succ(x74, x75), succ(x75, x76), \nsucc(x76, x77), succ(x77, x78), succ(x78, x79), succ(x79, x80), succ(x80, x81), \nsucc(x81, x82), succ(x82, x83), succ(x83, x84), succ(x84, x85), succ(x85, x86), \nsucc(x86, x87), succ(x87, x88), succ(x88, x89), succ(x89, x90), succ(x90, x91), \nsucc(x91, x92), succ(x92, x93), succ(x93, x94), succ(x94, x95), succ(x95, x96), \nsucc(x96, x97), succ(x97, x98), succ(x98, x99), succ(x99, x100), succ(y1, y2), \nsucc(y2, y3), succ(y3, y4), succ(y4, y5), succ(y5, y6), succ(y6, y7), \nsucc(y7, y8), succ(y8, y9), succ(y9, y10), succ(y10, y11), succ(y11, y12), \nsucc(y12, y13), succ(y13, y14), succ(y14, y15), succ(y15, y16), succ(y16, y17), \nsucc(y17, y18), succ(y18, y19), succ(y19, y20), succ(y20, y21), succ(y21, y22), \nsucc(y22, y23), succ(y23, y24), succ(y24, y25), succ(y25, y26), succ(y26, y27), \nsucc(y27, y28), succ(y28, y29), succ(y29, y30), succ(y30, y31), succ(y31, y32), \nsucc(y32, y33), succ(y33, y34), succ(y34, y35), succ(y35, y36), succ(y36, y37), \nsucc(y37, y38), succ(y38, y39), succ(y39, y40), succ(y40, y41), succ(y41, y42), \nsucc(y42, y43), succ(y43, y44), succ(y44, y45), succ(y45, y46), succ(y46, y47), \nsucc(y47, y48), succ(y48, y49), succ(y49, y50), succ(y50, y51), succ(y51, y52), \nsucc(y52, y53), succ(y53, y54), succ(y54, y55), succ(y55, y56), succ(y56, y57), \nsucc(y57, y58), succ(y58, y59), succ(y59, y60), succ(y60, y61), succ(y61, y62), \nsucc(y62, y63), succ(y63, y64), succ(y64, y65), succ(y65, y66), succ(y66, y67), \nsucc(y67, y68), succ(y68, y69), succ(y69, y70), succ(y70, y71), succ(y71, y72), \nsucc(y72, y73), succ(y73, y74), succ(y74, y75), succ(y75, y76), succ(y76, y77), \nsucc(y77, y78), succ(y78, y79), succ(y79, y80), succ(y80, y81), succ(y81, y82), \nsucc(y82, y83), succ(y83, y84), succ(y84, y85), succ(y85, y86), succ(y86, y87), \nsucc(y87, y88), succ(y88, y89), succ(y89, y90), succ(y90, y91), succ(y91, y92), \nsucc(y92, y93), succ(y93, y94), succ(y94, y95), succ(y95, y96), succ(y96, y97), \nsucc(y97, y98), succ(y98, y99), succ(y99, y100), x100 = x1\n[suspended held-relations 199]\nunknowns known: 0 of 200\n[operations succ-examined 198]\n[operations succ-x-examined 99]\n[operations succ-y-examined 99]\n[operations succ-decided 0]\n[operations succ-waited 198]\n[operations equality-examined 1]\nmost examinations of one succ relation: 1\n[/observe]\n[end]",
+     "stderr": "",
+     "exit": {
+      "status": null,
+      "signal": null
+     },
+     "safety_limit": {
+      "hit": false,
+      "action": "none",
+      "how_stopped": null
+     },
+     "effects": [],
+     "manual_actions": [],
+     "separate_run": null,
+     "notes": [
+      "received into x1sim's live process, which holds the earlier stages"
+     ]
+    }
+   ]
+  }
+ ],
+ "effects": null,
+ "manual_actions": [],
+ "harness_faults": [],
+ "notes": [
+  "x1sim's live process was ended after the last stage by closing its input: exit 1, signal None"
+ ]
+}

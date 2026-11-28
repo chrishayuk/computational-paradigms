@@ -1,0 +1,12 @@
+2026-11-28T19:50:58Z	absys-wake-back	P13f.n100	P13f.ab1	behaviour	exit 0	600.5s
+2026-11-28T20:00:59Z	absys-wake-back	P13f.n100	P13f.ab1	cost	exit 0	601.0s
+2026-11-28T20:11:00Z	absys-wake-back	P13f.n100	P13f.ab1	storage	exit 0	601.1s
+2026-11-28T20:11:00Z	absys-wake-back	P13f.n1000	P13f.ab1	behaviour	not run: P13f.n100 was stopped by a limit (P13, Budget)
+2026-11-28T20:11:00Z	absys-wake-back	P13f.n1000	P13f.ab1	cost	not run: P13f.n100 was stopped by a limit (P13, Budget)
+2026-11-28T20:11:00Z	absys-wake-back	P13f.n1000	P13f.ab1	storage	not run: P13f.n100 was stopped by a limit (P13, Budget)
+2026-11-28T20:11:00Z	absys-wake-back	P13f.n10000	P13f.ab1	behaviour	not run: P13f.n100 was stopped by a limit (P13, Budget)
+2026-11-28T20:11:00Z	absys-wake-back	P13f.n10000	P13f.ab1	cost	not run: P13f.n100 was stopped by a limit (P13, Budget)
+2026-11-28T20:11:00Z	absys-wake-back	P13f.n10000	P13f.ab1	storage	not run: P13f.n100 was stopped by a limit (P13, Budget)
+2026-11-28T20:11:00Z	absys-wake-back	P13f.n100000	P13f.ab1	behaviour	not run: P13f.n100 was stopped by a limit (P13, Budget)
+2026-11-28T20:11:00Z	absys-wake-back	P13f.n100000	P13f.ab1	cost	not run: P13f.n100 was stopped by a limit (P13, Budget)
+2026-11-28T20:11:00Z	absys-wake-back	P13f.n100000	P13f.ab1	storage	not run: P13f.n100 was stopped by a limit (P13, Budget)

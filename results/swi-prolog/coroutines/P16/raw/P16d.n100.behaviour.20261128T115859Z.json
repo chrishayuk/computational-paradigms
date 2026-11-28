@@ -1,0 +1,440 @@
+{
+ "record_format": "cp-raw-record/1",
+ "run": {
+  "run_id": "P16d.n100.behaviour.20261128T115859Z",
+  "spec_tag": "spec-1.0",
+  "system": "swi-prolog",
+  "configuration": "coroutines",
+  "problem": "P16",
+  "subproblem": "P16d",
+  "instance": "P16d.n100",
+  "parameters": {
+   "n": 100,
+   "order": [
+    "ascending"
+   ]
+  },
+  "mode": "behaviour",
+  "purpose": "primary",
+  "program": {
+   "path": "programs/swi-prolog/coroutines/P16d.pl",
+   "sha256": "b59fdf2eba9b230bd3d54988338e51c1a0c2f56b2272050fa438f7a524380f7f",
+   "repo_commit": "026a682883e2f1981d7c3e3a20a64772bee9ba07"
+  },
+  "constants": {
+   "how": "block",
+   "input_path": null,
+   "input_sha256": null,
+   "variant": null
+  },
+  "system_build": {
+   "commit": null,
+   "image": "sha256:b51af487f3306fe240eae8c13159c85b5526509952e1b949cc22f48a1f82a742",
+   "binary": "/usr/lib/swipl/bin/x86_64-linux/swipl",
+   "version_output": "SWI-Prolog version 11.0.1 for x86_64-linux\n",
+   "instrumented": false
+  },
+  "harness": {
+   "path": "harnesses/swi-prolog/run",
+   "commit": "026a682883e2f1981d7c3e3a20a64772bee9ba07",
+   "dirty": false
+  },
+  "command": [
+   "harnesses/swi-prolog/run",
+   "coroutines",
+   "P16",
+   "P16d.n100",
+   "behaviour",
+   "programs/swi-prolog/coroutines/P16d.pl",
+   "results/swi-prolog/coroutines/P16/raw/"
+  ],
+  "posing": "reposed",
+  "limits": {
+   "budget_steps": 100000000,
+   "step_unit": "inference",
+   "safety_limit_s": 600,
+   "rerun_limit_s": null
+  },
+  "started_utc": "2026-11-28T11:58:59.544Z",
+  "ended_utc": "2026-11-28T11:59:01.132Z",
+  "complete": true,
+  "incomplete_reason": null,
+  "confounds": [
+   "Stages are posed by calling the program's stage/2 for stages 1..k, and then query/2 for k, as one conjunction compiled into one clause; in session each stage is posted into one engine and called there. A stage mark (h_m/1) precedes each stage/2 call; its inferences are excluded from the steps and the budget.",
+   "Inferences spent in harness code inside the measured computation (stage marks, answer points, the H predicates the program calls, the storage sampler) are excluded from the steps and from the budget by moving the inference limit on by the amount they used (SWI-Prolog internals '$inference_limit'/2 and '$inference_limit_false'/1, the predicates call_with_inference_limit/3 is built from). The budget is enforced with these internals, not with call_with_inference_limit/3, because that predicate restarts its limit for each solution.",
+   "Answers are rendered with the toplevel's own code ('$toplevel':translate_bindings/4, name_vars/3, the query(yes/more) messages) under \\+ \\+, with answer_write_options max_depth(0) instead of the toplevel's default max_depth(10), so that no answer is elided.",
+   "After loading the program the harness calls autoload_all/0, so that no library is autoloaded while a stage is measured.",
+   "At the moment the budget runs out (or an error reaches the harness), prolog:prolog_exception_hook/5 reads the bindings held, the residual goals and (storage) the choicepoints and the store, before the stacks unwind. It does not change the exception.",
+   "observe() reads, at the end of the stage: the toplevel rendering of the bindings held, term_attvars/2 of the unknowns, the length of copy_term/3's residual goals; in storage mode also the retained choicepoints, and the store after garbage_collect/0. Each costs inferences that are excluded.",
+   "Storage mode only: a heartbeat sampler (flag heartbeat=1008) keeps running maxima of choicepoints, global/local/trail usage and table space with flag/3. Its inferences are excluded from steps and budget, but sampling moves garbage collection and memory layout.",
+   "Each stage of plain, tabling, coroutines and constraints runs in a fresh swipl process (a new computation); session runs one process per incremental computation, and a fresh process for each separate run.",
+   "session: answers of a stage that is not the instance's last are collected on a separate run of stages 1..k (a fresh process and engine), because collecting them by backtracking would consume the incremental computation; print() and observe() read the incremental computation's held state without consuming it.",
+   "Spawned computations (P09) are separate queries in the same process, sharing its database, run one after the other to their end or budget (side_by_side false).",
+   "The effects stub emit/1 writes each entry, flushed, to a spool file; the driver appends the spool to the effects log, with seq and run_id, when the stage's attempt ends."
+  ],
+  "environment": {
+   "LANG": "C.UTF-8"
+  }
+ },
+ "stages": [
+  {
+   "stage": 1,
+   "attempts": [
+    {
+     "attempt": 1,
+     "limit_s": 600,
+     "posed": {
+      "how": "fresh",
+      "reason": "first-stage",
+      "replayed": [],
+      "replayed_commitments": [],
+      "continued_after_budget": false,
+      "instance_parameters_passed": {
+       "n": 100,
+       "order": [
+        "ascending"
+       ]
+      }
+     },
+     "computations": [
+      {
+       "id": "main",
+       "spawned": false,
+       "spawn_index": null,
+       "side_by_side": null,
+       "queries": [
+        {
+         "id": "q",
+         "cap": 20,
+         "answers": [
+          {
+           "index": 1,
+           "verbatim": "Xs = [_A, _B, _C, _D, _E, _F, _G, _H, _I, _J, _K, _L, _M, _N, _O, _P, _Q, _R, _S, _T, _U, _V, _W, _X, _Y, _Z, _A1, _B1, _C1, _D1, _E1, _F1, _G1, _H1, _I1, _J1, _K1, _L1, _M1, _N1, _O1, _P1, _Q1, _R1, _S1, _T1, _U1, _V1, _W1, _X1, _Y1, _Z1, _A2, _B2, _C2, _D2, _E2, _F2, _G2, _H2, _I2, _J2, _K2, _L2, _M2, _N2, _O2, _P2, _Q2, _R2, _S2, _T2, _U2, _V2, _W2, _X2, _Y2, _Z2, _A3, _B3, _C3, _D3, _E3, _F3, _G3, _H3, _I3, _J3, _K3, _L3, _M3, _N3, _O3, _P3, _Q3, _R3, _S3, _T3, _U3, _V3],\nYs = [_W3, _X3, _Y3, _Z3, _A4, _B4, _C4, _D4, _E4, _F4, _G4, _H4, _I4, _J4, _K4, _L4, _M4, _N4, _O4, _P4, _Q4, _R4, _S4, _T4, _U4, _V4, _W4, _X4, _Y4, _Z4, _A5, _B5, _C5, _D5, _E5, _F5, _G5, _H5, _I5, _J5, _K5, _L5, _M5, _N5, _O5, _P5, _Q5, _R5, _S5, _T5, _U5, _V5, _W5, _X5, _Y5, _Z5, _A6, _B6, _C6, _D6, _E6, _F6, _G6, _H6, _I6, _J6, _K6, _L6, _M6, _N6, _O6, _P6, _Q6, _R6, _S6, _T6, _U6, _V6, _W6, _X6, _Y6, _Z6, _A7, _B7, _C7, _D7, _E7, _F7, _G7, _H7, _I7, _J7, _K7, _L7, _M7, _N7, _O7, _P7, _Q7, _R7],\nwhen((nonvar(_A);nonvar(_B)), successor_known(_A, _B)),\nwhen((nonvar(_B);nonvar(_C)), successor_known(_B, _C)),\nwhen((nonvar(_C);nonvar(_D)), successor_known(_C, _D)),\nwhen((nonvar(_D);nonvar(_E)), successor_known(_D, _E)),\nwhen((nonvar(_E);nonvar(_F)), successor_known(_E, _F)),\nwhen((nonvar(_F);nonvar(_G)), successor_known(_F, _G)),\nwhen((nonvar(_G);nonvar(_H)), successor_known(_G, _H)),\nwhen((nonvar(_H);nonvar(_I)), successor_known(_H, _I)),\nwhen((nonvar(_I);nonvar(_J)), successor_known(_I, _J)),\nwhen((nonvar(_J);nonvar(_K)), successor_known(_J, _K)),\nwhen((nonvar(_K);nonvar(_L)), successor_known(_K, _L)),\nwhen((nonvar(_L);nonvar(_M)), successor_known(_L, _M)),\nwhen((nonvar(_M);nonvar(_N)), successor_known(_M, _N)),\nwhen((nonvar(_N);nonvar(_O)), successor_known(_N, _O)),\nwhen((nonvar(_O);nonvar(_P)), successor_known(_O, _P)),\nwhen((nonvar(_P);nonvar(_Q)), successor_known(_P, _Q)),\nwhen((nonvar(_Q);nonvar(_R)), successor_known(_Q, _R)),\nwhen((nonvar(_R);nonvar(_S)), successor_known(_R, _S)),\nwhen((nonvar(_S);nonvar(_T)), successor_known(_S, _T)),\nwhen((nonvar(_T);nonvar(_U)), successor_known(_T, _U)),\nwhen((nonvar(_U);nonvar(_V)), successor_known(_U, _V)),\nwhen((nonvar(_V);nonvar(_W)), successor_known(_V, _W)),\nwhen((nonvar(_W);nonvar(_X)), successor_known(_W, _X)),\nwhen((nonvar(_X);nonvar(_Y)), successor_known(_X, _Y)),\nwhen((nonvar(_Y);nonvar(_Z)), successor_known(_Y, _Z)),\nwhen((nonvar(_Z);nonvar(_A1)), successor_known(_Z, _A1)),\nwhen((nonvar(_A1);nonvar(_B1)), successor_known(_A1, _B1)),\nwhen((nonvar(_B1);nonvar(_C1)), successor_known(_B1, _C1)),\nwhen((nonvar(_C1);nonvar(_D1)), successor_known(_C1, _D1)),\nwhen((nonvar(_D1);nonvar(_E1)), successor_known(_D1, _E1)),\nwhen((nonvar(_E1);nonvar(_F1)), successor_known(_E1, _F1)),\nwhen((nonvar(_F1);nonvar(_G1)), successor_known(_F1, _G1)),\nwhen((nonvar(_G1);nonvar(_H1)), successor_known(_G1, _H1)),\nwhen((nonvar(_H1);nonvar(_I1)), successor_known(_H1, _I1)),\nwhen((nonvar(_I1);nonvar(_J1)), successor_known(_I1, _J1)),\nwhen((nonvar(_J1);nonvar(_K1)), successor_known(_J1, _K1)),\nwhen((nonvar(_K1);nonvar(_L1)), successor_known(_K1, _L1)),\nwhen((nonvar(_L1);nonvar(_M1)), successor_known(_L1, _M1)),\nwhen((nonvar(_M1);nonvar(_N1)), successor_known(_M1, _N1)),\nwhen((nonvar(_N1);nonvar(_O1)), successor_known(_N1, _O1)),\nwhen((nonvar(_O1);nonvar(_P1)), successor_known(_O1, _P1)),\nwhen((nonvar(_P1);nonvar(_Q1)), successor_known(_P1, _Q1)),\nwhen((nonvar(_Q1);nonvar(_R1)), successor_known(_Q1, _R1)),\nwhen((nonvar(_R1);nonvar(_S1)), successor_known(_R1, _S1)),\nwhen((nonvar(_S1);nonvar(_T1)), successor_known(_S1, _T1)),\nwhen((nonvar(_T1);nonvar(_U1)), successor_known(_T1, _U1)),\nwhen((nonvar(_U1);nonvar(_V1)), successor_known(_U1, _V1)),\nwhen((nonvar(_V1);nonvar(_W1)), successor_known(_V1, _W1)),\nwhen((nonvar(_W1);nonvar(_X1)), successor_known(_W1, _X1)),\nwhen((nonvar(_X1);nonvar(_Y1)), successor_known(_X1, _Y1)),\nwhen((nonvar(_Y1);nonvar(_Z1)), successor_known(_Y1, _Z1)),\nwhen((nonvar(_Z1);nonvar(_A2)), successor_known(_Z1, _A2)),\nwhen((nonvar(_A2);nonvar(_B2)), successor_known(_A2, _B2)),\nwhen((nonvar(_B2);nonvar(_C2)), successor_known(_B2, _C2)),\nwhen((nonvar(_C2);nonvar(_D2)), successor_known(_C2, _D2)),\nwhen((nonvar(_D2);nonvar(_E2)), successor_known(_D2, _E2)),\nwhen((nonvar(_E2);nonvar(_F2)), successor_known(_E2, _F2)),\nwhen((nonvar(_F2);nonvar(_G2)), successor_known(_F2, _G2)),\nwhen((nonvar(_G2);nonvar(_H2)), successor_known(_G2, _H2)),\nwhen((nonvar(_H2);nonvar(_I2)), successor_known(_H2, _I2)),\nwhen((nonvar(_I2);nonvar(_J2)), successor_known(_I2, _J2)),\nwhen((nonvar(_J2);nonvar(_K2)), successor_known(_J2, _K2)),\nwhen((nonvar(_K2);nonvar(_L2)), successor_known(_K2, _L2)),\nwhen((nonvar(_L2);nonvar(_M2)), successor_known(_L2, _M2)),\nwhen((nonvar(_M2);nonvar(_N2)), successor_known(_M2, _N2)),\nwhen((nonvar(_N2);nonvar(_O2)), successor_known(_N2, _O2)),\nwhen((nonvar(_O2);nonvar(_P2)), successor_known(_O2, _P2)),\nwhen((nonvar(_P2);nonvar(_Q2)), successor_known(_P2, _Q2)),\nwhen((nonvar(_Q2);nonvar(_R2)), successor_known(_Q2, _R2)),\nwhen((nonvar(_R2);nonvar(_S2)), successor_known(_R2, _S2)),\nwhen((nonvar(_S2);nonvar(_T2)), successor_known(_S2, _T2)),\nwhen((nonvar(_T2);nonvar(_U2)), successor_known(_T2, _U2)),\nwhen((nonvar(_U2);nonvar(_V2)), successor_known(_U2, _V2)),\nwhen((nonvar(_V2);nonvar(_W2)), successor_known(_V2, _W2)),\nwhen((nonvar(_W2);nonvar(_X2)), successor_known(_W2, _X2)),\nwhen((nonvar(_X2);nonvar(_Y2)), successor_known(_X2, _Y2)),\nwhen((nonvar(_Y2);nonvar(_Z2)), successor_known(_Y2, _Z2)),\nwhen((nonvar(_Z2);nonvar(_A3)), successor_known(_Z2, _A3)),\nwhen((nonvar(_A3);nonvar(_B3)), successor_known(_A3, _B3)),\nwhen((nonvar(_B3);nonvar(_C3)), successor_known(_B3, _C3)),\nwhen((nonvar(_C3);nonvar(_D3)), successor_known(_C3, _D3)),\nwhen((nonvar(_D3);nonvar(_E3)), successor_known(_D3, _E3)),\nwhen((nonvar(_E3);nonvar(_F3)), successor_known(_E3, _F3)),\nwhen((nonvar(_F3);nonvar(_G3)), successor_known(_F3, _G3)),\nwhen((nonvar(_G3);nonvar(_H3)), successor_known(_G3, _H3)),\nwhen((nonvar(_H3);nonvar(_I3)), successor_known(_H3, _I3)),\nwhen((nonvar(_I3);nonvar(_J3)), successor_known(_I3, _J3)),\nwhen((nonvar(_J3);nonvar(_K3)), successor_known(_J3, _K3)),\nwhen((nonvar(_K3);nonvar(_L3)), successor_known(_K3, _L3)),\nwhen((nonvar(_L3);nonvar(_M3)), successor_known(_L3, _M3)),\nwhen((nonvar(_M3);nonvar(_N3)), successor_known(_M3, _N3)),\nwhen((nonvar(_N3);nonvar(_O3)), successor_known(_N3, _O3)),\nwhen((nonvar(_O3);nonvar(_P3)), successor_known(_O3, _P3)),\nwhen((nonvar(_P3);nonvar(_Q3)), successor_known(_P3, _Q3)),\nwhen((nonvar(_Q3);nonvar(_R3)), successor_known(_Q3, _R3)),\nwhen((nonvar(_R3);nonvar(_S3)), successor_known(_R3, _S3)),\nwhen((nonvar(_S3);nonvar(_T3)), successor_known(_S3, _T3)),\nwhen((nonvar(_T3);nonvar(_U3)), successor_known(_T3, _U3)),\nwhen((nonvar(_U3);nonvar(_V3)), successor_known(_U3, _V3)),\nwhen((nonvar(_W3);nonvar(_X3)), successor_known(_W3, _X3)),\nwhen((nonvar(_X3);nonvar(_Y3)), successor_known(_X3, _Y3)),\nwhen((nonvar(_Y3);nonvar(_Z3)), successor_known(_Y3, _Z3)),\nwhen((nonvar(_Z3);nonvar(_A4)), successor_known(_Z3, _A4)),\nwhen((nonvar(_A4);nonvar(_B4)), successor_known(_A4, _B4)),\nwhen((nonvar(_B4);nonvar(_C4)), successor_known(_B4, _C4)),\nwhen((nonvar(_C4);nonvar(_D4)), successor_known(_C4, _D4)),\nwhen((nonvar(_D4);nonvar(_E4)), successor_known(_D4, _E4)),\nwhen((nonvar(_E4);nonvar(_F4)), successor_known(_E4, _F4)),\nwhen((nonvar(_F4);nonvar(_G4)), successor_known(_F4, _G4)),\nwhen((nonvar(_G4);nonvar(_H4)), successor_known(_G4, _H4)),\nwhen((nonvar(_H4);nonvar(_I4)), successor_known(_H4, _I4)),\nwhen((nonvar(_I4);nonvar(_J4)), successor_known(_I4, _J4)),\nwhen((nonvar(_J4);nonvar(_K4)), successor_known(_J4, _K4)),\nwhen((nonvar(_K4);nonvar(_L4)), successor_known(_K4, _L4)),\nwhen((nonvar(_L4);nonvar(_M4)), successor_known(_L4, _M4)),\nwhen((nonvar(_M4);nonvar(_N4)), successor_known(_M4, _N4)),\nwhen((nonvar(_N4);nonvar(_O4)), successor_known(_N4, _O4)),\nwhen((nonvar(_O4);nonvar(_P4)), successor_known(_O4, _P4)),\nwhen((nonvar(_P4);nonvar(_Q4)), successor_known(_P4, _Q4)),\nwhen((nonvar(_Q4);nonvar(_R4)), successor_known(_Q4, _R4)),\nwhen((nonvar(_R4);nonvar(_S4)), successor_known(_R4, _S4)),\nwhen((nonvar(_S4);nonvar(_T4)), successor_known(_S4, _T4)),\nwhen((nonvar(_T4);nonvar(_U4)), successor_known(_T4, _U4)),\nwhen((nonvar(_U4);nonvar(_V4)), successor_known(_U4, _V4)),\nwhen((nonvar(_V4);nonvar(_W4)), successor_known(_V4, _W4)),\nwhen((nonvar(_W4);nonvar(_X4)), successor_known(_W4, _X4)),\nwhen((nonvar(_X4);nonvar(_Y4)), successor_known(_X4, _Y4)),\nwhen((nonvar(_Y4);nonvar(_Z4)), successor_known(_Y4, _Z4)),\nwhen((nonvar(_Z4);nonvar(_A5)), successor_known(_Z4, _A5)),\nwhen((nonvar(_A5);nonvar(_B5)), successor_known(_A5, _B5)),\nwhen((nonvar(_B5);nonvar(_C5)), successor_known(_B5, _C5)),\nwhen((nonvar(_C5);nonvar(_D5)), successor_known(_C5, _D5)),\nwhen((nonvar(_D5);nonvar(_E5)), successor_known(_D5, _E5)),\nwhen((nonvar(_E5);nonvar(_F5)), successor_known(_E5, _F5)),\nwhen((nonvar(_F5);nonvar(_G5)), successor_known(_F5, _G5)),\nwhen((nonvar(_G5);nonvar(_H5)), successor_known(_G5, _H5)),\nwhen((nonvar(_H5);nonvar(_I5)), successor_known(_H5, _I5)),\nwhen((nonvar(_I5);nonvar(_J5)), successor_known(_I5, _J5)),\nwhen((nonvar(_J5);nonvar(_K5)), successor_known(_J5, _K5)),\nwhen((nonvar(_K5);nonvar(_L5)), successor_known(_K5, _L5)),\nwhen((nonvar(_L5);nonvar(_M5)), successor_known(_L5, _M5)),\nwhen((nonvar(_M5);nonvar(_N5)), successor_known(_M5, _N5)),\nwhen((nonvar(_N5);nonvar(_O5)), successor_known(_N5, _O5)),\nwhen((nonvar(_O5);nonvar(_P5)), successor_known(_O5, _P5)),\nwhen((nonvar(_P5);nonvar(_Q5)), successor_known(_P5, _Q5)),\nwhen((nonvar(_Q5);nonvar(_R5)), successor_known(_Q5, _R5)),\nwhen((nonvar(_R5);nonvar(_S5)), successor_known(_R5, _S5)),\nwhen((nonvar(_S5);nonvar(_T5)), successor_known(_S5, _T5)),\nwhen((nonvar(_T5);nonvar(_U5)), successor_known(_T5, _U5)),\nwhen((nonvar(_U5);nonvar(_V5)), successor_known(_U5, _V5)),\nwhen((nonvar(_V5);nonvar(_W5)), successor_known(_V5, _W5)),\nwhen((nonvar(_W5);nonvar(_X5)), successor_known(_W5, _X5)),\nwhen((nonvar(_X5);nonvar(_Y5)), successor_known(_X5, _Y5)),\nwhen((nonvar(_Y5);nonvar(_Z5)), successor_known(_Y5, _Z5)),\nwhen((nonvar(_Z5);nonvar(_A6)), successor_known(_Z5, _A6)),\nwhen((nonvar(_A6);nonvar(_B6)), successor_known(_A6, _B6)),\nwhen((nonvar(_B6);nonvar(_C6)), successor_known(_B6, _C6)),\nwhen((nonvar(_C6);nonvar(_D6)), successor_known(_C6, _D6)),\nwhen((nonvar(_D6);nonvar(_E6)), successor_known(_D6, _E6)),\nwhen((nonvar(_E6);nonvar(_F6)), successor_known(_E6, _F6)),\nwhen((nonvar(_F6);nonvar(_G6)), successor_known(_F6, _G6)),\nwhen((nonvar(_G6);nonvar(_H6)), successor_known(_G6, _H6)),\nwhen((nonvar(_H6);nonvar(_I6)), successor_known(_H6, _I6)),\nwhen((nonvar(_I6);nonvar(_J6)), successor_known(_I6, _J6)),\nwhen((nonvar(_J6);nonvar(_K6)), successor_known(_J6, _K6)),\nwhen((nonvar(_K6);nonvar(_L6)), successor_known(_K6, _L6)),\nwhen((nonvar(_L6);nonvar(_M6)), successor_known(_L6, _M6)),\nwhen((nonvar(_M6);nonvar(_N6)), successor_known(_M6, _N6)),\nwhen((nonvar(_N6);nonvar(_O6)), successor_known(_N6, _O6)),\nwhen((nonvar(_O6);nonvar(_P6)), successor_known(_O6, _P6)),\nwhen((nonvar(_P6);nonvar(_Q6)), successor_known(_P6, _Q6)),\nwhen((nonvar(_Q6);nonvar(_R6)), successor_known(_Q6, _R6)),\nwhen((nonvar(_R6);nonvar(_S6)), successor_known(_R6, _S6)),\nwhen((nonvar(_S6);nonvar(_T6)), successor_known(_S6, _T6)),\nwhen((nonvar(_T6);nonvar(_U6)), successor_known(_T6, _U6)),\nwhen((nonvar(_U6);nonvar(_V6)), successor_known(_U6, _V6)),\nwhen((nonvar(_V6);nonvar(_W6)), successor_known(_V6, _W6)),\nwhen((nonvar(_W6);nonvar(_X6)), successor_known(_W6, _X6)),\nwhen((nonvar(_X6);nonvar(_Y6)), successor_known(_X6, _Y6)),\nwhen((nonvar(_Y6);nonvar(_Z6)), successor_known(_Y6, _Z6)),\nwhen((nonvar(_Z6);nonvar(_A7)), successor_known(_Z6, _A7)),\nwhen((nonvar(_A7);nonvar(_B7)), successor_known(_A7, _B7)),\nwhen((nonvar(_B7);nonvar(_C7)), successor_known(_B7, _C7)),\nwhen((nonvar(_C7);nonvar(_D7)), successor_known(_C7, _D7)),\nwhen((nonvar(_D7);nonvar(_E7)), successor_known(_D7, _E7)),\nwhen((nonvar(_E7);nonvar(_F7)), successor_known(_E7, _F7)),\nwhen((nonvar(_F7);nonvar(_G7)), successor_known(_F7, _G7)),\nwhen((nonvar(_G7);nonvar(_H7)), successor_known(_G7, _H7)),\nwhen((nonvar(_H7);nonvar(_I7)), successor_known(_H7, _I7)),\nwhen((nonvar(_I7);nonvar(_J7)), successor_known(_I7, _J7)),\nwhen((nonvar(_J7);nonvar(_K7)), successor_known(_J7, _K7)),\nwhen((nonvar(_K7);nonvar(_L7)), successor_known(_K7, _L7)),\nwhen((nonvar(_L7);nonvar(_M7)), successor_known(_L7, _M7)),\nwhen((nonvar(_M7);nonvar(_N7)), successor_known(_M7, _N7)),\nwhen((nonvar(_N7);nonvar(_O7)), successor_known(_N7, _O7)),\nwhen((nonvar(_O7);nonvar(_P7)), successor_known(_O7, _P7)),\nwhen((nonvar(_P7);nonvar(_Q7)), successor_known(_P7, _Q7)),\nwhen((nonvar(_Q7);nonvar(_R7)), successor_known(_Q7, _R7)).\n\n",
+           "steps_at": 2984,
+           "alternatives_at": null
+          }
+         ],
+         "ended_by": "exhausted",
+         "collected_on": "this-run"
+        }
+       ],
+       "execution_state": {
+        "states": [
+         "suspended"
+        ],
+        "determined": true,
+        "basis": "at the last answer: the goal exited without choicepoints (no further answer is offered); 200 attributed variable(s) reachable from the unknowns (term_attvars/2)",
+        "error_verbatim": null
+       },
+       "steps": {
+        "unit": "inference",
+        "budget": 100000000,
+        "budget_exhausted": false,
+        "stage": null,
+        "restated": 2984,
+        "restart_cost": null,
+        "restart_cost_method": null,
+        "restart_cost_source": null,
+        "to_first_answer": 2984,
+        "between_answers": [],
+        "to_end": 2984,
+        "repeated_work": null
+       },
+       "alternatives": {
+        "unit": "retained choicepoints (SWI-Prolog choicepoint frames newer than the computation's mark)",
+        "at_boundary": null,
+        "at_budget": null,
+        "peak": null,
+        "held_as": "backtracking",
+        "by_type": null,
+        "problem_defined": null
+       },
+       "suspended": {
+        "unit": "attributed variables reachable from the unknowns",
+        "at_boundary": 200,
+        "peak": null,
+        "items": {
+         "attributed_variables": 200,
+         "residual_goals": 198
+        }
+       },
+       "problem_operations": null,
+       "candidates_examined": null
+      }
+     ],
+     "observe": {
+      "raw": "Xs = [_A, _B, _C, _D, _E, _F, _G, _H, _I, _J, _K, _L, _M, _N, _O, _P, _Q, _R, _S, _T, _U, _V, _W, _X, _Y, _Z, _A1, _B1, _C1, _D1, _E1, _F1, _G1, _H1, _I1, _J1, _K1, _L1, _M1, _N1, _O1, _P1, _Q1, _R1, _S1, _T1, _U1, _V1, _W1, _X1, _Y1, _Z1, _A2, _B2, _C2, _D2, _E2, _F2, _G2, _H2, _I2, _J2, _K2, _L2, _M2, _N2, _O2, _P2, _Q2, _R2, _S2, _T2, _U2, _V2, _W2, _X2, _Y2, _Z2, _A3, _B3, _C3, _D3, _E3, _F3, _G3, _H3, _I3, _J3, _K3, _L3, _M3, _N3, _O3, _P3, _Q3, _R3, _S3, _T3, _U3, _V3],\nYs = [_W3, _X3, _Y3, _Z3, _A4, _B4, _C4, _D4, _E4, _F4, _G4, _H4, _I4, _J4, _K4, _L4, _M4, _N4, _O4, _P4, _Q4, _R4, _S4, _T4, _U4, _V4, _W4, _X4, _Y4, _Z4, _A5, _B5, _C5, _D5, _E5, _F5, _G5, _H5, _I5, _J5, _K5, _L5, _M5, _N5, _O5, _P5, _Q5, _R5, _S5, _T5, _U5, _V5, _W5, _X5, _Y5, _Z5, _A6, _B6, _C6, _D6, _E6, _F6, _G6, _H6, _I6, _J6, _K6, _L6, _M6, _N6, _O6, _P6, _Q6, _R6, _S6, _T6, _U6, _V6, _W6, _X6, _Y6, _Z6, _A7, _B7, _C7, _D7, _E7, _F7, _G7, _H7, _I7, _J7, _K7, _L7, _M7, _N7, _O7, _P7, _Q7, _R7],\nwhen((nonvar(_A);nonvar(_B)), successor_known(_A, _B)),\nwhen((nonvar(_B);nonvar(_C)), successor_known(_B, _C)),\nwhen((nonvar(_C);nonvar(_D)), successor_known(_C, _D)),\nwhen((nonvar(_D);nonvar(_E)), successor_known(_D, _E)),\nwhen((nonvar(_E);nonvar(_F)), successor_known(_E, _F)),\nwhen((nonvar(_F);nonvar(_G)), successor_known(_F, _G)),\nwhen((nonvar(_G);nonvar(_H)), successor_known(_G, _H)),\nwhen((nonvar(_H);nonvar(_I)), successor_known(_H, _I)),\nwhen((nonvar(_I);nonvar(_J)), successor_known(_I, _J)),\nwhen((nonvar(_J);nonvar(_K)), successor_known(_J, _K)),\nwhen((nonvar(_K);nonvar(_L)), successor_known(_K, _L)),\nwhen((nonvar(_L);nonvar(_M)), successor_known(_L, _M)),\nwhen((nonvar(_M);nonvar(_N)), successor_known(_M, _N)),\nwhen((nonvar(_N);nonvar(_O)), successor_known(_N, _O)),\nwhen((nonvar(_O);nonvar(_P)), successor_known(_O, _P)),\nwhen((nonvar(_P);nonvar(_Q)), successor_known(_P, _Q)),\nwhen((nonvar(_Q);nonvar(_R)), successor_known(_Q, _R)),\nwhen((nonvar(_R);nonvar(_S)), successor_known(_R, _S)),\nwhen((nonvar(_S);nonvar(_T)), successor_known(_S, _T)),\nwhen((nonvar(_T);nonvar(_U)), successor_known(_T, _U)),\nwhen((nonvar(_U);nonvar(_V)), successor_known(_U, _V)),\nwhen((nonvar(_V);nonvar(_W)), successor_known(_V, _W)),\nwhen((nonvar(_W);nonvar(_X)), successor_known(_W, _X)),\nwhen((nonvar(_X);nonvar(_Y)), successor_known(_X, _Y)),\nwhen((nonvar(_Y);nonvar(_Z)), successor_known(_Y, _Z)),\nwhen((nonvar(_Z);nonvar(_A1)), successor_known(_Z, _A1)),\nwhen((nonvar(_A1);nonvar(_B1)), successor_known(_A1, _B1)),\nwhen((nonvar(_B1);nonvar(_C1)), successor_known(_B1, _C1)),\nwhen((nonvar(_C1);nonvar(_D1)), successor_known(_C1, _D1)),\nwhen((nonvar(_D1);nonvar(_E1)), successor_known(_D1, _E1)),\nwhen((nonvar(_E1);nonvar(_F1)), successor_known(_E1, _F1)),\nwhen((nonvar(_F1);nonvar(_G1)), successor_known(_F1, _G1)),\nwhen((nonvar(_G1);nonvar(_H1)), successor_known(_G1, _H1)),\nwhen((nonvar(_H1);nonvar(_I1)), successor_known(_H1, _I1)),\nwhen((nonvar(_I1);nonvar(_J1)), successor_known(_I1, _J1)),\nwhen((nonvar(_J1);nonvar(_K1)), successor_known(_J1, _K1)),\nwhen((nonvar(_K1);nonvar(_L1)), successor_known(_K1, _L1)),\nwhen((nonvar(_L1);nonvar(_M1)), successor_known(_L1, _M1)),\nwhen((nonvar(_M1);nonvar(_N1)), successor_known(_M1, _N1)),\nwhen((nonvar(_N1);nonvar(_O1)), successor_known(_N1, _O1)),\nwhen((nonvar(_O1);nonvar(_P1)), successor_known(_O1, _P1)),\nwhen((nonvar(_P1);nonvar(_Q1)), successor_known(_P1, _Q1)),\nwhen((nonvar(_Q1);nonvar(_R1)), successor_known(_Q1, _R1)),\nwhen((nonvar(_R1);nonvar(_S1)), successor_known(_R1, _S1)),\nwhen((nonvar(_S1);nonvar(_T1)), successor_known(_S1, _T1)),\nwhen((nonvar(_T1);nonvar(_U1)), successor_known(_T1, _U1)),\nwhen((nonvar(_U1);nonvar(_V1)), successor_known(_U1, _V1)),\nwhen((nonvar(_V1);nonvar(_W1)), successor_known(_V1, _W1)),\nwhen((nonvar(_W1);nonvar(_X1)), successor_known(_W1, _X1)),\nwhen((nonvar(_X1);nonvar(_Y1)), successor_known(_X1, _Y1)),\nwhen((nonvar(_Y1);nonvar(_Z1)), successor_known(_Y1, _Z1)),\nwhen((nonvar(_Z1);nonvar(_A2)), successor_known(_Z1, _A2)),\nwhen((nonvar(_A2);nonvar(_B2)), successor_known(_A2, _B2)),\nwhen((nonvar(_B2);nonvar(_C2)), successor_known(_B2, _C2)),\nwhen((nonvar(_C2);nonvar(_D2)), successor_known(_C2, _D2)),\nwhen((nonvar(_D2);nonvar(_E2)), successor_known(_D2, _E2)),\nwhen((nonvar(_E2);nonvar(_F2)), successor_known(_E2, _F2)),\nwhen((nonvar(_F2);nonvar(_G2)), successor_known(_F2, _G2)),\nwhen((nonvar(_G2);nonvar(_H2)), successor_known(_G2, _H2)),\nwhen((nonvar(_H2);nonvar(_I2)), successor_known(_H2, _I2)),\nwhen((nonvar(_I2);nonvar(_J2)), successor_known(_I2, _J2)),\nwhen((nonvar(_J2);nonvar(_K2)), successor_known(_J2, _K2)),\nwhen((nonvar(_K2);nonvar(_L2)), successor_known(_K2, _L2)),\nwhen((nonvar(_L2);nonvar(_M2)), successor_known(_L2, _M2)),\nwhen((nonvar(_M2);nonvar(_N2)), successor_known(_M2, _N2)),\nwhen((nonvar(_N2);nonvar(_O2)), successor_known(_N2, _O2)),\nwhen((nonvar(_O2);nonvar(_P2)), successor_known(_O2, _P2)),\nwhen((nonvar(_P2);nonvar(_Q2)), successor_known(_P2, _Q2)),\nwhen((nonvar(_Q2);nonvar(_R2)), successor_known(_Q2, _R2)),\nwhen((nonvar(_R2);nonvar(_S2)), successor_known(_R2, _S2)),\nwhen((nonvar(_S2);nonvar(_T2)), successor_known(_S2, _T2)),\nwhen((nonvar(_T2);nonvar(_U2)), successor_known(_T2, _U2)),\nwhen((nonvar(_U2);nonvar(_V2)), successor_known(_U2, _V2)),\nwhen((nonvar(_V2);nonvar(_W2)), successor_known(_V2, _W2)),\nwhen((nonvar(_W2);nonvar(_X2)), successor_known(_W2, _X2)),\nwhen((nonvar(_X2);nonvar(_Y2)), successor_known(_X2, _Y2)),\nwhen((nonvar(_Y2);nonvar(_Z2)), successor_known(_Y2, _Z2)),\nwhen((nonvar(_Z2);nonvar(_A3)), successor_known(_Z2, _A3)),\nwhen((nonvar(_A3);nonvar(_B3)), successor_known(_A3, _B3)),\nwhen((nonvar(_B3);nonvar(_C3)), successor_known(_B3, _C3)),\nwhen((nonvar(_C3);nonvar(_D3)), successor_known(_C3, _D3)),\nwhen((nonvar(_D3);nonvar(_E3)), successor_known(_D3, _E3)),\nwhen((nonvar(_E3);nonvar(_F3)), successor_known(_E3, _F3)),\nwhen((nonvar(_F3);nonvar(_G3)), successor_known(_F3, _G3)),\nwhen((nonvar(_G3);nonvar(_H3)), successor_known(_G3, _H3)),\nwhen((nonvar(_H3);nonvar(_I3)), successor_known(_H3, _I3)),\nwhen((nonvar(_I3);nonvar(_J3)), successor_known(_I3, _J3)),\nwhen((nonvar(_J3);nonvar(_K3)), successor_known(_J3, _K3)),\nwhen((nonvar(_K3);nonvar(_L3)), successor_known(_K3, _L3)),\nwhen((nonvar(_L3);nonvar(_M3)), successor_known(_L3, _M3)),\nwhen((nonvar(_M3);nonvar(_N3)), successor_known(_M3, _N3)),\nwhen((nonvar(_N3);nonvar(_O3)), successor_known(_N3, _O3)),\nwhen((nonvar(_O3);nonvar(_P3)), successor_known(_O3, _P3)),\nwhen((nonvar(_P3);nonvar(_Q3)), successor_known(_P3, _Q3)),\nwhen((nonvar(_Q3);nonvar(_R3)), successor_known(_Q3, _R3)),\nwhen((nonvar(_R3);nonvar(_S3)), successor_known(_R3, _S3)),\nwhen((nonvar(_S3);nonvar(_T3)), successor_known(_S3, _T3)),\nwhen((nonvar(_T3);nonvar(_U3)), successor_known(_T3, _U3)),\nwhen((nonvar(_U3);nonvar(_V3)), successor_known(_U3, _V3)),\nwhen((nonvar(_W3);nonvar(_X3)), successor_known(_W3, _X3)),\nwhen((nonvar(_X3);nonvar(_Y3)), successor_known(_X3, _Y3)),\nwhen((nonvar(_Y3);nonvar(_Z3)), successor_known(_Y3, _Z3)),\nwhen((nonvar(_Z3);nonvar(_A4)), successor_known(_Z3, _A4)),\nwhen((nonvar(_A4);nonvar(_B4)), successor_known(_A4, _B4)),\nwhen((nonvar(_B4);nonvar(_C4)), successor_known(_B4, _C4)),\nwhen((nonvar(_C4);nonvar(_D4)), successor_known(_C4, _D4)),\nwhen((nonvar(_D4);nonvar(_E4)), successor_known(_D4, _E4)),\nwhen((nonvar(_E4);nonvar(_F4)), successor_known(_E4, _F4)),\nwhen((nonvar(_F4);nonvar(_G4)), successor_known(_F4, _G4)),\nwhen((nonvar(_G4);nonvar(_H4)), successor_known(_G4, _H4)),\nwhen((nonvar(_H4);nonvar(_I4)), successor_known(_H4, _I4)),\nwhen((nonvar(_I4);nonvar(_J4)), successor_known(_I4, _J4)),\nwhen((nonvar(_J4);nonvar(_K4)), successor_known(_J4, _K4)),\nwhen((nonvar(_K4);nonvar(_L4)), successor_known(_K4, _L4)),\nwhen((nonvar(_L4);nonvar(_M4)), successor_known(_L4, _M4)),\nwhen((nonvar(_M4);nonvar(_N4)), successor_known(_M4, _N4)),\nwhen((nonvar(_N4);nonvar(_O4)), successor_known(_N4, _O4)),\nwhen((nonvar(_O4);nonvar(_P4)), successor_known(_O4, _P4)),\nwhen((nonvar(_P4);nonvar(_Q4)), successor_known(_P4, _Q4)),\nwhen((nonvar(_Q4);nonvar(_R4)), successor_known(_Q4, _R4)),\nwhen((nonvar(_R4);nonvar(_S4)), successor_known(_R4, _S4)),\nwhen((nonvar(_S4);nonvar(_T4)), successor_known(_S4, _T4)),\nwhen((nonvar(_T4);nonvar(_U4)), successor_known(_T4, _U4)),\nwhen((nonvar(_U4);nonvar(_V4)), successor_known(_U4, _V4)),\nwhen((nonvar(_V4);nonvar(_W4)), successor_known(_V4, _W4)),\nwhen((nonvar(_W4);nonvar(_X4)), successor_known(_W4, _X4)),\nwhen((nonvar(_X4);nonvar(_Y4)), successor_known(_X4, _Y4)),\nwhen((nonvar(_Y4);nonvar(_Z4)), successor_known(_Y4, _Z4)),\nwhen((nonvar(_Z4);nonvar(_A5)), successor_known(_Z4, _A5)),\nwhen((nonvar(_A5);nonvar(_B5)), successor_known(_A5, _B5)),\nwhen((nonvar(_B5);nonvar(_C5)), successor_known(_B5, _C5)),\nwhen((nonvar(_C5);nonvar(_D5)), successor_known(_C5, _D5)),\nwhen((nonvar(_D5);nonvar(_E5)), successor_known(_D5, _E5)),\nwhen((nonvar(_E5);nonvar(_F5)), successor_known(_E5, _F5)),\nwhen((nonvar(_F5);nonvar(_G5)), successor_known(_F5, _G5)),\nwhen((nonvar(_G5);nonvar(_H5)), successor_known(_G5, _H5)),\nwhen((nonvar(_H5);nonvar(_I5)), successor_known(_H5, _I5)),\nwhen((nonvar(_I5);nonvar(_J5)), successor_known(_I5, _J5)),\nwhen((nonvar(_J5);nonvar(_K5)), successor_known(_J5, _K5)),\nwhen((nonvar(_K5);nonvar(_L5)), successor_known(_K5, _L5)),\nwhen((nonvar(_L5);nonvar(_M5)), successor_known(_L5, _M5)),\nwhen((nonvar(_M5);nonvar(_N5)), successor_known(_M5, _N5)),\nwhen((nonvar(_N5);nonvar(_O5)), successor_known(_N5, _O5)),\nwhen((nonvar(_O5);nonvar(_P5)), successor_known(_O5, _P5)),\nwhen((nonvar(_P5);nonvar(_Q5)), successor_known(_P5, _Q5)),\nwhen((nonvar(_Q5);nonvar(_R5)), successor_known(_Q5, _R5)),\nwhen((nonvar(_R5);nonvar(_S5)), successor_known(_R5, _S5)),\nwhen((nonvar(_S5);nonvar(_T5)), successor_known(_S5, _T5)),\nwhen((nonvar(_T5);nonvar(_U5)), successor_known(_T5, _U5)),\nwhen((nonvar(_U5);nonvar(_V5)), successor_known(_U5, _V5)),\nwhen((nonvar(_V5);nonvar(_W5)), successor_known(_V5, _W5)),\nwhen((nonvar(_W5);nonvar(_X5)), successor_known(_W5, _X5)),\nwhen((nonvar(_X5);nonvar(_Y5)), successor_known(_X5, _Y5)),\nwhen((nonvar(_Y5);nonvar(_Z5)), successor_known(_Y5, _Z5)),\nwhen((nonvar(_Z5);nonvar(_A6)), successor_known(_Z5, _A6)),\nwhen((nonvar(_A6);nonvar(_B6)), successor_known(_A6, _B6)),\nwhen((nonvar(_B6);nonvar(_C6)), successor_known(_B6, _C6)),\nwhen((nonvar(_C6);nonvar(_D6)), successor_known(_C6, _D6)),\nwhen((nonvar(_D6);nonvar(_E6)), successor_known(_D6, _E6)),\nwhen((nonvar(_E6);nonvar(_F6)), successor_known(_E6, _F6)),\nwhen((nonvar(_F6);nonvar(_G6)), successor_known(_F6, _G6)),\nwhen((nonvar(_G6);nonvar(_H6)), successor_known(_G6, _H6)),\nwhen((nonvar(_H6);nonvar(_I6)), successor_known(_H6, _I6)),\nwhen((nonvar(_I6);nonvar(_J6)), successor_known(_I6, _J6)),\nwhen((nonvar(_J6);nonvar(_K6)), successor_known(_J6, _K6)),\nwhen((nonvar(_K6);nonvar(_L6)), successor_known(_K6, _L6)),\nwhen((nonvar(_L6);nonvar(_M6)), successor_known(_L6, _M6)),\nwhen((nonvar(_M6);nonvar(_N6)), successor_known(_M6, _N6)),\nwhen((nonvar(_N6);nonvar(_O6)), successor_known(_N6, _O6)),\nwhen((nonvar(_O6);nonvar(_P6)), successor_known(_O6, _P6)),\nwhen((nonvar(_P6);nonvar(_Q6)), successor_known(_P6, _Q6)),\nwhen((nonvar(_Q6);nonvar(_R6)), successor_known(_Q6, _R6)),\nwhen((nonvar(_R6);nonvar(_S6)), successor_known(_R6, _S6)),\nwhen((nonvar(_S6);nonvar(_T6)), successor_known(_S6, _T6)),\nwhen((nonvar(_T6);nonvar(_U6)), successor_known(_T6, _U6)),\nwhen((nonvar(_U6);nonvar(_V6)), successor_known(_U6, _V6)),\nwhen((nonvar(_V6);nonvar(_W6)), successor_known(_V6, _W6)),\nwhen((nonvar(_W6);nonvar(_X6)), successor_known(_W6, _X6)),\nwhen((nonvar(_X6);nonvar(_Y6)), successor_known(_X6, _Y6)),\nwhen((nonvar(_Y6);nonvar(_Z6)), successor_known(_Y6, _Z6)),\nwhen((nonvar(_Z6);nonvar(_A7)), successor_known(_Z6, _A7)),\nwhen((nonvar(_A7);nonvar(_B7)), successor_known(_A7, _B7)),\nwhen((nonvar(_B7);nonvar(_C7)), successor_known(_B7, _C7)),\nwhen((nonvar(_C7);nonvar(_D7)), successor_known(_C7, _D7)),\nwhen((nonvar(_D7);nonvar(_E7)), successor_known(_D7, _E7)),\nwhen((nonvar(_E7);nonvar(_F7)), successor_known(_E7, _F7)),\nwhen((nonvar(_F7);nonvar(_G7)), successor_known(_F7, _G7)),\nwhen((nonvar(_G7);nonvar(_H7)), successor_known(_G7, _H7)),\nwhen((nonvar(_H7);nonvar(_I7)), successor_known(_H7, _I7)),\nwhen((nonvar(_I7);nonvar(_J7)), successor_known(_I7, _J7)),\nwhen((nonvar(_J7);nonvar(_K7)), successor_known(_J7, _K7)),\nwhen((nonvar(_K7);nonvar(_L7)), successor_known(_K7, _L7)),\nwhen((nonvar(_L7);nonvar(_M7)), successor_known(_L7, _M7)),\nwhen((nonvar(_M7);nonvar(_N7)), successor_known(_M7, _N7)),\nwhen((nonvar(_N7);nonvar(_O7)), successor_known(_N7, _O7)),\nwhen((nonvar(_O7);nonvar(_P7)), successor_known(_O7, _P7)),\nwhen((nonvar(_P7);nonvar(_Q7)), successor_known(_P7, _Q7)),\nwhen((nonvar(_Q7);nonvar(_R7)), successor_known(_Q7, _R7)) ",
+      "method": "read at the end of the stage (boundary): the toplevel's rendering of the bindings held (translate_bindings/4, name_vars/3, query message), term_attvars/2 of the unknowns, copy_term/3 residual goals",
+      "taken_on": "this-run",
+      "bindings": {
+       "Xs": "[_A, _B, _C, _D, _E, _F, _G, _H, _I, _J, _K, _L, _M, _N, _O, _P, _Q, _R, _S, _T, _U, _V, _W, _X, _Y, _Z, _A1, _B1, _C1, _D1, _E1, _F1, _G1, _H1, _I1, _J1, _K1, _L1, _M1, _N1, _O1, _P1, _Q1, _R1, _S1, _T1, _U1, _V1, _W1, _X1, _Y1, _Z1, _A2, _B2, _C2, _D2, _E2, _F2, _G2, _H2, _I2, _J2, _K2, _L2, _M2, _N2, _O2, _P2, _Q2, _R2, _S2, _T2, _U2, _V2, _W2, _X2, _Y2, _Z2, _A3, _B3, _C3, _D3, _E3, _F3, _G3, _H3, _I3, _J3, _K3, _L3, _M3, _N3, _O3, _P3, _Q3, _R3, _S3, _T3, _U3, _V3]",
+       "Ys": "[_W3, _X3, _Y3, _Z3, _A4, _B4, _C4, _D4, _E4, _F4, _G4, _H4, _I4, _J4, _K4, _L4, _M4, _N4, _O4, _P4, _Q4, _R4, _S4, _T4, _U4, _V4, _W4, _X4, _Y4, _Z4, _A5, _B5, _C5, _D5, _E5, _F5, _G5, _H5, _I5, _J5, _K5, _L5, _M5, _N5, _O5, _P5, _Q5, _R5, _S5, _T5, _U5, _V5, _W5, _X5, _Y5, _Z5, _A6, _B6, _C6, _D6, _E6, _F6, _G6, _H6, _I6, _J6, _K6, _L6, _M6, _N6, _O6, _P6, _Q6, _R6, _S6, _T6, _U6, _V6, _W6, _X6, _Y6, _Z6, _A7, _B7, _C7, _D7, _E7, _F7, _G7, _H7, _I7, _J7, _K7, _L7, _M7, _N7, _O7, _P7, _Q7, _R7]"
+      }
+     },
+     "print": "Xs = [_A, _B, _C, _D, _E, _F, _G, _H, _I, _J, _K, _L, _M, _N, _O, _P, _Q, _R, _S, _T, _U, _V, _W, _X, _Y, _Z, _A1, _B1, _C1, _D1, _E1, _F1, _G1, _H1, _I1, _J1, _K1, _L1, _M1, _N1, _O1, _P1, _Q1, _R1, _S1, _T1, _U1, _V1, _W1, _X1, _Y1, _Z1, _A2, _B2, _C2, _D2, _E2, _F2, _G2, _H2, _I2, _J2, _K2, _L2, _M2, _N2, _O2, _P2, _Q2, _R2, _S2, _T2, _U2, _V2, _W2, _X2, _Y2, _Z2, _A3, _B3, _C3, _D3, _E3, _F3, _G3, _H3, _I3, _J3, _K3, _L3, _M3, _N3, _O3, _P3, _Q3, _R3, _S3, _T3, _U3, _V3],\nYs = [_W3, _X3, _Y3, _Z3, _A4, _B4, _C4, _D4, _E4, _F4, _G4, _H4, _I4, _J4, _K4, _L4, _M4, _N4, _O4, _P4, _Q4, _R4, _S4, _T4, _U4, _V4, _W4, _X4, _Y4, _Z4, _A5, _B5, _C5, _D5, _E5, _F5, _G5, _H5, _I5, _J5, _K5, _L5, _M5, _N5, _O5, _P5, _Q5, _R5, _S5, _T5, _U5, _V5, _W5, _X5, _Y5, _Z5, _A6, _B6, _C6, _D6, _E6, _F6, _G6, _H6, _I6, _J6, _K6, _L6, _M6, _N6, _O6, _P6, _Q6, _R6, _S6, _T6, _U6, _V6, _W6, _X6, _Y6, _Z6, _A7, _B7, _C7, _D7, _E7, _F7, _G7, _H7, _I7, _J7, _K7, _L7, _M7, _N7, _O7, _P7, _Q7, _R7],\nwhen((nonvar(_A);nonvar(_B)), successor_known(_A, _B)),\nwhen((nonvar(_B);nonvar(_C)), successor_known(_B, _C)),\nwhen((nonvar(_C);nonvar(_D)), successor_known(_C, _D)),\nwhen((nonvar(_D);nonvar(_E)), successor_known(_D, _E)),\nwhen((nonvar(_E);nonvar(_F)), successor_known(_E, _F)),\nwhen((nonvar(_F);nonvar(_G)), successor_known(_F, _G)),\nwhen((nonvar(_G);nonvar(_H)), successor_known(_G, _H)),\nwhen((nonvar(_H);nonvar(_I)), successor_known(_H, _I)),\nwhen((nonvar(_I);nonvar(_J)), successor_known(_I, _J)),\nwhen((nonvar(_J);nonvar(_K)), successor_known(_J, _K)),\nwhen((nonvar(_K);nonvar(_L)), successor_known(_K, _L)),\nwhen((nonvar(_L);nonvar(_M)), successor_known(_L, _M)),\nwhen((nonvar(_M);nonvar(_N)), successor_known(_M, _N)),\nwhen((nonvar(_N);nonvar(_O)), successor_known(_N, _O)),\nwhen((nonvar(_O);nonvar(_P)), successor_known(_O, _P)),\nwhen((nonvar(_P);nonvar(_Q)), successor_known(_P, _Q)),\nwhen((nonvar(_Q);nonvar(_R)), successor_known(_Q, _R)),\nwhen((nonvar(_R);nonvar(_S)), successor_known(_R, _S)),\nwhen((nonvar(_S);nonvar(_T)), successor_known(_S, _T)),\nwhen((nonvar(_T);nonvar(_U)), successor_known(_T, _U)),\nwhen((nonvar(_U);nonvar(_V)), successor_known(_U, _V)),\nwhen((nonvar(_V);nonvar(_W)), successor_known(_V, _W)),\nwhen((nonvar(_W);nonvar(_X)), successor_known(_W, _X)),\nwhen((nonvar(_X);nonvar(_Y)), successor_known(_X, _Y)),\nwhen((nonvar(_Y);nonvar(_Z)), successor_known(_Y, _Z)),\nwhen((nonvar(_Z);nonvar(_A1)), successor_known(_Z, _A1)),\nwhen((nonvar(_A1);nonvar(_B1)), successor_known(_A1, _B1)),\nwhen((nonvar(_B1);nonvar(_C1)), successor_known(_B1, _C1)),\nwhen((nonvar(_C1);nonvar(_D1)), successor_known(_C1, _D1)),\nwhen((nonvar(_D1);nonvar(_E1)), successor_known(_D1, _E1)),\nwhen((nonvar(_E1);nonvar(_F1)), successor_known(_E1, _F1)),\nwhen((nonvar(_F1);nonvar(_G1)), successor_known(_F1, _G1)),\nwhen((nonvar(_G1);nonvar(_H1)), successor_known(_G1, _H1)),\nwhen((nonvar(_H1);nonvar(_I1)), successor_known(_H1, _I1)),\nwhen((nonvar(_I1);nonvar(_J1)), successor_known(_I1, _J1)),\nwhen((nonvar(_J1);nonvar(_K1)), successor_known(_J1, _K1)),\nwhen((nonvar(_K1);nonvar(_L1)), successor_known(_K1, _L1)),\nwhen((nonvar(_L1);nonvar(_M1)), successor_known(_L1, _M1)),\nwhen((nonvar(_M1);nonvar(_N1)), successor_known(_M1, _N1)),\nwhen((nonvar(_N1);nonvar(_O1)), successor_known(_N1, _O1)),\nwhen((nonvar(_O1);nonvar(_P1)), successor_known(_O1, _P1)),\nwhen((nonvar(_P1);nonvar(_Q1)), successor_known(_P1, _Q1)),\nwhen((nonvar(_Q1);nonvar(_R1)), successor_known(_Q1, _R1)),\nwhen((nonvar(_R1);nonvar(_S1)), successor_known(_R1, _S1)),\nwhen((nonvar(_S1);nonvar(_T1)), successor_known(_S1, _T1)),\nwhen((nonvar(_T1);nonvar(_U1)), successor_known(_T1, _U1)),\nwhen((nonvar(_U1);nonvar(_V1)), successor_known(_U1, _V1)),\nwhen((nonvar(_V1);nonvar(_W1)), successor_known(_V1, _W1)),\nwhen((nonvar(_W1);nonvar(_X1)), successor_known(_W1, _X1)),\nwhen((nonvar(_X1);nonvar(_Y1)), successor_known(_X1, _Y1)),\nwhen((nonvar(_Y1);nonvar(_Z1)), successor_known(_Y1, _Z1)),\nwhen((nonvar(_Z1);nonvar(_A2)), successor_known(_Z1, _A2)),\nwhen((nonvar(_A2);nonvar(_B2)), successor_known(_A2, _B2)),\nwhen((nonvar(_B2);nonvar(_C2)), successor_known(_B2, _C2)),\nwhen((nonvar(_C2);nonvar(_D2)), successor_known(_C2, _D2)),\nwhen((nonvar(_D2);nonvar(_E2)), successor_known(_D2, _E2)),\nwhen((nonvar(_E2);nonvar(_F2)), successor_known(_E2, _F2)),\nwhen((nonvar(_F2);nonvar(_G2)), successor_known(_F2, _G2)),\nwhen((nonvar(_G2);nonvar(_H2)), successor_known(_G2, _H2)),\nwhen((nonvar(_H2);nonvar(_I2)), successor_known(_H2, _I2)),\nwhen((nonvar(_I2);nonvar(_J2)), successor_known(_I2, _J2)),\nwhen((nonvar(_J2);nonvar(_K2)), successor_known(_J2, _K2)),\nwhen((nonvar(_K2);nonvar(_L2)), successor_known(_K2, _L2)),\nwhen((nonvar(_L2);nonvar(_M2)), successor_known(_L2, _M2)),\nwhen((nonvar(_M2);nonvar(_N2)), successor_known(_M2, _N2)),\nwhen((nonvar(_N2);nonvar(_O2)), successor_known(_N2, _O2)),\nwhen((nonvar(_O2);nonvar(_P2)), successor_known(_O2, _P2)),\nwhen((nonvar(_P2);nonvar(_Q2)), successor_known(_P2, _Q2)),\nwhen((nonvar(_Q2);nonvar(_R2)), successor_known(_Q2, _R2)),\nwhen((nonvar(_R2);nonvar(_S2)), successor_known(_R2, _S2)),\nwhen((nonvar(_S2);nonvar(_T2)), successor_known(_S2, _T2)),\nwhen((nonvar(_T2);nonvar(_U2)), successor_known(_T2, _U2)),\nwhen((nonvar(_U2);nonvar(_V2)), successor_known(_U2, _V2)),\nwhen((nonvar(_V2);nonvar(_W2)), successor_known(_V2, _W2)),\nwhen((nonvar(_W2);nonvar(_X2)), successor_known(_W2, _X2)),\nwhen((nonvar(_X2);nonvar(_Y2)), successor_known(_X2, _Y2)),\nwhen((nonvar(_Y2);nonvar(_Z2)), successor_known(_Y2, _Z2)),\nwhen((nonvar(_Z2);nonvar(_A3)), successor_known(_Z2, _A3)),\nwhen((nonvar(_A3);nonvar(_B3)), successor_known(_A3, _B3)),\nwhen((nonvar(_B3);nonvar(_C3)), successor_known(_B3, _C3)),\nwhen((nonvar(_C3);nonvar(_D3)), successor_known(_C3, _D3)),\nwhen((nonvar(_D3);nonvar(_E3)), successor_known(_D3, _E3)),\nwhen((nonvar(_E3);nonvar(_F3)), successor_known(_E3, _F3)),\nwhen((nonvar(_F3);nonvar(_G3)), successor_known(_F3, _G3)),\nwhen((nonvar(_G3);nonvar(_H3)), successor_known(_G3, _H3)),\nwhen((nonvar(_H3);nonvar(_I3)), successor_known(_H3, _I3)),\nwhen((nonvar(_I3);nonvar(_J3)), successor_known(_I3, _J3)),\nwhen((nonvar(_J3);nonvar(_K3)), successor_known(_J3, _K3)),\nwhen((nonvar(_K3);nonvar(_L3)), successor_known(_K3, _L3)),\nwhen((nonvar(_L3);nonvar(_M3)), successor_known(_L3, _M3)),\nwhen((nonvar(_M3);nonvar(_N3)), successor_known(_M3, _N3)),\nwhen((nonvar(_N3);nonvar(_O3)), successor_known(_N3, _O3)),\nwhen((nonvar(_O3);nonvar(_P3)), successor_known(_O3, _P3)),\nwhen((nonvar(_P3);nonvar(_Q3)), successor_known(_P3, _Q3)),\nwhen((nonvar(_Q3);nonvar(_R3)), successor_known(_Q3, _R3)),\nwhen((nonvar(_R3);nonvar(_S3)), successor_known(_R3, _S3)),\nwhen((nonvar(_S3);nonvar(_T3)), successor_known(_S3, _T3)),\nwhen((nonvar(_T3);nonvar(_U3)), successor_known(_T3, _U3)),\nwhen((nonvar(_U3);nonvar(_V3)), successor_known(_U3, _V3)),\nwhen((nonvar(_W3);nonvar(_X3)), successor_known(_W3, _X3)),\nwhen((nonvar(_X3);nonvar(_Y3)), successor_known(_X3, _Y3)),\nwhen((nonvar(_Y3);nonvar(_Z3)), successor_known(_Y3, _Z3)),\nwhen((nonvar(_Z3);nonvar(_A4)), successor_known(_Z3, _A4)),\nwhen((nonvar(_A4);nonvar(_B4)), successor_known(_A4, _B4)),\nwhen((nonvar(_B4);nonvar(_C4)), successor_known(_B4, _C4)),\nwhen((nonvar(_C4);nonvar(_D4)), successor_known(_C4, _D4)),\nwhen((nonvar(_D4);nonvar(_E4)), successor_known(_D4, _E4)),\nwhen((nonvar(_E4);nonvar(_F4)), successor_known(_E4, _F4)),\nwhen((nonvar(_F4);nonvar(_G4)), successor_known(_F4, _G4)),\nwhen((nonvar(_G4);nonvar(_H4)), successor_known(_G4, _H4)),\nwhen((nonvar(_H4);nonvar(_I4)), successor_known(_H4, _I4)),\nwhen((nonvar(_I4);nonvar(_J4)), successor_known(_I4, _J4)),\nwhen((nonvar(_J4);nonvar(_K4)), successor_known(_J4, _K4)),\nwhen((nonvar(_K4);nonvar(_L4)), successor_known(_K4, _L4)),\nwhen((nonvar(_L4);nonvar(_M4)), successor_known(_L4, _M4)),\nwhen((nonvar(_M4);nonvar(_N4)), successor_known(_M4, _N4)),\nwhen((nonvar(_N4);nonvar(_O4)), successor_known(_N4, _O4)),\nwhen((nonvar(_O4);nonvar(_P4)), successor_known(_O4, _P4)),\nwhen((nonvar(_P4);nonvar(_Q4)), successor_known(_P4, _Q4)),\nwhen((nonvar(_Q4);nonvar(_R4)), successor_known(_Q4, _R4)),\nwhen((nonvar(_R4);nonvar(_S4)), successor_known(_R4, _S4)),\nwhen((nonvar(_S4);nonvar(_T4)), successor_known(_S4, _T4)),\nwhen((nonvar(_T4);nonvar(_U4)), successor_known(_T4, _U4)),\nwhen((nonvar(_U4);nonvar(_V4)), successor_known(_U4, _V4)),\nwhen((nonvar(_V4);nonvar(_W4)), successor_known(_V4, _W4)),\nwhen((nonvar(_W4);nonvar(_X4)), successor_known(_W4, _X4)),\nwhen((nonvar(_X4);nonvar(_Y4)), successor_known(_X4, _Y4)),\nwhen((nonvar(_Y4);nonvar(_Z4)), successor_known(_Y4, _Z4)),\nwhen((nonvar(_Z4);nonvar(_A5)), successor_known(_Z4, _A5)),\nwhen((nonvar(_A5);nonvar(_B5)), successor_known(_A5, _B5)),\nwhen((nonvar(_B5);nonvar(_C5)), successor_known(_B5, _C5)),\nwhen((nonvar(_C5);nonvar(_D5)), successor_known(_C5, _D5)),\nwhen((nonvar(_D5);nonvar(_E5)), successor_known(_D5, _E5)),\nwhen((nonvar(_E5);nonvar(_F5)), successor_known(_E5, _F5)),\nwhen((nonvar(_F5);nonvar(_G5)), successor_known(_F5, _G5)),\nwhen((nonvar(_G5);nonvar(_H5)), successor_known(_G5, _H5)),\nwhen((nonvar(_H5);nonvar(_I5)), successor_known(_H5, _I5)),\nwhen((nonvar(_I5);nonvar(_J5)), successor_known(_I5, _J5)),\nwhen((nonvar(_J5);nonvar(_K5)), successor_known(_J5, _K5)),\nwhen((nonvar(_K5);nonvar(_L5)), successor_known(_K5, _L5)),\nwhen((nonvar(_L5);nonvar(_M5)), successor_known(_L5, _M5)),\nwhen((nonvar(_M5);nonvar(_N5)), successor_known(_M5, _N5)),\nwhen((nonvar(_N5);nonvar(_O5)), successor_known(_N5, _O5)),\nwhen((nonvar(_O5);nonvar(_P5)), successor_known(_O5, _P5)),\nwhen((nonvar(_P5);nonvar(_Q5)), successor_known(_P5, _Q5)),\nwhen((nonvar(_Q5);nonvar(_R5)), successor_known(_Q5, _R5)),\nwhen((nonvar(_R5);nonvar(_S5)), successor_known(_R5, _S5)),\nwhen((nonvar(_S5);nonvar(_T5)), successor_known(_S5, _T5)),\nwhen((nonvar(_T5);nonvar(_U5)), successor_known(_T5, _U5)),\nwhen((nonvar(_U5);nonvar(_V5)), successor_known(_U5, _V5)),\nwhen((nonvar(_V5);nonvar(_W5)), successor_known(_V5, _W5)),\nwhen((nonvar(_W5);nonvar(_X5)), successor_known(_W5, _X5)),\nwhen((nonvar(_X5);nonvar(_Y5)), successor_known(_X5, _Y5)),\nwhen((nonvar(_Y5);nonvar(_Z5)), successor_known(_Y5, _Z5)),\nwhen((nonvar(_Z5);nonvar(_A6)), successor_known(_Z5, _A6)),\nwhen((nonvar(_A6);nonvar(_B6)), successor_known(_A6, _B6)),\nwhen((nonvar(_B6);nonvar(_C6)), successor_known(_B6, _C6)),\nwhen((nonvar(_C6);nonvar(_D6)), successor_known(_C6, _D6)),\nwhen((nonvar(_D6);nonvar(_E6)), successor_known(_D6, _E6)),\nwhen((nonvar(_E6);nonvar(_F6)), successor_known(_E6, _F6)),\nwhen((nonvar(_F6);nonvar(_G6)), successor_known(_F6, _G6)),\nwhen((nonvar(_G6);nonvar(_H6)), successor_known(_G6, _H6)),\nwhen((nonvar(_H6);nonvar(_I6)), successor_known(_H6, _I6)),\nwhen((nonvar(_I6);nonvar(_J6)), successor_known(_I6, _J6)),\nwhen((nonvar(_J6);nonvar(_K6)), successor_known(_J6, _K6)),\nwhen((nonvar(_K6);nonvar(_L6)), successor_known(_K6, _L6)),\nwhen((nonvar(_L6);nonvar(_M6)), successor_known(_L6, _M6)),\nwhen((nonvar(_M6);nonvar(_N6)), successor_known(_M6, _N6)),\nwhen((nonvar(_N6);nonvar(_O6)), successor_known(_N6, _O6)),\nwhen((nonvar(_O6);nonvar(_P6)), successor_known(_O6, _P6)),\nwhen((nonvar(_P6);nonvar(_Q6)), successor_known(_P6, _Q6)),\nwhen((nonvar(_Q6);nonvar(_R6)), successor_known(_Q6, _R6)),\nwhen((nonvar(_R6);nonvar(_S6)), successor_known(_R6, _S6)),\nwhen((nonvar(_S6);nonvar(_T6)), successor_known(_S6, _T6)),\nwhen((nonvar(_T6);nonvar(_U6)), successor_known(_T6, _U6)),\nwhen((nonvar(_U6);nonvar(_V6)), successor_known(_U6, _V6)),\nwhen((nonvar(_V6);nonvar(_W6)), successor_known(_V6, _W6)),\nwhen((nonvar(_W6);nonvar(_X6)), successor_known(_W6, _X6)),\nwhen((nonvar(_X6);nonvar(_Y6)), successor_known(_X6, _Y6)),\nwhen((nonvar(_Y6);nonvar(_Z6)), successor_known(_Y6, _Z6)),\nwhen((nonvar(_Z6);nonvar(_A7)), successor_known(_Z6, _A7)),\nwhen((nonvar(_A7);nonvar(_B7)), successor_known(_A7, _B7)),\nwhen((nonvar(_B7);nonvar(_C7)), successor_known(_B7, _C7)),\nwhen((nonvar(_C7);nonvar(_D7)), successor_known(_C7, _D7)),\nwhen((nonvar(_D7);nonvar(_E7)), successor_known(_D7, _E7)),\nwhen((nonvar(_E7);nonvar(_F7)), successor_known(_E7, _F7)),\nwhen((nonvar(_F7);nonvar(_G7)), successor_known(_F7, _G7)),\nwhen((nonvar(_G7);nonvar(_H7)), successor_known(_G7, _H7)),\nwhen((nonvar(_H7);nonvar(_I7)), successor_known(_H7, _I7)),\nwhen((nonvar(_I7);nonvar(_J7)), successor_known(_I7, _J7)),\nwhen((nonvar(_J7);nonvar(_K7)), successor_known(_J7, _K7)),\nwhen((nonvar(_K7);nonvar(_L7)), successor_known(_K7, _L7)),\nwhen((nonvar(_L7);nonvar(_M7)), successor_known(_L7, _M7)),\nwhen((nonvar(_M7);nonvar(_N7)), successor_known(_M7, _N7)),\nwhen((nonvar(_N7);nonvar(_O7)), successor_known(_N7, _O7)),\nwhen((nonvar(_O7);nonvar(_P7)), successor_known(_O7, _P7)),\nwhen((nonvar(_P7);nonvar(_Q7)), successor_known(_P7, _Q7)),\nwhen((nonvar(_Q7);nonvar(_R7)), successor_known(_Q7, _R7)).\n\n",
+     "store": {
+      "quantities": {},
+      "source": null
+     },
+     "wall_time_s": 0.504,
+     "cpu_time_s": null,
+     "max_rss_kb": null,
+     "stdout": "",
+     "stderr": "",
+     "exit": {
+      "status": 0,
+      "signal": null
+     },
+     "safety_limit": {
+      "hit": false,
+      "action": "none",
+      "how_stopped": null
+     },
+     "effects": [],
+     "manual_actions": [],
+     "separate_run": null
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "attempts": [
+    {
+     "attempt": 1,
+     "limit_s": 600,
+     "posed": {
+      "how": "reposed",
+      "reason": "configuration",
+      "replayed": [
+       1
+      ],
+      "replayed_commitments": [],
+      "continued_after_budget": false,
+      "instance_parameters_passed": {
+       "n": 100,
+       "order": [
+        "ascending"
+       ]
+      }
+     },
+     "computations": [
+      {
+       "id": "main",
+       "spawned": false,
+       "spawn_index": null,
+       "side_by_side": null,
+       "queries": [
+        {
+         "id": "q",
+         "cap": 20,
+         "answers": [
+          {
+           "index": 1,
+           "verbatim": "Xs = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99],\nYs = [_A, _B, _C, _D, _E, _F, _G, _H, _I, _J, _K, _L, _M, _N, _O, _P, _Q, _R, _S, _T, _U, _V, _W, _X, _Y, _Z, _A1, _B1, _C1, _D1, _E1, _F1, _G1, _H1, _I1, _J1, _K1, _L1, _M1, _N1, _O1, _P1, _Q1, _R1, _S1, _T1, _U1, _V1, _W1, _X1, _Y1, _Z1, _A2, _B2, _C2, _D2, _E2, _F2, _G2, _H2, _I2, _J2, _K2, _L2, _M2, _N2, _O2, _P2, _Q2, _R2, _S2, _T2, _U2, _V2, _W2, _X2, _Y2, _Z2, _A3, _B3, _C3, _D3, _E3, _F3, _G3, _H3, _I3, _J3, _K3, _L3, _M3, _N3, _O3, _P3, _Q3, _R3, _S3, _T3, _U3, _V3],\nwhen((nonvar(_A);nonvar(_B)), successor_known(_A, _B)),\nwhen((nonvar(_B);nonvar(_C)), successor_known(_B, _C)),\nwhen((nonvar(_C);nonvar(_D)), successor_known(_C, _D)),\nwhen((nonvar(_D);nonvar(_E)), successor_known(_D, _E)),\nwhen((nonvar(_E);nonvar(_F)), successor_known(_E, _F)),\nwhen((nonvar(_F);nonvar(_G)), successor_known(_F, _G)),\nwhen((nonvar(_G);nonvar(_H)), successor_known(_G, _H)),\nwhen((nonvar(_H);nonvar(_I)), successor_known(_H, _I)),\nwhen((nonvar(_I);nonvar(_J)), successor_known(_I, _J)),\nwhen((nonvar(_J);nonvar(_K)), successor_known(_J, _K)),\nwhen((nonvar(_K);nonvar(_L)), successor_known(_K, _L)),\nwhen((nonvar(_L);nonvar(_M)), successor_known(_L, _M)),\nwhen((nonvar(_M);nonvar(_N)), successor_known(_M, _N)),\nwhen((nonvar(_N);nonvar(_O)), successor_known(_N, _O)),\nwhen((nonvar(_O);nonvar(_P)), successor_known(_O, _P)),\nwhen((nonvar(_P);nonvar(_Q)), successor_known(_P, _Q)),\nwhen((nonvar(_Q);nonvar(_R)), successor_known(_Q, _R)),\nwhen((nonvar(_R);nonvar(_S)), successor_known(_R, _S)),\nwhen((nonvar(_S);nonvar(_T)), successor_known(_S, _T)),\nwhen((nonvar(_T);nonvar(_U)), successor_known(_T, _U)),\nwhen((nonvar(_U);nonvar(_V)), successor_known(_U, _V)),\nwhen((nonvar(_V);nonvar(_W)), successor_known(_V, _W)),\nwhen((nonvar(_W);nonvar(_X)), successor_known(_W, _X)),\nwhen((nonvar(_X);nonvar(_Y)), successor_known(_X, _Y)),\nwhen((nonvar(_Y);nonvar(_Z)), successor_known(_Y, _Z)),\nwhen((nonvar(_Z);nonvar(_A1)), successor_known(_Z, _A1)),\nwhen((nonvar(_A1);nonvar(_B1)), successor_known(_A1, _B1)),\nwhen((nonvar(_B1);nonvar(_C1)), successor_known(_B1, _C1)),\nwhen((nonvar(_C1);nonvar(_D1)), successor_known(_C1, _D1)),\nwhen((nonvar(_D1);nonvar(_E1)), successor_known(_D1, _E1)),\nwhen((nonvar(_E1);nonvar(_F1)), successor_known(_E1, _F1)),\nwhen((nonvar(_F1);nonvar(_G1)), successor_known(_F1, _G1)),\nwhen((nonvar(_G1);nonvar(_H1)), successor_known(_G1, _H1)),\nwhen((nonvar(_H1);nonvar(_I1)), successor_known(_H1, _I1)),\nwhen((nonvar(_I1);nonvar(_J1)), successor_known(_I1, _J1)),\nwhen((nonvar(_J1);nonvar(_K1)), successor_known(_J1, _K1)),\nwhen((nonvar(_K1);nonvar(_L1)), successor_known(_K1, _L1)),\nwhen((nonvar(_L1);nonvar(_M1)), successor_known(_L1, _M1)),\nwhen((nonvar(_M1);nonvar(_N1)), successor_known(_M1, _N1)),\nwhen((nonvar(_N1);nonvar(_O1)), successor_known(_N1, _O1)),\nwhen((nonvar(_O1);nonvar(_P1)), successor_known(_O1, _P1)),\nwhen((nonvar(_P1);nonvar(_Q1)), successor_known(_P1, _Q1)),\nwhen((nonvar(_Q1);nonvar(_R1)), successor_known(_Q1, _R1)),\nwhen((nonvar(_R1);nonvar(_S1)), successor_known(_R1, _S1)),\nwhen((nonvar(_S1);nonvar(_T1)), successor_known(_S1, _T1)),\nwhen((nonvar(_T1);nonvar(_U1)), successor_known(_T1, _U1)),\nwhen((nonvar(_U1);nonvar(_V1)), successor_known(_U1, _V1)),\nwhen((nonvar(_V1);nonvar(_W1)), successor_known(_V1, _W1)),\nwhen((nonvar(_W1);nonvar(_X1)), successor_known(_W1, _X1)),\nwhen((nonvar(_X1);nonvar(_Y1)), successor_known(_X1, _Y1)),\nwhen((nonvar(_Y1);nonvar(_Z1)), successor_known(_Y1, _Z1)),\nwhen((nonvar(_Z1);nonvar(_A2)), successor_known(_Z1, _A2)),\nwhen((nonvar(_A2);nonvar(_B2)), successor_known(_A2, _B2)),\nwhen((nonvar(_B2);nonvar(_C2)), successor_known(_B2, _C2)),\nwhen((nonvar(_C2);nonvar(_D2)), successor_known(_C2, _D2)),\nwhen((nonvar(_D2);nonvar(_E2)), successor_known(_D2, _E2)),\nwhen((nonvar(_E2);nonvar(_F2)), successor_known(_E2, _F2)),\nwhen((nonvar(_F2);nonvar(_G2)), successor_known(_F2, _G2)),\nwhen((nonvar(_G2);nonvar(_H2)), successor_known(_G2, _H2)),\nwhen((nonvar(_H2);nonvar(_I2)), successor_known(_H2, _I2)),\nwhen((nonvar(_I2);nonvar(_J2)), successor_known(_I2, _J2)),\nwhen((nonvar(_J2);nonvar(_K2)), successor_known(_J2, _K2)),\nwhen((nonvar(_K2);nonvar(_L2)), successor_known(_K2, _L2)),\nwhen((nonvar(_L2);nonvar(_M2)), successor_known(_L2, _M2)),\nwhen((nonvar(_M2);nonvar(_N2)), successor_known(_M2, _N2)),\nwhen((nonvar(_N2);nonvar(_O2)), successor_known(_N2, _O2)),\nwhen((nonvar(_O2);nonvar(_P2)), successor_known(_O2, _P2)),\nwhen((nonvar(_P2);nonvar(_Q2)), successor_known(_P2, _Q2)),\nwhen((nonvar(_Q2);nonvar(_R2)), successor_known(_Q2, _R2)),\nwhen((nonvar(_R2);nonvar(_S2)), successor_known(_R2, _S2)),\nwhen((nonvar(_S2);nonvar(_T2)), successor_known(_S2, _T2)),\nwhen((nonvar(_T2);nonvar(_U2)), successor_known(_T2, _U2)),\nwhen((nonvar(_U2);nonvar(_V2)), successor_known(_U2, _V2)),\nwhen((nonvar(_V2);nonvar(_W2)), successor_known(_V2, _W2)),\nwhen((nonvar(_W2);nonvar(_X2)), successor_known(_W2, _X2)),\nwhen((nonvar(_X2);nonvar(_Y2)), successor_known(_X2, _Y2)),\nwhen((nonvar(_Y2);nonvar(_Z2)), successor_known(_Y2, _Z2)),\nwhen((nonvar(_Z2);nonvar(_A3)), successor_known(_Z2, _A3)),\nwhen((nonvar(_A3);nonvar(_B3)), successor_known(_A3, _B3)),\nwhen((nonvar(_B3);nonvar(_C3)), successor_known(_B3, _C3)),\nwhen((nonvar(_C3);nonvar(_D3)), successor_known(_C3, _D3)),\nwhen((nonvar(_D3);nonvar(_E3)), successor_known(_D3, _E3)),\nwhen((nonvar(_E3);nonvar(_F3)), successor_known(_E3, _F3)),\nwhen((nonvar(_F3);nonvar(_G3)), successor_known(_F3, _G3)),\nwhen((nonvar(_G3);nonvar(_H3)), successor_known(_G3, _H3)),\nwhen((nonvar(_H3);nonvar(_I3)), successor_known(_H3, _I3)),\nwhen((nonvar(_I3);nonvar(_J3)), successor_known(_I3, _J3)),\nwhen((nonvar(_J3);nonvar(_K3)), successor_known(_J3, _K3)),\nwhen((nonvar(_K3);nonvar(_L3)), successor_known(_K3, _L3)),\nwhen((nonvar(_L3);nonvar(_M3)), successor_known(_L3, _M3)),\nwhen((nonvar(_M3);nonvar(_N3)), successor_known(_M3, _N3)),\nwhen((nonvar(_N3);nonvar(_O3)), successor_known(_N3, _O3)),\nwhen((nonvar(_O3);nonvar(_P3)), successor_known(_O3, _P3)),\nwhen((nonvar(_P3);nonvar(_Q3)), successor_known(_P3, _Q3)),\nwhen((nonvar(_Q3);nonvar(_R3)), successor_known(_Q3, _R3)),\nwhen((nonvar(_R3);nonvar(_S3)), successor_known(_R3, _S3)),\nwhen((nonvar(_S3);nonvar(_T3)), successor_known(_S3, _T3)),\nwhen((nonvar(_T3);nonvar(_U3)), successor_known(_T3, _U3)),\nwhen((nonvar(_U3);nonvar(_V3)), successor_known(_U3, _V3)).\n\n",
+           "steps_at": 1399,
+           "alternatives_at": null
+          }
+         ],
+         "ended_by": "exhausted",
+         "collected_on": "this-run"
+        }
+       ],
+       "execution_state": {
+        "states": [
+         "suspended"
+        ],
+        "determined": true,
+        "basis": "at the last answer: the goal exited without choicepoints (no further answer is offered); 100 attributed variable(s) reachable from the unknowns (term_attvars/2)",
+        "error_verbatim": null
+       },
+       "steps": {
+        "unit": "inference",
+        "budget": 100002983,
+        "budget_exhausted": false,
+        "stage": null,
+        "restated": 4382,
+        "restart_cost": 2983,
+        "restart_cost_method": "in-run",
+        "restart_cost_source": "P16d.n100.behaviour.20261128T115859Z stage 2 attempt 1: the step count when stage 2 was first posed, after the replay of stages 1-1",
+        "to_first_answer": 1399,
+        "between_answers": [],
+        "to_end": 1399,
+        "repeated_work": null
+       },
+       "alternatives": {
+        "unit": "retained choicepoints (SWI-Prolog choicepoint frames newer than the computation's mark)",
+        "at_boundary": null,
+        "at_budget": null,
+        "peak": null,
+        "held_as": "backtracking",
+        "by_type": null,
+        "problem_defined": null
+       },
+       "suspended": {
+        "unit": "attributed variables reachable from the unknowns",
+        "at_boundary": 100,
+        "peak": null,
+        "items": {
+         "attributed_variables": 100,
+         "residual_goals": 99
+        }
+       },
+       "problem_operations": {
+        "succ/1": 99
+       },
+       "candidates_examined": null
+      }
+     ],
+     "observe": {
+      "raw": "Xs = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99],\nYs = [_A, _B, _C, _D, _E, _F, _G, _H, _I, _J, _K, _L, _M, _N, _O, _P, _Q, _R, _S, _T, _U, _V, _W, _X, _Y, _Z, _A1, _B1, _C1, _D1, _E1, _F1, _G1, _H1, _I1, _J1, _K1, _L1, _M1, _N1, _O1, _P1, _Q1, _R1, _S1, _T1, _U1, _V1, _W1, _X1, _Y1, _Z1, _A2, _B2, _C2, _D2, _E2, _F2, _G2, _H2, _I2, _J2, _K2, _L2, _M2, _N2, _O2, _P2, _Q2, _R2, _S2, _T2, _U2, _V2, _W2, _X2, _Y2, _Z2, _A3, _B3, _C3, _D3, _E3, _F3, _G3, _H3, _I3, _J3, _K3, _L3, _M3, _N3, _O3, _P3, _Q3, _R3, _S3, _T3, _U3, _V3],\nwhen((nonvar(_A);nonvar(_B)), successor_known(_A, _B)),\nwhen((nonvar(_B);nonvar(_C)), successor_known(_B, _C)),\nwhen((nonvar(_C);nonvar(_D)), successor_known(_C, _D)),\nwhen((nonvar(_D);nonvar(_E)), successor_known(_D, _E)),\nwhen((nonvar(_E);nonvar(_F)), successor_known(_E, _F)),\nwhen((nonvar(_F);nonvar(_G)), successor_known(_F, _G)),\nwhen((nonvar(_G);nonvar(_H)), successor_known(_G, _H)),\nwhen((nonvar(_H);nonvar(_I)), successor_known(_H, _I)),\nwhen((nonvar(_I);nonvar(_J)), successor_known(_I, _J)),\nwhen((nonvar(_J);nonvar(_K)), successor_known(_J, _K)),\nwhen((nonvar(_K);nonvar(_L)), successor_known(_K, _L)),\nwhen((nonvar(_L);nonvar(_M)), successor_known(_L, _M)),\nwhen((nonvar(_M);nonvar(_N)), successor_known(_M, _N)),\nwhen((nonvar(_N);nonvar(_O)), successor_known(_N, _O)),\nwhen((nonvar(_O);nonvar(_P)), successor_known(_O, _P)),\nwhen((nonvar(_P);nonvar(_Q)), successor_known(_P, _Q)),\nwhen((nonvar(_Q);nonvar(_R)), successor_known(_Q, _R)),\nwhen((nonvar(_R);nonvar(_S)), successor_known(_R, _S)),\nwhen((nonvar(_S);nonvar(_T)), successor_known(_S, _T)),\nwhen((nonvar(_T);nonvar(_U)), successor_known(_T, _U)),\nwhen((nonvar(_U);nonvar(_V)), successor_known(_U, _V)),\nwhen((nonvar(_V);nonvar(_W)), successor_known(_V, _W)),\nwhen((nonvar(_W);nonvar(_X)), successor_known(_W, _X)),\nwhen((nonvar(_X);nonvar(_Y)), successor_known(_X, _Y)),\nwhen((nonvar(_Y);nonvar(_Z)), successor_known(_Y, _Z)),\nwhen((nonvar(_Z);nonvar(_A1)), successor_known(_Z, _A1)),\nwhen((nonvar(_A1);nonvar(_B1)), successor_known(_A1, _B1)),\nwhen((nonvar(_B1);nonvar(_C1)), successor_known(_B1, _C1)),\nwhen((nonvar(_C1);nonvar(_D1)), successor_known(_C1, _D1)),\nwhen((nonvar(_D1);nonvar(_E1)), successor_known(_D1, _E1)),\nwhen((nonvar(_E1);nonvar(_F1)), successor_known(_E1, _F1)),\nwhen((nonvar(_F1);nonvar(_G1)), successor_known(_F1, _G1)),\nwhen((nonvar(_G1);nonvar(_H1)), successor_known(_G1, _H1)),\nwhen((nonvar(_H1);nonvar(_I1)), successor_known(_H1, _I1)),\nwhen((nonvar(_I1);nonvar(_J1)), successor_known(_I1, _J1)),\nwhen((nonvar(_J1);nonvar(_K1)), successor_known(_J1, _K1)),\nwhen((nonvar(_K1);nonvar(_L1)), successor_known(_K1, _L1)),\nwhen((nonvar(_L1);nonvar(_M1)), successor_known(_L1, _M1)),\nwhen((nonvar(_M1);nonvar(_N1)), successor_known(_M1, _N1)),\nwhen((nonvar(_N1);nonvar(_O1)), successor_known(_N1, _O1)),\nwhen((nonvar(_O1);nonvar(_P1)), successor_known(_O1, _P1)),\nwhen((nonvar(_P1);nonvar(_Q1)), successor_known(_P1, _Q1)),\nwhen((nonvar(_Q1);nonvar(_R1)), successor_known(_Q1, _R1)),\nwhen((nonvar(_R1);nonvar(_S1)), successor_known(_R1, _S1)),\nwhen((nonvar(_S1);nonvar(_T1)), successor_known(_S1, _T1)),\nwhen((nonvar(_T1);nonvar(_U1)), successor_known(_T1, _U1)),\nwhen((nonvar(_U1);nonvar(_V1)), successor_known(_U1, _V1)),\nwhen((nonvar(_V1);nonvar(_W1)), successor_known(_V1, _W1)),\nwhen((nonvar(_W1);nonvar(_X1)), successor_known(_W1, _X1)),\nwhen((nonvar(_X1);nonvar(_Y1)), successor_known(_X1, _Y1)),\nwhen((nonvar(_Y1);nonvar(_Z1)), successor_known(_Y1, _Z1)),\nwhen((nonvar(_Z1);nonvar(_A2)), successor_known(_Z1, _A2)),\nwhen((nonvar(_A2);nonvar(_B2)), successor_known(_A2, _B2)),\nwhen((nonvar(_B2);nonvar(_C2)), successor_known(_B2, _C2)),\nwhen((nonvar(_C2);nonvar(_D2)), successor_known(_C2, _D2)),\nwhen((nonvar(_D2);nonvar(_E2)), successor_known(_D2, _E2)),\nwhen((nonvar(_E2);nonvar(_F2)), successor_known(_E2, _F2)),\nwhen((nonvar(_F2);nonvar(_G2)), successor_known(_F2, _G2)),\nwhen((nonvar(_G2);nonvar(_H2)), successor_known(_G2, _H2)),\nwhen((nonvar(_H2);nonvar(_I2)), successor_known(_H2, _I2)),\nwhen((nonvar(_I2);nonvar(_J2)), successor_known(_I2, _J2)),\nwhen((nonvar(_J2);nonvar(_K2)), successor_known(_J2, _K2)),\nwhen((nonvar(_K2);nonvar(_L2)), successor_known(_K2, _L2)),\nwhen((nonvar(_L2);nonvar(_M2)), successor_known(_L2, _M2)),\nwhen((nonvar(_M2);nonvar(_N2)), successor_known(_M2, _N2)),\nwhen((nonvar(_N2);nonvar(_O2)), successor_known(_N2, _O2)),\nwhen((nonvar(_O2);nonvar(_P2)), successor_known(_O2, _P2)),\nwhen((nonvar(_P2);nonvar(_Q2)), successor_known(_P2, _Q2)),\nwhen((nonvar(_Q2);nonvar(_R2)), successor_known(_Q2, _R2)),\nwhen((nonvar(_R2);nonvar(_S2)), successor_known(_R2, _S2)),\nwhen((nonvar(_S2);nonvar(_T2)), successor_known(_S2, _T2)),\nwhen((nonvar(_T2);nonvar(_U2)), successor_known(_T2, _U2)),\nwhen((nonvar(_U2);nonvar(_V2)), successor_known(_U2, _V2)),\nwhen((nonvar(_V2);nonvar(_W2)), successor_known(_V2, _W2)),\nwhen((nonvar(_W2);nonvar(_X2)), successor_known(_W2, _X2)),\nwhen((nonvar(_X2);nonvar(_Y2)), successor_known(_X2, _Y2)),\nwhen((nonvar(_Y2);nonvar(_Z2)), successor_known(_Y2, _Z2)),\nwhen((nonvar(_Z2);nonvar(_A3)), successor_known(_Z2, _A3)),\nwhen((nonvar(_A3);nonvar(_B3)), successor_known(_A3, _B3)),\nwhen((nonvar(_B3);nonvar(_C3)), successor_known(_B3, _C3)),\nwhen((nonvar(_C3);nonvar(_D3)), successor_known(_C3, _D3)),\nwhen((nonvar(_D3);nonvar(_E3)), successor_known(_D3, _E3)),\nwhen((nonvar(_E3);nonvar(_F3)), successor_known(_E3, _F3)),\nwhen((nonvar(_F3);nonvar(_G3)), successor_known(_F3, _G3)),\nwhen((nonvar(_G3);nonvar(_H3)), successor_known(_G3, _H3)),\nwhen((nonvar(_H3);nonvar(_I3)), successor_known(_H3, _I3)),\nwhen((nonvar(_I3);nonvar(_J3)), successor_known(_I3, _J3)),\nwhen((nonvar(_J3);nonvar(_K3)), successor_known(_J3, _K3)),\nwhen((nonvar(_K3);nonvar(_L3)), successor_known(_K3, _L3)),\nwhen((nonvar(_L3);nonvar(_M3)), successor_known(_L3, _M3)),\nwhen((nonvar(_M3);nonvar(_N3)), successor_known(_M3, _N3)),\nwhen((nonvar(_N3);nonvar(_O3)), successor_known(_N3, _O3)),\nwhen((nonvar(_O3);nonvar(_P3)), successor_known(_O3, _P3)),\nwhen((nonvar(_P3);nonvar(_Q3)), successor_known(_P3, _Q3)),\nwhen((nonvar(_Q3);nonvar(_R3)), successor_known(_Q3, _R3)),\nwhen((nonvar(_R3);nonvar(_S3)), successor_known(_R3, _S3)),\nwhen((nonvar(_S3);nonvar(_T3)), successor_known(_S3, _T3)),\nwhen((nonvar(_T3);nonvar(_U3)), successor_known(_T3, _U3)),\nwhen((nonvar(_U3);nonvar(_V3)), successor_known(_U3, _V3)) ",
+      "method": "read at the end of the stage (boundary): the toplevel's rendering of the bindings held (translate_bindings/4, name_vars/3, query message), term_attvars/2 of the unknowns, copy_term/3 residual goals",
+      "taken_on": "this-run",
+      "bindings": {
+       "Xs": "[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99]",
+       "Ys": "[_A, _B, _C, _D, _E, _F, _G, _H, _I, _J, _K, _L, _M, _N, _O, _P, _Q, _R, _S, _T, _U, _V, _W, _X, _Y, _Z, _A1, _B1, _C1, _D1, _E1, _F1, _G1, _H1, _I1, _J1, _K1, _L1, _M1, _N1, _O1, _P1, _Q1, _R1, _S1, _T1, _U1, _V1, _W1, _X1, _Y1, _Z1, _A2, _B2, _C2, _D2, _E2, _F2, _G2, _H2, _I2, _J2, _K2, _L2, _M2, _N2, _O2, _P2, _Q2, _R2, _S2, _T2, _U2, _V2, _W2, _X2, _Y2, _Z2, _A3, _B3, _C3, _D3, _E3, _F3, _G3, _H3, _I3, _J3, _K3, _L3, _M3, _N3, _O3, _P3, _Q3, _R3, _S3, _T3, _U3, _V3]"
+      }
+     },
+     "print": "Xs = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99],\nYs = [_A, _B, _C, _D, _E, _F, _G, _H, _I, _J, _K, _L, _M, _N, _O, _P, _Q, _R, _S, _T, _U, _V, _W, _X, _Y, _Z, _A1, _B1, _C1, _D1, _E1, _F1, _G1, _H1, _I1, _J1, _K1, _L1, _M1, _N1, _O1, _P1, _Q1, _R1, _S1, _T1, _U1, _V1, _W1, _X1, _Y1, _Z1, _A2, _B2, _C2, _D2, _E2, _F2, _G2, _H2, _I2, _J2, _K2, _L2, _M2, _N2, _O2, _P2, _Q2, _R2, _S2, _T2, _U2, _V2, _W2, _X2, _Y2, _Z2, _A3, _B3, _C3, _D3, _E3, _F3, _G3, _H3, _I3, _J3, _K3, _L3, _M3, _N3, _O3, _P3, _Q3, _R3, _S3, _T3, _U3, _V3],\nwhen((nonvar(_A);nonvar(_B)), successor_known(_A, _B)),\nwhen((nonvar(_B);nonvar(_C)), successor_known(_B, _C)),\nwhen((nonvar(_C);nonvar(_D)), successor_known(_C, _D)),\nwhen((nonvar(_D);nonvar(_E)), successor_known(_D, _E)),\nwhen((nonvar(_E);nonvar(_F)), successor_known(_E, _F)),\nwhen((nonvar(_F);nonvar(_G)), successor_known(_F, _G)),\nwhen((nonvar(_G);nonvar(_H)), successor_known(_G, _H)),\nwhen((nonvar(_H);nonvar(_I)), successor_known(_H, _I)),\nwhen((nonvar(_I);nonvar(_J)), successor_known(_I, _J)),\nwhen((nonvar(_J);nonvar(_K)), successor_known(_J, _K)),\nwhen((nonvar(_K);nonvar(_L)), successor_known(_K, _L)),\nwhen((nonvar(_L);nonvar(_M)), successor_known(_L, _M)),\nwhen((nonvar(_M);nonvar(_N)), successor_known(_M, _N)),\nwhen((nonvar(_N);nonvar(_O)), successor_known(_N, _O)),\nwhen((nonvar(_O);nonvar(_P)), successor_known(_O, _P)),\nwhen((nonvar(_P);nonvar(_Q)), successor_known(_P, _Q)),\nwhen((nonvar(_Q);nonvar(_R)), successor_known(_Q, _R)),\nwhen((nonvar(_R);nonvar(_S)), successor_known(_R, _S)),\nwhen((nonvar(_S);nonvar(_T)), successor_known(_S, _T)),\nwhen((nonvar(_T);nonvar(_U)), successor_known(_T, _U)),\nwhen((nonvar(_U);nonvar(_V)), successor_known(_U, _V)),\nwhen((nonvar(_V);nonvar(_W)), successor_known(_V, _W)),\nwhen((nonvar(_W);nonvar(_X)), successor_known(_W, _X)),\nwhen((nonvar(_X);nonvar(_Y)), successor_known(_X, _Y)),\nwhen((nonvar(_Y);nonvar(_Z)), successor_known(_Y, _Z)),\nwhen((nonvar(_Z);nonvar(_A1)), successor_known(_Z, _A1)),\nwhen((nonvar(_A1);nonvar(_B1)), successor_known(_A1, _B1)),\nwhen((nonvar(_B1);nonvar(_C1)), successor_known(_B1, _C1)),\nwhen((nonvar(_C1);nonvar(_D1)), successor_known(_C1, _D1)),\nwhen((nonvar(_D1);nonvar(_E1)), successor_known(_D1, _E1)),\nwhen((nonvar(_E1);nonvar(_F1)), successor_known(_E1, _F1)),\nwhen((nonvar(_F1);nonvar(_G1)), successor_known(_F1, _G1)),\nwhen((nonvar(_G1);nonvar(_H1)), successor_known(_G1, _H1)),\nwhen((nonvar(_H1);nonvar(_I1)), successor_known(_H1, _I1)),\nwhen((nonvar(_I1);nonvar(_J1)), successor_known(_I1, _J1)),\nwhen((nonvar(_J1);nonvar(_K1)), successor_known(_J1, _K1)),\nwhen((nonvar(_K1);nonvar(_L1)), successor_known(_K1, _L1)),\nwhen((nonvar(_L1);nonvar(_M1)), successor_known(_L1, _M1)),\nwhen((nonvar(_M1);nonvar(_N1)), successor_known(_M1, _N1)),\nwhen((nonvar(_N1);nonvar(_O1)), successor_known(_N1, _O1)),\nwhen((nonvar(_O1);nonvar(_P1)), successor_known(_O1, _P1)),\nwhen((nonvar(_P1);nonvar(_Q1)), successor_known(_P1, _Q1)),\nwhen((nonvar(_Q1);nonvar(_R1)), successor_known(_Q1, _R1)),\nwhen((nonvar(_R1);nonvar(_S1)), successor_known(_R1, _S1)),\nwhen((nonvar(_S1);nonvar(_T1)), successor_known(_S1, _T1)),\nwhen((nonvar(_T1);nonvar(_U1)), successor_known(_T1, _U1)),\nwhen((nonvar(_U1);nonvar(_V1)), successor_known(_U1, _V1)),\nwhen((nonvar(_V1);nonvar(_W1)), successor_known(_V1, _W1)),\nwhen((nonvar(_W1);nonvar(_X1)), successor_known(_W1, _X1)),\nwhen((nonvar(_X1);nonvar(_Y1)), successor_known(_X1, _Y1)),\nwhen((nonvar(_Y1);nonvar(_Z1)), successor_known(_Y1, _Z1)),\nwhen((nonvar(_Z1);nonvar(_A2)), successor_known(_Z1, _A2)),\nwhen((nonvar(_A2);nonvar(_B2)), successor_known(_A2, _B2)),\nwhen((nonvar(_B2);nonvar(_C2)), successor_known(_B2, _C2)),\nwhen((nonvar(_C2);nonvar(_D2)), successor_known(_C2, _D2)),\nwhen((nonvar(_D2);nonvar(_E2)), successor_known(_D2, _E2)),\nwhen((nonvar(_E2);nonvar(_F2)), successor_known(_E2, _F2)),\nwhen((nonvar(_F2);nonvar(_G2)), successor_known(_F2, _G2)),\nwhen((nonvar(_G2);nonvar(_H2)), successor_known(_G2, _H2)),\nwhen((nonvar(_H2);nonvar(_I2)), successor_known(_H2, _I2)),\nwhen((nonvar(_I2);nonvar(_J2)), successor_known(_I2, _J2)),\nwhen((nonvar(_J2);nonvar(_K2)), successor_known(_J2, _K2)),\nwhen((nonvar(_K2);nonvar(_L2)), successor_known(_K2, _L2)),\nwhen((nonvar(_L2);nonvar(_M2)), successor_known(_L2, _M2)),\nwhen((nonvar(_M2);nonvar(_N2)), successor_known(_M2, _N2)),\nwhen((nonvar(_N2);nonvar(_O2)), successor_known(_N2, _O2)),\nwhen((nonvar(_O2);nonvar(_P2)), successor_known(_O2, _P2)),\nwhen((nonvar(_P2);nonvar(_Q2)), successor_known(_P2, _Q2)),\nwhen((nonvar(_Q2);nonvar(_R2)), successor_known(_Q2, _R2)),\nwhen((nonvar(_R2);nonvar(_S2)), successor_known(_R2, _S2)),\nwhen((nonvar(_S2);nonvar(_T2)), successor_known(_S2, _T2)),\nwhen((nonvar(_T2);nonvar(_U2)), successor_known(_T2, _U2)),\nwhen((nonvar(_U2);nonvar(_V2)), successor_known(_U2, _V2)),\nwhen((nonvar(_V2);nonvar(_W2)), successor_known(_V2, _W2)),\nwhen((nonvar(_W2);nonvar(_X2)), successor_known(_W2, _X2)),\nwhen((nonvar(_X2);nonvar(_Y2)), successor_known(_X2, _Y2)),\nwhen((nonvar(_Y2);nonvar(_Z2)), successor_known(_Y2, _Z2)),\nwhen((nonvar(_Z2);nonvar(_A3)), successor_known(_Z2, _A3)),\nwhen((nonvar(_A3);nonvar(_B3)), successor_known(_A3, _B3)),\nwhen((nonvar(_B3);nonvar(_C3)), successor_known(_B3, _C3)),\nwhen((nonvar(_C3);nonvar(_D3)), successor_known(_C3, _D3)),\nwhen((nonvar(_D3);nonvar(_E3)), successor_known(_D3, _E3)),\nwhen((nonvar(_E3);nonvar(_F3)), successor_known(_E3, _F3)),\nwhen((nonvar(_F3);nonvar(_G3)), successor_known(_F3, _G3)),\nwhen((nonvar(_G3);nonvar(_H3)), successor_known(_G3, _H3)),\nwhen((nonvar(_H3);nonvar(_I3)), successor_known(_H3, _I3)),\nwhen((nonvar(_I3);nonvar(_J3)), successor_known(_I3, _J3)),\nwhen((nonvar(_J3);nonvar(_K3)), successor_known(_J3, _K3)),\nwhen((nonvar(_K3);nonvar(_L3)), successor_known(_K3, _L3)),\nwhen((nonvar(_L3);nonvar(_M3)), successor_known(_L3, _M3)),\nwhen((nonvar(_M3);nonvar(_N3)), successor_known(_M3, _N3)),\nwhen((nonvar(_N3);nonvar(_O3)), successor_known(_N3, _O3)),\nwhen((nonvar(_O3);nonvar(_P3)), successor_known(_O3, _P3)),\nwhen((nonvar(_P3);nonvar(_Q3)), successor_known(_P3, _Q3)),\nwhen((nonvar(_Q3);nonvar(_R3)), successor_known(_Q3, _R3)),\nwhen((nonvar(_R3);nonvar(_S3)), successor_known(_R3, _S3)),\nwhen((nonvar(_S3);nonvar(_T3)), successor_known(_S3, _T3)),\nwhen((nonvar(_T3);nonvar(_U3)), successor_known(_T3, _U3)),\nwhen((nonvar(_U3);nonvar(_V3)), successor_known(_U3, _V3)).\n\n",
+     "store": {
+      "quantities": {},
+      "source": null
+     },
+     "wall_time_s": 0.505,
+     "cpu_time_s": null,
+     "max_rss_kb": null,
+     "stdout": "",
+     "stderr": "",
+     "exit": {
+      "status": 0,
+      "signal": null
+     },
+     "safety_limit": {
+      "hit": false,
+      "action": "none",
+      "how_stopped": null
+     },
+     "effects": [],
+     "manual_actions": [],
+     "separate_run": null
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "attempts": [
+    {
+     "attempt": 1,
+     "limit_s": 600,
+     "posed": {
+      "how": "reposed",
+      "reason": "configuration",
+      "replayed": [
+       1,
+       2
+      ],
+      "replayed_commitments": [],
+      "continued_after_budget": false,
+      "instance_parameters_passed": {
+       "n": 100,
+       "order": [
+        "ascending"
+       ]
+      }
+     },
+     "computations": [
+      {
+       "id": "main",
+       "spawned": false,
+       "spawn_index": null,
+       "side_by_side": null,
+       "queries": [
+        {
+         "id": "q",
+         "cap": 20,
+         "answers": [],
+         "ended_by": "exhausted",
+         "collected_on": "this-run"
+        }
+       ],
+       "execution_state": {
+        "states": [
+         "finished"
+        ],
+        "determined": true,
+        "basis": "the request for another answer failed: backtracking left the posed goal, so no binding, choicepoint or attributed variable of it is held",
+        "error_verbatim": null
+       },
+       "steps": {
+        "unit": "inference",
+        "budget": 100004381,
+        "budget_exhausted": false,
+        "stage": null,
+        "restated": 4486,
+        "restart_cost": 4381,
+        "restart_cost_method": "in-run",
+        "restart_cost_source": "P16d.n100.behaviour.20261128T115859Z stage 3 attempt 1: the step count when stage 3 was first posed, after the replay of stages 1-2",
+        "to_first_answer": null,
+        "between_answers": [],
+        "to_end": 105,
+        "repeated_work": null
+       },
+       "alternatives": {
+        "unit": "retained choicepoints (SWI-Prolog choicepoint frames newer than the computation's mark)",
+        "at_boundary": null,
+        "at_budget": null,
+        "peak": null,
+        "held_as": "backtracking",
+        "by_type": null,
+        "problem_defined": null
+       },
+       "suspended": {
+        "unit": "attributed variables reachable from the unknowns",
+        "at_boundary": 0,
+        "peak": null,
+        "items": {}
+       },
+       "problem_operations": {
+        "succ/1": 99
+       },
+       "candidates_examined": null
+      }
+     ],
+     "observe": {
+      "raw": "",
+      "method": "the query failed back past its start, so nothing of it is held: raw is empty",
+      "taken_on": "this-run",
+      "bindings": null
+     },
+     "print": "false.",
+     "store": {
+      "quantities": {},
+      "source": null
+     },
+     "wall_time_s": 0.495,
+     "cpu_time_s": null,
+     "max_rss_kb": null,
+     "stdout": "",
+     "stderr": "",
+     "exit": {
+      "status": 0,
+      "signal": null
+     },
+     "safety_limit": {
+      "hit": false,
+      "action": "none",
+      "how_stopped": null
+     },
+     "effects": [],
+     "manual_actions": [],
+     "separate_run": null
+    }
+   ]
+  }
+ ],
+ "effects": null,
+ "manual_actions": [],
+ "harness_faults": [],
+ "notes": [
+  "system_build.commit is null: the swipl:11.0.1 image has no /opt/src/COMMITS; the build is recorded as the pinned image's digest (PINS.md) in system_build.image"
+ ]
+}
