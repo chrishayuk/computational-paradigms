@@ -1,0 +1,26 @@
+report P15a1 stage 1: behaviour complete ('finished',) answers ['m = (1, 2, 3, 4)'] attempts 1 | cost same | storage same
+report P15a2 stage 1: behaviour complete ('finished',) answers ['m = (1, 2, 3, 4)', 'm = (1, 3, 2, 4)', 'm = (1, 3, 4, 2)', 'm = (3, 1, 2, 4)', 'm = (3, 1, 4, 2)', 'm = (3, 4, 1, 2)'] attempts 1 | cost same | storage same
+report P15b stage 1: behaviour none reported ('budget',) answers [] attempts 1 | cost same | storage same
+report P15b2 stage 1: behaviour none reported ('budget',) answers [] attempts 1 | cost same | storage same
+report P15c stage 1: behaviour complete ('finished',) answers ['g = 1'] attempts 1 | cost same | storage same
+report P15d stage 1: behaviour complete ('finished',) answers ['holder = 1, queue = ()'] attempts 1 | cost same | storage same
+report P15d stage 2: behaviour complete ('finished',) answers ['holder = 1, queue = (2)'] attempts 1 | cost same | storage same
+report P15d stage 3: behaviour complete ('finished',) answers ['holder = 2, queue = ()'] attempts 1 | cost same | storage same
+x1 P15a1 stage 1: behaviour complete ('finished',) answers ['m = (1, 2, 3, 4)'] attempts 1 | cost same | storage same
+x1 P15a2 stage 1: behaviour complete ('finished',) answers ['m = (1, 2, 3, 4)', 'm = (1, 3, 2, 4)', 'm = (1, 3, 4, 2)', 'm = (3, 1, 2, 4)', 'm = (3, 1, 4, 2)', 'm = (3, 4, 1, 2)'] attempts 1 | cost same | storage same
+x1 P15b stage 1: behaviour none reported ('budget',) answers [] attempts 1 | cost same | storage same
+x1 P15b2 stage 1: behaviour none reported ('budget',) answers [] attempts 1 | cost same | storage same
+x1 P15c stage 1: behaviour complete ('finished',) answers ['g = 1'] attempts 1 | cost same | storage same
+x1 P15d stage 1: behaviour complete ('finished',) answers ['holder = 1, queue = ()'] attempts 1 | cost same | storage same
+x1 P15d stage 2: behaviour complete ('finished',) answers ['holder = 1, queue = (2)'] attempts 1 | cost same | storage same
+x1 P15d stage 3: behaviour complete ('finished',) answers ['holder = 2, queue = ()'] attempts 1 | cost same | storage same
+x1sim P15a1 stage 1: behaviour none reported ('error',) answers [] attempts 1
+x1sim P15a2 stage 1: behaviour none reported ('error',) answers [] attempts 1
+x1sim P15b stage 1: behaviour none reported ('error',) answers [] attempts 2
+x1sim P15b2 stage 1: behaviour none reported ('error',) answers [] attempts 2
+x1sim P15c stage 1: behaviour complete ('finished',) answers ['g = 1'] attempts 1
+x1sim P15d stage 1: behaviour complete ('finished',) answers ['holder = 1, queue = ()'] attempts 1
+x1sim P15d stage 2: behaviour complete ('finished',) answers ['holder = 1, queue = (2)'] attempts 1
+x1sim P15d stage 3: behaviour complete ('finished',) answers ['holder = 2, queue = ()'] attempts 1
+valid P15a interleavings: [(1, 2, 3, 4), (1, 3, 2, 4), (1, 3, 4, 2), (3, 1, 2, 4), (3, 1, 4, 2), (3, 4, 1, 2)]
+valid P15d: [('A', ()), ('A', ('B',)), ('B', ())]

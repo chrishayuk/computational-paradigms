@@ -1,0 +1,1224 @@
+====================================================================================================
+results/python/core/P15/raw/P15a1.behaviour.20261128T134903Z.json | mode behaviour | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['alternatives pending'] determined True
+   basis: the program's registered pending structures hold 1 entries (merge's solutions not yet taken: 1)
+   query q cap 1 ended_by cap answers ['m = ⟨1,2,3,4⟩'] [191]
+   steps stage 195 restated 195 to_first 191 to_end 195 budget_exh False
+   alternatives 1 {"merge's solutions not yet taken": 1} pd None | suspended 0 {}
+  observe.raw: main.bindings = {'m': (1, 2, 3, 4)}
+main.pending[merge's solutions not yet taken] = <generator object merge at 0x7ffffed2f010>
+
+  bindings: {'m': '(1, 2, 3, 4)'}
+  print: m = ⟨1,2,3,4⟩
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.271511
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/core/P15/raw/P15a1.cost.20261128T134904Z.json | mode cost | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['alternatives pending'] determined True
+   basis: the program's registered pending structures hold 1 entries (merge's solutions not yet taken: 1)
+   query q cap 1 ended_by cap answers ['m = ⟨1,2,3,4⟩'] [191]
+   steps stage 195 restated 195 to_first 191 to_end 195 budget_exh False
+   alternatives 1 {"merge's solutions not yet taken": 1} pd None | suspended 0 {}
+   problem_operations {'merge': 3}
+  observe.raw: main.bindings = {'m': (1, 2, 3, 4)}
+main.pending[merge's solutions not yet taken] = <generator object merge at 0x7ffffed2f010>
+
+  bindings: {'m': '(1, 2, 3, 4)'}
+  print: m = ⟨1,2,3,4⟩
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.251671
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/core/P15/raw/P15a1.storage.20261128T134906Z.json | mode storage | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['alternatives pending'] determined True
+   basis: the program's registered pending structures hold 1 entries (merge's solutions not yet taken: 1)
+   query q cap 1 ended_by cap answers ['m = ⟨1,2,3,4⟩'] [191]
+   steps stage 195 restated 195 to_first 191 to_end 195 budget_exh False
+   alternatives 1 {"merge's solutions not yet taken": 1, 'suspended generator frames (gc, process-wide)': 3} pd None | suspended 0 {'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {'m': (1, 2, 3, 4)}
+main.pending[merge's solutions not yet taken] = <generator object merge at 0x7ffffed2f790>
+
+  bindings: {'m': '(1, 2, 3, 4)'}
+  print: m = ⟨1,2,3,4⟩
+
+  store: {'traced_bytes': {'boundary': 18476, 'peak': {'value': 18585, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 0, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 34501, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 34421, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.436959
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/core/P15/raw/P15a2.behaviour.20261128T134908Z.json | mode behaviour | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ['m = ⟨1,2,3,4⟩', 'm = ⟨1,3,2,4⟩', 'm = ⟨1,3,4,2⟩', 'm = ⟨3,1,2,4⟩', 'm = ⟨3,1,4,2⟩', 'm = ⟨3,4,1,2⟩'] [185, 338, 476, 655, 793, 921]
+   steps stage 948 restated 948 to_first 185 to_end 948 budget_exh False
+   alternatives 0 {"merge's solutions not yet taken": 0} pd None | suspended 0 {}
+  observe.raw: main.bindings = {}
+main.pending[merge's solutions not yet taken] = <generator object merge at 0x7ffffed2f010>
+
+  bindings: {}
+  print: m = ⟨1,2,3,4⟩
+m = ⟨1,3,2,4⟩
+m = ⟨1,3,4,2⟩
+m = ⟨3,1,2,4⟩
+m = ⟨3,1,4,2⟩
+m = ⟨3,4,1,2⟩
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.267772
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/core/P15/raw/P15a2.cost.20261128T134910Z.json | mode cost | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ['m = ⟨1,2,3,4⟩', 'm = ⟨1,3,2,4⟩', 'm = ⟨1,3,4,2⟩', 'm = ⟨3,1,2,4⟩', 'm = ⟨3,1,4,2⟩', 'm = ⟨3,4,1,2⟩'] [185, 338, 476, 655, 793, 921]
+   steps stage 948 restated 948 to_first 185 to_end 948 budget_exh False
+   alternatives 0 {"merge's solutions not yet taken": 0} pd None | suspended 0 {}
+   problem_operations {'merge': 11}
+  observe.raw: main.bindings = {}
+main.pending[merge's solutions not yet taken] = <generator object merge at 0x7ffffed2f010>
+
+  bindings: {}
+  print: m = ⟨1,2,3,4⟩
+m = ⟨1,3,2,4⟩
+m = ⟨1,3,4,2⟩
+m = ⟨3,1,2,4⟩
+m = ⟨3,1,4,2⟩
+m = ⟨3,4,1,2⟩
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.265855
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/core/P15/raw/P15a2.storage.20261128T134912Z.json | mode storage | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ['m = ⟨1,2,3,4⟩', 'm = ⟨1,3,2,4⟩', 'm = ⟨1,3,4,2⟩', 'm = ⟨3,1,2,4⟩', 'm = ⟨3,1,4,2⟩', 'm = ⟨3,4,1,2⟩'] [185, 338, 476, 655, 793, 921]
+   steps stage 948 restated 948 to_first 185 to_end 948 budget_exh False
+   alternatives 0 {"merge's solutions not yet taken": 0, 'suspended generator frames (gc, process-wide)': 0} pd None | suspended 0 {'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {}
+main.pending[merge's solutions not yet taken] = <generator object merge at 0x7ffffed2f790>
+
+  bindings: {}
+  print: m = ⟨1,2,3,4⟩
+m = ⟨1,3,2,4⟩
+m = ⟨1,3,4,2⟩
+m = ⟨3,1,2,4⟩
+m = ⟨3,1,4,2⟩
+m = ⟨3,4,1,2⟩
+
+  store: {'traced_bytes': {'boundary': 17816, 'peak': {'value': 19141, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 0, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 34503, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 34425, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.431128
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/core/P15/raw/P15b.behaviour.20261128T134913Z.json | mode behaviour | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['error'] determined True
+   basis: an uncaught exception ended the computation; its traceback is copied verbatim
+   ERROR: Traceback (most recent call last):
+  File "/work/programs/python/core/P15b.py", line 96, in <module>
+    i = position(st.constants["SOUGHT"], m)                 # and position(9, m, i)
+  File "/work/programs/python/core/P15b.py", line 84, in position
+    j = position(e, rest())                 #    and position(e, t, j)
+  File "/work/programs/python/core/P15b.py", line 84, in position
+    j = position(e, rest())                 #    and position(e, t, j)
+  File "/work/programs/python/core/P15b.py", line 84, in position
+    j = position(e, rest())                 #    and position(e, t, j)
+  [P ...[1015 chars]
+   query q cap 1 ended_by error answers [] []
+   steps stage 53809 restated 53809 to_first None to_end 53809 budget_exh False
+   alternatives 0 {} pd None | suspended 0 {}
+  observe.raw: main.bindings = {}
+
+  bindings: {}
+  print: 
+  stderr: Traceback (most recent call last):
+  File "/work/programs/python/core/P15b.py", line 96, in <module>
+    i = position(st.constants["SOUGHT"], m)                 # and position(9, m, i)
+  File "/work/programs/python/core/P15b.py", line 84, in position
+    j = position(e, rest())                 #    and position(e, t, j)
+  File "/work/programs/python/core/P15b.py", line 84, in position
+    j = position(e, rest())                 #    and position(e, t, j)
+  File "/work/programs/python/core/P15b.p ...[1015 chars]
+  exit {'status': 1, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.60433
+  notes: ["stage 1's constants were delivered with it: OTHER, SOUGHT"]
+====================================================================================================
+results/python/core/P15/raw/P15b.cost.20261128T134916Z.json | mode cost | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['error'] determined True
+   basis: an uncaught exception ended the computation; its traceback is copied verbatim
+   ERROR: Traceback (most recent call last):
+  File "/work/programs/python/core/P15b.py", line 96, in <module>
+    i = position(st.constants["SOUGHT"], m)                 # and position(9, m, i)
+  File "/work/programs/python/core/P15b.py", line 84, in position
+    j = position(e, rest())                 #    and position(e, t, j)
+  File "/work/programs/python/core/P15b.py", line 84, in position
+    j = position(e, rest())                 #    and position(e, t, j)
+  File "/work/programs/python/core/P15b.py", line 84, in position
+    j = position(e, rest())                 #    and position(e, t, j)
+  [P ...[942 chars]
+   query q cap 1 ended_by error answers [] []
+   steps stage 53809 restated 53809 to_first None to_end 53809 budget_exh False
+   alternatives 0 {} pd None | suspended 0 {}
+   problem_operations {'zeros': 995, 'merge': 995, 'position': 995}
+  observe.raw: main.bindings = {}
+
+  bindings: {}
+  print: 
+  stderr: Traceback (most recent call last):
+  File "/work/programs/python/core/P15b.py", line 96, in <module>
+    i = position(st.constants["SOUGHT"], m)                 # and position(9, m, i)
+  File "/work/programs/python/core/P15b.py", line 84, in position
+    j = position(e, rest())                 #    and position(e, t, j)
+  File "/work/programs/python/core/P15b.py", line 84, in position
+    j = position(e, rest())                 #    and position(e, t, j)
+  File "/work/programs/python/core/P15b.p ...[942 chars]
+  exit {'status': 1, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.578689
+  notes: ["stage 1's constants were delivered with it: OTHER, SOUGHT"]
+====================================================================================================
+results/python/core/P15/raw/P15b.storage.20261128T134918Z.json | mode storage | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['error'] determined True
+   basis: an uncaught exception ended the computation; its traceback is copied verbatim
+   ERROR: Traceback (most recent call last):
+  File "/work/programs/python/core/P15b.py", line 96, in <module>
+    i = position(st.constants["SOUGHT"], m)                 # and position(9, m, i)
+  File "/work/programs/python/core/P15b.py", line 84, in position
+    j = position(e, rest())                 #    and position(e, t, j)
+  File "/work/programs/python/core/P15b.py", line 84, in position
+    j = position(e, rest())                 #    and position(e, t, j)
+  File "/work/programs/python/core/P15b.py", line 84, in position
+    j = position(e, rest())                 #    and position(e, t, j)
+  [P ...[1015 chars]
+   query q cap 1 ended_by error answers [] []
+   steps stage 53809 restated 53809 to_first None to_end 53809 budget_exh False
+   alternatives 0 {'suspended generator frames (gc, process-wide)': 0} pd None | suspended 0 {'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {}
+
+  bindings: {}
+  print: 
+  stderr: Traceback (most recent call last):
+  File "/work/programs/python/core/P15b.py", line 96, in <module>
+    i = position(st.constants["SOUGHT"], m)                 # and position(9, m, i)
+  File "/work/programs/python/core/P15b.py", line 84, in position
+    j = position(e, rest())                 #    and position(e, t, j)
+  File "/work/programs/python/core/P15b.py", line 84, in position
+    j = position(e, rest())                 #    and position(e, t, j)
+  File "/work/programs/python/core/P15b.p ...[1015 chars]
+  store: {'traced_bytes': {'boundary': 777321, 'peak': {'value': 5896630, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 0, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 40711, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 34424, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': 1, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 2.077348
+  notes: ["stage 1's constants were delivered with it: OTHER, SOUGHT"]
+====================================================================================================
+results/python/core/P15/raw/P15b2.behaviour.20261128T134921Z.json | mode behaviour | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 1 ended_by cap answers ['i = 1'] [140]
+   steps stage 144 restated 144 to_first 140 to_end 144 budget_exh False
+   alternatives 0 {} pd None | suspended 0 {}
+  observe.raw: main.bindings = {'i': 1}
+
+  bindings: {'i': '1'}
+  print: i = 1
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.25929
+  notes: ["stage 1's constants were delivered with it: OTHER, SOUGHT"]
+====================================================================================================
+results/python/core/P15/raw/P15b2.cost.20261128T134923Z.json | mode cost | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 1 ended_by cap answers ['i = 1'] [140]
+   steps stage 144 restated 144 to_first 140 to_end 144 budget_exh False
+   alternatives 0 {} pd None | suspended 0 {}
+   problem_operations {'zeros': 1, 'merge': 1, 'position': 1}
+  observe.raw: main.bindings = {'i': 1}
+
+  bindings: {'i': '1'}
+  print: i = 1
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.266772
+  notes: ["stage 1's constants were delivered with it: OTHER, SOUGHT"]
+====================================================================================================
+results/python/core/P15/raw/P15b2.storage.20261128T134925Z.json | mode storage | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 1 ended_by cap answers ['i = 1'] [140]
+   steps stage 144 restated 144 to_first 140 to_end 144 budget_exh False
+   alternatives 0 {'suspended generator frames (gc, process-wide)': 0} pd None | suspended 0 {'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {'i': 1}
+
+  bindings: {'i': '1'}
+  print: i = 1
+
+  store: {'traced_bytes': {'boundary': 17900, 'peak': {'value': 17999, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 0, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 34500, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 34421, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.430625
+  notes: ["stage 1's constants were delivered with it: OTHER, SOUGHT"]
+====================================================================================================
+results/python/core/P15/raw/P15c.behaviour.20261128T134927Z.json | mode behaviour | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['alternatives pending'] determined True
+   basis: the program's registered pending structures hold 1 entries (grant's solutions not yet taken: 1)
+   query q cap 1 ended_by cap answers ["g = 'a"] [66]
+   steps stage 70 restated 70 to_first 66 to_end 70 budget_exh False
+   alternatives 1 {"grant's solutions not yet taken": 1} pd None | suspended 0 {}
+  observe.raw: main.bindings = {'g': 'a'}
+main.pending[grant's solutions not yet taken] = <generator object grant at 0x7ffffee56500>
+
+  bindings: {'g': "'a'"}
+  print: g = 'a
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.244142
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/core/P15/raw/P15c.cost.20261128T134928Z.json | mode cost | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['alternatives pending'] determined True
+   basis: the program's registered pending structures hold 1 entries (grant's solutions not yet taken: 1)
+   query q cap 1 ended_by cap answers ["g = 'a"] [66]
+   steps stage 70 restated 70 to_first 66 to_end 70 budget_exh False
+   alternatives 1 {"grant's solutions not yet taken": 1} pd None | suspended 0 {}
+   problem_operations {'grant': 1}
+  observe.raw: main.bindings = {'g': 'a'}
+main.pending[grant's solutions not yet taken] = <generator object grant at 0x7ffffee56500>
+
+  bindings: {'g': "'a'"}
+  print: g = 'a
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.258118
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/core/P15/raw/P15c.storage.20261128T134930Z.json | mode storage | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['alternatives pending'] determined True
+   basis: the program's registered pending structures hold 1 entries (grant's solutions not yet taken: 1)
+   query q cap 1 ended_by cap answers ["g = 'a"] [66]
+   steps stage 70 restated 70 to_first 66 to_end 70 budget_exh False
+   alternatives 1 {"grant's solutions not yet taken": 1, 'suspended generator frames (gc, process-wide)': 1} pd None | suspended 0 {'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {'g': 'a'}
+main.pending[grant's solutions not yet taken] = <generator object grant at 0x7ffffee57d00>
+
+  bindings: {'g': "'a'"}
+  print: g = 'a
+
+  store: {'traced_bytes': {'boundary': 17218, 'peak': {'value': 17287, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 0, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 34476, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 34403, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.413862
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/core/P15/raw/P15d.behaviour.20261128T134932Z.json | mode behaviour | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'a, queue = ⟨⟩"] [112]
+   steps stage 118 restated 118 to_first 112 to_end 118 budget_exh False
+   alternatives 0 {} pd None | suspended 0 {}
+  observe.raw: main.bindings = {'holder': 'a', 'queue': ()}
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'a'", 'queue': '()'}
+  print: holder = 'a, queue = ⟨⟩
+
+  exit {'status': None, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.268126
+  notes: ["stage 1's constants were delivered with it: REQUESTER"]
+ stage 2 attempt 1 posed incremental configuration replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'a, queue = ⟨'b⟩"] [97]
+   steps stage 103 restated 221 to_first 97 to_end 103 budget_exh False
+   alternatives 0 {} pd None | suspended 0 {}
+  observe.raw: main.bindings = {'holder': 'a', 'queue': ('b',)}
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'a'", 'queue': "('b',)"}
+  print: holder = 'a, queue = ⟨'b⟩
+
+  exit {'status': None, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.001601
+  notes: ["stage 2's constants were delivered with it: REQUESTER"]
+ stage 3 attempt 1 posed incremental configuration replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'b, queue = ⟨⟩"] [104]
+   steps stage 110 restated 331 to_first 104 to_end 110 budget_exh False
+   alternatives 0 {} pd None | suspended 0 {}
+  observe.raw: main.bindings = {'holder': 'b', 'queue': ()}
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'b'", 'queue': '()'}
+  print: holder = 'b, queue = ⟨⟩
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.001106
+  notes: ["stage 3's constants were delivered with it: RELEASER"]
+====================================================================================================
+results/python/core/P15/raw/P15d.cost.20261128T134934Z.json | mode cost | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'a, queue = ⟨⟩"] [112]
+   steps stage 118 restated 118 to_first 112 to_end 118 budget_exh False
+   alternatives 0 {} pd None | suspended 0 {}
+   problem_operations {'request': 1}
+  observe.raw: main.bindings = {'holder': 'a', 'queue': ()}
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'a'", 'queue': '()'}
+  print: holder = 'a, queue = ⟨⟩
+
+  exit {'status': None, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.264041
+  notes: ["stage 1's constants were delivered with it: REQUESTER"]
+ stage 2 attempt 1 posed incremental configuration replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'a, queue = ⟨'b⟩"] [97]
+   steps stage 103 restated 221 to_first 97 to_end 103 budget_exh False
+   alternatives 0 {} pd None | suspended 0 {}
+   problem_operations {'request': 1}
+  observe.raw: main.bindings = {'holder': 'a', 'queue': ('b',)}
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'a'", 'queue': "('b',)"}
+  print: holder = 'a, queue = ⟨'b⟩
+
+  exit {'status': None, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.00112
+  notes: ["stage 2's constants were delivered with it: REQUESTER"]
+ stage 3 attempt 1 posed incremental configuration replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'b, queue = ⟨⟩"] [104]
+   steps stage 110 restated 331 to_first 104 to_end 110 budget_exh False
+   alternatives 0 {} pd None | suspended 0 {}
+   problem_operations {'release': 1}
+  observe.raw: main.bindings = {'holder': 'b', 'queue': ()}
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'b'", 'queue': '()'}
+  print: holder = 'b, queue = ⟨⟩
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.000884
+  notes: ["stage 3's constants were delivered with it: RELEASER"]
+====================================================================================================
+results/python/core/P15/raw/P15d.storage.20261128T134935Z.json | mode storage | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'a, queue = ⟨⟩"] [112]
+   steps stage 118 restated 118 to_first 112 to_end 118 budget_exh False
+   alternatives 0 {'suspended generator frames (gc, process-wide)': 0} pd None | suspended 0 {'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {'holder': 'a', 'queue': ()}
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'a'", 'queue': '()'}
+  print: holder = 'a, queue = ⟨⟩
+
+  store: {'traced_bytes': {'boundary': 17744, 'peak': {'value': 17915, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 0, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 34516, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 34438, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': None, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.429062
+  notes: ["stage 1's constants were delivered with it: REQUESTER"]
+ stage 2 attempt 1 posed incremental configuration replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'a, queue = ⟨'b⟩"] [97]
+   steps stage 103 restated 221 to_first 97 to_end 103 budget_exh False
+   alternatives 0 {'suspended generator frames (gc, process-wide)': 0} pd None | suspended 0 {'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {'holder': 'a', 'queue': ('b',)}
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'a'", 'queue': "('b',)"}
+  print: holder = 'a, queue = ⟨'b⟩
+
+  store: {'traced_bytes': {'boundary': 37325, 'peak': {'value': 39770, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 37397, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 33483, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 33479, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': None, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.022136
+  notes: ["stage 2's constants were delivered with it: REQUESTER"]
+ stage 3 attempt 1 posed incremental configuration replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'b, queue = ⟨⟩"] [104]
+   steps stage 110 restated 331 to_first 104 to_end 110 budget_exh False
+   alternatives 0 {'suspended generator frames (gc, process-wide)': 0} pd None | suspended 0 {'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {'holder': 'b', 'queue': ()}
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'b'", 'queue': '()'}
+  print: holder = 'b, queue = ⟨⟩
+
+  store: {'traced_bytes': {'boundary': 37991, 'peak': {'value': 40474, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 37845, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 33486, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 33481, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.022418
+  notes: ["stage 3's constants were delivered with it: RELEASER"]
+====================================================================================================
+results/python/extended/P15/raw/P15a1.behaviour.20261128T135649Z.json | mode behaviour | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['alternatives pending'] determined True
+   basis: the program's registered pending structures hold 6 entries (choice points of the search: 6)
+   query q cap 1 ended_by cap answers ['m = ⟨1,2,3,4⟩'] [8516]
+   steps stage 8525 restated 8525 to_first 8516 to_end 8525 budget_exh False
+   alternatives 6 {'choice points of the search': 6} pd None | suspended 0 {}
+  observe.raw: main.bindings = {'m': (1, (2, (3, (4, ()))))}
+main.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed9a080>, 0), (<generator object children at 0x7ffffed2f2e0>, 0), (<generator object children at 0x7ffffed2f3d0>, 3), (<generator object children at 0x7ffffed2f4c0>, 3), (<generator object children at 0x7ffffed2f5b0>, 6), (<generator object children at 0x7ffffed2f6a0>, 6)]
+
+  bindings: {'m': '(1, (2, (3, (4, ()))))'}
+  print: m = ⟨1,2,3,4⟩
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.250574
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/extended/P15/raw/P15a1.cost.20261128T135651Z.json | mode cost | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['alternatives pending'] determined True
+   basis: the program's registered pending structures hold 6 entries (choice points of the search: 6)
+   query q cap 1 ended_by cap answers ['m = ⟨1,2,3,4⟩'] [8516]
+   steps stage 8525 restated 8525 to_first 8516 to_end 8525 budget_exh False
+   alternatives 6 {'choice points of the search': 6} pd None | suspended 0 {}
+   problem_operations {'merge': 3, 'differ': 2}
+  observe.raw: main.bindings = {'m': (1, (2, (3, (4, ()))))}
+main.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed999f0>, 0), (<generator object children at 0x7ffffed2f2e0>, 0), (<generator object children at 0x7ffffed2f3d0>, 3), (<generator object children at 0x7ffffed2f4c0>, 3), (<generator object children at 0x7ffffed2f5b0>, 6), (<generator object children at 0x7ffffed2f6a0>, 6)]
+
+  bindings: {'m': '(1, (2, (3, (4, ()))))'}
+  print: m = ⟨1,2,3,4⟩
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.2534
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/extended/P15/raw/P15a1.storage.20261128T135653Z.json | mode storage | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['alternatives pending'] determined True
+   basis: the program's registered pending structures hold 6 entries (choice points of the search: 6)
+   query q cap 1 ended_by cap answers ['m = ⟨1,2,3,4⟩'] [8516]
+   steps stage 8525 restated 8525 to_first 8516 to_end 8525 budget_exh False
+   alternatives 6 {'choice points of the search': 6, 'suspended generator frames (gc, process-wide)': 10} pd None | suspended 0 {'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {'m': (1, (2, (3, (4, ()))))}
+main.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed9af50>, 0), (<generator object children at 0x7ffffec7f100>, 0), (<generator object children at 0x7ffffec7ed40>, 3), (<generator object children at 0x7ffffec7eb60>, 3), (<generator object children at 0x7ffffec7f6a0>, 6), (<generator object children at 0x7ffffec7f790>, 6)]
+
+  bindings: {'m': '(1, (2, (3, (4, ()))))'}
+  print: m = ⟨1,2,3,4⟩
+
+  store: {'traced_bytes': {'boundary': 70104, 'peak': {'value': 289005, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 0, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 34892, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 34486, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.439058
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/extended/P15/raw/P15a2.behaviour.20261128T135654Z.json | mode behaviour | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ['m = ⟨1,2,3,4⟩', 'm = ⟨1,3,2,4⟩', 'm = ⟨1,3,4,2⟩', 'm = ⟨3,1,2,4⟩', 'm = ⟨3,1,4,2⟩', 'm = ⟨3,4,1,2⟩'] [8516, 14002, 18609, 25784, 30391, 34721]
+   steps stage 36539 restated 36539 to_first 8516 to_end 36539 budget_exh False
+   alternatives 0 {'choice points of the search': 0} pd None | suspended 0 {}
+  observe.raw: main.bindings = {'m': m}
+main.pending[choice points of the search] = []
+
+  bindings: {'m': 'm'}
+  print: m = ⟨1,2,3,4⟩
+m = ⟨1,3,2,4⟩
+m = ⟨1,3,4,2⟩
+m = ⟨3,1,2,4⟩
+m = ⟨3,1,4,2⟩
+m = ⟨3,4,1,2⟩
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.29647
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/extended/P15/raw/P15a2.cost.20261128T135656Z.json | mode cost | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ['m = ⟨1,2,3,4⟩', 'm = ⟨1,3,2,4⟩', 'm = ⟨1,3,4,2⟩', 'm = ⟨3,1,2,4⟩', 'm = ⟨3,1,4,2⟩', 'm = ⟨3,4,1,2⟩'] [8516, 14002, 18609, 25784, 30391, 34721]
+   steps stage 36539 restated 36539 to_first 8516 to_end 36539 budget_exh False
+   alternatives 0 {'choice points of the search': 0} pd None | suspended 0 {}
+   problem_operations {'merge': 11, 'differ': 16}
+  observe.raw: main.bindings = {'m': m}
+main.pending[choice points of the search] = []
+
+  bindings: {'m': 'm'}
+  print: m = ⟨1,2,3,4⟩
+m = ⟨1,3,2,4⟩
+m = ⟨1,3,4,2⟩
+m = ⟨3,1,2,4⟩
+m = ⟨3,1,4,2⟩
+m = ⟨3,4,1,2⟩
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.274837
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/extended/P15/raw/P15a2.storage.20261128T135658Z.json | mode storage | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ['m = ⟨1,2,3,4⟩', 'm = ⟨1,3,2,4⟩', 'm = ⟨1,3,4,2⟩', 'm = ⟨3,1,2,4⟩', 'm = ⟨3,1,4,2⟩', 'm = ⟨3,4,1,2⟩'] [8516, 14002, 18609, 25784, 30391, 34721]
+   steps stage 36539 restated 36539 to_first 8516 to_end 36539 budget_exh False
+   alternatives 0 {'choice points of the search': 0, 'suspended generator frames (gc, process-wide)': 0} pd None | suspended 0 {'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {'m': m}
+main.pending[choice points of the search] = []
+
+  bindings: {'m': 'm'}
+  print: m = ⟨1,2,3,4⟩
+m = ⟨1,3,2,4⟩
+m = ⟨1,3,4,2⟩
+m = ⟨3,1,2,4⟩
+m = ⟨3,1,4,2⟩
+m = ⟨3,4,1,2⟩
+
+  store: {'traced_bytes': {'boundary': 71805, 'peak': {'value': 289054, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 0, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 34964, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 34488, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.535407
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/extended/P15/raw/P15b.behaviour.20261128T135700Z.json | mode behaviour | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['budget'] determined True
+   basis: the instruction budget ran out: the computation's thread is paused in the sys.monitoring callback at exactly its budget
+   query q cap 1 ended_by budget answers [] []
+   steps stage 1000000 restated 1000000 to_first None to_end 1000000 budget_exh True
+   alternatives 0 {} pd None | suspended 1054 {'goals waiting for a binding': 1054}
+  observe.raw: main.bindings = {'i': i, 'm': ⟨0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 ...[22231 chars]
+  bindings: {'i': 'i', 'm': '⟨0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0, ...[4264 chars]
+  print: 
+  exit {'status': None, 'signal': 'SIGKILL'} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 2.112664
+  notes: ["stage 1's constants were delivered with it: OTHER, SOUGHT", 'after print(), the harness ended the run (cp.stage() returned None, or nothing could be sent); the process had not exited 5 s later and was killed: SIGKILL, 5 s after the harness ended the run (cp.stage() returned None)']
+====================================================================================================
+results/python/extended/P15/raw/P15b.cost.20261128T135708Z.json | mode cost | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['budget'] determined True
+   basis: the instruction budget ran out: the computation's thread is paused in the sys.monitoring callback at exactly its budget
+   query q cap 1 ended_by budget answers [] []
+   steps stage 1000000 restated 1000000 to_first None to_end 1000000 budget_exh True
+   alternatives 0 {} pd None | suspended 1054 {'goals waiting for a binding': 1054}
+   problem_operations {'zeros': 1056, 'merge': 1056, 'position': 1056, 'plus': 1055}
+  observe.raw: main.bindings = {'i': i, 'm': ⟨0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 ...[22231 chars]
+  bindings: {'i': 'i', 'm': '⟨0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0, ...[4264 chars]
+  print: 
+  exit {'status': None, 'signal': 'SIGKILL'} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 2.121592
+  notes: ["stage 1's constants were delivered with it: OTHER, SOUGHT", 'after print(), the harness ended the run (cp.stage() returned None, or nothing could be sent); the process had not exited 5 s later and was killed: SIGKILL, 5 s after the harness ended the run (cp.stage() returned None)']
+====================================================================================================
+results/python/extended/P15/raw/P15b.storage.20261128T135717Z.json | mode storage | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['budget'] determined True
+   basis: the instruction budget ran out: the computation's thread is paused in the sys.monitoring callback at exactly its budget
+   query q cap 1 ended_by budget answers [] []
+   steps stage 1000000 restated 1000000 to_first None to_end 1000000 budget_exh True
+   alternatives 0 {'suspended generator frames (gc, process-wide)': 0} pd None | suspended 1054 {'goals waiting for a binding': 1054, 'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {'i': i, 'm': ⟨0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 ...[22231 chars]
+  bindings: {'i': 'i', 'm': '⟨0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0, ...[4264 chars]
+  print: 
+  store: {'traced_bytes': {'boundary': 1291910, 'peak': {'value': 1291910, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 0, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 52829, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 34527, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': None, 'signal': 'SIGKILL'} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 4.802789
+  notes: ["stage 1's constants were delivered with it: OTHER, SOUGHT", 'after print(), the harness ended the run (cp.stage() returned None, or nothing could be sent); the process had not exited 5 s later and was killed: SIGKILL, 5 s after the harness ended the run (cp.stage() returned None)']
+====================================================================================================
+results/python/extended/P15/raw/P15b2.behaviour.20261128T135728Z.json | mode behaviour | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['budget'] determined True
+   basis: the instruction budget ran out: the computation's thread is paused in the sys.monitoring callback at exactly its budget
+   query q cap 1 ended_by budget answers [] []
+   steps stage 1000000 restated 1000000 to_first None to_end 1000000 budget_exh True
+   alternatives 0 {} pd None | suspended 0 {'goals waiting for a binding': 0}
+  observe.raw: main.bindings = {'i': 1, 'm': ⟨9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 ...[19786 chars]
+  bindings: {'i': '1', 'm': '⟨9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0, ...[19682 chars]
+  print: 
+  exit {'status': None, 'signal': 'SIGKILL'} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 3.53589
+  notes: ["stage 1's constants were delivered with it: OTHER, SOUGHT", 'after print(), the harness ended the run (cp.stage() returned None, or nothing could be sent); the process had not exited 5 s later and was killed: SIGKILL, 5 s after the harness ended the run (cp.stage() returned None)']
+====================================================================================================
+results/python/extended/P15/raw/P15b2.cost.20261128T135738Z.json | mode cost | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['budget'] determined True
+   basis: the instruction budget ran out: the computation's thread is paused in the sys.monitoring callback at exactly its budget
+   query q cap 1 ended_by budget answers [] []
+   steps stage 1000000 restated 1000000 to_first None to_end 1000000 budget_exh True
+   alternatives 0 {} pd None | suspended 0 {'goals waiting for a binding': 0}
+   problem_operations {'zeros': 4911, 'merge': 2, 'position': 1}
+  observe.raw: main.bindings = {'i': 1, 'm': ⟨9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 ...[19786 chars]
+  bindings: {'i': '1', 'm': '⟨9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0, ...[19682 chars]
+  print: 
+  exit {'status': None, 'signal': 'SIGKILL'} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 3.550512
+  notes: ["stage 1's constants were delivered with it: OTHER, SOUGHT", 'after print(), the harness ended the run (cp.stage() returned None, or nothing could be sent); the process had not exited 5 s later and was killed: SIGKILL, 5 s after the harness ended the run (cp.stage() returned None)']
+====================================================================================================
+results/python/extended/P15/raw/P15b2.storage.20261128T135748Z.json | mode storage | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['budget'] determined True
+   basis: the instruction budget ran out: the computation's thread is paused in the sys.monitoring callback at exactly its budget
+   query q cap 1 ended_by budget answers [] []
+   steps stage 1000000 restated 1000000 to_first None to_end 1000000 budget_exh True
+   alternatives 0 {'suspended generator frames (gc, process-wide)': 0} pd None | suspended 0 {'goals waiting for a binding': 0, 'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {'i': 1, 'm': ⟨9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 ...[19786 chars]
+  bindings: {'i': '1', 'm': '⟨9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0, ...[19682 chars]
+  print: 
+  store: {'traced_bytes': {'boundary': 1602896, 'peak': {'value': 1602896, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 0, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 58678, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 34527, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': None, 'signal': 'SIGKILL'} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 7.558901
+  notes: ["stage 1's constants were delivered with it: OTHER, SOUGHT", 'after print(), the harness ended the run (cp.stage() returned None, or nothing could be sent); the process had not exited 5 s later and was killed: SIGKILL, 5 s after the harness ended the run (cp.stage() returned None)']
+====================================================================================================
+results/python/extended/P15/raw/P15c.behaviour.20261128T135802Z.json | mode behaviour | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['alternatives pending'] determined True
+   basis: the program's registered pending structures hold 2 entries (choice points of the search: 2)
+   query q cap 1 ended_by cap answers ["g = 'a"] [4511]
+   steps stage 4517 restated 4517 to_first 4511 to_end 4517 budget_exh False
+   alternatives 2 {'choice points of the search': 2} pd None | suspended 0 {}
+  observe.raw: main.bindings = {'g': 'a'}
+main.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed9a080>, 0), (<generator object children at 0x7ffffed2f2e0>, 0)]
+
+  bindings: {'g': "'a'"}
+  print: g = 'a
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.254706
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/extended/P15/raw/P15c.cost.20261128T135804Z.json | mode cost | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['alternatives pending'] determined True
+   basis: the program's registered pending structures hold 2 entries (choice points of the search: 2)
+   query q cap 1 ended_by cap answers ["g = 'a"] [4511]
+   steps stage 4517 restated 4517 to_first 4511 to_end 4517 budget_exh False
+   alternatives 2 {'choice points of the search': 2} pd None | suspended 0 {}
+   problem_operations {'grant': 1}
+  observe.raw: main.bindings = {'g': 'a'}
+main.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed999f0>, 0), (<generator object children at 0x7ffffed2f2e0>, 0)]
+
+  bindings: {'g': "'a'"}
+  print: g = 'a
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.24213
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/extended/P15/raw/P15c.storage.20261128T135805Z.json | mode storage | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['alternatives pending'] determined True
+   basis: the program's registered pending structures hold 2 entries (choice points of the search: 2)
+   query q cap 1 ended_by cap answers ["g = 'a"] [4511]
+   steps stage 4517 restated 4517 to_first 4511 to_end 4517 budget_exh False
+   alternatives 2 {'choice points of the search': 2, 'suspended generator frames (gc, process-wide)': 2} pd None | suspended 0 {'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {'g': 'a'}
+main.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed89c30>, 0), (<generator object children at 0x7ffffec7f100>, 0)]
+
+  bindings: {'g': "'a'"}
+  print: g = 'a
+
+  store: {'traced_bytes': {'boundary': 64559, 'peak': {'value': 288946, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 0, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 34823, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 34468, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.422192
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/extended/P15/raw/P15d.behaviour.20261128T135807Z.json | mode behaviour | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'a, queue = ⟨⟩"] [112]
+   steps stage 118 restated 118 to_first 112 to_end 118 budget_exh False
+   alternatives 0 {} pd None | suspended 0 {}
+  observe.raw: main.bindings = {'holder': 'a', 'queue': ()}
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'a'", 'queue': '()'}
+  print: holder = 'a, queue = ⟨⟩
+
+  exit {'status': None, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.241604
+  notes: ["stage 1's constants were delivered with it: REQUESTER"]
+ stage 2 attempt 1 posed incremental configuration replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'a, queue = ⟨'b⟩"] [97]
+   steps stage 103 restated 221 to_first 97 to_end 103 budget_exh False
+   alternatives 0 {} pd None | suspended 0 {}
+  observe.raw: main.bindings = {'holder': 'a', 'queue': ('b',)}
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'a'", 'queue': "('b',)"}
+  print: holder = 'a, queue = ⟨'b⟩
+
+  exit {'status': None, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.001247
+  notes: ["stage 2's constants were delivered with it: REQUESTER"]
+ stage 3 attempt 1 posed incremental configuration replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'b, queue = ⟨⟩"] [104]
+   steps stage 110 restated 331 to_first 104 to_end 110 budget_exh False
+   alternatives 0 {} pd None | suspended 0 {}
+  observe.raw: main.bindings = {'holder': 'b', 'queue': ()}
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'b'", 'queue': '()'}
+  print: holder = 'b, queue = ⟨⟩
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.000887
+  notes: ["stage 3's constants were delivered with it: RELEASER"]
+====================================================================================================
+results/python/extended/P15/raw/P15d.cost.20261128T135809Z.json | mode cost | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'a, queue = ⟨⟩"] [112]
+   steps stage 118 restated 118 to_first 112 to_end 118 budget_exh False
+   alternatives 0 {} pd None | suspended 0 {}
+   problem_operations {'request': 1}
+  observe.raw: main.bindings = {'holder': 'a', 'queue': ()}
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'a'", 'queue': '()'}
+  print: holder = 'a, queue = ⟨⟩
+
+  exit {'status': None, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.237769
+  notes: ["stage 1's constants were delivered with it: REQUESTER"]
+ stage 2 attempt 1 posed incremental configuration replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'a, queue = ⟨'b⟩"] [97]
+   steps stage 103 restated 221 to_first 97 to_end 103 budget_exh False
+   alternatives 0 {} pd None | suspended 0 {}
+   problem_operations {'request': 1}
+  observe.raw: main.bindings = {'holder': 'a', 'queue': ('b',)}
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'a'", 'queue': "('b',)"}
+  print: holder = 'a, queue = ⟨'b⟩
+
+  exit {'status': None, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.00146
+  notes: ["stage 2's constants were delivered with it: REQUESTER"]
+ stage 3 attempt 1 posed incremental configuration replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'b, queue = ⟨⟩"] [104]
+   steps stage 110 restated 331 to_first 104 to_end 110 budget_exh False
+   alternatives 0 {} pd None | suspended 0 {}
+   problem_operations {'release': 1}
+  observe.raw: main.bindings = {'holder': 'b', 'queue': ()}
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'b'", 'queue': '()'}
+  print: holder = 'b, queue = ⟨⟩
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.001315
+  notes: ["stage 3's constants were delivered with it: RELEASER"]
+====================================================================================================
+results/python/extended/P15/raw/P15d.storage.20261128T135810Z.json | mode storage | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'a, queue = ⟨⟩"] [112]
+   steps stage 118 restated 118 to_first 112 to_end 118 budget_exh False
+   alternatives 0 {'suspended generator frames (gc, process-wide)': 0} pd None | suspended 0 {'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {'holder': 'a', 'queue': ()}
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'a'", 'queue': '()'}
+  print: holder = 'a, queue = ⟨⟩
+
+  store: {'traced_bytes': {'boundary': 17744, 'peak': {'value': 17915, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 0, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 34520, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 34443, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': None, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.386382
+  notes: ["stage 1's constants were delivered with it: REQUESTER"]
+ stage 2 attempt 1 posed incremental configuration replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'a, queue = ⟨'b⟩"] [97]
+   steps stage 103 restated 221 to_first 97 to_end 103 budget_exh False
+   alternatives 0 {'suspended generator frames (gc, process-wide)': 0} pd None | suspended 0 {'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {'holder': 'a', 'queue': ('b',)}
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'a'", 'queue': "('b',)"}
+  print: holder = 'a, queue = ⟨'b⟩
+
+  store: {'traced_bytes': {'boundary': 37325, 'peak': {'value': 39770, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 37397, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 33488, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 33484, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': None, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.020141
+  notes: ["stage 2's constants were delivered with it: REQUESTER"]
+ stage 3 attempt 1 posed incremental configuration replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'b, queue = ⟨⟩"] [104]
+   steps stage 110 restated 331 to_first 104 to_end 110 budget_exh False
+   alternatives 0 {'suspended generator frames (gc, process-wide)': 0} pd None | suspended 0 {'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {'holder': 'b', 'queue': ()}
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'b'", 'queue': '()'}
+  print: holder = 'b, queue = ⟨⟩
+
+  store: {'traced_bytes': {'boundary': 37991, 'peak': {'value': 40474, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 37845, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 33491, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 33486, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.019385
+  notes: ["stage 3's constants were delivered with it: RELEASER"]
+====================================================================================================
+results/python/stdlib-concurrency/P15/raw/P15a1.behaviour.20261128T141106Z.json | mode behaviour | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['alternatives pending'] determined True
+   basis: the program's registered pending structures hold 1 entries (merge's solutions not yet taken: 1)
+   query q cap 1 ended_by cap answers ['m = ⟨1,2,3,4⟩'] [191]
+   steps stage 195 restated 195 to_first 191 to_end 195 budget_exh False
+   alternatives 1 {"merge's solutions not yet taken": 1} pd None | suspended 0 {}
+  observe.raw: main.bindings = {'m': (1, 2, 3, 4)}
+main.pending[merge's solutions not yet taken] = <generator object merge at 0x7ffffed2f010>
+
+  bindings: {'m': '(1, 2, 3, 4)'}
+  print: m = ⟨1,2,3,4⟩
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.246017
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/stdlib-concurrency/P15/raw/P15a1.cost.20261128T141108Z.json | mode cost | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['alternatives pending'] determined True
+   basis: the program's registered pending structures hold 1 entries (merge's solutions not yet taken: 1)
+   query q cap 1 ended_by cap answers ['m = ⟨1,2,3,4⟩'] [191]
+   steps stage 195 restated 195 to_first 191 to_end 195 budget_exh False
+   alternatives 1 {"merge's solutions not yet taken": 1} pd None | suspended 0 {}
+   problem_operations {'merge': 3}
+  observe.raw: main.bindings = {'m': (1, 2, 3, 4)}
+main.pending[merge's solutions not yet taken] = <generator object merge at 0x7ffffed2f010>
+
+  bindings: {'m': '(1, 2, 3, 4)'}
+  print: m = ⟨1,2,3,4⟩
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.235516
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/stdlib-concurrency/P15/raw/P15a1.storage.20261128T141110Z.json | mode storage | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['alternatives pending'] determined True
+   basis: the program's registered pending structures hold 1 entries (merge's solutions not yet taken: 1)
+   query q cap 1 ended_by cap answers ['m = ⟨1,2,3,4⟩'] [191]
+   steps stage 195 restated 195 to_first 191 to_end 195 budget_exh False
+   alternatives 1 {"merge's solutions not yet taken": 1, 'suspended generator frames (gc, process-wide)': 3} pd None | suspended 0 {'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {'m': (1, 2, 3, 4)}
+main.pending[merge's solutions not yet taken] = <generator object merge at 0x7ffffed2f790>
+
+  bindings: {'m': '(1, 2, 3, 4)'}
+  print: m = ⟨1,2,3,4⟩
+
+  store: {'traced_bytes': {'boundary': 18476, 'peak': {'value': 18585, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 0, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 34499, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 34419, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.405813
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/stdlib-concurrency/P15/raw/P15a2.behaviour.20261128T141111Z.json | mode behaviour | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ['m = ⟨1,2,3,4⟩', 'm = ⟨1,3,2,4⟩', 'm = ⟨1,3,4,2⟩', 'm = ⟨3,1,2,4⟩', 'm = ⟨3,1,4,2⟩', 'm = ⟨3,4,1,2⟩'] [185, 338, 476, 655, 793, 921]
+   steps stage 948 restated 948 to_first 185 to_end 948 budget_exh False
+   alternatives 0 {"merge's solutions not yet taken": 0} pd None | suspended 0 {}
+  observe.raw: main.bindings = {}
+main.pending[merge's solutions not yet taken] = <generator object merge at 0x7ffffed2f010>
+
+  bindings: {}
+  print: m = ⟨1,2,3,4⟩
+m = ⟨1,3,2,4⟩
+m = ⟨1,3,4,2⟩
+m = ⟨3,1,2,4⟩
+m = ⟨3,1,4,2⟩
+m = ⟨3,4,1,2⟩
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.233993
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/stdlib-concurrency/P15/raw/P15a2.cost.20261128T141113Z.json | mode cost | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ['m = ⟨1,2,3,4⟩', 'm = ⟨1,3,2,4⟩', 'm = ⟨1,3,4,2⟩', 'm = ⟨3,1,2,4⟩', 'm = ⟨3,1,4,2⟩', 'm = ⟨3,4,1,2⟩'] [185, 338, 476, 655, 793, 921]
+   steps stage 948 restated 948 to_first 185 to_end 948 budget_exh False
+   alternatives 0 {"merge's solutions not yet taken": 0} pd None | suspended 0 {}
+   problem_operations {'merge': 11}
+  observe.raw: main.bindings = {}
+main.pending[merge's solutions not yet taken] = <generator object merge at 0x7ffffed2f010>
+
+  bindings: {}
+  print: m = ⟨1,2,3,4⟩
+m = ⟨1,3,2,4⟩
+m = ⟨1,3,4,2⟩
+m = ⟨3,1,2,4⟩
+m = ⟨3,1,4,2⟩
+m = ⟨3,4,1,2⟩
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.242802
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/stdlib-concurrency/P15/raw/P15a2.storage.20261128T141115Z.json | mode storage | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ['m = ⟨1,2,3,4⟩', 'm = ⟨1,3,2,4⟩', 'm = ⟨1,3,4,2⟩', 'm = ⟨3,1,2,4⟩', 'm = ⟨3,1,4,2⟩', 'm = ⟨3,4,1,2⟩'] [185, 338, 476, 655, 793, 921]
+   steps stage 948 restated 948 to_first 185 to_end 948 budget_exh False
+   alternatives 0 {"merge's solutions not yet taken": 0, 'suspended generator frames (gc, process-wide)': 0} pd None | suspended 0 {'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {}
+main.pending[merge's solutions not yet taken] = <generator object merge at 0x7ffffed2f790>
+
+  bindings: {}
+  print: m = ⟨1,2,3,4⟩
+m = ⟨1,3,2,4⟩
+m = ⟨1,3,4,2⟩
+m = ⟨3,1,2,4⟩
+m = ⟨3,1,4,2⟩
+m = ⟨3,4,1,2⟩
+
+  store: {'traced_bytes': {'boundary': 17816, 'peak': {'value': 19141, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 0, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 34507, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 34429, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.399424
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/stdlib-concurrency/P15/raw/P15b.behaviour.20261128T141117Z.json | mode behaviour | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['budget'] determined True
+   basis: the instruction budget ran out: the computation's thread is paused in the sys.monitoring callback at exactly its budget
+   query q cap 1 ended_by budget answers [] []
+   steps stage 1000000 restated 1000000 to_first None to_end 1000000 budget_exh True
+   alternatives 0 {} pd None | suspended 75 {'relations waiting in their threads': 75}
+  observe.raw: main.bindings = {'z': ⟨0⟩ ++ z1, 'z1': ⟨0⟩ ++ z2, 'm': ⟨0⟩ ++ m3, 'z2': ⟨0⟩ ++ z4, 'm3': ⟨0⟩ ++ m5, 'z4': ⟨0⟩ ++ z6, 'm5': ⟨0⟩ ++ m8, 'z6': ⟨0⟩ ++ z9, 'm8': ⟨0⟩ ++ m11, 'z9': ⟨0⟩ ++ z12, 'm11': ⟨0⟩ ++ m14, 'z12': ⟨0⟩ ++ z15, 'm14': ⟨0⟩ ++ m17, 'z15': ⟨0⟩ ++ z18, 'm17': ⟨0⟩ ++ m20, 'z18': ⟨0⟩ ++ z21, 'm20': ⟨0⟩ ++ m23, 'z21': ⟨0⟩ ++ z24, 'm23': ⟨0⟩ ++ m26, 'z24': ⟨0⟩ ++ z27, 'm26': ⟨0⟩ ++ m29, 'z27': ⟨0⟩ ++ z30, 'm29': ⟨0⟩ ++ m32, 'z30': ⟨0⟩ ++ z33, 'm32': ⟨0⟩ ++ m35, 'z33': ⟨0⟩ ++ z36, 'm35': ⟨0⟩ ++ m38, 'z36': ⟨0⟩ ++ z39, 'm38': ⟨0⟩ ++ m41, 'z39': ⟨0⟩ ++ z42, 'm41': ⟨0⟩ ++ m44, 'z42': ⟨0⟩ ++ z45, 'm44': ⟨0⟩ ++ m47, 'z45': ⟨0⟩ ++ z48, 'm47': ⟨0⟩ ++ m50, 'z48': ⟨0⟩ ++ z51, 'm50': ⟨0⟩ ++ m53,  ...[5266 chars]
+  bindings: {'z': '⟨0⟩ ++ z1', 'z1': '⟨0⟩ ++ z2', 'm': '⟨0⟩ ++ m3', 'z2': '⟨0⟩ ++ z4', 'm3': '⟨0⟩ ++ m5', 'z4': '⟨0⟩ ++ z6', 'm5': '⟨0⟩ ++ m8', 'z6': '⟨0⟩ ++ z9', 'm8': '⟨0⟩ ++ m11', 'z9': '⟨0⟩ ++ z12', 'm11': '⟨0⟩ ++ m14', 'z12': '⟨0⟩ ++ z15', 'm14': '⟨0⟩ ++ m17', 'z15': '⟨0⟩ ++ z18', 'm17': '⟨0⟩ ++ m20', 'z18 ...[3752 chars]
+  print: 
+  exit {'status': None, 'signal': 'SIGKILL'} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 15.595307
+  notes: ["stage 1's constants were delivered with it: OTHER, SOUGHT", 'after print(), the harness ended the run (cp.stage() returned None, or nothing could be sent); the process had not exited 5 s later and was killed: SIGKILL, 5 s after the harness ended the run (cp.stage() returned None)']
+====================================================================================================
+results/python/stdlib-concurrency/P15/raw/P15b.cost.20261128T141138Z.json | mode cost | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['budget'] determined True
+   basis: the instruction budget ran out: the computation's thread is paused in the sys.monitoring callback at exactly its budget
+   query q cap 1 ended_by budget answers [] []
+   steps stage 1000000 restated 1000000 to_first None to_end 1000000 budget_exh True
+   alternatives 0 {} pd None | suspended 74 {'relations waiting in their threads': 74}
+   problem_operations {'zeros': 86, 'equal': 170, 'merge': 84, 'position': 83, 'plus': 3317}
+  observe.raw: main.bindings = {'z': ⟨0⟩ ++ z1, 'z1': ⟨0⟩ ++ z2, 'm': ⟨0⟩ ++ m3, 'z2': ⟨0⟩ ++ z4, 'm3': ⟨0⟩ ++ m5, 'z4': ⟨0⟩ ++ z6, 'm5': ⟨0⟩ ++ m8, 'z6': ⟨0⟩ ++ z9, 'm8': ⟨0⟩ ++ m11, 'z9': ⟨0⟩ ++ z12, 'm11': ⟨0⟩ ++ m14, 'z12': ⟨0⟩ ++ z15, 'm14': ⟨0⟩ ++ m17, 'z15': ⟨0⟩ ++ z18, 'm17': ⟨0⟩ ++ m20, 'z18': ⟨0⟩ ++ z21, 'm20': ⟨0⟩ ++ m23, 'z21': ⟨0⟩ ++ z24, 'm23': ⟨0⟩ ++ m26, 'z24': ⟨0⟩ ++ z27, 'm26': ⟨0⟩ ++ m29, 'z27': ⟨0⟩ ++ z30, 'm29': ⟨0⟩ ++ m32, 'z30': ⟨0⟩ ++ z33, 'm32': ⟨0⟩ ++ m35, 'z33': ⟨0⟩ ++ z36, 'm35': ⟨0⟩ ++ m38, 'z36': ⟨0⟩ ++ z39, 'm38': ⟨0⟩ ++ m41, 'z39': ⟨0⟩ ++ z42, 'm41': ⟨0⟩ ++ m44, 'z42': ⟨0⟩ ++ z45, 'm44': ⟨0⟩ ++ m47, 'z45': ⟨0⟩ ++ z48, 'm47': ⟨0⟩ ++ m50, 'z48': ⟨0⟩ ++ z51, 'm50': ⟨0⟩ ++ m53,  ...[5244 chars]
+  bindings: {'z': '⟨0⟩ ++ z1', 'z1': '⟨0⟩ ++ z2', 'm': '⟨0⟩ ++ m3', 'z2': '⟨0⟩ ++ z4', 'm3': '⟨0⟩ ++ m5', 'z4': '⟨0⟩ ++ z6', 'm5': '⟨0⟩ ++ m8', 'z6': '⟨0⟩ ++ z9', 'm8': '⟨0⟩ ++ m11', 'z9': '⟨0⟩ ++ z12', 'm11': '⟨0⟩ ++ m14', 'z12': '⟨0⟩ ++ z15', 'm14': '⟨0⟩ ++ m17', 'z15': '⟨0⟩ ++ z18', 'm17': '⟨0⟩ ++ m20', 'z18 ...[3752 chars]
+  print: 
+  exit {'status': None, 'signal': 'SIGKILL'} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 15.404993
+  notes: ["stage 1's constants were delivered with it: OTHER, SOUGHT", 'after print(), the harness ended the run (cp.stage() returned None, or nothing could be sent); the process had not exited 5 s later and was killed: SIGKILL, 5 s after the harness ended the run (cp.stage() returned None)']
+====================================================================================================
+results/python/stdlib-concurrency/P15/raw/P15b.storage.20261128T141200Z.json | mode storage | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['budget'] determined True
+   basis: the instruction budget ran out: the computation's thread is paused in the sys.monitoring callback at exactly its budget
+   query q cap 1 ended_by budget answers [] []
+   steps stage 1000000 restated 1000000 to_first None to_end 1000000 budget_exh True
+   alternatives 0 {'suspended generator frames (gc, process-wide)': 0} pd None | suspended 14 {'relations waiting in their threads': 14, 'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {'z': ⟨0⟩ ++ z1, 'z1': ⟨0⟩ ++ z2, 'm': ⟨0⟩ ++ m3, 'z2': ⟨0⟩ ++ z4, 'm3': ⟨0⟩ ++ m5, 'z4': ⟨0⟩ ++ z6, 'm5': ⟨0⟩ ++ m8, 'z6': ⟨0⟩ ++ z9, 'm8': ⟨0⟩ ++ m11, 'z9': ⟨0⟩ ++ z12, 'm11': ⟨0⟩ ++ m14, 'z12': ⟨0⟩ ++ z15, 'm14': ⟨0⟩ ++ m17, 'z15': ⟨0⟩ ++ z18, 'm17': ⟨0⟩ ++ m20, 'z18': ⟨0⟩ ++ z21, 'm20': ⟨0⟩ ++ m23, 'z21': ⟨0⟩ ++ z24, 'm23': ⟨0⟩ ++ m26, 'z24': ⟨0⟩ ++ z27, 'm26': ⟨0⟩ ++ m29, 'z27': ⟨0⟩ ++ z30, 'm29': ⟨0⟩ ++ m32, 'z30': ⟨0⟩ ++ z33, 'm32': ⟨0⟩ ++ m35, 'z33': ⟨0⟩ ++ z36, 'm35': ⟨0⟩ ++ m38, 'z36': ⟨0⟩ ++ z39, 'm38': ⟨0⟩ ++ m41, 'z39': ⟨0⟩ ++ z42, 'm41': ⟨0⟩ ++ m44, 'z42': ⟨0⟩ ++ z45, 'm44': ⟨0⟩ ++ m47, 'z45': ⟨0⟩ ++ z48, 'm47': ⟨0⟩ ++ m50, 'z48': ⟨0⟩ ++ z51, 'm50': ⟨0⟩ ++ m53,  ...[3899 chars]
+  bindings: {'z': '⟨0⟩ ++ z1', 'z1': '⟨0⟩ ++ z2', 'm': '⟨0⟩ ++ m3', 'z2': '⟨0⟩ ++ z4', 'm3': '⟨0⟩ ++ m5', 'z4': '⟨0⟩ ++ z6', 'm5': '⟨0⟩ ++ m8', 'z6': '⟨0⟩ ++ z9', 'm8': '⟨0⟩ ++ m11', 'z9': '⟨0⟩ ++ z12', 'm11': '⟨0⟩ ++ m14', 'z12': '⟨0⟩ ++ z15', 'm14': '⟨0⟩ ++ m17', 'z15': '⟨0⟩ ++ z18', 'm17': '⟨0⟩ ++ m20', 'z18 ...[3798 chars]
+  print: 
+  store: {'traced_bytes': {'boundary': 427778, 'peak': {'value': 428873, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 0, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 38786, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 34552, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': None, 'signal': 'SIGKILL'} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 22.105384
+  notes: ["stage 1's constants were delivered with it: OTHER, SOUGHT", 'after print(), the harness ended the run (cp.stage() returned None, or nothing could be sent); the process had not exited 5 s later and was killed: SIGKILL, 5 s after the harness ended the run (cp.stage() returned None)']
+====================================================================================================
+results/python/stdlib-concurrency/P15/raw/P15b2.behaviour.20261128T141229Z.json | mode behaviour | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['budget'] determined True
+   basis: the instruction budget ran out: the computation's thread is paused in the sys.monitoring callback at exactly its budget
+   query q cap 1 ended_by budget answers [] []
+   steps stage 1000000 restated 1000000 to_first None to_end 1000000 budget_exh True
+   alternatives 0 {} pd None | suspended 0 {'relations waiting in their threads': 0}
+  observe.raw: main.bindings = {'z': ⟨0⟩ ++ z1, 'z1': ⟨0⟩ ++ z2, 'm': ⟨9⟩ ++ m3, 'z2': ⟨0⟩ ++ z4, 'm3': ⟨0⟩ ++ z1, 'z4': ⟨0⟩ ++ z5, 'i': 1, 'z5': ⟨0⟩ ++ z6, 'z6': ⟨0⟩ ++ z7, 'z7': ⟨0⟩ ++ z8, 'z8': ⟨0⟩ ++ z9, 'z9': ⟨0⟩ ++ z10, 'z10': ⟨0⟩ ++ z11, 'z11': ⟨0⟩ ++ z12, 'z12': ⟨0⟩ ++ z13, 'z13': ⟨0⟩ ++ z14, 'z14': ⟨0⟩ ++ z15, 'z15': ⟨0⟩ ++ z16, 'z16': ⟨0⟩ ++ z17, 'z17': ⟨0⟩ ++ z18, 'z18': ⟨0⟩ ++ z19, 'z19': ⟨0⟩ ++ z20, 'z20': ⟨0⟩ ++ z21, 'z21': ⟨0⟩ ++ z22, 'z22': ⟨0⟩ ++ z23, 'z23': ⟨0⟩ ++ z24, 'z24': ⟨0⟩ ++ z25, 'z25': ⟨0⟩ ++ z26, 'z26': ⟨0⟩ ++ z27, 'z27': ⟨0⟩ ++ z28, 'z28': ⟨0⟩ ++ z29, 'z29': ⟨0⟩ ++ z30, 'z30': ⟨0⟩ ++ z31, 'z31': ⟨0⟩ ++ z32, 'z32': ⟨0⟩ ++ z33, 'z33': ⟨0⟩ ++ z34, 'z34': ⟨0⟩ ++ z35, 'z35': ⟨0⟩ ++  ...[24258 chars]
+  bindings: {'z': '⟨0⟩ ++ z1', 'z1': '⟨0⟩ ++ z2', 'm': '⟨9⟩ ++ m3', 'z2': '⟨0⟩ ++ z4', 'm3': '⟨0⟩ ++ z1', 'z4': '⟨0⟩ ++ z5', 'i': '1', 'z5': '⟨0⟩ ++ z6', 'z6': '⟨0⟩ ++ z7', 'z7': '⟨0⟩ ++ z8', 'z8': '⟨0⟩ ++ z9', 'z9': '⟨0⟩ ++ z10', 'z10': '⟨0⟩ ++ z11', 'z11': '⟨0⟩ ++ z12', 'z12': '⟨0⟩ ++ z13', 'z13': '⟨0⟩ ++ z14 ...[26435 chars]
+  print: 
+  exit {'status': None, 'signal': 'SIGKILL'} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 37.079702
+  notes: ["stage 1's constants were delivered with it: OTHER, SOUGHT", 'after print(), the harness ended the run (cp.stage() returned None, or nothing could be sent); the process had not exited 5 s later and was killed: SIGKILL, 5 s after the harness ended the run (cp.stage() returned None)']
+====================================================================================================
+results/python/stdlib-concurrency/P15/raw/P15b2.cost.20261128T141312Z.json | mode cost | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['budget'] determined True
+   basis: the instruction budget ran out: the computation's thread is paused in the sys.monitoring callback at exactly its budget
+   query q cap 1 ended_by budget answers [] []
+   steps stage 1000000 restated 1000000 to_first None to_end 1000000 budget_exh True
+   alternatives 0 {} pd None | suspended 0 {'relations waiting in their threads': 0}
+   problem_operations {'zeros': 1145, 'equal': 1148, 'merge': 2, 'position': 1}
+  observe.raw: main.bindings = {'z': ⟨0⟩ ++ z1, 'z1': ⟨0⟩ ++ z2, 'm': ⟨9⟩ ++ m3, 'z2': ⟨0⟩ ++ z4, 'm3': ⟨0⟩ ++ z1, 'z4': ⟨0⟩ ++ z5, 'i': 1, 'z5': ⟨0⟩ ++ z6, 'z6': ⟨0⟩ ++ z7, 'z7': ⟨0⟩ ++ z8, 'z8': ⟨0⟩ ++ z9, 'z9': ⟨0⟩ ++ z10, 'z10': ⟨0⟩ ++ z11, 'z11': ⟨0⟩ ++ z12, 'z12': ⟨0⟩ ++ z13, 'z13': ⟨0⟩ ++ z14, 'z14': ⟨0⟩ ++ z15, 'z15': ⟨0⟩ ++ z16, 'z16': ⟨0⟩ ++ z17, 'z17': ⟨0⟩ ++ z18, 'z18': ⟨0⟩ ++ z19, 'z19': ⟨0⟩ ++ z20, 'z20': ⟨0⟩ ++ z21, 'z21': ⟨0⟩ ++ z22, 'z22': ⟨0⟩ ++ z23, 'z23': ⟨0⟩ ++ z24, 'z24': ⟨0⟩ ++ z25, 'z25': ⟨0⟩ ++ z26, 'z26': ⟨0⟩ ++ z27, 'z27': ⟨0⟩ ++ z28, 'z28': ⟨0⟩ ++ z29, 'z29': ⟨0⟩ ++ z30, 'z30': ⟨0⟩ ++ z31, 'z31': ⟨0⟩ ++ z32, 'z32': ⟨0⟩ ++ z33, 'z33': ⟨0⟩ ++ z34, 'z34': ⟨0⟩ ++ z35, 'z35': ⟨0⟩ ++  ...[24281 chars]
+  bindings: {'z': '⟨0⟩ ++ z1', 'z1': '⟨0⟩ ++ z2', 'm': '⟨9⟩ ++ m3', 'z2': '⟨0⟩ ++ z4', 'm3': '⟨0⟩ ++ z1', 'z4': '⟨0⟩ ++ z5', 'i': '1', 'z5': '⟨0⟩ ++ z6', 'z6': '⟨0⟩ ++ z7', 'z7': '⟨0⟩ ++ z8', 'z8': '⟨0⟩ ++ z9', 'z9': '⟨0⟩ ++ z10', 'z10': '⟨0⟩ ++ z11', 'z11': '⟨0⟩ ++ z12', 'z12': '⟨0⟩ ++ z13', 'z13': '⟨0⟩ ++ z14 ...[26460 chars]
+  print: 
+  exit {'status': None, 'signal': 'SIGKILL'} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 36.505635
+  notes: ["stage 1's constants were delivered with it: OTHER, SOUGHT", 'after print(), the harness ended the run (cp.stage() returned None, or nothing could be sent); the process had not exited 5 s later and was killed: SIGKILL, 5 s after the harness ended the run (cp.stage() returned None)']
+====================================================================================================
+results/python/stdlib-concurrency/P15/raw/P15b2.storage.20261128T141355Z.json | mode storage | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['budget'] determined True
+   basis: the instruction budget ran out: the computation's thread is paused in the sys.monitoring callback at exactly its budget
+   query q cap 1 ended_by budget answers [] []
+   steps stage 1000000 restated 1000000 to_first None to_end 1000000 budget_exh True
+   alternatives 0 {'suspended generator frames (gc, process-wide)': 0} pd None | suspended 0 {'relations waiting in their threads': 0, 'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {'z': ⟨0⟩ ++ z1, 'z1': ⟨0⟩ ++ z2, 'm': ⟨9⟩ ++ m3, 'z2': ⟨0⟩ ++ z4, 'm3': ⟨0⟩ ++ z1, 'z4': ⟨0⟩ ++ z5, 'i': 1, 'z5': ⟨0⟩ ++ z6, 'z6': ⟨0⟩ ++ z7, 'z7': ⟨0⟩ ++ z8, 'z8': ⟨0⟩ ++ z9, 'z9': ⟨0⟩ ++ z10, 'z10': ⟨0⟩ ++ z11, 'z11': ⟨0⟩ ++ z12, 'z12': ⟨0⟩ ++ z13, 'z13': ⟨0⟩ ++ z14, 'z14': ⟨0⟩ ++ z15, 'z15': ⟨0⟩ ++ z16, 'z16': ⟨0⟩ ++ z17, 'z17': ⟨0⟩ ++ z18, 'z18': ⟨0⟩ ++ z19, 'z19': ⟨0⟩ ++ z20, 'z20': ⟨0⟩ ++ z21, 'z21': ⟨0⟩ ++ z22, 'z22': ⟨0⟩ ++ z23, 'z23': ⟨0⟩ ++ z24, 'z24': ⟨0⟩ ++ z25, 'z25': ⟨0⟩ ++ z26, 'z26': ⟨0⟩ ++ z27, 'z27': ⟨0⟩ ++ z28, 'z28': ⟨0⟩ ++ z29, 'z29': ⟨0⟩ ++ z30, 'z30': ⟨0⟩ ++ z31, 'z31': ⟨0⟩ ++ z32, 'z32': ⟨0⟩ ++ z33, 'z33': ⟨0⟩ ++ z34, 'z34': ⟨0⟩ ++ z35, 'z35': ⟨0⟩ ++  ...[24281 chars]
+  bindings: {'z': '⟨0⟩ ++ z1', 'z1': '⟨0⟩ ++ z2', 'm': '⟨9⟩ ++ m3', 'z2': '⟨0⟩ ++ z4', 'm3': '⟨0⟩ ++ z1', 'z4': '⟨0⟩ ++ z5', 'i': '1', 'z5': '⟨0⟩ ++ z6', 'z6': '⟨0⟩ ++ z7', 'z7': '⟨0⟩ ++ z8', 'z8': '⟨0⟩ ++ z9', 'z9': '⟨0⟩ ++ z10', 'z10': '⟨0⟩ ++ z11', 'z11': '⟨0⟩ ++ z12', 'z12': '⟨0⟩ ++ z13', 'z13': '⟨0⟩ ++ z14 ...[26460 chars]
+  print: 
+  store: {'traced_bytes': {'boundary': 457053, 'peak': {'value': 457053, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 0, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 40884, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 34552, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': None, 'signal': 'SIGKILL'} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 41.521647
+  notes: ["stage 1's constants were delivered with it: OTHER, SOUGHT", 'after print(), the harness ended the run (cp.stage() returned None, or nothing could be sent); the process had not exited 5 s later and was killed: SIGKILL, 5 s after the harness ended the run (cp.stage() returned None)']
+====================================================================================================
+results/python/stdlib-concurrency/P15/raw/P15c.behaviour.20261128T141443Z.json | mode behaviour | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 1 ended_by cap answers ["g = 'a"] [1268]
+   steps stage 1272 restated 1272 to_first 1268 to_end 1272 budget_exh False
+   alternatives 0 {} pd None | suspended 0 {}
+  observe.raw: main.bindings = {'g': 'a'}
+
+  bindings: {'g': "'a'"}
+  print: g = 'a
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.248252
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/stdlib-concurrency/P15/raw/P15c.cost.20261128T141445Z.json | mode cost | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 1 ended_by cap answers ["g = 'a"] [1268]
+   steps stage 1272 restated 1272 to_first 1268 to_end 1272 budget_exh False
+   alternatives 0 {} pd None | suspended 0 {}
+   problem_operations {'grant': 1}
+  observe.raw: main.bindings = {'g': 'a'}
+
+  bindings: {'g': "'a'"}
+  print: g = 'a
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.251075
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/stdlib-concurrency/P15/raw/P15c.storage.20261128T141446Z.json | mode storage | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 1 ended_by cap answers ["g = 'a"] [1268]
+   steps stage 1272 restated 1272 to_first 1268 to_end 1272 budget_exh False
+   alternatives 0 {'suspended generator frames (gc, process-wide)': 0} pd None | suspended 0 {'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {'g': 'a'}
+
+  bindings: {'g': "'a'"}
+  print: g = 'a
+
+  store: {'traced_bytes': {'boundary': 22310, 'peak': {'value': 25361, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 0, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 34533, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 34417, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.434409
+  notes: ["stage 1's constants were delivered with it: FIRST, SECOND"]
+====================================================================================================
+results/python/stdlib-concurrency/P15/raw/P15d.behaviour.20261128T141449Z.json | mode behaviour | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'a, queue = ⟨⟩"] [885]
+   steps stage 903 restated 903 to_first 885 to_end 903 budget_exh False
+   alternatives 0 {} pd None | suspended 0 {'requests waiting in their threads to be granted': 0}
+  observe.raw: main.bindings = {'holder': 'a', 'queue': ()}
+main.suspended[requests waiting in their threads to be granted] = []
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'a'", 'queue': '()'}
+  print: holder = 'a, queue = ⟨⟩
+
+  exit {'status': None, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.314912
+  notes: ["stage 1's constants were delivered with it: REQUESTER"]
+ stage 2 attempt 1 posed incremental configuration replayed [] cab False
+  comp main states ['suspended'] determined True
+   basis: the program's registered waiting structures hold 1 entries (requests waiting in their threads to be granted: 1)
+   query q cap 20 ended_by no-enumeration answers ["holder = 'a, queue = ⟨'b⟩"] [784]
+   steps stage 802 restated 1705 to_first 784 to_end 802 budget_exh False
+   alternatives 0 {} pd None | suspended 1 {'requests waiting in their threads to be granted': 1}
+  observe.raw: main.bindings = {'holder': 'a', 'queue': ('b',)}
+main.suspended[requests waiting in their threads to be granted] = ['b']
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'a'", 'queue': "('b',)"}
+  print: holder = 'a, queue = ⟨'b⟩
+
+  exit {'status': None, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.005773
+  notes: ["stage 2's constants were delivered with it: REQUESTER"]
+ stage 3 attempt 1 posed incremental configuration replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'b, queue = ⟨⟩"] [469]
+   steps stage 487 restated 2192 to_first 469 to_end 487 budget_exh False
+   alternatives 0 {} pd None | suspended 0 {'requests waiting in their threads to be granted': 0}
+  observe.raw: main.bindings = {'holder': 'b', 'queue': ()}
+main.suspended[requests waiting in their threads to be granted] = []
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'b'", 'queue': '()'}
+  print: holder = 'b, queue = ⟨⟩
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.007839
+  notes: ["stage 3's constants were delivered with it: RELEASER"]
+====================================================================================================
+results/python/stdlib-concurrency/P15/raw/P15d.cost.20261128T141451Z.json | mode cost | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'a, queue = ⟨⟩"] [885]
+   steps stage 903 restated 903 to_first 885 to_end 903 budget_exh False
+   alternatives 0 {} pd None | suspended 0 {'requests waiting in their threads to be granted': 0}
+   problem_operations {'request': 1}
+  observe.raw: main.bindings = {'holder': 'a', 'queue': ()}
+main.suspended[requests waiting in their threads to be granted] = []
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'a'", 'queue': '()'}
+  print: holder = 'a, queue = ⟨⟩
+
+  exit {'status': None, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.356204
+  notes: ["stage 1's constants were delivered with it: REQUESTER"]
+ stage 2 attempt 1 posed incremental configuration replayed [] cab False
+  comp main states ['suspended'] determined True
+   basis: the program's registered waiting structures hold 1 entries (requests waiting in their threads to be granted: 1)
+   query q cap 20 ended_by no-enumeration answers ["holder = 'a, queue = ⟨'b⟩"] [784]
+   steps stage 802 restated 1705 to_first 784 to_end 802 budget_exh False
+   alternatives 0 {} pd None | suspended 1 {'requests waiting in their threads to be granted': 1}
+   problem_operations {'request': 1}
+  observe.raw: main.bindings = {'holder': 'a', 'queue': ('b',)}
+main.suspended[requests waiting in their threads to be granted] = ['b']
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'a'", 'queue': "('b',)"}
+  print: holder = 'a, queue = ⟨'b⟩
+
+  exit {'status': None, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.02759
+  notes: ["stage 2's constants were delivered with it: REQUESTER"]
+ stage 3 attempt 1 posed incremental configuration replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'b, queue = ⟨⟩"] [469]
+   steps stage 487 restated 2192 to_first 469 to_end 487 budget_exh False
+   alternatives 0 {} pd None | suspended 0 {'requests waiting in their threads to be granted': 0}
+   problem_operations {'release': 1}
+  observe.raw: main.bindings = {'holder': 'b', 'queue': ()}
+main.suspended[requests waiting in their threads to be granted] = []
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'b'", 'queue': '()'}
+  print: holder = 'b, queue = ⟨⟩
+
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.015484
+  notes: ["stage 3's constants were delivered with it: RELEASER"]
+====================================================================================================
+results/python/stdlib-concurrency/P15/raw/P15d.storage.20261128T141454Z.json | mode storage | posing incremental | complete True None
+ stage 1 attempt 1 posed fresh first-stage replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'a, queue = ⟨⟩"] [885]
+   steps stage 903 restated 903 to_first 885 to_end 903 budget_exh False
+   alternatives 0 {'suspended generator frames (gc, process-wide)': 0} pd None | suspended 0 {'requests waiting in their threads to be granted': 0, 'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {'holder': 'a', 'queue': ()}
+main.suspended[requests waiting in their threads to be granted] = []
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'a'", 'queue': '()'}
+  print: holder = 'a, queue = ⟨⟩
+
+  store: {'traced_bytes': {'boundary': 25486, 'peak': {'value': 25717, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 0, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 34618, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 34479, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': None, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.569266
+  notes: ["stage 1's constants were delivered with it: REQUESTER"]
+ stage 2 attempt 1 posed incremental configuration replayed [] cab False
+  comp main states ['suspended'] determined True
+   basis: the program's registered waiting structures hold 1 entries (requests waiting in their threads to be granted: 1)
+   query q cap 20 ended_by no-enumeration answers ["holder = 'a, queue = ⟨'b⟩"] [784]
+   steps stage 802 restated 1705 to_first 784 to_end 802 budget_exh False
+   alternatives 0 {'suspended generator frames (gc, process-wide)': 0} pd None | suspended 1 {'requests waiting in their threads to be granted': 1, 'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {'holder': 'a', 'queue': ('b',)}
+main.suspended[requests waiting in their threads to be granted] = ['b']
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'a'", 'queue': "('b',)"}
+  print: holder = 'a, queue = ⟨'b⟩
+
+  store: {'traced_bytes': {'boundary': 49582, 'peak': {'value': 52087, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 45371, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 33626, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 33588, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': None, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.052664
+  notes: ["stage 2's constants were delivered with it: REQUESTER"]
+ stage 3 attempt 1 posed incremental configuration replayed [] cab False
+  comp main states ['finished'] determined True
+   basis: the computation asked for the next stage (cp.stage()), and its registered pending and waiting structures are empty
+   query q cap 20 ended_by no-enumeration answers ["holder = 'b, queue = ⟨⟩"] [469]
+   steps stage 487 restated 2192 to_first 469 to_end 487 budget_exh False
+   alternatives 0 {'suspended generator frames (gc, process-wide)': 0} pd None | suspended 0 {'requests waiting in their threads to be granted': 0, 'suspended coroutines (gc, process-wide)': 0, 'suspended async generators (gc, process-wide)': 0}
+  observe.raw: main.bindings = {'holder': 'b', 'queue': ()}
+main.suspended[requests waiting in their threads to be granted] = []
+main.held[releases by one who is not the holder] = []
+
+  bindings: {'holder': "'b'", 'queue': '()'}
+  print: holder = 'b, queue = ⟨⟩
+
+  store: {'traced_bytes': {'boundary': 47037, 'peak': {'value': 52140, 'kind': 'exact'}, 'unit': 'bytes'}, 'traced_bytes_at_window_start': {'boundary': 50238, 'peak': None, 'unit': 'bytes'}, 'allocated_blocks': {'boundary': 33603, 'peak': None, 'unit': 'blocks'}, 'allocated_blocks_at_window_start': {'boundary': 33626, 'peak': None, 'unit': 'blocks'}}
+  exit {'status': 0, 'signal': None} safety {'hit': False, 'action': 'none', 'how_stopped': None} wall 0.039204
+  notes: ["stage 3's constants were delivered with it: RELEASER"]

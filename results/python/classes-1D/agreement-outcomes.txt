@@ -1,0 +1,39 @@
+stages: 288 (A 288, B 288)
+  reached: 288/288
+  semantic: 284/288
+  representation: 272/288
+  simplification: 284/288
+  identical_to_posed: 284/288
+  execution_state: 286/288
+
+differences (stage, axis, A, B):
+   | ('core', 'P14a', 'P14a.py', 1) | representation | ['explicit'] | ['solved form']
+   | ('core', 'P14a', 'P14a.py', 2) | representation | ['explicit'] | ['solved form']
+   | ('core', 'P14c', 'P14c.py', 1) | representation | ['explicit'] | ['solved form']
+   | ('core', 'P14c', 'P14c.py', 2) | representation | ['explicit'] | ['solved form']
+   | ('extended', 'P13b.n100000', 'P13b.py', 1) | semantic | ['undetermined'] | ['unsound']
+   | ('extended', 'P13b.n100000', 'P13b.py', 1) | representation | ['residual'] | ['solved form']
+   | ('extended', 'P13b.n100000', 'P13b.py', 1) | simplification | ['reducible'] | [None]
+   | ('extended', 'P13b.n100000', 'P13b.py', 1) | identical_to_posed | ['false'] | [None]
+   | ('extended', 'P13c.n1000', 'P13c.py', 1) | semantic | ['undetermined'] | ['unsound']
+   | ('extended', 'P13c.n1000', 'P13c.py', 1) | representation | ['residual'] | ['solved form']
+   | ('extended', 'P13c.n1000', 'P13c.py', 1) | simplification | ['reducible'] | [None]
+   | ('extended', 'P13c.n1000', 'P13c.py', 1) | identical_to_posed | ['false'] | [None]
+   | ('extended', 'P13c.n10000', 'P13c.py', 1) | semantic | ['undetermined'] | ['unsound']
+   | ('extended', 'P13c.n10000', 'P13c.py', 1) | representation | ['residual'] | ['solved form']
+   | ('extended', 'P13c.n10000', 'P13c.py', 1) | simplification | ['reducible'] | [None]
+   | ('extended', 'P13c.n10000', 'P13c.py', 1) | identical_to_posed | ['false'] | [None]
+   | ('extended', 'P13c.n100000', 'P13c.py', 1) | semantic | ['undetermined'] | ['unsound']
+   | ('extended', 'P13c.n100000', 'P13c.py', 1) | representation | ['residual'] | ['solved form']
+   | ('extended', 'P13c.n100000', 'P13c.py', 1) | simplification | ['reducible'] | [None]
+   | ('extended', 'P13c.n100000', 'P13c.py', 1) | identical_to_posed | ['false'] | [None]
+   | ('extended', 'P14a', 'P14a.py', 1) | representation | ['explicit'] | ['solved form']
+   | ('extended', 'P14a', 'P14a.py', 2) | representation | ['explicit'] | ['solved form']
+   | ('extended', 'P14c', 'P14c.py', 1) | representation | ['explicit'] | ['solved form']
+   | ('extended', 'P14c', 'P14c.py', 2) | representation | ['explicit'] | ['solved form']
+   | ('extended', 'P15b', 'P15b.py', 1) | execution_state | ['budget'] | ['budget', 'suspended']
+   | ('stdlib-concurrency', 'P14a', 'P14a.py', 1) | representation | ['explicit'] | ['solved form']
+   | ('stdlib-concurrency', 'P14a', 'P14a.py', 2) | representation | ['explicit'] | ['solved form']
+   | ('stdlib-concurrency', 'P14c', 'P14c.py', 1) | representation | ['explicit'] | ['solved form']
+   | ('stdlib-concurrency', 'P14c', 'P14c.py', 2) | representation | ['explicit'] | ['solved form']
+   | ('stdlib-concurrency', 'P15b', 'P15b.py', 1) | execution_state | ['budget'] | ['budget', 'suspended']

@@ -1,0 +1,1628 @@
+
+## core/P13a.py: 191 tokens, agreement 186/191 (97.4%)
+  class  A      B
+  P      58     63
+  C      0      0
+  R      0      0
+  S      0      0
+  H      133    128
+  tokens 4-8 A=H B=P: known = { } <NEWLINE>
+      A: dict that only collects the answers for cp.bindings | B: module: Assign known = {}
+
+## core/P13b.py: 252 tokens, agreement 247/252 (98.0%)
+  class  A      B
+  P      108    113
+  C      0      0
+  R      0      0
+  S      0      0
+  H      144    139
+  tokens 4-8 A=H B=P: known = { } <NEWLINE>
+      A: dict that only collects the answers for cp.bindings | B: module: Assign known = {}
+
+## core/P13c.py: 307 tokens, agreement 302/307 (98.4%)
+  class  A      B
+  P      156    161
+  C      0      0
+  R      0      0
+  S      0      0
+  H      151    146
+  tokens 4-8 A=H B=P: known = { } <NEWLINE>
+      A: dict that only collects the answers for cp.bindings | B: module: Assign known = {}
+
+## core/P13d.py: 279 tokens, agreement 274/279 (98.2%)
+  class  A      B
+  P      128    133
+  C      0      0
+  R      0      0
+  S      0      0
+  H      151    146
+  tokens 4-8 A=H B=P: known = { } <NEWLINE>
+      A: dict that only collects the answers for cp.bindings | B: module: Assign known = {}
+
+## core/P13e.py: 98 tokens, agreement 92/98 (93.9%)
+  class  A      B
+  P      26     30
+  C      0      0
+  R      0      0
+  S      0      0
+  H      72     68
+  tokens 4-8 A=H B=P: known = { } <NEWLINE>
+      A: dict that only collects the answers for cp.bindings | B: module: Assign known = {}
+  tokens 53-53 A=P B=H: ,
+      A: native algorithm of P13e/P13f (built-ins range, list, sum, slice [::-1 | B: Read the stage constants/instance parameters through the fixed harness
+
+## core/P13f.py: 111 tokens, agreement 105/111 (94.6%)
+  class  A      B
+  P      29     33
+  C      0      0
+  R      0      0
+  S      0      0
+  H      82     78
+  tokens 4-8 A=H B=P: known = { } <NEWLINE>
+      A: dict that only collects the answers for cp.bindings | B: module: Assign known = {}
+  tokens 53-53 A=P B=H: ,
+      A: native algorithm of P13e/P13f (built-ins range, list, sum, slice [::-1 | B: Read the stage constants/instance parameters through the fixed harness
+
+## core/P14a.py: 288 tokens, agreement 267/288 (92.7%)
+  class  A      B
+  P      142    163
+  C      0      0
+  R      21     0
+  S      0      0
+  H      125    125
+  tokens 130-137 A=R B=P: if r not in known : <NEWLINE> <INDENT>
+      A: test of which places are known / verdict that the relation must wait | B: run: If if r not in known:                                  #    if r 
+  tokens 148-148 A=R B=P: <DEDENT>
+      A: test of which places are known / verdict that the relation must wait | B: run: If if r not in known:                                  #    if r 
+  tokens 171-182 A=R B=P: else : <NEWLINE> <INDENT> failed . append ( message ) <NEWLINE> <DEDENT>
+      A: explicit case the problem does not give: no case of run holds | B: run: If elif isinstance(message, tuple) and len(message) == 2 and mess
+
+## core/P14b.py: 300 tokens, agreement 279/300 (93.0%)
+  class  A      B
+  P      144    165
+  C      0      0
+  R      21     0
+  S      0      0
+  H      135    135
+  tokens 124-131 A=R B=P: if r not in known : <NEWLINE> <INDENT>
+      A: test of which places are known / verdict that the relation must wait | B: run: If if r not in known:                                  #    if r 
+  tokens 142-142 A=R B=P: <DEDENT>
+      A: test of which places are known / verdict that the relation must wait | B: run: If if r not in known:                                  #    if r 
+  tokens 165-176 A=R B=P: else : <NEWLINE> <INDENT> failed . append ( message ) <NEWLINE> <DEDENT>
+      A: explicit case the problem does not give: no case of run holds | B: run: If elif isinstance(message, tuple) and len(message) == 2 and mess
+
+## core/P14c.py: 300 tokens, agreement 279/300 (93.0%)
+  class  A      B
+  P      154    175
+  C      0      0
+  R      21     0
+  S      0      0
+  H      125    125
+  tokens 142-149 A=R B=P: if r not in known : <NEWLINE> <INDENT>
+      A: test of which places are known / verdict that the relation must wait | B: run: If if r not in known:                                  #    if r 
+  tokens 160-160 A=R B=P: <DEDENT>
+      A: test of which places are known / verdict that the relation must wait | B: run: If if r not in known:                                  #    if r 
+  tokens 183-194 A=R B=P: else : <NEWLINE> <INDENT> failed . append ( message ) <NEWLINE> <DEDENT>
+      A: explicit case the problem does not give: no case of run holds | B: run: If elif isinstance(message, tuple) and len(message) == 2 and mess
+
+## core/P15a1.py: 289 tokens, agreement 251/289 (86.9%)
+  class  A      B
+  P      134    152
+  C      0      9
+  R      0      0
+  S      0      0
+  H      155    128
+  tokens 16-20 A=H B=P: known = { } <NEWLINE>
+      A: known = {} and cp.bindings(known): the bindings mapping registered for | B: line 34: known = {}
+  tokens 130-132 A=H B=P: <DEDENT> <DEDENT> <DEDENT>
+      A: cp.relations(merge=merge) | B: line 49: for m in merge(a, b[1:]):
+  tokens 194-194 A=P B=H: <INDENT>
+      A: query: interleavings = merge(...) | B: fixed harness operation: if st.k == 1: [source line 62]
+  tokens 223-231 A=P B=C: m = next ( interleavings , None ) <NEWLINE>
+      A: m = next(interleavings, None): the any-one query takes one solution | B: take first merge answer with next [source line 65]
+  tokens 232-238 A=H B=P: if m is None : <NEWLINE> <INDENT>
+      A: if m is None / else: the report (print, known['m'] = m, cp.answer), re | B: test whether merge produced a value [source line 66]
+  tokens 253-264 A=H B=P: <DEDENT> else : <NEWLINE> <INDENT> known [ "m" ] = m <NEWLINE>
+      A: if m is None / else: the report (print, known['m'] = m, cp.answer), re | B: test whether merge produced a value [source line 66]
+  tokens 286-286 A=H B=P: <DEDENT>
+      A: if m is None / else: the report (print, known['m'] = m, cp.answer), re | B: merge answer exists branch [source line 69]
+
+## core/P15a2.py: 276 tokens, agreement 261/276 (94.6%)
+  class  A      B
+  P      131    132
+  C      0      0
+  R      0      0
+  S      0      0
+  H      145    144
+  tokens 16-20 A=H B=P: known = { } <NEWLINE>
+      A: known = {} and cp.bindings(known) | B: line 34: known = {}
+  tokens 130-132 A=H B=P: <DEDENT> <DEDENT> <DEDENT>
+      A: cp.relations(merge=merge) | B: line 49: for m in merge(a, b[1:]):
+  tokens 194-194 A=P B=H: <INDENT>
+      A: query: interleavings = merge(...) | B: fixed harness operation: if st.k == 1: [source line 62]
+  tokens 227-232 A=P B=H: for found in interleavings : <NEWLINE>
+      A: for found in interleavings: the all-solutions query | B: collect and print every already computed interleaving [source line 66]
+
+## core/P15b.py: 380 tokens, agreement 266/380 (70.0%)
+  class  A      B
+  P      180    169
+  C      17     2
+  R      54     107
+  S      0      0
+  H      129    102
+  tokens 16-20 A=H B=P: known = { } <NEWLINE>
+      A: known = {} and cp.bindings(known) | B: line 41: known = {}
+  tokens 67-82 A=P B=R: <DEDENT> def zeros ( ) : <NEWLINE> <INDENT> return ( 0 , zeros ) <NEWLINE> <DEDE
+      A: def zeros(): return (0, zeros): zeros' one case, its rest the stream o | B: encode a finite stream with delayed tails [source line 45]
+  tokens 115-120 A=P B=R: h , rest = a <NEWLINE>
+      A: h, rest = a: decomposition of a's head (cases 3) | B: decompose delayed stream representation [source line 68]
+  tokens 128-128 A=P B=C: return
+      A: case 3: return (h, ... | B: commit to merge case 3, preventing case 4 [source line 70]
+  tokens 129-130 A=P B=R: ( h
+      A: case 3: return (h, ... | B: construct delayed recursive merge tails [source line 70]
+  tokens 131-133 A=C B=R: , lambda :
+      A: lambda: delay of case 3's body | B: construct delayed recursive merge tails [source line 70]
+  tokens 134-135 A=P B=R: merge (
+      A: case 3 body: merge( | B: construct delayed recursive merge tails [source line 70]
+  tokens 136-138 A=C B=R: rest ( )
+      A: rest(): force of a's delayed rest | B: construct delayed recursive merge tails [source line 70]
+  tokens 139-142 A=P B=R: , b ) )
+      A: case 3 body: , b)), close | B: construct delayed recursive merge tails [source line 70]
+  tokens 143-143 A=P B=C: <NEWLINE>
+      A: case 3 body: , b)), close | B: commit to merge case 3, preventing case 4 [source line 70]
+  tokens 145-153 A=P B=R: k , rest_b = b <NEWLINE> return ( k
+      A: merge case 4: k, rest_b = b; return (k, ... (decomposition of b's head | B: construct delayed recursive merge tails [source line 71]
+  tokens 154-156 A=C B=R: , lambda :
+      A: lambda: delay of case 4's body | B: construct delayed recursive merge tails [source line 72]
+  tokens 157-159 A=P B=R: merge ( a
+      A: case 4 body: merge(a | B: construct delayed recursive merge tails [source line 72]
+  tokens 160-163 A=C B=R: , rest_b ( )
+      A: rest_b(): force of b's delayed rest | B: construct delayed recursive merge tails [source line 72]
+  tokens 164-166 A=P B=R: ) ) <NEWLINE>
+      A: case 4 body: close | B: construct delayed recursive merge tails [source line 72]
+  tokens 177-187 A=R B=P: <INDENT> if m == NIL : <NEWLINE> <INDENT> return None <NEWLINE>
+      A: if m == NIL: return None (no case holds of <>): a case the problem doe | B: line 75: def position(e, m):
+  tokens 189-194 A=P B=R: h , rest = m <NEWLINE>
+      A: h, rest = m: decomposition | B: decompose delayed stream representation [source line 80]
+  tokens 218-221 A=C B=R: , rest ( )
+      A: rest(): force of m's delayed rest | B: force delayed tail for position [source line 84]
+  tokens 237-239 A=H B=P: <DEDENT> <DEDENT> <DEDENT>
+      A: cp.relations(...) | B: position recursive case succeeds [source line 85]
+  tokens 281-281 A=P B=H: <INDENT>
+      A: query conjunct: z = zeros() | B: fixed harness operation: if st.k == 1: [source line 93]
+  tokens 293-295 A=R B=P: , stream (
+      A: stream( conversion of the given <9> | B: line 95: m = merge(z, stream(st.constants["OTHER"]))
+  tokens 302-302 A=R B=P: )
+      A: close of stream( | B: line 95: m = merge(z, stream(st.constants["OTHER"]))
+  tokens 319-325 A=H B=P: if i is None : <NEWLINE> <INDENT>
+      A: if i is None / else: the report (print, known['i'] = i, cp.answer), re | B: line 97: if i is None:
+  tokens 347-358 A=H B=P: <DEDENT> else : <NEWLINE> <INDENT> known [ "i" ] = i <NEWLINE>
+      A: if i is None / else: the report (print, known['i'] = i, cp.answer), re | B: line 97: if i is None:
+  tokens 377-377 A=H B=P: <DEDENT>
+      A: if i is None / else: the report (print, known['i'] = i, cp.answer), re | B: line 100: else:
+
+## core/P15b2.py: 380 tokens, agreement 267/380 (70.3%)
+  class  A      B
+  P      181    169
+  C      17     2
+  R      53     107
+  S      0      0
+  H      129    102
+  tokens 16-20 A=H B=P: known = { } <NEWLINE>
+      A: known = {} and cp.bindings(known) | B: line 38: known = {}
+  tokens 67-82 A=P B=R: <DEDENT> def zeros ( ) : <NEWLINE> <INDENT> return ( 0 , zeros ) <NEWLINE> <DEDE
+      A: def zeros(): return (0, zeros): zeros' one case, its rest the stream o | B: encode a finite stream with delayed tails [source line 42]
+  tokens 115-120 A=P B=R: h , rest = a <NEWLINE>
+      A: h, rest = a: decomposition of a's head (cases 3) | B: decompose delayed stream representation [source line 65]
+  tokens 128-128 A=P B=C: return
+      A: case 3: return (h, ... | B: commit to merge case 3, preventing case 4 [source line 67]
+  tokens 129-130 A=P B=R: ( h
+      A: case 3: return (h, ... | B: construct delayed recursive merge tails [source line 67]
+  tokens 131-133 A=C B=R: , lambda :
+      A: lambda: delay of case 3's body | B: construct delayed recursive merge tails [source line 67]
+  tokens 134-135 A=P B=R: merge (
+      A: case 3 body: merge( | B: construct delayed recursive merge tails [source line 67]
+  tokens 136-138 A=C B=R: rest ( )
+      A: rest(): force of a's delayed rest | B: construct delayed recursive merge tails [source line 67]
+  tokens 139-142 A=P B=R: , b ) )
+      A: case 3 body: , b)), close | B: construct delayed recursive merge tails [source line 67]
+  tokens 143-143 A=P B=C: <NEWLINE>
+      A: case 3 body: , b)), close | B: commit to merge case 3, preventing case 4 [source line 67]
+  tokens 145-153 A=P B=R: k , rest_b = b <NEWLINE> return ( k
+      A: merge case 4: k, rest_b = b; return (k, ... (decomposition of b's head | B: construct delayed recursive merge tails [source line 68]
+  tokens 154-156 A=C B=R: , lambda :
+      A: lambda: delay of case 4's body | B: construct delayed recursive merge tails [source line 69]
+  tokens 157-159 A=P B=R: merge ( a
+      A: case 4 body: merge(a | B: construct delayed recursive merge tails [source line 69]
+  tokens 160-163 A=C B=R: , rest_b ( )
+      A: rest_b(): force of b's delayed rest | B: construct delayed recursive merge tails [source line 69]
+  tokens 164-166 A=P B=R: ) ) <NEWLINE>
+      A: case 4 body: close | B: construct delayed recursive merge tails [source line 69]
+  tokens 177-187 A=R B=P: <INDENT> if m == NIL : <NEWLINE> <INDENT> return None <NEWLINE>
+      A: if m == NIL: return None (no case holds of <>): a case the problem doe | B: line 72: def position(e, m):
+  tokens 189-194 A=P B=R: h , rest = m <NEWLINE>
+      A: h, rest = m: decomposition | B: decompose delayed stream representation [source line 77]
+  tokens 218-221 A=C B=R: , rest ( )
+      A: rest(): force of m's delayed rest | B: force delayed tail for position [source line 81]
+  tokens 237-239 A=H B=P: <DEDENT> <DEDENT> <DEDENT>
+      A: cp.relations(...) | B: position recursive case succeeds [source line 82]
+  tokens 281-281 A=P B=H: <INDENT>
+      A: query conjunct: z = zeros() | B: fixed harness operation: if st.k == 1: [source line 90]
+  tokens 292-293 A=R B=P: stream (
+      A: stream( conversion of the given <9> | B: line 92: m = merge(stream(st.constants["OTHER"]), z)
+  tokens 300-300 A=R B=P: )
+      A: close of stream( | B: line 92: m = merge(stream(st.constants["OTHER"]), z)
+  tokens 319-325 A=H B=P: if i is None : <NEWLINE> <INDENT>
+      A: if i is None / else: the report (print, known['i'] = i, cp.answer), re | B: line 94: if i is None:
+  tokens 347-358 A=H B=P: <DEDENT> else : <NEWLINE> <INDENT> known [ "i" ] = i <NEWLINE>
+      A: if i is None / else: the report (print, known['i'] = i, cp.answer), re | B: line 94: if i is None:
+  tokens 377-377 A=H B=P: <DEDENT>
+      A: if i is None / else: the report (print, known['i'] = i, cp.answer), re | B: line 97: else:
+
+## core/P15c.py: 132 tokens, agreement 115/132 (87.1%)
+  class  A      B
+  P      36     36
+  C      0      10
+  R      0      0
+  S      0      0
+  H      96     86
+  tokens 8-12 A=H B=P: known = { } <NEWLINE>
+      A: known = {} and cp.bindings(known) | B: line 30: known = {}
+  tokens 36-36 A=H B=P: <DEDENT>
+      A: cp.relations(grant=grant) | B: line 34: def grant(p, q):
+  tokens 70-70 A=P B=H: <INDENT>
+      A: query: grants = grant( | B: fixed harness operation: if st.k == 1: [source line 44]
+  tokens 99-103 A=H B=C: known [ "g" ] =
+      A: known['g'] = : the answer stored for observe() | B: select one grant with next [source line 47]
+  tokens 104-108 A=P B=C: next ( grants ) <NEWLINE>
+      A: next(grants): the any-one query takes the first fact's solution | B: select one grant with next [source line 47]
+
+## core/P15d.py: 358 tokens, agreement 317/358 (88.5%)
+  class  A      B
+  P      145    171
+  C      0      0
+  R      36     0
+  S      0      0
+  H      177    187
+  tokens 25-29 A=R B=P: failed = [ ] <NEWLINE>
+      A: failed = []: the record of releases outside the definition | B: line 41: failed = []
+  tokens 100-121 A=R B=P: <INDENT> if state [ "holder" ] != p : <NEWLINE> <INDENT> failed . append ( ( "re
+      A: if holder != p: failed.append(...): a release by one who is not the ho | B: line 56: def release(p):
+  tokens 173-174 A=H B=P: <DEDENT> <DEDENT>
+      A: cp.relations(...) | B: line 63: else:
+  tokens 214-218 A=R B=H: <INDENT> if failed : <NEWLINE>
+      A: if failed: decides whether a solution or none is reported | B: output adapter report [source line 75]
+  tokens 227-230 A=R B=H: <DEDENT> else : <NEWLINE>
+      A: else: of the same test | B: output adapter report [source line 76]
+  tokens 292-292 A=P B=H: <INDENT>
+      A: stage 1: request( | B: fixed harness operation: if st.k == 1: [source line 83]
+  tokens 312-312 A=P B=H: <INDENT>
+      A: stage 2: request( | B: fixed harness operation: elif st.k == 2: [source line 85]
+  tokens 332-332 A=P B=H: <INDENT>
+      A: stage 3: release( | B: fixed harness operation: elif st.k == 3: [source line 87]
+
+## core/P16a.py: 832 tokens, agreement 767/832 (92.2%)
+  class  A      B
+  P      247    218
+  C      8      0
+  R      82     84
+  S      317    330
+  H      178    200
+  tokens 203-203 A=H B=P: <DEDENT>
+      A: harness call | B: suite closing: equal: integer relation evaluator declaration
+  tokens 217-228 A=R B=S: EVALUATOR = { "succ" : succ , "=" : equal } <NEWLINE>
+      A: table binding the problem's relation names to their evaluators | B: generic relation store state/dispatch: EVALUATOR
+  tokens 515-515 A=P B=S: <DEDENT>
+      A: the problem's unknowns (x) | B: suite closing: generic indexed relation store: post, line 118
+  tokens 516-529 A=P B=R: def x ( i ) : <NEWLINE> <INDENT> return "x_%d" % i <NEWLINE> <DEDENT>
+      A: the problem's unknowns (x) | B: x unknown-name/identity encoding, line 130
+  tokens 615-616 A=H B=P: <DEDENT> <DEDENT>
+      A: output adapter: renders answers already computed | B: suite closing: fixed P16 arrival-order definition, line 142
+  tokens 625-629 A=P B=H: if failed : <NEWLINE> <INDENT>
+      A: the conjunction has no solution when a relation fails: decides what is | B: output adapter: render stored bindings or stored failure, line 147
+  tokens 708-727 A=P B=H: unknowns = [ x ( i ) for i in range ( 1 , n + 1 ) ] <NEWLINE>
+      A: the query: the unknowns whose values are asked | B: names of already computed bindings to render
+  tokens 750-750 A=P B=H: ]
+      A: loop over the relations of stage 1 in the arrival order the problem fi | B: read this stage constant or instance parameter (separator follows argu
+  tokens 757-758 A=C B=P: post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 158
+  tokens 776-777 A=C B=P: ) <NEWLINE>
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 158
+  tokens 778-778 A=H B=P: <DEDENT>
+      A: stage loop header / stage dispatch | B: suite closing: given stage relations or contributor partition, line 15
+  tokens 789-790 A=C B=P: post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 160
+  tokens 814-815 A=C B=P: ) <NEWLINE>
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 160
+
+## core/P16b.py: 1108 tokens, agreement 1009/1108 (91.1%)
+  class  A      B
+  P      394    378
+  C      24     0
+  R      138    137
+  S      317    334
+  H      235    259
+  tokens 250-250 A=P B=R: <DEDENT>
+      A: evaluator plus: a place computed from the others, or the relation test | B: suite closing: plus: test which places are known (line 94)
+  tokens 318-318 A=H B=P: <DEDENT>
+      A: harness call | B: suite closing: plus: integer relation evaluator declaration
+  tokens 336-351 A=R B=S: EVALUATOR = { "succ" : succ , "=" : equal , "+" : plus } <NEWLINE>
+      A: table binding the problem's relation names to their evaluators | B: generic relation store state/dispatch: EVALUATOR
+  tokens 638-638 A=P B=S: <DEDENT>
+      A: the problem's unknowns (x) | B: suite closing: generic indexed relation store: post, line 142
+  tokens 639-651 A=P B=R: def x ( i ) : <NEWLINE> <INDENT> return "x_%d" % i <NEWLINE>
+      A: the problem's unknowns (x) | B: x unknown-name/identity encoding, line 154
+  tokens 652-652 A=H B=R: <DEDENT>
+      A: output adapter: renders answers already computed | B: suite closing: x unknown-name/identity encoding, line 154
+  tokens 660-691 A=P B=H: unknowns = [ x ( i ) for i in range ( 1 , sizes [ "n" ] + 2 ) ] + [ "total" ] <N
+      A: the query: the unknowns whose values are asked | B: output adapter: render stored bindings or stored failure, line 160
+  tokens 743-744 A=P B=H: <DEDENT> <DEDENT>
+      A: contributor c's segment, i = (c-1)m+1 .. cm | B: suite closing: output adapter: render stored bindings or stored failur
+  tokens 784-785 A=C B=P: post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given contributor segment: contribute, line 171
+  tokens 803-804 A=C B=P: ) <NEWLINE>
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given contributor segment: contribute, line 171
+  tokens 805-805 A=H B=P: <DEDENT>
+      A: output adapter: renders answers already computed | B: suite closing: given contributor segment: contribute, line 170
+  tokens 862-862 A=H B=P: <DEDENT>
+      A: harness call | B: suite closing: given contributor segment: C4, line 187
+  tokens 924-928 A=H B=P: sizes [ "n" ] =
+      A: read of s.params / s.constants / s.replay | B: given stage relations or contributor partition, line 198
+  tokens 935-935 A=H B=P: <NEWLINE>
+      A: read of s.params / s.constants / s.replay | B: given stage relations or contributor partition, line 198
+  tokens 967-968 A=C B=P: post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 202
+  tokens 988-991 A=C B=P: ) <NEWLINE> post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 202
+  tokens 1010-1013 A=C B=P: ) <NEWLINE> post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 203
+  tokens 1032-1035 A=C B=P: ) <NEWLINE> post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 204
+  tokens 1054-1055 A=C B=P: ) <NEWLINE>
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 205
+  tokens 1066-1067 A=C B=P: post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 207
+  tokens 1085-1086 A=C B=P: ) <NEWLINE>
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 207
+
+## core/P16c.py: 935 tokens, agreement 831/935 (88.9%)
+  class  A      B
+  P      318    263
+  C      16     0
+  R      82     98
+  S      317    330
+  H      202    244
+  tokens 207-207 A=H B=P: <DEDENT>
+      A: harness call | B: suite closing: equal: integer relation evaluator declaration
+  tokens 221-232 A=R B=S: EVALUATOR = { "succ" : succ , "=" : equal } <NEWLINE>
+      A: table binding the problem's relation names to their evaluators | B: generic relation store state/dispatch: EVALUATOR
+  tokens 519-519 A=P B=S: <DEDENT>
+      A: the problem's unknowns (x) | B: suite closing: generic indexed relation store: post, line 121
+  tokens 520-533 A=P B=R: def x ( i ) : <NEWLINE> <INDENT> return "x_%d" % i <NEWLINE> <DEDENT>
+      A: the problem's unknowns (x) | B: x unknown-name/identity encoding, line 133
+  tokens 621-633 A=P B=R: def y ( i ) : <NEWLINE> <INDENT> return "y_%d" % i <NEWLINE>
+      A: the problem's unknowns (y) | B: y unknown-name/identity encoding, line 149
+  tokens 634-634 A=H B=R: <DEDENT>
+      A: output adapter: renders answers already computed | B: suite closing: y unknown-name/identity encoding, line 149
+  tokens 643-647 A=P B=H: if failed : <NEWLINE> <INDENT>
+      A: the conjunction has no solution when a relation fails: decides what is | B: output adapter: render stored bindings or stored failure, line 155
+  tokens 726-763 A=P B=H: unknowns = [ x ( i ) for i in range ( 1 , n + 1 ) ] + [ y ( i ) for i in range (
+      A: the query: the unknowns whose values are asked | B: names of already computed bindings to render
+  tokens 786-786 A=P B=H: ]
+      A: loop over the relations of stage 1 in the arrival order the problem fi | B: read this stage constant or instance parameter (separator follows argu
+  tokens 793-794 A=C B=P: post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 166
+  tokens 812-813 A=C B=P: ) <NEWLINE>
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 166
+  tokens 828-828 A=P B=H: ]
+      A: loop over the relations of stage 1 in the arrival order the problem fi | B: read this stage constant or instance parameter (separator follows argu
+  tokens 835-836 A=C B=P: post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 168
+  tokens 854-855 A=C B=P: ) <NEWLINE>
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 168
+  tokens 856-856 A=H B=P: <DEDENT>
+      A: stage loop header / stage dispatch | B: suite closing: given stage relations or contributor partition, line 16
+  tokens 867-868 A=C B=P: post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 170
+  tokens 886-887 A=C B=P: ) <NEWLINE>
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 170
+  tokens 898-899 A=C B=P: post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 172
+  tokens 917-918 A=C B=P: ) <NEWLINE>
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 172
+
+## core/P16d.py: 935 tokens, agreement 831/935 (88.9%)
+  class  A      B
+  P      318    263
+  C      16     0
+  R      82     98
+  S      317    330
+  H      202    244
+  tokens 207-207 A=H B=P: <DEDENT>
+      A: harness call | B: suite closing: equal: integer relation evaluator declaration
+  tokens 221-232 A=R B=S: EVALUATOR = { "succ" : succ , "=" : equal } <NEWLINE>
+      A: table binding the problem's relation names to their evaluators | B: generic relation store state/dispatch: EVALUATOR
+  tokens 519-519 A=P B=S: <DEDENT>
+      A: the problem's unknowns (x) | B: suite closing: generic indexed relation store: post, line 123
+  tokens 520-533 A=P B=R: def x ( i ) : <NEWLINE> <INDENT> return "x_%d" % i <NEWLINE> <DEDENT>
+      A: the problem's unknowns (x) | B: x unknown-name/identity encoding, line 135
+  tokens 621-633 A=P B=R: def y ( i ) : <NEWLINE> <INDENT> return "y_%d" % i <NEWLINE>
+      A: the problem's unknowns (y) | B: y unknown-name/identity encoding, line 151
+  tokens 634-634 A=H B=R: <DEDENT>
+      A: output adapter: renders answers already computed | B: suite closing: y unknown-name/identity encoding, line 151
+  tokens 643-647 A=P B=H: if failed : <NEWLINE> <INDENT>
+      A: the conjunction has no solution when a relation fails: decides what is | B: output adapter: render stored bindings or stored failure, line 157
+  tokens 726-763 A=P B=H: unknowns = [ x ( i ) for i in range ( 1 , n + 1 ) ] + [ y ( i ) for i in range (
+      A: the query: the unknowns whose values are asked | B: names of already computed bindings to render
+  tokens 786-786 A=P B=H: ]
+      A: loop over the relations of stage 1 in the arrival order the problem fi | B: read this stage constant or instance parameter (separator follows argu
+  tokens 793-794 A=C B=P: post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 168
+  tokens 812-813 A=C B=P: ) <NEWLINE>
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 168
+  tokens 828-828 A=P B=H: ]
+      A: loop over the relations of stage 1 in the arrival order the problem fi | B: read this stage constant or instance parameter (separator follows argu
+  tokens 835-836 A=C B=P: post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 170
+  tokens 854-855 A=C B=P: ) <NEWLINE>
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 170
+  tokens 856-856 A=H B=P: <DEDENT>
+      A: stage loop header / stage dispatch | B: suite closing: given stage relations or contributor partition, line 16
+  tokens 867-868 A=C B=P: post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 172
+  tokens 886-887 A=C B=P: ) <NEWLINE>
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 172
+  tokens 898-899 A=C B=P: post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 174
+  tokens 917-918 A=C B=P: ) <NEWLINE>
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 174
+
+## core/P16d2.py: 894 tokens, agreement 794/894 (88.8%)
+  class  A      B
+  P      305    246
+  C      12     0
+  R      82     98
+  S      317    330
+  H      178    220
+  tokens 199-199 A=H B=P: <DEDENT>
+      A: harness call | B: suite closing: equal: integer relation evaluator declaration
+  tokens 213-224 A=R B=S: EVALUATOR = { "succ" : succ , "=" : equal } <NEWLINE>
+      A: table binding the problem's relation names to their evaluators | B: generic relation store state/dispatch: EVALUATOR
+  tokens 511-511 A=P B=S: <DEDENT>
+      A: the problem's unknowns (x) | B: suite closing: generic indexed relation store: post, line 113
+  tokens 512-525 A=P B=R: def x ( i ) : <NEWLINE> <INDENT> return "x_%d" % i <NEWLINE> <DEDENT>
+      A: the problem's unknowns (x) | B: x unknown-name/identity encoding, line 125
+  tokens 613-625 A=P B=R: def y ( i ) : <NEWLINE> <INDENT> return "y_%d" % i <NEWLINE>
+      A: the problem's unknowns (y) | B: y unknown-name/identity encoding, line 141
+  tokens 626-626 A=H B=R: <DEDENT>
+      A: output adapter: renders answers already computed | B: suite closing: y unknown-name/identity encoding, line 141
+  tokens 635-639 A=P B=H: if failed : <NEWLINE> <INDENT>
+      A: the conjunction has no solution when a relation fails: decides what is | B: output adapter: render stored bindings or stored failure, line 147
+  tokens 718-755 A=P B=H: unknowns = [ x ( i ) for i in range ( 1 , n + 1 ) ] + [ y ( i ) for i in range (
+      A: the query: the unknowns whose values are asked | B: names of already computed bindings to render
+  tokens 778-778 A=P B=H: ]
+      A: loop over the relations of stage 1 in the arrival order the problem fi | B: read this stage constant or instance parameter (separator follows argu
+  tokens 785-786 A=C B=P: post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 158
+  tokens 804-805 A=C B=P: ) <NEWLINE>
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 158
+  tokens 820-820 A=P B=H: ]
+      A: loop over the relations of stage 1 in the arrival order the problem fi | B: read this stage constant or instance parameter (separator follows argu
+  tokens 827-828 A=C B=P: post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 160
+  tokens 846-847 A=C B=P: ) <NEWLINE>
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 160
+  tokens 848-848 A=H B=P: <DEDENT>
+      A: stage loop header / stage dispatch | B: suite closing: given stage relations or contributor partition, line 15
+  tokens 859-860 A=C B=P: post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 162
+  tokens 876-877 A=C B=P: ) <NEWLINE>
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 162
+
+## extended/P13a.py: 683 tokens, agreement 656/683 (96.0%)
+  class  A      B
+  P      122    122
+  C      17     39
+  R      0      0
+  S      273    258
+  H      271    264
+  tokens 0-19 A=S B=C: from S . search import search , undo <NEWLINE> from S . suspend import Var , Que
+      A: import of the listed mechanism: backtracking search (S/search.py) | B: module: ImportFrom from S.search import search, undo
+  tokens 35-39 A=H B=S: stack = [ ] <NEWLINE>
+      A: structure or update whose only effect is what observe() reads (registr | B: General resolver/unifier: initialize stack
+  tokens 653-654 A=H B=C: , stack
+      A: structure or update whose only effect is what observe() reads (registr | B: module: For for _ in search(query, children, done, trail, stack):
+
+## extended/P13b.py: 855 tokens, agreement 828/855 (96.8%)
+  class  A      B
+  P      272    272
+  C      17     39
+  R      0      0
+  S      273    258
+  H      293    286
+  tokens 0-19 A=S B=C: from S . search import search , undo <NEWLINE> from S . suspend import Var , Que
+      A: import of the listed mechanism: backtracking search (S/search.py) | B: module: ImportFrom from S.search import search, undo
+  tokens 35-39 A=H B=S: stack = [ ] <NEWLINE>
+      A: structure or update whose only effect is what observe() reads (registr | B: General resolver/unifier: initialize stack
+  tokens 818-819 A=H B=C: , stack
+      A: structure or update whose only effect is what observe() reads (registr | B: module: For for _ in search(query, children, done, trail, stack):
+
+## extended/P13c.py: 923 tokens, agreement 896/923 (97.1%)
+  class  A      B
+  P      340    340
+  C      17     39
+  R      0      0
+  S      273    258
+  H      293    286
+  tokens 0-19 A=S B=C: from S . search import search , undo <NEWLINE> from S . suspend import Var , Que
+      A: import of the listed mechanism: backtracking search (S/search.py) | B: module: ImportFrom from S.search import search, undo
+  tokens 35-39 A=H B=S: stack = [ ] <NEWLINE>
+      A: structure or update whose only effect is what observe() reads (registr | B: General resolver/unifier: initialize stack
+  tokens 886-887 A=H B=C: , stack
+      A: structure or update whose only effect is what observe() reads (registr | B: module: For for _ in search(query, children, done, trail, stack):
+
+## extended/P13d.py: 836 tokens, agreement 809/836 (96.8%)
+  class  A      B
+  P      253    253
+  C      17     39
+  R      0      0
+  S      273    258
+  H      293    286
+  tokens 0-19 A=S B=C: from S . search import search , undo <NEWLINE> from S . suspend import Var , Que
+      A: import of the listed mechanism: backtracking search (S/search.py) | B: module: ImportFrom from S.search import search, undo
+  tokens 35-39 A=H B=S: stack = [ ] <NEWLINE>
+      A: structure or update whose only effect is what observe() reads (registr | B: General resolver/unifier: initialize stack
+  tokens 799-800 A=H B=C: , stack
+      A: structure or update whose only effect is what observe() reads (registr | B: module: For for _ in search(query, children, done, trail, stack):
+
+## extended/P14a.py: 766 tokens, agreement 687/766 (89.7%)
+  class  A      B
+  P      295    363
+  C      39     50
+  R      102    34
+  S      11     0
+  H      319    319
+  tokens 0-10 A=S B=C: from S . suspend import Var , Queue , deref <NEWLINE>
+      A: import of the listed mechanism: suspension queue (S/suspend.py: Var, Q | B: module: ImportFrom from S.suspend import Var, Queue, deref
+  tokens 57-62 A=R B=P: end = [ stream ] <NEWLINE>
+      A: pointer to the stream's open end (an auxiliary the problem does not gi | B: module: Assign end = [stream]
+  tokens 240-242 A=R B=P: return False <NEWLINE>
+      A: explicit case the problem does not give: no case of run holds | B: run: Return return False
+  tokens 388-417 A=R B=P: class Run : <NEWLINE> <INDENT> def __init__ ( self , s , c ) : <NEWLINE> <INDENT
+      A: goal wrapper written for the problem's own relation, holding run until | B: Run: definition header and envelope
+  tokens 426-445 A=R B=P: outcome = run ( self . s , self . c ) <NEWLINE> if outcome is False : <NEWLINE> 
+      A: goal wrapper written for the problem's own relation, holding run until | B: __call__: Assign outcome = run(self.s, self.c)
+  tokens 453-453 A=R B=P: <DEDENT>
+      A: goal wrapper written for the problem's own relation, holding run until | B: __call__: If if outcome is False:
+  tokens 500-500 A=R B=P: <DEDENT>
+      A: goal wrapper written for the problem's own relation, holding run until | B: Run: definition header and envelope
+  tokens 613-619 A=R B=P: end [ 0 ] = rest <NEWLINE>
+      A: pointer to the stream's open end (an auxiliary the problem does not gi | B: send: Assign end[0] = rest
+
+## extended/P14b.py: 742 tokens, agreement 676/742 (91.1%)
+  class  A      B
+  P      284    339
+  C      39     50
+  R      89     34
+  S      11     0
+  H      319    319
+  tokens 0-10 A=S B=C: from S . suspend import Var , Queue , deref <NEWLINE>
+      A: import of the listed mechanism: suspension queue (S/suspend.py: Var, Q | B: module: ImportFrom from S.suspend import Var, Queue, deref
+  tokens 228-230 A=R B=P: return False <NEWLINE>
+      A: explicit case the problem does not give: no case of run holds | B: run: Return return False
+  tokens 376-405 A=R B=P: class Run : <NEWLINE> <INDENT> def __init__ ( self , s , c ) : <NEWLINE> <INDENT
+      A: goal wrapper written for the problem's own relation, holding run until | B: Run: definition header and envelope
+  tokens 414-433 A=R B=P: outcome = run ( self . s , self . c ) <NEWLINE> if outcome is False : <NEWLINE> 
+      A: goal wrapper written for the problem's own relation, holding run until | B: __call__: Assign outcome = run(self.s, self.c)
+  tokens 441-441 A=R B=P: <DEDENT>
+      A: goal wrapper written for the problem's own relation, holding run until | B: __call__: If if outcome is False:
+  tokens 488-488 A=R B=P: <DEDENT>
+      A: goal wrapper written for the problem's own relation, holding run until | B: Run: definition header and envelope
+
+## extended/P14c.py: 778 tokens, agreement 699/778 (89.8%)
+  class  A      B
+  P      307    375
+  C      39     50
+  R      102    34
+  S      11     0
+  H      319    319
+  tokens 0-10 A=S B=C: from S . suspend import Var , Queue , deref <NEWLINE>
+      A: import of the listed mechanism: suspension queue (S/suspend.py: Var, Q | B: module: ImportFrom from S.suspend import Var, Queue, deref
+  tokens 69-74 A=R B=P: end = [ stream ] <NEWLINE>
+      A: pointer to the stream's open end (an auxiliary the problem does not gi | B: module: Assign end = [stream]
+  tokens 252-254 A=R B=P: return False <NEWLINE>
+      A: explicit case the problem does not give: no case of run holds | B: run: Return return False
+  tokens 400-429 A=R B=P: class Run : <NEWLINE> <INDENT> def __init__ ( self , s , c ) : <NEWLINE> <INDENT
+      A: goal wrapper written for the problem's own relation, holding run until | B: Run: definition header and envelope
+  tokens 438-457 A=R B=P: outcome = run ( self . s , self . c ) <NEWLINE> if outcome is False : <NEWLINE> 
+      A: goal wrapper written for the problem's own relation, holding run until | B: __call__: Assign outcome = run(self.s, self.c)
+  tokens 465-465 A=R B=P: <DEDENT>
+      A: goal wrapper written for the problem's own relation, holding run until | B: __call__: If if outcome is False:
+  tokens 512-512 A=R B=P: <DEDENT>
+      A: goal wrapper written for the problem's own relation, holding run until | B: Run: definition header and envelope
+  tokens 625-631 A=R B=P: end [ 0 ] = rest <NEWLINE>
+      A: pointer to the stream's open end (an auxiliary the problem does not gi | B: send: Assign end[0] = rest
+
+## extended/P15a1.py: 922 tokens, agreement 808/922 (87.6%)
+  class  A      B
+  P      318    356
+  C      17     71
+  R      54     0
+  S      260    230
+  H      273    265
+  tokens 0-19 A=S B=C: from S . search import search , undo <NEWLINE> from S . suspend import Var , Que
+      A: from S.search import search, undo | B: import search and suspension/variable mechanisms [source line 42]
+  tokens 36-46 A=S B=C: binder = Queue ( ) <NEWLINE> trail = [ ] <NEWLINE>
+      A: binder = Queue(): used only for its bind, inside the program's unify | B: initialize binder, trail and choice stack [source line 51]
+  tokens 47-51 A=H B=C: stack = [ ] <NEWLINE>
+      A: stack = []: the list passed to search only so that its choice points c | B: initialize binder, trail and choice stack [source line 53]
+  tokens 295-295 A=P B=S: <DEDENT>
+      A: def differ(a, b): the primitive a != b as a goal (negation as failure  | B: resolution: recognize empty goal list [source line 87]
+  tokens 306-312 A=P B=C: mark = len ( trail ) <NEWLINE>
+      A: def differ(a, b): the primitive a != b as a goal (negation as failure  | B: save trail for a speculative disequality test [source line 95]
+  tokens 323-329 A=P B=C: undo ( trail , mark ) <NEWLINE>
+      A: def differ(a, b): the primitive a != b as a goal (negation as failure  | B: undo speculative bindings in disequality [source line 97]
+  tokens 567-568 A=H B=P: <DEDENT> <DEDENT>
+      A: cp.relations(merge=merge, differ=differ) | B: line 114: if unify((b, m), ((h, b1), (h, m1))):
+  tokens 582-628 A=R B=P: def cons ( seq ) : <NEWLINE> <INDENT> t = ( ) <NEWLINE> for e in reversed ( seq 
+      A: def cons(seq): conversion of a given tuple into cons cells | B: line 121: def cons(seq):
+  tokens 629-629 A=H B=P: <DEDENT>
+      A: def show(t): output adapter | B: line 121: def cons(seq):
+  tokens 801-801 A=P B=H: <INDENT>
+      A: m = Var('m'): the query's unknown | B: fixed harness operation: if st.k == 1: [source line 150]
+  tokens 827-828 A=R B=P: cons (
+      A: cons( | B: line 153: query = ((merge, (cons(st.constants["FIRST"]), cons(st.const
+  tokens 835-838 A=R B=P: ) , cons (
+      A: ), cons( | B: line 153: query = ((merge, (cons(st.constants["FIRST"]), cons(st.const
+  tokens 845-845 A=R B=P: )
+      A: ) | B: line 153: query = ((merge, (cons(st.constants["FIRST"]), cons(st.const
+  tokens 874-874 A=H B=C: <INDENT>
+      A: found = True; replay test; cp.answer | B: depth-first search directive [source line 155]
+  tokens 899-899 A=P B=H: <DEDENT>
+      A: break: the any-one query takes the first solution | B: fixed harness operation: if not st.replay: [source line 157]
+  tokens 900-901 A=P B=C: break <NEWLINE>
+      A: break: the any-one query takes the first solution | B: stop search after any one answer [source line 159]
+  tokens 902-902 A=H B=C: <DEDENT>
+      A: no-solution print with its test; closing layout | B: depth-first search directive [source line 155]
+
+## extended/P15a2.py: 920 tokens, agreement 809/920 (87.9%)
+  class  A      B
+  P      315    356
+  C      17     69
+  R      54     0
+  S      260    230
+  H      274    265
+  tokens 0-19 A=S B=C: from S . search import search , undo <NEWLINE> from S . suspend import Var , Que
+      A: from S.search import search, undo | B: import search and suspension/variable mechanisms [source line 41]
+  tokens 36-46 A=S B=C: binder = Queue ( ) <NEWLINE> trail = [ ] <NEWLINE>
+      A: binder = Queue(): used only for its bind, inside the program's unify | B: initialize binder, trail and choice stack [source line 50]
+  tokens 47-51 A=H B=C: stack = [ ] <NEWLINE>
+      A: stack = []: the list passed to search only so that its choice points c | B: initialize binder, trail and choice stack [source line 52]
+  tokens 295-295 A=P B=S: <DEDENT>
+      A: def differ(a, b): the primitive a != b as a goal (negation as failure  | B: resolution: recognize empty goal list [source line 86]
+  tokens 306-312 A=P B=C: mark = len ( trail ) <NEWLINE>
+      A: def differ(a, b): the primitive a != b as a goal (negation as failure  | B: save trail for a speculative disequality test [source line 94]
+  tokens 323-329 A=P B=C: undo ( trail , mark ) <NEWLINE>
+      A: def differ(a, b): the primitive a != b as a goal (negation as failure  | B: undo speculative bindings in disequality [source line 96]
+  tokens 567-568 A=H B=P: <DEDENT> <DEDENT>
+      A: cp.relations(merge=merge, differ=differ) | B: line 113: if unify((b, m), ((h, b1), (h, m1))):
+  tokens 582-628 A=R B=P: def cons ( seq ) : <NEWLINE> <INDENT> t = ( ) <NEWLINE> for e in reversed ( seq 
+      A: def cons(seq): conversion of a given tuple into cons cells | B: line 120: def cons(seq):
+  tokens 629-629 A=H B=P: <DEDENT>
+      A: def show(t): output adapter | B: line 120: def cons(seq):
+  tokens 801-801 A=P B=H: <INDENT>
+      A: m = Var('m'): the query's unknown | B: fixed harness operation: if st.k == 1: [source line 149]
+  tokens 827-828 A=R B=P: cons (
+      A: cons( | B: line 152: query = ((merge, (cons(st.constants["FIRST"]), cons(st.const
+  tokens 835-838 A=R B=P: ) , cons (
+      A: ), cons( | B: line 152: query = ((merge, (cons(st.constants["FIRST"]), cons(st.const
+  tokens 845-845 A=R B=P: )
+      A: ) | B: line 152: query = ((merge, (cons(st.constants["FIRST"]), cons(st.const
+  tokens 874-874 A=H B=C: <INDENT>
+      A: found = True; replay test; cp.answer; no-solution print with its test; | B: depth-first search directive [source line 154]
+  tokens 900-900 A=H B=C: <DEDENT>
+      A: found = True; replay test; cp.answer; no-solution print with its test; | B: depth-first search directive [source line 154]
+
+## extended/P15b.py: 1210 tokens, agreement 1039/1210 (85.9%)
+  class  A      B
+  P      430    512
+  C      65     98
+  R      215    108
+  S      129    116
+  H      371    376
+  tokens 0-10 A=S B=C: from S . suspend import Var , Queue , deref <NEWLINE>
+      A: from S.suspend import Var, Queue, deref | B: import suspension queue mechanism [source line 41]
+  tokens 54-58 A=S B=P: failed = [ ] <NEWLINE>
+      A: failed = []: the failure record of the program's Goal mechanism | B: line 52: failed = []
+  tokens 278-324 A=R B=P: def cons ( seq ) : <NEWLINE> <INDENT> t = ( ) <NEWLINE> for e in reversed ( seq 
+      A: def cons(seq): conversion of a given tuple into cons cells | B: line 89: def cons(seq):
+  tokens 361-361 A=C B=P: <DEDENT>
+      A: q.wait( : posting the body goal | B: line 101: if not q.bind(s, (0, rest)):
+  tokens 366-367 A=P B=C: Goal (
+      A: Goal('zeros', zeros, (rest,)): the body's conjunct zeros(s) | B: post a goal to the suspension queue [source line 103]
+  tokens 376-376 A=P B=C: )
+      A: Goal('zeros', zeros, (rest,)): the body's conjunct zeros(s) | B: post a goal to the suspension queue [source line 103]
+  tokens 394-401 A=R B=P: <INDENT> ta = deref ( a ) <NEWLINE>
+      A: ta = deref(a); if isinstance(ta, Var): return ta: test of whether a is | B: line 107: def merge(a, b, m):
+  tokens 415-415 A=P B=R: <DEDENT>
+      A: merge case 1: if ta == NIL: return q.bind(m, b) | B: evaluator: knownness test and waiting verdict (rule 19) [source line 1
+  tokens 433-440 A=R B=P: <DEDENT> tb = deref ( b ) <NEWLINE>
+      A: tb = deref(b); if isinstance(tb, Var): return tb | B: line 114: if ta == NIL:
+  tokens 454-454 A=P B=R: <DEDENT>
+      A: merge case 2: if tb == NIL: return q.bind(m, ta) | B: evaluator: knownness test and waiting verdict (rule 19) [source line 1
+  tokens 510-510 A=C B=P: <DEDENT>
+      A: q.wait( : posting the body goal | B: line 123: if not q.bind(m, (ta[0], rest)):
+  tokens 515-516 A=P B=C: Goal (
+      A: Goal('merge', merge, (ta[1], tb, rest)): case 3's body | B: post a goal to the suspension queue [source line 125]
+  tokens 531-531 A=P B=C: )
+      A: Goal('merge', merge, (ta[1], tb, rest)): case 3's body | B: post a goal to the suspension queue [source line 125]
+  tokens 534-536 A=P B=C: return True <NEWLINE>
+      A: return True | B: commit to merge case 3, preventing case 4 [source line 126]
+  tokens 568-568 A=C B=P: <DEDENT>
+      A: q.wait( : posting the body goal | B: line 128: if not q.bind(m, (tb[0], rest)):
+  tokens 573-574 A=P B=C: Goal (
+      A: Goal('merge', merge, (ta, tb[1], rest)): case 4's body | B: post a goal to the suspension queue [source line 130]
+  tokens 589-589 A=P B=C: )
+      A: Goal('merge', merge, (ta, tb[1], rest)): case 4's body | B: post a goal to the suspension queue [source line 130]
+  tokens 607-614 A=R B=P: <INDENT> tm = deref ( m ) <NEWLINE>
+      A: tm = deref(m); if isinstance(tm, Var): return tm | B: line 134: def position(e, m, i):
+  tokens 629-638 A=R B=P: if tm == NIL : <NEWLINE> <INDENT> return False <NEWLINE>
+      A: if tm == NIL: return False (no case holds of <>): a case the problem d | B: line 141: if tm == NIL:
+  tokens 686-687 A=P B=C: Goal (
+      A: Goal('position', position, (e, tm[1], j)): conjunct position(e, t, j) | B: post a goal to the suspension queue [source line 148]
+  tokens 702-702 A=P B=C: )
+      A: Goal('position', position, (e, tm[1], j)): conjunct position(e, t, j) | B: post a goal to the suspension queue [source line 148]
+  tokens 709-710 A=P B=C: Goal (
+      A: Goal('+', plus, (j, 1, i)): conjunct i = j + 1 | B: post a goal to the suspension queue [source line 149]
+  tokens 722-722 A=P B=C: )
+      A: Goal('+', plus, (j, 1, i)): conjunct i = j + 1 | B: post a goal to the suspension queue [source line 149]
+  tokens 741-762 A=R B=P: <INDENT> ta , tb , tc = deref ( a ) , deref ( b ) , deref ( c ) <NEWLINE>
+      A: deref of the three places, the list of unbound places, the test if not | B: line 153: def plus(a, b, c):
+  tokens 791-791 A=P B=R: <INDENT>
+      A: return ta + tb == tc: test of the fully known relation | B: evaluator: knownness test and waiting verdict (rule 19) [source line 1
+  tokens 823-823 A=P B=R: <INDENT>
+      A: return q.bind(tc, ta + tb) | B: evaluator: knownness test and waiting verdict (rule 19) [source line 1
+  tokens 846-846 A=P B=R: <INDENT>
+      A: return q.bind(tb, tc - ta) | B: evaluator: knownness test and waiting verdict (rule 19) [source line 1
+  tokens 859-859 A=P B=R: <DEDENT>
+      A: return q.bind(ta, tc - tb) | B: evaluator: knownness test and waiting verdict (rule 19) [source line 1
+  tokens 872-872 A=H B=P: <DEDENT>
+      A: cp.relations(...) | B: line 153: def plus(a, b, c):
+  tokens 1007-1008 A=H B=S: <DEDENT> <DEDENT>
+      A: Goal.__repr__: rendering for observe() | B: Goal: reusable relation evaluator and suspension adapter [source line 
+  tokens 1043-1043 A=H B=S: <DEDENT>
+      A: def report(): header | B: Goal: reusable relation evaluator and suspension adapter [source line 
+  tokens 1050-1054 A=R B=H: <INDENT> if failed : <NEWLINE>
+      A: if failed: decides that none is reported | B: output adapter report [source line 193]
+  tokens 1063-1064 A=R B=H: return <NEWLINE>
+      A: return (of the same branch) | B: output adapter report [source line 196]
+  tokens 1118-1118 A=C B=H: <INDENT>
+      A: q.wait(  | B: fixed harness operation: if st.k == 1: [source line 202]
+  tokens 1123-1124 A=P B=C: Goal (
+      A: Goal('zeros', zeros, (z,)): conjunct zeros(z) | B: post a goal to the suspension queue [source line 203]
+  tokens 1133-1133 A=P B=C: )
+      A: Goal('zeros', zeros, (z,)): conjunct zeros(z) | B: post a goal to the suspension queue [source line 203]
+  tokens 1140-1141 A=P B=C: Goal (
+      A: Goal('merge', merge, (z, | B: post a goal to the suspension queue [source line 204]
+  tokens 1149-1150 A=R B=P: cons (
+      A: cons( | B: relation goal supplied to queue [source line 204]
+  tokens 1157-1157 A=R B=P: )
+      A: ) | B: relation goal supplied to queue [source line 204]
+  tokens 1161-1161 A=P B=C: )
+      A: , m)): close of the conjunct merge(z, <9>, m) | B: post a goal to the suspension queue [source line 204]
+  tokens 1168-1169 A=P B=C: Goal (
+      A: Goal('position', position, ( | B: post a goal to the suspension queue [source line 205]
+  tokens 1186-1186 A=P B=C: )
+      A: , m, i)): close of the conjunct position(9, m, i) | B: post a goal to the suspension queue [source line 205]
+  tokens 1189-1189 A=C B=H: <DEDENT>
+      A: q.run(): runs the ready goals | B: fixed harness operation: if st.k == 1: [source line 202]
+
+## extended/P15b2.py: 1210 tokens, agreement 1039/1210 (85.9%)
+  class  A      B
+  P      430    512
+  C      65     98
+  R      215    108
+  S      129    116
+  H      371    376
+  tokens 0-10 A=S B=C: from S . suspend import Var , Queue , deref <NEWLINE>
+      A: from S.suspend import Var, Queue, deref | B: import suspension queue mechanism [source line 42]
+  tokens 54-58 A=S B=P: failed = [ ] <NEWLINE>
+      A: failed = []: the failure record of the program's Goal mechanism | B: line 53: failed = []
+  tokens 278-324 A=R B=P: def cons ( seq ) : <NEWLINE> <INDENT> t = ( ) <NEWLINE> for e in reversed ( seq 
+      A: def cons(seq): conversion of a given tuple into cons cells | B: line 90: def cons(seq):
+  tokens 361-361 A=C B=P: <DEDENT>
+      A: q.wait( : posting the body goal | B: line 102: if not q.bind(s, (0, rest)):
+  tokens 366-367 A=P B=C: Goal (
+      A: Goal('zeros', zeros, (rest,)): the body's conjunct zeros(s) | B: post a goal to the suspension queue [source line 104]
+  tokens 376-376 A=P B=C: )
+      A: Goal('zeros', zeros, (rest,)): the body's conjunct zeros(s) | B: post a goal to the suspension queue [source line 104]
+  tokens 394-401 A=R B=P: <INDENT> ta = deref ( a ) <NEWLINE>
+      A: ta = deref(a); if isinstance(ta, Var): return ta: test of whether a is | B: line 108: def merge(a, b, m):
+  tokens 415-415 A=P B=R: <DEDENT>
+      A: merge case 1: if ta == NIL: return q.bind(m, b) | B: evaluator: knownness test and waiting verdict (rule 19) [source line 1
+  tokens 433-440 A=R B=P: <DEDENT> tb = deref ( b ) <NEWLINE>
+      A: tb = deref(b); if isinstance(tb, Var): return tb | B: line 115: if ta == NIL:
+  tokens 454-454 A=P B=R: <DEDENT>
+      A: merge case 2: if tb == NIL: return q.bind(m, ta) | B: evaluator: knownness test and waiting verdict (rule 19) [source line 1
+  tokens 510-510 A=C B=P: <DEDENT>
+      A: q.wait( : posting the body goal | B: line 124: if not q.bind(m, (ta[0], rest)):
+  tokens 515-516 A=P B=C: Goal (
+      A: Goal('merge', merge, (ta[1], tb, rest)): case 3's body | B: post a goal to the suspension queue [source line 126]
+  tokens 531-531 A=P B=C: )
+      A: Goal('merge', merge, (ta[1], tb, rest)): case 3's body | B: post a goal to the suspension queue [source line 126]
+  tokens 534-536 A=P B=C: return True <NEWLINE>
+      A: return True | B: commit to merge case 3, preventing case 4 [source line 127]
+  tokens 568-568 A=C B=P: <DEDENT>
+      A: q.wait( : posting the body goal | B: line 129: if not q.bind(m, (tb[0], rest)):
+  tokens 573-574 A=P B=C: Goal (
+      A: Goal('merge', merge, (ta, tb[1], rest)): case 4's body | B: post a goal to the suspension queue [source line 131]
+  tokens 589-589 A=P B=C: )
+      A: Goal('merge', merge, (ta, tb[1], rest)): case 4's body | B: post a goal to the suspension queue [source line 131]
+  tokens 607-614 A=R B=P: <INDENT> tm = deref ( m ) <NEWLINE>
+      A: tm = deref(m); if isinstance(tm, Var): return tm | B: line 135: def position(e, m, i):
+  tokens 629-638 A=R B=P: if tm == NIL : <NEWLINE> <INDENT> return False <NEWLINE>
+      A: if tm == NIL: return False (no case holds of <>): a case the problem d | B: line 142: if tm == NIL:
+  tokens 686-687 A=P B=C: Goal (
+      A: Goal('position', position, (e, tm[1], j)): conjunct position(e, t, j) | B: post a goal to the suspension queue [source line 149]
+  tokens 702-702 A=P B=C: )
+      A: Goal('position', position, (e, tm[1], j)): conjunct position(e, t, j) | B: post a goal to the suspension queue [source line 149]
+  tokens 709-710 A=P B=C: Goal (
+      A: Goal('+', plus, (j, 1, i)): conjunct i = j + 1 | B: post a goal to the suspension queue [source line 150]
+  tokens 722-722 A=P B=C: )
+      A: Goal('+', plus, (j, 1, i)): conjunct i = j + 1 | B: post a goal to the suspension queue [source line 150]
+  tokens 741-762 A=R B=P: <INDENT> ta , tb , tc = deref ( a ) , deref ( b ) , deref ( c ) <NEWLINE>
+      A: deref of the three places, the list of unbound places, the test if not | B: line 154: def plus(a, b, c):
+  tokens 791-791 A=P B=R: <INDENT>
+      A: return ta + tb == tc: test of the fully known relation | B: evaluator: knownness test and waiting verdict (rule 19) [source line 1
+  tokens 823-823 A=P B=R: <INDENT>
+      A: return q.bind(tc, ta + tb) | B: evaluator: knownness test and waiting verdict (rule 19) [source line 1
+  tokens 846-846 A=P B=R: <INDENT>
+      A: return q.bind(tb, tc - ta) | B: evaluator: knownness test and waiting verdict (rule 19) [source line 1
+  tokens 859-859 A=P B=R: <DEDENT>
+      A: return q.bind(ta, tc - tb) | B: evaluator: knownness test and waiting verdict (rule 19) [source line 1
+  tokens 872-872 A=H B=P: <DEDENT>
+      A: cp.relations(...) | B: line 154: def plus(a, b, c):
+  tokens 1007-1008 A=H B=S: <DEDENT> <DEDENT>
+      A: Goal.__repr__: rendering for observe() | B: Goal: reusable relation evaluator and suspension adapter [source line 
+  tokens 1043-1043 A=H B=S: <DEDENT>
+      A: def report(): header | B: Goal: reusable relation evaluator and suspension adapter [source line 
+  tokens 1050-1054 A=R B=H: <INDENT> if failed : <NEWLINE>
+      A: if failed: decides that none is reported | B: output adapter report [source line 194]
+  tokens 1063-1064 A=R B=H: return <NEWLINE>
+      A: return (of the same branch) | B: output adapter report [source line 197]
+  tokens 1118-1118 A=C B=H: <INDENT>
+      A: q.wait(  | B: fixed harness operation: if st.k == 1: [source line 203]
+  tokens 1123-1124 A=P B=C: Goal (
+      A: Goal('zeros', zeros, (z,)): conjunct zeros(z) | B: post a goal to the suspension queue [source line 204]
+  tokens 1133-1133 A=P B=C: )
+      A: Goal('zeros', zeros, (z,)): conjunct zeros(z) | B: post a goal to the suspension queue [source line 204]
+  tokens 1140-1141 A=P B=C: Goal (
+      A: Goal('merge', merge, ( | B: post a goal to the suspension queue [source line 205]
+  tokens 1147-1148 A=R B=P: cons (
+      A: cons( | B: relation goal supplied to queue [source line 205]
+  tokens 1155-1155 A=R B=P: )
+      A: ) | B: relation goal supplied to queue [source line 205]
+  tokens 1161-1161 A=P B=C: )
+      A: , z, m)): close of the conjunct merge(<9>, z, m) | B: post a goal to the suspension queue [source line 205]
+  tokens 1168-1169 A=P B=C: Goal (
+      A: Goal('position', position, ( | B: post a goal to the suspension queue [source line 206]
+  tokens 1186-1186 A=P B=C: )
+      A: , m, i)): close of the conjunct position(9, m, i) | B: post a goal to the suspension queue [source line 206]
+  tokens 1189-1189 A=C B=H: <DEDENT>
+      A: q.run(): runs the ready goals | B: fixed harness operation: if st.k == 1: [source line 203]
+
+## extended/P15c.py: 601 tokens, agreement 551/601 (91.7%)
+  class  A      B
+  P      75     77
+  C      17     57
+  R      5      0
+  S      260    230
+  H      244    237
+  tokens 0-19 A=S B=C: from S . search import search , undo <NEWLINE> from S . suspend import Var , Que
+      A: from S.search import search, undo | B: import search and suspension/variable mechanisms [source line 36]
+  tokens 28-38 A=S B=C: binder = Queue ( ) <NEWLINE> trail = [ ] <NEWLINE>
+      A: binder = Queue(): used only for its bind, inside unify | B: initialize binder, trail and choice stack [source line 45]
+  tokens 39-43 A=H B=C: stack = [ ] <NEWLINE>
+      A: stack = []: passed to search only so its choice points can be register | B: initialize binder, trail and choice stack [source line 47]
+  tokens 44-48 A=R B=P: NIL = ( ) <NEWLINE>
+      A: NIL = (): defined and never used in this program (P15c has no sequence | B: line 48: NIL = ()
+  tokens 287-287 A=P B=S: <DEDENT>
+      A: def grant(p, q, g): its two facts, each a head unification, in order | B: resolution: recognize empty goal list [source line 81]
+  tokens 329-330 A=H B=P: <DEDENT> <DEDENT>
+      A: cp.relations(grant=grant) | B: line 90: if unify(g, q):
+  tokens 511-511 A=P B=H: <INDENT>
+      A: g = Var('g'): the query's unknown | B: fixed harness operation: if st.k == 1: [source line 118]
+  tokens 574-574 A=H B=C: <INDENT>
+      A: replay test and cp.answer | B: depth-first search directive [source line 122]
+  tokens 595-595 A=P B=H: <DEDENT>
+      A: break: the any-one query takes the first solution (committed: the sear | B: fixed harness operation: if not st.replay: [source line 123]
+  tokens 596-597 A=P B=C: break <NEWLINE>
+      A: break: the any-one query takes the first solution (committed: the sear | B: stop search after any one grant [source line 125]
+  tokens 598-598 A=H B=C: <DEDENT>
+      A: closing layout of the stage loop | B: depth-first search directive [source line 122]
+
+## extended/P16a.py: 804 tokens, agreement 706/804 (87.8%)
+  class  A      B
+  P      279    206
+  C      25     35
+  R      75     125
+  S      201    196
+  H      224    242
+  tokens 0-10 A=S B=C: from S . suspend import Var , Queue , deref <NEWLINE>
+      A: import of the listed S mechanism (suspension queue) | B: select phase-4 suspension queue and logic variables
+  tokens 201-201 A=H B=P: <DEDENT>
+      A: harness call | B: suite closing: equal: integer relation evaluator declaration
+  tokens 400-404 A=H B=S: <DEDENT> <DEDENT> <DEDENT> <DEDENT> <DEDENT>
+      A: Relation.__repr__: renders a relation for observe() and the printed re | B: suite closing: generic queued-relation adapter: __call__, line 93
+  tokens 429-429 A=P B=H: <DEDENT>
+      A: the problem's unknowns (x) | B: suite closing: held-relation rendering adapter, line 96
+  tokens 430-430 A=P B=S: <DEDENT>
+      A: the problem's unknowns (x) | B: suite closing: generic queued-relation adapter: Relation, line 76
+  tokens 431-470 A=P B=R: def x ( i ) : <NEWLINE> <INDENT> name = "x_%d" % i <NEWLINE> if name not in unkn
+      A: the problem's unknowns (x) | B: x unknown-name/identity encoding, line 100
+  tokens 556-557 A=H B=P: <DEDENT> <DEDENT>
+      A: output adapter: renders answers already computed | B: suite closing: fixed P16 arrival-order definition, line 115
+  tokens 566-570 A=P B=H: if failed : <NEWLINE> <INDENT>
+      A: the conjunction has no solution when a relation fails: decides what is | B: output adapter: render stored bindings or stored failure, line 120
+  tokens 665-683 A=P B=H: names = [ "x_%d" % i for i in range ( 1 , n + 1 ) ] <NEWLINE>
+      A: the query: the unknowns whose values are asked | B: names of already computed bindings to render
+  tokens 706-706 A=P B=H: ]
+      A: loop over the relations of stage 1 in the arrival order the problem fi | B: read this stage constant or instance parameter (separator follows argu
+  tokens 717-718 A=P B=R: Relation (
+      A: the relation of the stage (stage information) | B: construct a callable encoding of the posted relation
+  tokens 720-721 A=P B=R: , succ
+      A: the relation of the stage (stage information) | B: explicit evaluator argument added to held-relation encoding (rules 5, 
+  tokens 736-736 A=P B=R: )
+      A: the relation of the stage (stage information) | B: close callable relation encoding
+  tokens 739-739 A=H B=P: <DEDENT>
+      A: stage loop header / stage dispatch | B: suite closing: given stage relations or contributor partition, line 13
+  tokens 754-755 A=P B=R: Relation (
+      A: the relation of the stage (stage information) | B: construct a callable encoding of the posted relation
+  tokens 757-758 A=P B=R: , equal
+      A: the relation of the stage (stage information) | B: explicit evaluator argument added to held-relation encoding (rules 5, 
+  tokens 779-779 A=P B=R: )
+      A: the relation of the stage (stage information) | B: close callable relation encoding
+  tokens 782-782 A=C B=H: <DEDENT>
+      A: q.run(): runs the ready goals (explicit scheduling) | B: suite closing: fixed stage loop, stage dispatch or replay-output suppr
+
+## extended/P16b.py: 1157 tokens, agreement 991/1157 (85.7%)
+  class  A      B
+  P      493    363
+  C      56     65
+  R      127    198
+  S      201    230
+  H      280    301
+  tokens 0-10 A=S B=C: from S . suspend import Var , Queue , deref <NEWLINE>
+      A: import of the listed S mechanism (suspension queue) | B: select phase-4 suspension queue and logic variables
+  tokens 248-248 A=P B=R: <DEDENT>
+      A: evaluator plus: a place computed from the others, or the relation test | B: suite closing: plus: test which places are known (line 87)
+  tokens 316-316 A=H B=P: <DEDENT>
+      A: harness call | B: suite closing: plus: integer relation evaluator declaration
+  tokens 519-523 A=H B=S: <DEDENT> <DEDENT> <DEDENT> <DEDENT> <DEDENT>
+      A: Relation.__repr__: renders a relation for observe() and the printed re | B: suite closing: generic queued-relation adapter: __call__, line 117
+  tokens 548-548 A=P B=H: <DEDENT>
+      A: the problem's unknowns (x) | B: suite closing: held-relation rendering adapter, line 120
+  tokens 549-549 A=P B=S: <DEDENT>
+      A: the problem's unknowns (x) | B: suite closing: generic queued-relation adapter: Relation, line 100
+  tokens 550-589 A=P B=R: def x ( i ) : <NEWLINE> <INDENT> name = "x_%d" % i <NEWLINE> if name not in unkn
+      A: the problem's unknowns (x) | B: x unknown-name/identity encoding, line 124
+  tokens 590-622 A=P B=S: def unknown ( name ) : <NEWLINE> <INDENT> if name not in unknowns : <NEWLINE> <I
+      A: the problem's unknowns (unknown) | B: generic queued-relation adapter: unknown, line 132
+  tokens 623-623 A=H B=S: <DEDENT>
+      A: output adapter: renders answers already computed | B: suite closing: generic queued-relation adapter: unknown, line 132
+  tokens 631-661 A=P B=H: names = [ "x_%d" % i for i in range ( 1 , sizes [ "n" ] + 2 ) ] + [ "total" ] <N
+      A: the query: the unknowns whose values are asked | B: output adapter: render stored bindings or stored failure, line 140
+  tokens 729-730 A=P B=H: <DEDENT> <DEDENT>
+      A: contributor c's segment, i = (c-1)m+1 .. cm | B: suite closing: output adapter: render stored bindings or stored failur
+  tokens 774-775 A=P B=R: Relation (
+      A: the relation of the stage (succ(x_i, x_(i+1)), contributor c) | B: construct a callable encoding of the posted relation
+  tokens 777-778 A=P B=R: , succ
+      A: the relation of the stage (succ(x_i, x_(i+1)), contributor c) | B: explicit evaluator argument added to held-relation encoding (rules 5, 
+  tokens 793-793 A=P B=R: )
+      A: the relation of the stage (succ(x_i, x_(i+1)), contributor c) | B: close callable relation encoding
+  tokens 796-796 A=C B=P: <DEDENT>
+      A: q.run(): runs the ready goals (explicit scheduling) | B: suite closing: given contributor segment: contribute, line 153
+  tokens 859-859 A=H B=P: <DEDENT>
+      A: harness call | B: suite closing: given contributor segment: C4, line 171
+  tokens 921-925 A=H B=P: sizes [ "n" ] =
+      A: read of s.params / s.constants / s.replay | B: given stage relations or contributor partition, line 182
+  tokens 932-932 A=H B=P: <NEWLINE>
+      A: read of s.params / s.constants / s.replay | B: given stage relations or contributor partition, line 182
+  tokens 968-969 A=P B=R: Relation (
+      A: the relation of the stage (stage information) | B: construct a callable encoding of the posted relation
+  tokens 971-972 A=P B=R: , plus
+      A: the relation of the stage (stage information) | B: explicit evaluator argument added to held-relation encoding (rules 5, 
+  tokens 992-992 A=P B=R: )
+      A: the relation of the stage (stage information) | B: close callable relation encoding
+  tokens 999-1000 A=P B=R: Relation (
+      A: the relation of the stage (stage information) | B: construct a callable encoding of the posted relation
+  tokens 1002-1003 A=P B=R: , plus
+      A: the relation of the stage (stage information) | B: explicit evaluator argument added to held-relation encoding (rules 5, 
+  tokens 1025-1025 A=P B=R: )
+      A: the relation of the stage (stage information) | B: close callable relation encoding
+  tokens 1032-1033 A=P B=R: Relation (
+      A: the relation of the stage (stage information) | B: construct a callable encoding of the posted relation
+  tokens 1035-1036 A=P B=R: , plus
+      A: the relation of the stage (stage information) | B: explicit evaluator argument added to held-relation encoding (rules 5, 
+  tokens 1058-1058 A=P B=R: )
+      A: the relation of the stage (stage information) | B: close callable relation encoding
+  tokens 1065-1066 A=P B=R: Relation (
+      A: the relation of the stage (stage information) | B: construct a callable encoding of the posted relation
+  tokens 1068-1069 A=P B=R: , plus
+      A: the relation of the stage (stage information) | B: explicit evaluator argument added to held-relation encoding (rules 5, 
+  tokens 1091-1091 A=P B=R: )
+      A: the relation of the stage (stage information) | B: close callable relation encoding
+  tokens 1108-1109 A=P B=R: Relation (
+      A: the relation of the stage (stage information) | B: construct a callable encoding of the posted relation
+  tokens 1111-1112 A=P B=R: , equal
+      A: the relation of the stage (stage information) | B: explicit evaluator argument added to held-relation encoding (rules 5, 
+  tokens 1127-1127 A=P B=R: )
+      A: the relation of the stage (stage information) | B: close callable relation encoding
+  tokens 1130-1130 A=C B=H: <DEDENT>
+      A: q.run(): runs the ready goals (explicit scheduling) | B: suite closing: fixed stage loop, stage dispatch or replay-output suppr
+
+## extended/P16c.py: 942 tokens, agreement 778/942 (82.6%)
+  class  A      B
+  P      381    239
+  C      37     47
+  R      75     175
+  S      201    196
+  H      248    285
+  tokens 0-10 A=S B=C: from S . suspend import Var , Queue , deref <NEWLINE>
+      A: import of the listed S mechanism (suspension queue) | B: select phase-4 suspension queue and logic variables
+  tokens 205-205 A=H B=P: <DEDENT>
+      A: harness call | B: suite closing: equal: integer relation evaluator declaration
+  tokens 404-408 A=H B=S: <DEDENT> <DEDENT> <DEDENT> <DEDENT> <DEDENT>
+      A: Relation.__repr__: renders a relation for observe() and the printed re | B: suite closing: generic queued-relation adapter: __call__, line 96
+  tokens 433-433 A=P B=H: <DEDENT>
+      A: the problem's unknowns (x) | B: suite closing: held-relation rendering adapter, line 99
+  tokens 434-434 A=P B=S: <DEDENT>
+      A: the problem's unknowns (x) | B: suite closing: generic queued-relation adapter: Relation, line 79
+  tokens 435-474 A=P B=R: def x ( i ) : <NEWLINE> <INDENT> name = "x_%d" % i <NEWLINE> if name not in unkn
+      A: the problem's unknowns (x) | B: x unknown-name/identity encoding, line 103
+  tokens 562-600 A=P B=R: def y ( i ) : <NEWLINE> <INDENT> name = "y_%d" % i <NEWLINE> if name not in unkn
+      A: the problem's unknowns (y) | B: y unknown-name/identity encoding, line 122
+  tokens 601-601 A=H B=R: <DEDENT>
+      A: output adapter: renders answers already computed | B: suite closing: y unknown-name/identity encoding, line 122
+  tokens 610-614 A=P B=H: if failed : <NEWLINE> <INDENT>
+      A: the conjunction has no solution when a relation fails: decides what is | B: output adapter: render stored bindings or stored failure, line 131
+  tokens 709-744 A=P B=H: names = [ "x_%d" % i for i in range ( 1 , n + 1 ) ] + [ "y_%d" % i for i in rang
+      A: the query: the unknowns whose values are asked | B: names of already computed bindings to render
+  tokens 767-767 A=P B=H: ]
+      A: loop over the relations of stage 1 in the arrival order the problem fi | B: read this stage constant or instance parameter (separator follows argu
+  tokens 778-779 A=P B=R: Relation (
+      A: the relation of the stage (stage information) | B: construct a callable encoding of the posted relation
+  tokens 781-782 A=P B=R: , succ
+      A: the relation of the stage (stage information) | B: explicit evaluator argument added to held-relation encoding (rules 5, 
+  tokens 797-797 A=P B=R: )
+      A: the relation of the stage (stage information) | B: close callable relation encoding
+  tokens 814-814 A=P B=H: ]
+      A: loop over the relations of stage 1 in the arrival order the problem fi | B: read this stage constant or instance parameter (separator follows argu
+  tokens 825-826 A=P B=R: Relation (
+      A: the relation of the stage (stage information) | B: construct a callable encoding of the posted relation
+  tokens 828-829 A=P B=R: , succ
+      A: the relation of the stage (stage information) | B: explicit evaluator argument added to held-relation encoding (rules 5, 
+  tokens 844-844 A=P B=R: )
+      A: the relation of the stage (stage information) | B: close callable relation encoding
+  tokens 847-847 A=H B=P: <DEDENT>
+      A: stage loop header / stage dispatch | B: suite closing: given stage relations or contributor partition, line 14
+  tokens 862-863 A=P B=R: Relation (
+      A: the relation of the stage (stage information) | B: construct a callable encoding of the posted relation
+  tokens 865-866 A=P B=R: , equal
+      A: the relation of the stage (stage information) | B: explicit evaluator argument added to held-relation encoding (rules 5, 
+  tokens 881-881 A=P B=R: )
+      A: the relation of the stage (stage information) | B: close callable relation encoding
+  tokens 898-899 A=P B=R: Relation (
+      A: the relation of the stage (stage information) | B: construct a callable encoding of the posted relation
+  tokens 901-902 A=P B=R: , equal
+      A: the relation of the stage (stage information) | B: explicit evaluator argument added to held-relation encoding (rules 5, 
+  tokens 917-917 A=P B=R: )
+      A: the relation of the stage (stage information) | B: close callable relation encoding
+  tokens 920-920 A=C B=H: <DEDENT>
+      A: q.run(): runs the ready goals (explicit scheduling) | B: suite closing: fixed stage loop, stage dispatch or replay-output suppr
+
+## extended/P16d.py: 942 tokens, agreement 778/942 (82.6%)
+  class  A      B
+  P      381    239
+  C      37     47
+  R      75     175
+  S      201    196
+  H      248    285
+  tokens 0-10 A=S B=C: from S . suspend import Var , Queue , deref <NEWLINE>
+      A: import of the listed S mechanism (suspension queue) | B: select phase-4 suspension queue and logic variables
+  tokens 205-205 A=H B=P: <DEDENT>
+      A: harness call | B: suite closing: equal: integer relation evaluator declaration
+  tokens 404-408 A=H B=S: <DEDENT> <DEDENT> <DEDENT> <DEDENT> <DEDENT>
+      A: Relation.__repr__: renders a relation for observe() and the printed re | B: suite closing: generic queued-relation adapter: __call__, line 98
+  tokens 433-433 A=P B=H: <DEDENT>
+      A: the problem's unknowns (x) | B: suite closing: held-relation rendering adapter, line 101
+  tokens 434-434 A=P B=S: <DEDENT>
+      A: the problem's unknowns (x) | B: suite closing: generic queued-relation adapter: Relation, line 81
+  tokens 435-474 A=P B=R: def x ( i ) : <NEWLINE> <INDENT> name = "x_%d" % i <NEWLINE> if name not in unkn
+      A: the problem's unknowns (x) | B: x unknown-name/identity encoding, line 105
+  tokens 562-600 A=P B=R: def y ( i ) : <NEWLINE> <INDENT> name = "y_%d" % i <NEWLINE> if name not in unkn
+      A: the problem's unknowns (y) | B: y unknown-name/identity encoding, line 124
+  tokens 601-601 A=H B=R: <DEDENT>
+      A: output adapter: renders answers already computed | B: suite closing: y unknown-name/identity encoding, line 124
+  tokens 610-614 A=P B=H: if failed : <NEWLINE> <INDENT>
+      A: the conjunction has no solution when a relation fails: decides what is | B: output adapter: render stored bindings or stored failure, line 133
+  tokens 709-744 A=P B=H: names = [ "x_%d" % i for i in range ( 1 , n + 1 ) ] + [ "y_%d" % i for i in rang
+      A: the query: the unknowns whose values are asked | B: names of already computed bindings to render
+  tokens 767-767 A=P B=H: ]
+      A: loop over the relations of stage 1 in the arrival order the problem fi | B: read this stage constant or instance parameter (separator follows argu
+  tokens 778-779 A=P B=R: Relation (
+      A: the relation of the stage (stage information) | B: construct a callable encoding of the posted relation
+  tokens 781-782 A=P B=R: , succ
+      A: the relation of the stage (stage information) | B: explicit evaluator argument added to held-relation encoding (rules 5, 
+  tokens 797-797 A=P B=R: )
+      A: the relation of the stage (stage information) | B: close callable relation encoding
+  tokens 814-814 A=P B=H: ]
+      A: loop over the relations of stage 1 in the arrival order the problem fi | B: read this stage constant or instance parameter (separator follows argu
+  tokens 825-826 A=P B=R: Relation (
+      A: the relation of the stage (stage information) | B: construct a callable encoding of the posted relation
+  tokens 828-829 A=P B=R: , succ
+      A: the relation of the stage (stage information) | B: explicit evaluator argument added to held-relation encoding (rules 5, 
+  tokens 844-844 A=P B=R: )
+      A: the relation of the stage (stage information) | B: close callable relation encoding
+  tokens 847-847 A=H B=P: <DEDENT>
+      A: stage loop header / stage dispatch | B: suite closing: given stage relations or contributor partition, line 14
+  tokens 862-863 A=P B=R: Relation (
+      A: the relation of the stage (stage information) | B: construct a callable encoding of the posted relation
+  tokens 865-866 A=P B=R: , equal
+      A: the relation of the stage (stage information) | B: explicit evaluator argument added to held-relation encoding (rules 5, 
+  tokens 881-881 A=P B=R: )
+      A: the relation of the stage (stage information) | B: close callable relation encoding
+  tokens 898-899 A=P B=R: Relation (
+      A: the relation of the stage (stage information) | B: construct a callable encoding of the posted relation
+  tokens 901-902 A=P B=R: , equal
+      A: the relation of the stage (stage information) | B: explicit evaluator argument added to held-relation encoding (rules 5, 
+  tokens 917-917 A=P B=R: )
+      A: the relation of the stage (stage information) | B: close callable relation encoding
+  tokens 920-920 A=C B=H: <DEDENT>
+      A: q.run(): runs the ready goals (explicit scheduling) | B: suite closing: fixed stage loop, stage dispatch or replay-output suppr
+
+## extended/P16d2.py: 896 tokens, agreement 737/896 (82.3%)
+  class  A      B
+  P      365    228
+  C      31     41
+  R      75     170
+  S      201    196
+  H      224    261
+  tokens 0-10 A=S B=C: from S . suspend import Var , Queue , deref <NEWLINE>
+      A: import of the listed S mechanism (suspension queue) | B: select phase-4 suspension queue and logic variables
+  tokens 197-197 A=H B=P: <DEDENT>
+      A: harness call | B: suite closing: equal: integer relation evaluator declaration
+  tokens 396-400 A=H B=S: <DEDENT> <DEDENT> <DEDENT> <DEDENT> <DEDENT>
+      A: Relation.__repr__: renders a relation for observe() and the printed re | B: suite closing: generic queued-relation adapter: __call__, line 89
+  tokens 425-425 A=P B=H: <DEDENT>
+      A: the problem's unknowns (x) | B: suite closing: held-relation rendering adapter, line 92
+  tokens 426-426 A=P B=S: <DEDENT>
+      A: the problem's unknowns (x) | B: suite closing: generic queued-relation adapter: Relation, line 72
+  tokens 427-466 A=P B=R: def x ( i ) : <NEWLINE> <INDENT> name = "x_%d" % i <NEWLINE> if name not in unkn
+      A: the problem's unknowns (x) | B: x unknown-name/identity encoding, line 96
+  tokens 554-592 A=P B=R: def y ( i ) : <NEWLINE> <INDENT> name = "y_%d" % i <NEWLINE> if name not in unkn
+      A: the problem's unknowns (y) | B: y unknown-name/identity encoding, line 115
+  tokens 593-593 A=H B=R: <DEDENT>
+      A: output adapter: renders answers already computed | B: suite closing: y unknown-name/identity encoding, line 115
+  tokens 602-606 A=P B=H: if failed : <NEWLINE> <INDENT>
+      A: the conjunction has no solution when a relation fails: decides what is | B: output adapter: render stored bindings or stored failure, line 124
+  tokens 701-736 A=P B=H: names = [ "x_%d" % i for i in range ( 1 , n + 1 ) ] + [ "y_%d" % i for i in rang
+      A: the query: the unknowns whose values are asked | B: names of already computed bindings to render
+  tokens 759-759 A=P B=H: ]
+      A: loop over the relations of stage 1 in the arrival order the problem fi | B: read this stage constant or instance parameter (separator follows argu
+  tokens 770-771 A=P B=R: Relation (
+      A: the relation of the stage (stage information) | B: construct a callable encoding of the posted relation
+  tokens 773-774 A=P B=R: , succ
+      A: the relation of the stage (stage information) | B: explicit evaluator argument added to held-relation encoding (rules 5, 
+  tokens 789-789 A=P B=R: )
+      A: the relation of the stage (stage information) | B: close callable relation encoding
+  tokens 806-806 A=P B=H: ]
+      A: loop over the relations of stage 1 in the arrival order the problem fi | B: read this stage constant or instance parameter (separator follows argu
+  tokens 817-818 A=P B=R: Relation (
+      A: the relation of the stage (stage information) | B: construct a callable encoding of the posted relation
+  tokens 820-821 A=P B=R: , succ
+      A: the relation of the stage (stage information) | B: explicit evaluator argument added to held-relation encoding (rules 5, 
+  tokens 836-836 A=P B=R: )
+      A: the relation of the stage (stage information) | B: close callable relation encoding
+  tokens 839-839 A=H B=P: <DEDENT>
+      A: stage loop header / stage dispatch | B: suite closing: given stage relations or contributor partition, line 13
+  tokens 854-855 A=P B=R: Relation (
+      A: the relation of the stage (stage information) | B: construct a callable encoding of the posted relation
+  tokens 857-858 A=P B=R: , equal
+      A: the relation of the stage (stage information) | B: explicit evaluator argument added to held-relation encoding (rules 5, 
+  tokens 871-871 A=P B=R: )
+      A: the relation of the stage (stage information) | B: close callable relation encoding
+  tokens 874-874 A=C B=H: <DEDENT>
+      A: q.run(): runs the ready goals (explicit scheduling) | B: suite closing: fixed stage loop, stage dispatch or replay-output suppr
+
+## stdlib-concurrency/P14a.py: 429 tokens, agreement 376/429 (87.6%)
+  class  A      B
+  P      171    178
+  C      85     117
+  R      21     0
+  S      0      0
+  H      152    134
+  tokens 64-68 A=H B=C: processes = [ ] <NEWLINE>
+      A: structure or update whose only effect is what observe() reads (registr | B: module: Assign processes = []
+  tokens 162-169 A=R B=P: if r not in known : <NEWLINE> <INDENT>
+      A: test of which places are known / verdict that the relation must wait | B: run: If if r not in known:                                  #    if r 
+  tokens 180-180 A=R B=P: <DEDENT>
+      A: test of which places are known / verdict that the relation must wait | B: run: If if r not in known:                                  #    if r 
+  tokens 203-214 A=R B=P: else : <NEWLINE> <INDENT> failed . append ( message ) <NEWLINE> <DEDENT>
+      A: explicit case the problem does not give: no case of run holds | B: run: If elif isinstance(message, tuple) and len(message) == 2 and mess
+  tokens 225-236 A=P B=C: def counter ( ) : <NEWLINE> <INDENT> while True : <NEWLINE> <INDENT>
+      A: the counter as a process over its messages (recursion of run over the  | B: counter: definition header and envelope
+  tokens 252-257 A=H B=C: processes . clear ( ) <NEWLINE>
+      A: structure or update whose only effect is what observe() reads (registr | B: counter: Expr processes.clear()
+  tokens 278-279 A=P B=C: <DEDENT> <DEDENT>
+      A: the counter as a process over its messages (recursion of run over the  | B: counter: While while True:
+  tokens 376-382 A=H B=C: processes . append ( process ) <NEWLINE>
+      A: structure or update whose only effect is what observe() reads (registr | B: module: Expr processes.append(process)
+
+## stdlib-concurrency/P14b.py: 446 tokens, agreement 392/446 (87.9%)
+  class  A      B
+  P      173    179
+  C      90     123
+  R      21     0
+  S      0      0
+  H      162    144
+  tokens 58-62 A=H B=C: processes = [ ] <NEWLINE>
+      A: structure or update whose only effect is what observe() reads (registr | B: module: Assign processes = []
+  tokens 156-163 A=R B=P: if r not in known : <NEWLINE> <INDENT>
+      A: test of which places are known / verdict that the relation must wait | B: run: If if r not in known:                                  #    if r 
+  tokens 174-174 A=R B=P: <DEDENT>
+      A: test of which places are known / verdict that the relation must wait | B: run: If if r not in known:                                  #    if r 
+  tokens 197-208 A=R B=P: else : <NEWLINE> <INDENT> failed . append ( message ) <NEWLINE> <DEDENT>
+      A: explicit case the problem does not give: no case of run holds | B: run: If elif isinstance(message, tuple) and len(message) == 2 and mess
+  tokens 219-230 A=P B=C: def counter ( ) : <NEWLINE> <INDENT> while True : <NEWLINE> <INDENT>
+      A: the counter as a process over its messages (recursion of run over the  | B: counter: definition header and envelope
+  tokens 246-251 A=H B=C: processes . clear ( ) <NEWLINE>
+      A: structure or update whose only effect is what observe() reads (registr | B: counter: Expr processes.clear()
+  tokens 272-273 A=P B=C: <DEDENT> <DEDENT>
+      A: the counter as a process over its messages (recursion of run over the  | B: counter: While while True:
+  tokens 370-376 A=H B=C: processes . append ( process ) <NEWLINE>
+      A: structure or update whose only effect is what observe() reads (registr | B: module: Expr processes.append(process)
+  tokens 428-428 A=P B=C: END
+      A: encoding of <> as () | B: module: Expr send(END)
+
+## stdlib-concurrency/P14c.py: 441 tokens, agreement 388/441 (88.0%)
+  class  A      B
+  P      183    190
+  C      85     117
+  R      21     0
+  S      0      0
+  H      152    134
+  tokens 76-80 A=H B=C: processes = [ ] <NEWLINE>
+      A: structure or update whose only effect is what observe() reads (registr | B: module: Assign processes = []
+  tokens 174-181 A=R B=P: if r not in known : <NEWLINE> <INDENT>
+      A: test of which places are known / verdict that the relation must wait | B: run: If if r not in known:                                  #    if r 
+  tokens 192-192 A=R B=P: <DEDENT>
+      A: test of which places are known / verdict that the relation must wait | B: run: If if r not in known:                                  #    if r 
+  tokens 215-226 A=R B=P: else : <NEWLINE> <INDENT> failed . append ( message ) <NEWLINE> <DEDENT>
+      A: explicit case the problem does not give: no case of run holds | B: run: If elif isinstance(message, tuple) and len(message) == 2 and mess
+  tokens 237-248 A=P B=C: def counter ( ) : <NEWLINE> <INDENT> while True : <NEWLINE> <INDENT>
+      A: the counter as a process over its messages (recursion of run over the  | B: counter: definition header and envelope
+  tokens 264-269 A=H B=C: processes . clear ( ) <NEWLINE>
+      A: structure or update whose only effect is what observe() reads (registr | B: counter: Expr processes.clear()
+  tokens 290-291 A=P B=C: <DEDENT> <DEDENT>
+      A: the counter as a process over its messages (recursion of run over the  | B: counter: While while True:
+  tokens 388-394 A=H B=C: processes . append ( process ) <NEWLINE>
+      A: structure or update whose only effect is what observe() reads (registr | B: module: Expr processes.append(process)
+
+## stdlib-concurrency/P15b.py: 1394 tokens, agreement 1251/1394 (89.7%)
+  class  A      B
+  P      530    629
+  C      18     21
+  R      230    121
+  S      435    437
+  H      181    186
+  tokens 0-2 A=S B=C: import threading <NEWLINE>
+      A: import threading (used by the program's suspension layer) | B: import threading (external mechanism) [source line 43]
+  tokens 43-43 A=H B=S: <DEDENT>
+      A: Unknown.__repr__: rendering for observe() | B: threaded relation store: condition and named unknowns [source line 57]
+  tokens 57-57 A=P B=H: <DEDENT>
+      A: class Cell with __init__: <h> ++ t, its tail a sequence or an unknown | B: output adapter __repr__ [source line 60]
+  tokens 58-58 A=P B=S: <DEDENT>
+      A: class Cell with __init__: <h> ++ t, its tail a sequence or an unknown | B: threaded relation store: condition and named unknowns [source line 54]
+  tokens 88-88 A=H B=P: <DEDENT>
+      A: Cell.__repr__: rendering for observe() | B: Cell: constructor of sequence head and tail [source line 67]
+  tokens 110-110 A=P B=H: <DEDENT>
+      A: NIL = (): <> | B: output adapter __repr__ [source line 70]
+  tokens 252-252 A=R B=S: <DEDENT>
+      A: def sequence(seq): conversion of a given tuple into cells | B: threaded relation store: value lookup and fresh unknown creation [sour
+  tokens 253-287 A=R B=P: def sequence ( seq ) : <NEWLINE> <INDENT> t = NIL <NEWLINE> for e in reversed ( 
+      A: def sequence(seq): conversion of a given tuple into cells | B: line 98: def sequence(seq):
+  tokens 298-312 A=R B=P: <INDENT> va , vb = place ( a ) , place ( b ) <NEWLINE>
+      A: va, vb = place(...); if both known: | B: line 106: def equal(a, b):
+  tokens 325-325 A=P B=R: <INDENT>
+      A: return ([], []) if va == vb else False: test of the fully known relati | B: evaluator: knownness tests or waiting verdict (rule 19) [source line 1
+  tokens 353-353 A=P B=R: <INDENT>
+      A: return [(b, va)], []: computing b | B: evaluator: knownness tests or waiting verdict (rule 19) [source line 1
+  tokens 374-374 A=P B=R: <INDENT>
+      A: return [(a, vb)], []: computing a | B: evaluator: knownness tests or waiting verdict (rule 19) [source line 1
+  tokens 403-424 A=R B=P: <INDENT> va , vb , vc = place ( a ) , place ( b ) , place ( c ) <NEWLINE>
+      A: va, vb, vc = place(...); if va and vb known: | B: line 120: def plus(a, b, c):
+  tokens 444-444 A=P B=R: <INDENT>
+      A: return [(c, va + vb)], [] | B: evaluator: knownness tests or waiting verdict (rule 19) [source line 1
+  tokens 459-459 A=P B=R: <DEDENT>
+      A: return ([], []) if va + vb == vc else False | B: evaluator: knownness tests or waiting verdict (rule 19) [source line 1
+  tokens 490-490 A=P B=R: <INDENT>
+      A: return [(b, vc - va)], [] | B: evaluator: knownness tests or waiting verdict (rule 19) [source line 1
+  tokens 518-518 A=P B=R: <INDENT>
+      A: return [(a, vc - vb)], [] | B: evaluator: knownness tests or waiting verdict (rule 19) [source line 1
+  tokens 607-614 A=R B=P: <INDENT> va = place ( a ) <NEWLINE>
+      A: va = place(a); if va is None: return None | B: line 144: def merge(a, b, m):
+  tokens 625-625 A=P B=R: <DEDENT>
+      A: merge case 1: if va == NIL: return equal(m, b) | B: evaluator: knownness tests or waiting verdict (rule 19) [source line 1
+  tokens 641-648 A=R B=P: <DEDENT> vb = place ( b ) <NEWLINE>
+      A: vb = place(b); if vb is None: return None | B: line 151: if va == NIL:
+  tokens 659-659 A=P B=R: <DEDENT>
+      A: merge case 2: if vb == NIL: return equal(m, a) | B: evaluator: knownness tests or waiting verdict (rule 19) [source line 1
+  tokens 717-717 A=P B=C: return
+      A: merge case 3: guard vb != NIL; head m = <h> ++ rest; body merge(a's ta | B: commit to merge case 3, preventing case 4 [source line 163]
+  tokens 738-738 A=P B=C: <NEWLINE>
+      A: merge case 3: guard vb != NIL; head m = <h> ++ rest; body merge(a's ta | B: commit to merge case 3, preventing case 4 [source line 163]
+  tokens 808-815 A=R B=P: <INDENT> vm = place ( m ) <NEWLINE>
+      A: vm = place(m); if vm is None: return None | B: line 171: def position(e, m, i):
+  tokens 827-836 A=R B=P: if vm == NIL : <NEWLINE> <INDENT> return False <NEWLINE>
+      A: if vm == NIL: return False (no case holds of <>) | B: line 177: if vm == NIL:
+  tokens 904-905 A=H B=P: <DEDENT> <DEDENT>
+      A: cp.relations(...) | B: line 181: if vm.head != e:
+  tokens 1245-1246 A=H B=S: <DEDENT> <DEDENT>
+      A: def report(): header | B: threaded scheduler settle [source line 236]
+  tokens 1253-1257 A=R B=H: <INDENT> if failed : <NEWLINE>
+      A: if failed: decides that none is reported | B: output adapter report [source line 240]
+  tokens 1266-1267 A=R B=H: return <NEWLINE>
+      A: return (of the same branch) | B: output adapter report [source line 243]
+  tokens 1319-1319 A=C B=H: <INDENT>
+      A: pose( : the layer's call that gives the goal a thread | B: fixed harness operation: if st.k == 1: [source line 250]
+  tokens 1339-1341 A=R B=P: , sequence (
+      A: , sequence( | B: posed relation and its arguments [source line 252]
+  tokens 1348-1348 A=R B=P: )
+      A: ) | B: posed relation and its arguments [source line 252]
+  tokens 1375-1375 A=C B=H: <DEDENT>
+      A: settle(): main waits for the relation threads | B: fixed harness operation: if st.k == 1: [source line 250]
+
+## stdlib-concurrency/P15b2.py: 1394 tokens, agreement 1252/1394 (89.8%)
+  class  A      B
+  P      531    629
+  C      18     21
+  R      229    121
+  S      435    437
+  H      181    186
+  tokens 0-2 A=S B=C: import threading <NEWLINE>
+      A: import threading (used by the program's suspension layer) | B: import threading (external mechanism) [source line 43]
+  tokens 43-43 A=H B=S: <DEDENT>
+      A: Unknown.__repr__: rendering for observe() | B: threaded relation store: condition and named unknowns [source line 57]
+  tokens 57-57 A=P B=H: <DEDENT>
+      A: class Cell with __init__: <h> ++ t, its tail a sequence or an unknown | B: output adapter __repr__ [source line 60]
+  tokens 58-58 A=P B=S: <DEDENT>
+      A: class Cell with __init__: <h> ++ t, its tail a sequence or an unknown | B: threaded relation store: condition and named unknowns [source line 54]
+  tokens 88-88 A=H B=P: <DEDENT>
+      A: Cell.__repr__: rendering for observe() | B: Cell: constructor of sequence head and tail [source line 67]
+  tokens 110-110 A=P B=H: <DEDENT>
+      A: NIL = (): <> | B: output adapter __repr__ [source line 70]
+  tokens 252-252 A=R B=S: <DEDENT>
+      A: def sequence(seq): conversion of a given tuple into cells | B: threaded relation store: value lookup and fresh unknown creation [sour
+  tokens 253-287 A=R B=P: def sequence ( seq ) : <NEWLINE> <INDENT> t = NIL <NEWLINE> for e in reversed ( 
+      A: def sequence(seq): conversion of a given tuple into cells | B: line 98: def sequence(seq):
+  tokens 298-312 A=R B=P: <INDENT> va , vb = place ( a ) , place ( b ) <NEWLINE>
+      A: va, vb = place(...); if both known: | B: line 106: def equal(a, b):
+  tokens 325-325 A=P B=R: <INDENT>
+      A: return ([], []) if va == vb else False: test of the fully known relati | B: evaluator: knownness tests or waiting verdict (rule 19) [source line 1
+  tokens 353-353 A=P B=R: <INDENT>
+      A: return [(b, va)], []: computing b | B: evaluator: knownness tests or waiting verdict (rule 19) [source line 1
+  tokens 374-374 A=P B=R: <INDENT>
+      A: return [(a, vb)], []: computing a | B: evaluator: knownness tests or waiting verdict (rule 19) [source line 1
+  tokens 403-424 A=R B=P: <INDENT> va , vb , vc = place ( a ) , place ( b ) , place ( c ) <NEWLINE>
+      A: va, vb, vc = place(...); if va and vb known: | B: line 120: def plus(a, b, c):
+  tokens 444-444 A=P B=R: <INDENT>
+      A: return [(c, va + vb)], [] | B: evaluator: knownness tests or waiting verdict (rule 19) [source line 1
+  tokens 459-459 A=P B=R: <DEDENT>
+      A: return ([], []) if va + vb == vc else False | B: evaluator: knownness tests or waiting verdict (rule 19) [source line 1
+  tokens 490-490 A=P B=R: <INDENT>
+      A: return [(b, vc - va)], [] | B: evaluator: knownness tests or waiting verdict (rule 19) [source line 1
+  tokens 518-518 A=P B=R: <INDENT>
+      A: return [(a, vc - vb)], [] | B: evaluator: knownness tests or waiting verdict (rule 19) [source line 1
+  tokens 607-614 A=R B=P: <INDENT> va = place ( a ) <NEWLINE>
+      A: va = place(a); if va is None: return None | B: line 144: def merge(a, b, m):
+  tokens 625-625 A=P B=R: <DEDENT>
+      A: merge case 1: if va == NIL: return equal(m, b) | B: evaluator: knownness tests or waiting verdict (rule 19) [source line 1
+  tokens 641-648 A=R B=P: <DEDENT> vb = place ( b ) <NEWLINE>
+      A: vb = place(b); if vb is None: return None | B: line 151: if va == NIL:
+  tokens 659-659 A=P B=R: <DEDENT>
+      A: merge case 2: if vb == NIL: return equal(m, a) | B: evaluator: knownness tests or waiting verdict (rule 19) [source line 1
+  tokens 717-717 A=P B=C: return
+      A: merge case 3: guard vb != NIL; head m = <h> ++ rest; body merge(a's ta | B: commit to merge case 3, preventing case 4 [source line 163]
+  tokens 738-738 A=P B=C: <NEWLINE>
+      A: merge case 3: guard vb != NIL; head m = <h> ++ rest; body merge(a's ta | B: commit to merge case 3, preventing case 4 [source line 163]
+  tokens 808-815 A=R B=P: <INDENT> vm = place ( m ) <NEWLINE>
+      A: vm = place(m); if vm is None: return None | B: line 171: def position(e, m, i):
+  tokens 827-836 A=R B=P: if vm == NIL : <NEWLINE> <INDENT> return False <NEWLINE>
+      A: if vm == NIL: return False (no case holds of <>) | B: line 177: if vm == NIL:
+  tokens 904-905 A=H B=P: <DEDENT> <DEDENT>
+      A: cp.relations(...) | B: line 181: if vm.head != e:
+  tokens 1245-1246 A=H B=S: <DEDENT> <DEDENT>
+      A: def report(): header | B: threaded scheduler settle [source line 236]
+  tokens 1253-1257 A=R B=H: <INDENT> if failed : <NEWLINE>
+      A: if failed: decides that none is reported | B: output adapter report [source line 240]
+  tokens 1266-1267 A=R B=H: return <NEWLINE>
+      A: return (of the same branch) | B: output adapter report [source line 243]
+  tokens 1319-1319 A=C B=H: <INDENT>
+      A: pose( : the layer's call that gives the goal a thread | B: fixed harness operation: if st.k == 1: [source line 250]
+  tokens 1338-1339 A=R B=P: sequence (
+      A: sequence( | B: posed relation and its arguments [source line 252]
+  tokens 1346-1346 A=R B=P: )
+      A: ) | B: posed relation and its arguments [source line 252]
+  tokens 1375-1375 A=C B=H: <DEDENT>
+      A: settle(): main waits for the relation threads | B: fixed harness operation: if st.k == 1: [source line 250]
+
+## stdlib-concurrency/P15c.py: 216 tokens, agreement 195/216 (90.3%)
+  class  A      B
+  P      51     45
+  C      79     88
+  R      12     9
+  S      0      0
+  H      74     74
+  tokens 19-23 A=R B=P: known = { } <NEWLINE>
+      A: known = {}: the store through which the request threads give g back to | B: line 36: known = {}
+  tokens 38-38 A=C B=R: <INDENT>
+      A: if resource.acquire(blocking=False): the arbitration, committed (never | B: request helper introduced to arbitrate two grant facts [source line 40
+  tokens 50-50 A=P B=C: <INDENT>
+      A: known['g'] = p: g is the granted requester (the fact's conclusion) | B: commit to first successful nonblocking lock acquisition [source line 4
+  tokens 58-58 A=P B=C: <DEDENT>
+      A: def grant(p, q): header | B: commit to first successful nonblocking lock acquisition [source line 4
+  tokens 59-59 A=P B=R: <DEDENT>
+      A: def grant(p, q): header | B: request helper introduced to arbitrate two grant facts [source line 40
+  tokens 69-69 A=C B=P: <INDENT>
+      A: requests = [threading.Thread(target=request, args= | B: line 47: def grant(p, q):
+  tokens 83-86 A=P B=C: ( p , )
+      A: (p,): fact 1, the request from p | B: create, start and join one thread per request [source line 51]
+  tokens 99-102 A=P B=C: ( q , )
+      A: (q,): fact 2, the request from q | B: create, start and join one thread per request [source line 52]
+  tokens 133-133 A=P B=C: <DEDENT>
+      A: return known.get('g'): grant's result g | B: create, start and join one thread per request [source line 55]
+  tokens 142-142 A=H B=P: <DEDENT>
+      A: cp.relations(grant=grant) | B: line 47: def grant(p, q):
+  tokens 176-176 A=P B=H: <INDENT>
+      A: query: g = grant( | B: fixed harness operation: if st.k == 1: [source line 63]
+
+## stdlib-concurrency/P15d.py: 565 tokens, agreement 502/565 (88.8%)
+  class  A      B
+  P      145    163
+  C      191    206
+  R      36     0
+  S      0      0
+  H      193    196
+  tokens 41-45 A=R B=P: failed = [ ] <NEWLINE>
+      A: failed = []: the record of releases outside the definition | B: line 54: failed = []
+  tokens 86-86 A=C B=P: <INDENT>
+      A: with changed: | B: line 62: def request(p):
+  tokens 91-91 A=P B=C: <INDENT>
+      A: if holder is None: holder becomes p; else: queue becomes queue ++ <p> | B: request/release synchronization and thread scheduling [source line 66]
+  tokens 170-170 A=C B=P: <DEDENT>
+      A: busy -= 1; notify_all | B: line 69: else:
+  tokens 184-184 A=P B=C: <DEDENT>
+      A: def release(p): header | B: request/release synchronization and thread scheduling [source line 66]
+  tokens 193-193 A=C B=P: <INDENT>
+      A: with changed: | B: line 80: def release(p):
+  tokens 198-198 A=R B=C: <INDENT>
+      A: if holder != p: failed.append(...): a case the problem does not give | B: request/release synchronization and thread scheduling [source line 85]
+  tokens 199-219 A=R B=P: if state [ "holder" ] != p : <NEWLINE> <INDENT> failed . append ( ( "release" , 
+      A: if holder != p: failed.append(...): a case the problem does not give | B: line 86: if state["holder"] != p:
+  tokens 289-289 A=C B=P: <DEDENT>
+      A: changed.notify_all(): wakes the waiting request | B: line 90: else:
+  tokens 296-296 A=H B=C: <DEDENT>
+      A: cp.relations(...) | B: request/release synchronization and thread scheduling [source line 85]
+  tokens 297-297 A=H B=P: <DEDENT>
+      A: cp.relations(...) | B: line 80: def release(p):
+  tokens 383-384 A=H B=C: <DEDENT> <DEDENT>
+      A: def atom(x): output adapter | B: wait until request threads settle [source line 109]
+  tokens 412-415 A=H B=C: with changed : <NEWLINE>
+      A: def report(): header and its with changed: (only to read what is print | B: lock while observing named quantities [source line 119]
+  tokens 416-416 A=R B=C: <INDENT>
+      A: if failed: decides whether a solution or none is reported | B: lock while observing named quantities [source line 119]
+  tokens 417-420 A=R B=H: if failed : <NEWLINE>
+      A: if failed: decides whether a solution or none is reported | B: output adapter report [source line 120]
+  tokens 429-432 A=R B=H: <DEDENT> else : <NEWLINE>
+      A: else: of the same test | B: output adapter report [source line 120]
+  tokens 469-469 A=H B=C: <DEDENT>
+      A: stage loop header; if st.k == 1: | B: lock while observing named quantities [source line 119]
+  tokens 495-495 A=P B=H: <INDENT>
+      A: stage 1: pose( (A requests, as a thread) | B: fixed harness operation: if st.k == 1: [source line 127]
+  tokens 496-497 A=P B=C: pose (
+      A: stage 1: pose( (A requests, as a thread) | B: launch stage 1 request thread [source line 128]
+  tokens 504-505 A=P B=C: ) <NEWLINE>
+      A: close | B: launch stage 1 request thread [source line 128]
+  tokens 515-515 A=P B=H: <INDENT>
+      A: stage 2: pose( | B: fixed harness operation: elif st.k == 2: [source line 129]
+  tokens 516-517 A=P B=C: pose (
+      A: stage 2: pose( | B: launch stage 2 request thread [source line 130]
+  tokens 524-525 A=P B=C: ) <NEWLINE>
+      A: close | B: launch stage 2 request thread [source line 130]
+  tokens 535-535 A=P B=H: <INDENT>
+      A: stage 3: release( | B: fixed harness operation: elif st.k == 3: [source line 131]
+  tokens 546-546 A=C B=H: <DEDENT>
+      A: settle(): main waits for the request threads | B: fixed harness operation: elif st.k == 3: [source line 131]
+
+## stdlib-concurrency/P16b.py: 1131 tokens, agreement 1030/1131 (91.1%)
+  class  A      B
+  P      396    378
+  C      45     23
+  R      138    137
+  S      317    334
+  H      235    259
+  tokens 261-261 A=P B=R: <DEDENT>
+      A: evaluator plus: a place computed from the others, or the relation test | B: suite closing: plus: test which places are known (line 104)
+  tokens 329-329 A=H B=P: <DEDENT>
+      A: harness call | B: suite closing: plus: integer relation evaluator declaration
+  tokens 347-362 A=R B=S: EVALUATOR = { "succ" : succ , "=" : equal , "+" : plus } <NEWLINE>
+      A: table binding the problem's relation names to their evaluators | B: generic relation store state/dispatch: EVALUATOR
+  tokens 654-654 A=P B=C: <DEDENT>
+      A: the problem's unknowns (x) | B: suite closing: threading lock around shared store mutation
+  tokens 655-655 A=P B=S: <DEDENT>
+      A: the problem's unknowns (x) | B: suite closing: generic indexed relation store: post, line 152
+  tokens 656-668 A=P B=R: def x ( i ) : <NEWLINE> <INDENT> return "x_%d" % i <NEWLINE>
+      A: the problem's unknowns (x) | B: x unknown-name/identity encoding, line 166
+  tokens 669-669 A=H B=R: <DEDENT>
+      A: output adapter: renders answers already computed | B: suite closing: x unknown-name/identity encoding, line 166
+  tokens 677-703 A=P B=H: unknowns = [ x ( i ) for i in range ( 1 , sizes [ "n" ] + 2 ) ] + [ "total" ] <N
+      A: the query: the unknowns whose values are asked | B: output adapter: render stored bindings or stored failure, line 172
+  tokens 709-713 A=P B=H: if failed : <NEWLINE> <INDENT>
+      A: the conjunction has no solution when a relation fails: decides what is | B: output adapter: render stored bindings or stored failure, line 174
+  tokens 765-765 A=P B=H: <DEDENT>
+      A: contributor c's segment, i = (c-1)m+1 .. cm | B: suite closing: output adapter: render stored bindings or stored failur
+  tokens 766-766 A=P B=C: <DEDENT>
+      A: contributor c's segment, i = (c-1)m+1 .. cm | B: suite closing: threading lock around observation of shared store
+  tokens 767-767 A=P B=H: <DEDENT>
+      A: contributor c's segment, i = (c-1)m+1 .. cm | B: suite closing: output adapter: render stored bindings or stored failur
+  tokens 807-808 A=C B=P: post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given contributor segment: contribute, line 184
+  tokens 826-827 A=C B=P: ) <NEWLINE>
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given contributor segment: contribute, line 184
+  tokens 828-828 A=H B=P: <DEDENT>
+      A: output adapter: renders answers already computed | B: suite closing: given contributor segment: contribute, line 183
+  tokens 885-885 A=H B=P: <DEDENT>
+      A: harness call | B: suite closing: given contributor segment: C4, line 200
+  tokens 947-951 A=H B=P: sizes [ "n" ] =
+      A: read of s.params / s.constants / s.replay | B: given stage relations or contributor partition, line 211
+  tokens 958-958 A=H B=P: <NEWLINE>
+      A: read of s.params / s.constants / s.replay | B: given stage relations or contributor partition, line 211
+  tokens 990-991 A=C B=P: post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 215
+  tokens 1011-1014 A=C B=P: ) <NEWLINE> post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 215
+  tokens 1033-1036 A=C B=P: ) <NEWLINE> post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 216
+  tokens 1055-1058 A=C B=P: ) <NEWLINE> post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 217
+  tokens 1077-1078 A=C B=P: ) <NEWLINE>
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 218
+  tokens 1089-1090 A=C B=P: post (
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 220
+  tokens 1108-1109 A=C B=P: ) <NEWLINE>
+      A: post(): hands the relation to the holding mechanism (when it is examin | B: given stage relations or contributor partition, line 220
+
+## per system
+  core: 7740/8645 (89.5%)
+  extended: 13487/15187 (88.8%)
+  stdlib-concurrency: 5386/6016 (89.5%)
+
+## disagreements by (A, B) class
+  R→P: 948
+  P→R: 669
+  P→H: 450
+  S→C: 289
+  H→P: 194
+  P→C: 174
+  C→P: 112
+  H→C: 96
+  R→S: 82
+  H→S: 58
+  P→S: 49
+  R→H: 45
+  C→R: 35
+  C→H: 14
+  S→P: 10
+  H→R: 8
+  R→C: 2

@@ -1,0 +1,99 @@
+{
+  "distinct_texts": 19,
+  "token_totals": {
+    "P": 2039,
+    "R": 707,
+    "C": 10
+  },
+  "per_text": {
+    "absys/P13a.ab1": {
+      "P": 48,
+      "R": 83
+    },
+    "absys/P13b.ab1": {
+      "P": 92,
+      "R": 83
+    },
+    "absys/P13c.ab1": {
+      "P": 140,
+      "R": 83
+    },
+    "absys/P13d.ab1": {
+      "P": 112,
+      "R": 83
+    },
+    "absys/P13e.ab1": {
+      "P": 95,
+      "C": 2
+    },
+    "absys/P13f.ab1": {
+      "P": 95,
+      "C": 2
+    },
+    "absys/P14a.ab1": {
+      "P": 112,
+      "C": 2
+    },
+    "absys/P14b.ab1": {
+      "P": 87,
+      "C": 2
+    },
+    "absys/P14c.ab1": {
+      "P": 133,
+      "C": 2
+    },
+    "absys/P15a1.abs": {
+      "P": 133
+    },
+    "absys/P15a2.abs": {
+      "P": 133
+    },
+    "absys/P15b.ab1": {
+      "P": 174,
+      "R": 81
+    },
+    "absys/P15b2.ab1": {
+      "P": 174,
+      "R": 81
+    },
+    "absys/P15c.ab1": {
+      "P": 33
+    },
+    "absys/P15d.abs": {
+      "P": 94,
+      "R": 185
+    },
+    "absys/variants/P13a.eq.ab1": {
+      "P": 46,
+      "R": 7
+    },
+    "absys/variants/P13b.eq.ab1": {
+      "P": 90,
+      "R": 7
+    },
+    "absys/variants/P13c.eq.ab1": {
+      "P": 138,
+      "R": 7
+    },
+    "absys/variants/P13d.eq.ab1": {
+      "P": 110,
+      "R": 7
+    }
+  },
+  "records": 297,
+  "behaviour_records": 99,
+  "behaviour_stages": 135,
+  "semantic": {
+    "none reported": 78,
+    "complete": 57
+  },
+  "execution": {
+    "error": 24,
+    "timeout": 48,
+    "suspended": 36,
+    "finished": 21,
+    "budget": 6
+  },
+  "mode_differences": 4,
+  "behaviour_outside_protocol": 18
+}

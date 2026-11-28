@@ -1,0 +1,102 @@
+{
+  "texts": 10,
+  "records": 147,
+  "behaviour_records": 63,
+  "outcomes": 153,
+  "mode_stage_comparisons": 204,
+  "mode_differences": 0,
+  "token_totals": {
+    "report/P16a.alg": {
+      "P": 233,
+      "C": 0,
+      "R": 561,
+      "S": 0,
+      "H": 977
+    },
+    "x1/P16a.a60": {
+      "P": 230,
+      "C": 0,
+      "R": 561,
+      "S": 0,
+      "H": 889
+    },
+    "report/P16b.alg": {
+      "P": 260,
+      "C": 0,
+      "R": 684,
+      "S": 0,
+      "H": 1111
+    },
+    "x1/P16b.a60": {
+      "P": 257,
+      "C": 0,
+      "R": 684,
+      "S": 0,
+      "H": 1019
+    },
+    "report/P16c.alg": {
+      "P": 187,
+      "C": 0,
+      "R": 561,
+      "S": 0,
+      "H": 1059
+    },
+    "x1/P16c.a60": {
+      "P": 181,
+      "C": 0,
+      "R": 561,
+      "S": 0,
+      "H": 969
+    },
+    "report/P16d.alg": {
+      "P": 185,
+      "C": 0,
+      "R": 561,
+      "S": 0,
+      "H": 1059
+    },
+    "x1/P16d.a60": {
+      "P": 179,
+      "C": 0,
+      "R": 561,
+      "S": 0,
+      "H": 969
+    },
+    "report/P16d2.alg": {
+      "P": 168,
+      "C": 0,
+      "R": 590,
+      "S": 0,
+      "H": 1051
+    },
+    "x1/P16d2.a60": {
+      "P": 168,
+      "C": 0,
+      "R": 590,
+      "S": 0,
+      "H": 961
+    }
+  },
+  "semantic": {
+    "complete": 136,
+    "none reported": 17
+  },
+  "representation": {
+    "residual": 88,
+    "explicit": 48,
+    "None": 17
+  },
+  "simplification": {
+    "reduced": 72,
+    "None": 65,
+    "reducible": 8,
+    "inconsistency undetected": 8
+  },
+  "execution_state": {
+    "suspended": 96,
+    "finished": 40,
+    "error": 7,
+    "not reached": 10
+  },
+  "harness_fault_entries": 9
+}

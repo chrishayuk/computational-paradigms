@@ -1,0 +1,3236 @@
+[
+{
+"conf": "report",
+"file": "P16a.n100.ascending.cost.20261128T132343Z.json",
+"inst": "P16a.n100.ascending",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 99,
+"succ-decided": 0,
+"succ-waited": 99,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 99
+},
+"stderr": "programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 99,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16a.n100.ascending.cost.20261128T132343Z.json",
+"inst": "P16a.n100.ascending",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 198,
+"succ-decided": 99,
+"succ-waited": 99,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 19373; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 19373 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 100,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16a.n100.descending.cost.20261128T132404Z.json",
+"inst": "P16a.n100.descending",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 99,
+"succ-decided": 0,
+"succ-waited": 99,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 99
+},
+"stderr": "programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 99,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16a.n100.descending.cost.20261128T132404Z.json",
+"inst": "P16a.n100.descending",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 198,
+"succ-decided": 99,
+"succ-waited": 99,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 19374; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 19374 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 100,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16a.n100.interleaved.cost.20261128T132424Z.json",
+"inst": "P16a.n100.interleaved",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 99,
+"succ-decided": 0,
+"succ-waited": 99,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 99
+},
+"stderr": "programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 99,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16a.n100.interleaved.cost.20261128T132424Z.json",
+"inst": "P16a.n100.interleaved",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 198,
+"succ-decided": 99,
+"succ-waited": 99,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 19375; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 19375 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 100,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16a.n1000.ascending.cost.20261128T132445Z.json",
+"inst": "P16a.n1000.ascending",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 999,
+"succ-decided": 0,
+"succ-waited": 999,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 999
+},
+"stderr": "programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 999,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16a.n1000.ascending.cost.20261128T132445Z.json",
+"inst": "P16a.n1000.ascending",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 1998,
+"succ-decided": 999,
+"succ-waited": 999,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 245268; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 245268 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 1000,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16a.n1000.descending.cost.20261128T132512Z.json",
+"inst": "P16a.n1000.descending",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 999,
+"succ-decided": 0,
+"succ-waited": 999,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 999
+},
+"stderr": "programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 999,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16a.n1000.descending.cost.20261128T132512Z.json",
+"inst": "P16a.n1000.descending",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 1998,
+"succ-decided": 999,
+"succ-waited": 999,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 245269; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 245269 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 1000,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16a.n1000.interleaved.cost.20261128T132543Z.json",
+"inst": "P16a.n1000.interleaved",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 999,
+"succ-decided": 0,
+"succ-waited": 999,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 999
+},
+"stderr": "programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 999,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16a.n1000.interleaved.cost.20261128T132543Z.json",
+"inst": "P16a.n1000.interleaved",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 1998,
+"succ-decided": 999,
+"succ-waited": 999,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 245270; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 245270 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 1000,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16a.n10000.ascending.cost.20261128T132623Z.json",
+"inst": "P16a.n10000.ascending",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 9999,
+"succ-decided": 0,
+"succ-waited": 9999,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 9999
+},
+"stderr": "programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 9999,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16a.n10000.ascending.cost.20261128T132623Z.json",
+"inst": "P16a.n10000.ascending",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 19998,
+"succ-decided": 9999,
+"succ-waited": 9999,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 2982343; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 2982343 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 10000,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16a.n10000.descending.cost.20261128T132810Z.json",
+"inst": "P16a.n10000.descending",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 9999,
+"succ-decided": 0,
+"succ-waited": 9999,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 9999
+},
+"stderr": "programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 9999,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16a.n10000.descending.cost.20261128T132810Z.json",
+"inst": "P16a.n10000.descending",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 19998,
+"succ-decided": 9999,
+"succ-waited": 9999,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 2982344; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 2982344 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 10000,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16a.n10000.interleaved.cost.20261128T133005Z.json",
+"inst": "P16a.n10000.interleaved",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 9999,
+"succ-decided": 0,
+"succ-waited": 9999,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 9999
+},
+"stderr": "programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 9999,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16a.n10000.interleaved.cost.20261128T133005Z.json",
+"inst": "P16a.n10000.interleaved",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 19998,
+"succ-decided": 9999,
+"succ-waited": 9999,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 2982345; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 2982345 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16a.alg: line 177: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 10000,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16b.n100.cost.20261128T133151Z.json",
+"inst": "P16b.n100",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 100,
+"succ-decided": 0,
+"succ-waited": 100,
+"total-examined": 0,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 100
+},
+"stderr": "programs/algol-60/report/P16b.alg: line 211: ininteger: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16b.alg: line 211: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 100,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16b.n100.cost.20261128T133151Z.json",
+"inst": "P16b.n100",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 100,
+"succ-decided": 0,
+"succ-waited": 100,
+"total-examined": 1,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 101
+},
+"stderr": "programs/algol-60/report/P16b.alg: line 211: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 20194; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 20194 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16b.alg: line 211: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 101,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16b.n100.cost.20261128T133151Z.json",
+"inst": "P16b.n100",
+"stage": 3,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 200,
+"succ-decided": 100,
+"succ-waited": 100,
+"total-examined": 6,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/report/P16b.alg: line 211: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 2; prefix_stages: [1, 2]; prefix_steps: 35546; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 2 earlier message(s) as they first arrived; their 35546 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16b.alg: line 211: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 102,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16b.n1000.cost.20261128T133232Z.json",
+"inst": "P16b.n1000",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 1000,
+"succ-decided": 0,
+"succ-waited": 1000,
+"total-examined": 0,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 1000
+},
+"stderr": "programs/algol-60/report/P16b.alg: line 211: ininteger: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16b.alg: line 211: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 1000,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16b.n1000.cost.20261128T133232Z.json",
+"inst": "P16b.n1000",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 1000,
+"succ-decided": 0,
+"succ-waited": 1000,
+"total-examined": 1,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 1001
+},
+"stderr": "programs/algol-60/report/P16b.alg: line 211: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 251504; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 251504 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16b.alg: line 211: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 1001,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16b.n1000.cost.20261128T133232Z.json",
+"inst": "P16b.n1000",
+"stage": 3,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 2000,
+"succ-decided": 1000,
+"succ-waited": 1000,
+"total-examined": 6,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/report/P16b.alg: line 211: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 2; prefix_stages: [1, 2]; prefix_steps: 450538; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 2 earlier message(s) as they first arrived; their 450538 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16b.alg: line 211: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 1002,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16b.n10000.cost.20261128T133353Z.json",
+"inst": "P16b.n10000",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 10000,
+"succ-decided": 0,
+"succ-waited": 10000,
+"total-examined": 0,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 10000
+},
+"stderr": "programs/algol-60/report/P16b.alg: line 211: ininteger: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16b.alg: line 211: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 10000,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16b.n10000.cost.20261128T133353Z.json",
+"inst": "P16b.n10000",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 10000,
+"succ-decided": 0,
+"succ-waited": 10000,
+"total-examined": 1,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 10001
+},
+"stderr": "programs/algol-60/report/P16b.alg: line 211: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 3042594; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 3042594 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16b.alg: line 211: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 10001,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16b.n10000.cost.20261128T133353Z.json",
+"inst": "P16b.n10000",
+"stage": 3,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 20000,
+"succ-decided": 10000,
+"succ-waited": 10000,
+"total-examined": 6,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/report/P16b.alg: line 211: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 2; prefix_stages: [1, 2]; prefix_steps: 5555790; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 2 earlier message(s) as they first arrived; their 5555790 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16b.alg: line 211: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 10002,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16c.n100.cost.20261128T133707Z.json",
+"inst": "P16c.n100",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 198,
+"succ-x-examined": 99,
+"succ-y-examined": 99,
+"succ-decided": 0,
+"succ-waited": 198,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 198
+},
+"stderr": "programs/algol-60/report/P16c.alg: line 178: ininteger: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16c.alg: line 178: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 198,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16c.n100.cost.20261128T133707Z.json",
+"inst": "P16c.n100",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 297,
+"succ-x-examined": 198,
+"succ-y-examined": 99,
+"succ-decided": 99,
+"succ-waited": 198,
+"equation-examined": 1
+},
+"susp": {
+"held-relations": 99
+},
+"stderr": "programs/algol-60/report/P16c.alg: line 178: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 40295; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 40295 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16c.alg: line 178: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 100,
+"n_held": 99,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16c.n100.cost.20261128T133707Z.json",
+"inst": "P16c.n100",
+"stage": 3,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 396,
+"succ-x-examined": 198,
+"succ-y-examined": 198,
+"succ-decided": 198,
+"succ-waited": 198,
+"equation-examined": 2
+},
+"susp": null,
+"stderr": "programs/algol-60/report/P16c.alg: line 178: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 2; prefix_stages: [1, 2]; prefix_steps: 72582; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 2 earlier message(s) as they first arrived; their 72582 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16c.alg: line 178: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 200,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16c.n1000.cost.20261128T133819Z.json",
+"inst": "P16c.n1000",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 1998,
+"succ-x-examined": 999,
+"succ-y-examined": 999,
+"succ-decided": 0,
+"succ-waited": 1998,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 1998
+},
+"stderr": "programs/algol-60/report/P16c.alg: line 178: ininteger: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16c.alg: line 178: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 1998,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16c.n1000.cost.20261128T133819Z.json",
+"inst": "P16c.n1000",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 2997,
+"succ-x-examined": 1998,
+"succ-y-examined": 999,
+"succ-decided": 999,
+"succ-waited": 1998,
+"equation-examined": 1
+},
+"susp": {
+"held-relations": 999
+},
+"stderr": "programs/algol-60/report/P16c.alg: line 178: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 507360; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 507360 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16c.alg: line 178: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 1000,
+"n_held": 999,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16c.n1000.cost.20261128T133819Z.json",
+"inst": "P16c.n1000",
+"stage": 3,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 3996,
+"succ-x-examined": 1998,
+"succ-y-examined": 1998,
+"succ-decided": 1998,
+"succ-waited": 1998,
+"equation-examined": 2
+},
+"susp": null,
+"stderr": "programs/algol-60/report/P16c.alg: line 178: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 2; prefix_stages: [1, 2]; prefix_steps: 932757; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 2 earlier message(s) as they first arrived; their 932757 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16c.alg: line 178: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 2000,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16c.n10000.cost.20261128T134028Z.json",
+"inst": "P16c.n10000",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 19998,
+"succ-x-examined": 9999,
+"succ-y-examined": 9999,
+"succ-decided": 0,
+"succ-waited": 19998,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 19998
+},
+"stderr": "programs/algol-60/report/P16c.alg: line 178: ininteger: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16c.alg: line 178: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 19998,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16c.n10000.cost.20261128T134028Z.json",
+"inst": "P16c.n10000",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 29997,
+"succ-x-examined": 19998,
+"succ-y-examined": 9999,
+"succ-decided": 9999,
+"succ-waited": 19998,
+"equation-examined": 1
+},
+"susp": {
+"held-relations": 9999
+},
+"stderr": "programs/algol-60/report/P16c.alg: line 178: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 6134485; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 6134485 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16c.alg: line 178: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 10000,
+"n_held": 9999,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16c.n10000.cost.20261128T134028Z.json",
+"inst": "P16c.n10000",
+"stage": 3,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 39996,
+"succ-x-examined": 19998,
+"succ-y-examined": 19998,
+"succ-decided": 19998,
+"succ-waited": 19998,
+"equation-examined": 2
+},
+"susp": null,
+"stderr": "programs/algol-60/report/P16c.alg: line 178: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 2; prefix_stages: [1, 2]; prefix_steps: 11447232; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 2 earlier message(s) as they first arrived; their 11447232 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16c.alg: line 178: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 20000,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16d.n100.cost.20261128T134541Z.json",
+"inst": "P16d.n100",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 198,
+"succ-x-examined": 99,
+"succ-y-examined": 99,
+"succ-decided": 0,
+"succ-waited": 198,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 198
+},
+"stderr": "programs/algol-60/report/P16d.alg: line 178: ininteger: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16d.alg: line 178: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 198,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16d.n100.cost.20261128T134541Z.json",
+"inst": "P16d.n100",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 297,
+"succ-x-examined": 198,
+"succ-y-examined": 99,
+"succ-decided": 99,
+"succ-waited": 198,
+"equation-examined": 1
+},
+"susp": {
+"held-relations": 99
+},
+"stderr": "programs/algol-60/report/P16d.alg: line 178: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 40295; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 40295 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16d.alg: line 178: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 100,
+"n_held": 99,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16d.n100.cost.20261128T134541Z.json",
+"inst": "P16d.n100",
+"stage": 3,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 0,
+"ops": {
+"succ-examined": 297,
+"succ-x-examined": 198,
+"succ-y-examined": 99,
+"succ-decided": 99,
+"succ-waited": 198,
+"equation-examined": 2
+},
+"susp": {
+"held-relations": 99
+},
+"stderr": "programs/algol-60/report/P16d.alg: line 178: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 2; prefix_stages: [1, 2]; prefix_steps: 72582; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 2 earlier message(s) as they first arrived; their 72582 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16d.alg: line 178: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 100,
+"n_held": 99,
+"nosol": true,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16d.n1000.cost.20261128T134608Z.json",
+"inst": "P16d.n1000",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 1998,
+"succ-x-examined": 999,
+"succ-y-examined": 999,
+"succ-decided": 0,
+"succ-waited": 1998,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 1998
+},
+"stderr": "programs/algol-60/report/P16d.alg: line 178: ininteger: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16d.alg: line 178: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 1998,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16d.n1000.cost.20261128T134608Z.json",
+"inst": "P16d.n1000",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 2997,
+"succ-x-examined": 1998,
+"succ-y-examined": 999,
+"succ-decided": 999,
+"succ-waited": 1998,
+"equation-examined": 1
+},
+"susp": {
+"held-relations": 999
+},
+"stderr": "programs/algol-60/report/P16d.alg: line 178: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 507360; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 507360 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16d.alg: line 178: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 1000,
+"n_held": 999,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16d.n1000.cost.20261128T134608Z.json",
+"inst": "P16d.n1000",
+"stage": 3,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 0,
+"ops": {
+"succ-examined": 2997,
+"succ-x-examined": 1998,
+"succ-y-examined": 999,
+"succ-decided": 999,
+"succ-waited": 1998,
+"equation-examined": 2
+},
+"susp": {
+"held-relations": 999
+},
+"stderr": "programs/algol-60/report/P16d.alg: line 178: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 2; prefix_stages: [1, 2]; prefix_steps: 932757; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 2 earlier message(s) as they first arrived; their 932757 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16d.alg: line 178: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 1000,
+"n_held": 999,
+"nosol": true,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16d.n10000.cost.20261128T134753Z.json",
+"inst": "P16d.n10000",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 19998,
+"succ-x-examined": 9999,
+"succ-y-examined": 9999,
+"succ-decided": 0,
+"succ-waited": 19998,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 19998
+},
+"stderr": "programs/algol-60/report/P16d.alg: line 178: ininteger: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16d.alg: line 178: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 19998,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16d.n10000.cost.20261128T134753Z.json",
+"inst": "P16d.n10000",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 29997,
+"succ-x-examined": 19998,
+"succ-y-examined": 9999,
+"succ-decided": 9999,
+"succ-waited": 19998,
+"equation-examined": 1
+},
+"susp": {
+"held-relations": 9999
+},
+"stderr": "programs/algol-60/report/P16d.alg: line 178: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 6134485; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 6134485 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16d.alg: line 178: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 10000,
+"n_held": 9999,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16d.n10000.cost.20261128T134753Z.json",
+"inst": "P16d.n10000",
+"stage": 3,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 0,
+"ops": {
+"succ-examined": 29997,
+"succ-x-examined": 19998,
+"succ-y-examined": 9999,
+"succ-decided": 9999,
+"succ-waited": 19998,
+"equation-examined": 2
+},
+"susp": {
+"held-relations": 9999
+},
+"stderr": "programs/algol-60/report/P16d.alg: line 178: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 2; prefix_stages: [1, 2]; prefix_steps: 11447232; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 2 earlier message(s) as they first arrived; their 11447232 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16d.alg: line 178: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 10000,
+"n_held": 9999,
+"nosol": true,
+"mostx": 2
+},
+{
+"conf": "report",
+"file": "P16d2.n100.cost.20261128T135212Z.json",
+"inst": "P16d2.n100",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 198,
+"succ-x-examined": 99,
+"succ-y-examined": 99,
+"succ-decided": 0,
+"succ-waited": 198,
+"equality-examined": 0
+},
+"susp": {
+"held-relations": 198
+},
+"stderr": "programs/algol-60/report/P16d2.alg: line 180: ininteger: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16d2.alg: line 180: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 198,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16d2.n100.cost.20261128T135212Z.json",
+"inst": "P16d2.n100",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 198,
+"succ-x-examined": 99,
+"succ-y-examined": 99,
+"succ-decided": 0,
+"succ-waited": 198,
+"equality-examined": 1
+},
+"susp": {
+"held-relations": 199
+},
+"stderr": "programs/algol-60/report/P16d2.alg: line 180: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 40097; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 40097 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16d2.alg: line 180: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 199,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16d2.n1000.cost.20261128T135228Z.json",
+"inst": "P16d2.n1000",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 1998,
+"succ-x-examined": 999,
+"succ-y-examined": 999,
+"succ-decided": 0,
+"succ-waited": 1998,
+"equality-examined": 0
+},
+"susp": {
+"held-relations": 1998
+},
+"stderr": "programs/algol-60/report/P16d2.alg: line 180: ininteger: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16d2.alg: line 180: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 1998,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16d2.n1000.cost.20261128T135228Z.json",
+"inst": "P16d2.n1000",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 1998,
+"succ-x-examined": 999,
+"succ-y-examined": 999,
+"succ-decided": 0,
+"succ-waited": 1998,
+"equality-examined": 1
+},
+"susp": {
+"held-relations": 1999
+},
+"stderr": "programs/algol-60/report/P16d2.alg: line 180: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 505362; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 505362 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16d2.alg: line 180: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 1999,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16d2.n10000.cost.20261128T135313Z.json",
+"inst": "P16d2.n10000",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 19998,
+"succ-x-examined": 9999,
+"succ-y-examined": 9999,
+"succ-decided": 0,
+"succ-waited": 19998,
+"equality-examined": 0
+},
+"susp": {
+"held-relations": 19998
+},
+"stderr": "programs/algol-60/report/P16d2.alg: line 180: ininteger: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16d2.alg: line 180: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 19998,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "report",
+"file": "P16d2.n10000.cost.20261128T135313Z.json",
+"inst": "P16d2.n10000",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 19998,
+"succ-x-examined": 9999,
+"succ-y-examined": 9999,
+"succ-decided": 0,
+"succ-waited": 19998,
+"equality-examined": 1
+},
+"susp": {
+"held-relations": 19999
+},
+"stderr": "programs/algol-60/report/P16d2.alg: line 180: ininteger: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 6114487; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 6114487 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/report/P16d2.alg: line 180: ininteger: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 19999,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16a.n100.ascending.cost.20261128T133932Z.json",
+"inst": "P16a.n100.ascending",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 99,
+"succ-decided": 0,
+"succ-waited": 99,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 99
+},
+"stderr": "programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 99,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16a.n100.ascending.cost.20261128T133932Z.json",
+"inst": "P16a.n100.ascending",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 198,
+"succ-decided": 99,
+"succ-waited": 99,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 19382; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 19382 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 100,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16a.n100.descending.cost.20261128T133957Z.json",
+"inst": "P16a.n100.descending",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 99,
+"succ-decided": 0,
+"succ-waited": 99,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 99
+},
+"stderr": "programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 99,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16a.n100.descending.cost.20261128T133957Z.json",
+"inst": "P16a.n100.descending",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 198,
+"succ-decided": 99,
+"succ-waited": 99,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 19383; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 19383 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 100,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16a.n100.interleaved.cost.20261128T134016Z.json",
+"inst": "P16a.n100.interleaved",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 99,
+"succ-decided": 0,
+"succ-waited": 99,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 99
+},
+"stderr": "programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 99,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16a.n100.interleaved.cost.20261128T134016Z.json",
+"inst": "P16a.n100.interleaved",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 198,
+"succ-decided": 99,
+"succ-waited": 99,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 19384; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 19384 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 100,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16a.n1000.ascending.cost.20261128T134033Z.json",
+"inst": "P16a.n1000.ascending",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 999,
+"succ-decided": 0,
+"succ-waited": 999,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 999
+},
+"stderr": "programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 999,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16a.n1000.ascending.cost.20261128T134033Z.json",
+"inst": "P16a.n1000.ascending",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 1998,
+"succ-decided": 999,
+"succ-waited": 999,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 245277; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 245277 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 1000,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16a.n1000.descending.cost.20261128T134056Z.json",
+"inst": "P16a.n1000.descending",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 999,
+"succ-decided": 0,
+"succ-waited": 999,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 999
+},
+"stderr": "programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 999,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16a.n1000.descending.cost.20261128T134056Z.json",
+"inst": "P16a.n1000.descending",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 1998,
+"succ-decided": 999,
+"succ-waited": 999,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 245278; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 245278 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 1000,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16a.n1000.interleaved.cost.20261128T134118Z.json",
+"inst": "P16a.n1000.interleaved",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 999,
+"succ-decided": 0,
+"succ-waited": 999,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 999
+},
+"stderr": "programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 999,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16a.n1000.interleaved.cost.20261128T134118Z.json",
+"inst": "P16a.n1000.interleaved",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 1998,
+"succ-decided": 999,
+"succ-waited": 999,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 245279; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 245279 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 1000,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16a.n10000.ascending.cost.20261128T134150Z.json",
+"inst": "P16a.n10000.ascending",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 9999,
+"succ-decided": 0,
+"succ-waited": 9999,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 9999
+},
+"stderr": "programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 9999,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16a.n10000.ascending.cost.20261128T134150Z.json",
+"inst": "P16a.n10000.ascending",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 19998,
+"succ-decided": 9999,
+"succ-waited": 9999,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 2982352; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 2982352 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 10000,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16a.n10000.descending.cost.20261128T134328Z.json",
+"inst": "P16a.n10000.descending",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 9999,
+"succ-decided": 0,
+"succ-waited": 9999,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 9999
+},
+"stderr": "programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 9999,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16a.n10000.descending.cost.20261128T134328Z.json",
+"inst": "P16a.n10000.descending",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 19998,
+"succ-decided": 9999,
+"succ-waited": 9999,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 2982353; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 2982353 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 10000,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16a.n10000.interleaved.cost.20261128T134507Z.json",
+"inst": "P16a.n10000.interleaved",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 9999,
+"succ-decided": 0,
+"succ-waited": 9999,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 9999
+},
+"stderr": "programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 9999,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16a.n10000.interleaved.cost.20261128T134507Z.json",
+"inst": "P16a.n10000.interleaved",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 19998,
+"succ-decided": 9999,
+"succ-waited": 9999,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 2982354; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 2982354 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16a.a60: line 177: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 10000,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16b.n100.cost.20261128T134645Z.json",
+"inst": "P16b.n100",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 100,
+"succ-decided": 0,
+"succ-waited": 100,
+"total-examined": 0,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 100
+},
+"stderr": "programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 100,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16b.n100.cost.20261128T134645Z.json",
+"inst": "P16b.n100",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 100,
+"succ-decided": 0,
+"succ-waited": 100,
+"total-examined": 1,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 101
+},
+"stderr": "programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 20205; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 20205 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 101,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16b.n100.cost.20261128T134645Z.json",
+"inst": "P16b.n100",
+"stage": 3,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 200,
+"succ-decided": 100,
+"succ-waited": 100,
+"total-examined": 6,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 2; prefix_stages: [1, 2]; prefix_steps: 35568; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 2 earlier message(s) as they first arrived; their 35568 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 102,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16b.n1000.cost.20261128T134711Z.json",
+"inst": "P16b.n1000",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 1000,
+"succ-decided": 0,
+"succ-waited": 1000,
+"total-examined": 0,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 1000
+},
+"stderr": "programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 1000,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16b.n1000.cost.20261128T134711Z.json",
+"inst": "P16b.n1000",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 1000,
+"succ-decided": 0,
+"succ-waited": 1000,
+"total-examined": 1,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 1001
+},
+"stderr": "programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 251515; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 251515 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 1001,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16b.n1000.cost.20261128T134711Z.json",
+"inst": "P16b.n1000",
+"stage": 3,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 2000,
+"succ-decided": 1000,
+"succ-waited": 1000,
+"total-examined": 6,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 2; prefix_stages: [1, 2]; prefix_steps: 450560; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 2 earlier message(s) as they first arrived; their 450560 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 1002,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16b.n10000.cost.20261128T134819Z.json",
+"inst": "P16b.n10000",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 10000,
+"succ-decided": 0,
+"succ-waited": 10000,
+"total-examined": 0,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 10000
+},
+"stderr": "programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 10000,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16b.n10000.cost.20261128T134819Z.json",
+"inst": "P16b.n10000",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 10000,
+"succ-decided": 0,
+"succ-waited": 10000,
+"total-examined": 1,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 10001
+},
+"stderr": "programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 3042605; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 3042605 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 10001,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16b.n10000.cost.20261128T134819Z.json",
+"inst": "P16b.n10000",
+"stage": 3,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 20000,
+"succ-decided": 10000,
+"succ-waited": 10000,
+"total-examined": 6,
+"equation-examined": 1
+},
+"susp": null,
+"stderr": "programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 2; prefix_stages: [1, 2]; prefix_steps: 5555812; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 2 earlier message(s) as they first arrived; their 5555812 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16b.a60: line 211: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 10002,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16c.n100.cost.20261128T135112Z.json",
+"inst": "P16c.n100",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 198,
+"succ-x-examined": 99,
+"succ-y-examined": 99,
+"succ-decided": 0,
+"succ-waited": 198,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 198
+},
+"stderr": "programs/algol-60/x1/P16c.a60: line 178: read: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16c.a60: line 178: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 198,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16c.n100.cost.20261128T135112Z.json",
+"inst": "P16c.n100",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 297,
+"succ-x-examined": 198,
+"succ-y-examined": 99,
+"succ-decided": 99,
+"succ-waited": 198,
+"equation-examined": 1
+},
+"susp": {
+"held-relations": 99
+},
+"stderr": "programs/algol-60/x1/P16c.a60: line 178: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 40306; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 40306 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16c.a60: line 178: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 100,
+"n_held": 99,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16c.n100.cost.20261128T135112Z.json",
+"inst": "P16c.n100",
+"stage": 3,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 396,
+"succ-x-examined": 198,
+"succ-y-examined": 198,
+"succ-decided": 198,
+"succ-waited": 198,
+"equation-examined": 2
+},
+"susp": null,
+"stderr": "programs/algol-60/x1/P16c.a60: line 178: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 2; prefix_stages: [1, 2]; prefix_steps: 72704; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 2 earlier message(s) as they first arrived; their 72704 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16c.a60: line 178: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 200,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16c.n1000.cost.20261128T135141Z.json",
+"inst": "P16c.n1000",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 1998,
+"succ-x-examined": 999,
+"succ-y-examined": 999,
+"succ-decided": 0,
+"succ-waited": 1998,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 1998
+},
+"stderr": "programs/algol-60/x1/P16c.a60: line 178: read: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16c.a60: line 178: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 1998,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16c.n1000.cost.20261128T135141Z.json",
+"inst": "P16c.n1000",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 2997,
+"succ-x-examined": 1998,
+"succ-y-examined": 999,
+"succ-decided": 999,
+"succ-waited": 1998,
+"equation-examined": 1
+},
+"susp": {
+"held-relations": 999
+},
+"stderr": "programs/algol-60/x1/P16c.a60: line 178: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 507371; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 507371 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16c.a60: line 178: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 1000,
+"n_held": 999,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16c.n1000.cost.20261128T135141Z.json",
+"inst": "P16c.n1000",
+"stage": 3,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 3996,
+"succ-x-examined": 1998,
+"succ-y-examined": 1998,
+"succ-decided": 1998,
+"succ-waited": 1998,
+"equation-examined": 2
+},
+"susp": null,
+"stderr": "programs/algol-60/x1/P16c.a60: line 178: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 2; prefix_stages: [1, 2]; prefix_steps: 933779; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 2 earlier message(s) as they first arrived; their 933779 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16c.a60: line 178: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 2000,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16c.n10000.cost.20261128T135319Z.json",
+"inst": "P16c.n10000",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 19998,
+"succ-x-examined": 9999,
+"succ-y-examined": 9999,
+"succ-decided": 0,
+"succ-waited": 19998,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 19998
+},
+"stderr": "programs/algol-60/x1/P16c.a60: line 178: read: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16c.a60: line 178: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 19998,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16c.n10000.cost.20261128T135319Z.json",
+"inst": "P16c.n10000",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 29997,
+"succ-x-examined": 19998,
+"succ-y-examined": 9999,
+"succ-decided": 9999,
+"succ-waited": 19998,
+"equation-examined": 1
+},
+"susp": {
+"held-relations": 9999
+},
+"stderr": "programs/algol-60/x1/P16c.a60: line 178: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 6134496; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 6134496 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16c.a60: line 178: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 10000,
+"n_held": 9999,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16c.n10000.cost.20261128T135319Z.json",
+"inst": "P16c.n10000",
+"stage": 3,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"finished"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 39996,
+"succ-x-examined": 19998,
+"succ-y-examined": 19998,
+"succ-decided": 19998,
+"succ-waited": 19998,
+"equation-examined": 2
+},
+"susp": null,
+"stderr": "programs/algol-60/x1/P16c.a60: line 178: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 2; prefix_stages: [1, 2]; prefix_steps: 11457254; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 2 earlier message(s) as they first arrived; their 11457254 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16c.a60: line 178: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 20000,
+"n_held": 0,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16d.n100.cost.20261128T135805Z.json",
+"inst": "P16d.n100",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 198,
+"succ-x-examined": 99,
+"succ-y-examined": 99,
+"succ-decided": 0,
+"succ-waited": 198,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 198
+},
+"stderr": "programs/algol-60/x1/P16d.a60: line 178: read: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16d.a60: line 178: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 198,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16d.n100.cost.20261128T135805Z.json",
+"inst": "P16d.n100",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 297,
+"succ-x-examined": 198,
+"succ-y-examined": 99,
+"succ-decided": 99,
+"succ-waited": 198,
+"equation-examined": 1
+},
+"susp": {
+"held-relations": 99
+},
+"stderr": "programs/algol-60/x1/P16d.a60: line 178: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 40306; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 40306 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16d.a60: line 178: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 100,
+"n_held": 99,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16d.n100.cost.20261128T135805Z.json",
+"inst": "P16d.n100",
+"stage": 3,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 0,
+"ops": {
+"succ-examined": 297,
+"succ-x-examined": 198,
+"succ-y-examined": 99,
+"succ-decided": 99,
+"succ-waited": 198,
+"equation-examined": 2
+},
+"susp": {
+"held-relations": 99
+},
+"stderr": "programs/algol-60/x1/P16d.a60: line 178: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 2; prefix_stages: [1, 2]; prefix_steps: 72704; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 2 earlier message(s) as they first arrived; their 72704 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16d.a60: line 178: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 100,
+"n_held": 99,
+"nosol": true,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16d.n1000.cost.20261128T135831Z.json",
+"inst": "P16d.n1000",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 1998,
+"succ-x-examined": 999,
+"succ-y-examined": 999,
+"succ-decided": 0,
+"succ-waited": 1998,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 1998
+},
+"stderr": "programs/algol-60/x1/P16d.a60: line 178: read: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16d.a60: line 178: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 1998,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16d.n1000.cost.20261128T135831Z.json",
+"inst": "P16d.n1000",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 2997,
+"succ-x-examined": 1998,
+"succ-y-examined": 999,
+"succ-decided": 999,
+"succ-waited": 1998,
+"equation-examined": 1
+},
+"susp": {
+"held-relations": 999
+},
+"stderr": "programs/algol-60/x1/P16d.a60: line 178: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 507371; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 507371 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16d.a60: line 178: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 1000,
+"n_held": 999,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16d.n1000.cost.20261128T135831Z.json",
+"inst": "P16d.n1000",
+"stage": 3,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 0,
+"ops": {
+"succ-examined": 2997,
+"succ-x-examined": 1998,
+"succ-y-examined": 999,
+"succ-decided": 999,
+"succ-waited": 1998,
+"equation-examined": 2
+},
+"susp": {
+"held-relations": 999
+},
+"stderr": "programs/algol-60/x1/P16d.a60: line 178: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 2; prefix_stages: [1, 2]; prefix_steps: 933779; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 2 earlier message(s) as they first arrived; their 933779 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16d.a60: line 178: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 1000,
+"n_held": 999,
+"nosol": true,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16d.n10000.cost.20261128T140001Z.json",
+"inst": "P16d.n10000",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 19998,
+"succ-x-examined": 9999,
+"succ-y-examined": 9999,
+"succ-decided": 0,
+"succ-waited": 19998,
+"equation-examined": 0
+},
+"susp": {
+"held-relations": 19998
+},
+"stderr": "programs/algol-60/x1/P16d.a60: line 178: read: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16d.a60: line 178: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 19998,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16d.n10000.cost.20261128T140001Z.json",
+"inst": "P16d.n10000",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 29997,
+"succ-x-examined": 19998,
+"succ-y-examined": 9999,
+"succ-decided": 9999,
+"succ-waited": 19998,
+"equation-examined": 1
+},
+"susp": {
+"held-relations": 9999
+},
+"stderr": "programs/algol-60/x1/P16d.a60: line 178: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 6134496; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 6134496 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16d.a60: line 178: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 10000,
+"n_held": 9999,
+"nosol": false,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16d.n10000.cost.20261128T140001Z.json",
+"inst": "P16d.n10000",
+"stage": 3,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 0,
+"ops": {
+"succ-examined": 29997,
+"succ-x-examined": 19998,
+"succ-y-examined": 9999,
+"succ-decided": 9999,
+"succ-waited": 19998,
+"equation-examined": 2
+},
+"susp": {
+"held-relations": 9999
+},
+"stderr": "programs/algol-60/x1/P16d.a60: line 178: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 2; prefix_stages: [1, 2]; prefix_steps: 11457254; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 2 earlier message(s) as they first arrived; their 11457254 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16d.a60: line 178: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 10000,
+"n_held": 9999,
+"nosol": true,
+"mostx": 2
+},
+{
+"conf": "x1",
+"file": "P16d2.n100.cost.20261128T140413Z.json",
+"inst": "P16d2.n100",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 198,
+"succ-x-examined": 99,
+"succ-y-examined": 99,
+"succ-decided": 0,
+"succ-waited": 198,
+"equality-examined": 0
+},
+"susp": {
+"held-relations": 198
+},
+"stderr": "programs/algol-60/x1/P16d2.a60: line 180: read: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16d2.a60: line 180: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 198,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16d2.n100.cost.20261128T140413Z.json",
+"inst": "P16d2.n100",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 198,
+"succ-x-examined": 99,
+"succ-y-examined": 99,
+"succ-decided": 0,
+"succ-waited": 198,
+"equality-examined": 1
+},
+"susp": {
+"held-relations": 199
+},
+"stderr": "programs/algol-60/x1/P16d2.a60: line 180: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 40108; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 40108 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16d2.a60: line 180: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 199,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16d2.n1000.cost.20261128T140431Z.json",
+"inst": "P16d2.n1000",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 1998,
+"succ-x-examined": 999,
+"succ-y-examined": 999,
+"succ-decided": 0,
+"succ-waited": 1998,
+"equality-examined": 0
+},
+"susp": {
+"held-relations": 1998
+},
+"stderr": "programs/algol-60/x1/P16d2.a60: line 180: read: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16d2.a60: line 180: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 1998,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16d2.n1000.cost.20261128T140431Z.json",
+"inst": "P16d2.n1000",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 1998,
+"succ-x-examined": 999,
+"succ-y-examined": 999,
+"succ-decided": 0,
+"succ-waited": 1998,
+"equality-examined": 1
+},
+"susp": {
+"held-relations": 1999
+},
+"stderr": "programs/algol-60/x1/P16d2.a60: line 180: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 505373; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 505373 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16d2.a60: line 180: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 1999,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16d2.n10000.cost.20261128T140526Z.json",
+"inst": "P16d2.n10000",
+"stage": 1,
+"attempt": 1,
+"posed": "fresh/first-stage",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 19998,
+"succ-x-examined": 9999,
+"succ-y-examined": 9999,
+"succ-decided": 0,
+"succ-waited": 19998,
+"equality-examined": 0
+},
+"susp": {
+"held-relations": 19998
+},
+"stderr": "programs/algol-60/x1/P16d2.a60: line 180: read: the input is exhausted",
+"notes": [
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16d2.a60: line 180: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 19998,
+"nosol": false,
+"mostx": 1
+},
+{
+"conf": "x1",
+"file": "P16d2.n10000.cost.20261128T140526Z.json",
+"inst": "P16d2.n10000",
+"stage": 2,
+"attempt": 1,
+"posed": "incremental/configuration",
+"states": [
+"suspended"
+],
+"nans": 1,
+"ops": {
+"succ-examined": 19998,
+"succ-x-examined": 9999,
+"succ-y-examined": 9999,
+"succ-decided": 0,
+"succ-waited": 19998,
+"equality-examined": 1
+},
+"susp": {
+"held-relations": 19999
+},
+"stderr": "programs/algol-60/x1/P16d2.a60: line 180: read: the input is exhausted",
+"notes": [
+"recreated_for_budget: true; computation: main; prefix_messages: 1; prefix_stages: [1]; prefix_steps: 6114498; prefix_commit_stages_carried_out_again: []",
+"computation main ran in a computation re-created for its budget (README 3.1, QUESTIONS.md A2): a fresh process received the 1 earlier message(s) as they first arrived; their 6114498 steps (prefix_steps) are not charged to this stage (steps.stage and the budget count from the end of the prefix; steps.restated includes them); their output was byte-identical to the recorded output and is not repeated in stdout; their emits were not logged again",
+"computation main: after its [end] the harness closed the input; the process then ended with exit status 1, stderr ending 'programs/algol-60/x1/P16d2.a60: line 180: read: the input is exhausted'"
+],
+"check": "OK",
+"n_bind": 0,
+"n_held": 19999,
+"nosol": false,
+"mostx": 1
+}
+]

@@ -1,0 +1,381 @@
+
+## absys/P13a.ab1: 131 tokens, agreement 119/131 (90.8%)
+  class  A      B
+  P      60     48
+  C      0      0
+  R      71     83
+  S      0      0
+  H      0      0
+  tokens 88-93 A=P B=R: gt ( a , b )
+      A: case 1 conjunct m > n, written gt(a, b) | B: gt(a,b) replaces primitive a > b
+  tokens 102-107 A=P B=R: le ( a , b )
+      A: case 2 conjunct m <= n, written le(a, b) | B: le(a,b) replaces primitive a <= b
+
+## absys/P13b.ab1: 175 tokens, agreement 163/175 (93.1%)
+  class  A      B
+  P      104    92
+  C      0      0
+  R      71     83
+  S      0      0
+  H      0      0
+  tokens 88-93 A=P B=R: gt ( a , b )
+      A: case 1 conjunct m > n, written gt(a, b) | B: gt(a,b) replaces primitive a > b
+  tokens 102-107 A=P B=R: le ( a , b )
+      A: case 2 conjunct m <= n, written le(a, b) | B: le(a,b) replaces primitive a <= b
+
+## absys/P13c.ab1: 223 tokens, agreement 211/223 (94.6%)
+  class  A      B
+  P      152    140
+  C      0      0
+  R      71     83
+  S      0      0
+  H      0      0
+  tokens 88-93 A=P B=R: gt ( a , b )
+      A: case 1 conjunct m > n, written gt(a, b) | B: gt(a,b) replaces primitive a > b
+  tokens 102-107 A=P B=R: le ( a , b )
+      A: case 2 conjunct m <= n, written le(a, b) | B: le(a,b) replaces primitive a <= b
+
+## absys/P13d.ab1: 195 tokens, agreement 183/195 (93.8%)
+  class  A      B
+  P      124    112
+  C      0      0
+  R      71     83
+  S      0      0
+  H      0      0
+  tokens 88-93 A=P B=R: gt ( a , b )
+      A: case 1 conjunct m > n, written gt(a, b) | B: gt(a,b) replaces primitive a > b
+  tokens 102-107 A=P B=R: le ( a , b )
+      A: case 2 conjunct m <= n, written le(a, b) | B: le(a,b) replaces primitive a <= b
+
+## absys/P13e.ab1: 97 tokens, agreement 97/97 (100.0%)
+  class  A      B
+  P      95     95
+  C      2      2
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P13f.ab1: 97 tokens, agreement 97/97 (100.0%)
+  class  A      B
+  P      95     95
+  C      2      2
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P14a.ab1: 114 tokens, agreement 114/114 (100.0%)
+  class  A      B
+  P      112    112
+  C      2      2
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P14b.ab1: 89 tokens, agreement 89/89 (100.0%)
+  class  A      B
+  P      87     87
+  C      2      2
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P14c.ab1: 135 tokens, agreement 135/135 (100.0%)
+  class  A      B
+  P      133    133
+  C      2      2
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P15a1.abs: 133 tokens, agreement 133/133 (100.0%)
+  class  A      B
+  P      133    133
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P15a2.abs: 133 tokens, agreement 133/133 (100.0%)
+  class  A      B
+  P      133    133
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P15b.ab1: 255 tokens, agreement 249/255 (97.6%)
+  class  A      B
+  P      180    174
+  C      0      0
+  R      75     81
+  S      0      0
+  H      0      0
+  tokens 212-217 A=P B=R: ne ( h , e )
+      A: position case 2 conjunct h != e, written ne(h, e) | B: ne(h,e) substitutes for primitive h != e
+
+## absys/P15b2.ab1: 255 tokens, agreement 249/255 (97.6%)
+  class  A      B
+  P      180    174
+  C      0      0
+  R      75     81
+  S      0      0
+  H      0      0
+  tokens 212-217 A=P B=R: ne ( h , e )
+      A: position case 2 conjunct h != e, written ne(h, e) | B: ne(h,e) substitutes for primitive h != e
+
+## absys/P15c.ab1: 33 tokens, agreement 33/33 (100.0%)
+  class  A      B
+  P      33     33
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P15d.abs: 279 tokens, agreement 207/279 (74.2%)
+  class  A      B
+  P      142    94
+  C      0      0
+  R      137    185
+  S      0      0
+  H      0      0
+  tokens 54-61 A=P B=R: request = lambda P , H , Q
+      A: request header: request = lambda P, H, Q | B: request declaration with explicit old/new state arguments
+  tokens 66-66 A=P B=R: {
+      A: request case 1: { H = 'none', H2 = P (holder becomes p) | B: request declaration with explicit old/new state arguments
+  tokens 74-77 A=R B=P: , Q2 = Q
+      A: request case 1 frame equation Q2 = Q (queue unchanged) | B: request case 1 preserves queue
+  tokens 78-80 A=P B=R: } or {
+      A: }, or, { not(H = 'none') (otherwise) | B: close/open versioned request alternatives
+  tokens 87-90 A=R B=P: , H2 = H
+      A: request case 2 frame equation H2 = H | B: request case 2 preserves holder
+  tokens 91-110 A=P B=R: , app ( Q , [ P ] , Q2 ) } release = lambda P , H , Q
+      A: request case 2: queue becomes queue ++ <p>, written app(Q, [P], Q2) | B: queue append via added app relation
+  tokens 115-115 A=P B=R: {
+      A: release case 1: { H = P, Q = [], H2 = 'none' | B: release declaration with explicit old/new state arguments
+  tokens 128-131 A=R B=P: , Q2 = Q
+      A: release case 1 frame equation Q2 = Q | B: release case 1 preserves empty queue
+  tokens 132-134 A=P B=R: } or {
+      A: }, or, release case 2: { H = P, not(Q = []), Q = [X|T], H2 = X, Q2 = T | B: close/open versioned release alternatives
+  tokens 162-163 A=P B=R: } {
+      A: }, or, release case 2: { H = P, not(Q = []), Q = [X|T], H2 = X, Q2 = T | B: close versioned release relation
+  tokens 188-189 A=P B=R: } {
+      A: , q0 = [] } (queue starts as <>) | B: close history initialization
+  tokens 209-212 A=P B=R: , h0 , q0
+      A: stage 1: request(<atom>, h, q (the stage's information and the current | B: stage 1: explicit previous/new version arguments
+  tokens 217-219 A=P B=R: ) } {
+      A: ) } of stage 1 | B: stage 1: explicit previous/new version arguments
+  tokens 239-242 A=P B=R: , h1 , q1
+      A: stage 2: request(<atom>, h, q (the stage's information and the current | B: stage 2: explicit previous/new version arguments
+  tokens 247-249 A=P B=R: ) } {
+      A: ) } of stage 2 | B: stage 2: explicit previous/new version arguments
+  tokens 269-272 A=P B=R: , h2 , q2
+      A: stage 3: release(<atom>, h, q (the stage's information and the current | B: stage 3: explicit previous/new version arguments
+  tokens 277-278 A=P B=R: ) }
+      A: ) } of stage 3 | B: stage 3: explicit previous/new version arguments
+
+## absys/P16a.n100.ascending.ab1: 615 tokens, agreement 615/615 (100.0%)
+  class  A      B
+  P      615    615
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P16a.n100.descending.ab1: 615 tokens, agreement 615/615 (100.0%)
+  class  A      B
+  P      615    615
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P16a.n100.interleaved.ab1: 615 tokens, agreement 615/615 (100.0%)
+  class  A      B
+  P      615    615
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P16a.n1000.ascending.ab1: 6015 tokens, agreement 6015/6015 (100.0%)
+  class  A      B
+  P      6015   6015
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P16a.n1000.descending.ab1: 6015 tokens, agreement 6015/6015 (100.0%)
+  class  A      B
+  P      6015   6015
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P16a.n1000.interleaved.ab1: 6015 tokens, agreement 6015/6015 (100.0%)
+  class  A      B
+  P      6015   6015
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P16a.n10000.ascending.ab1: 60015 tokens, agreement 60015/60015 (100.0%)
+  class  A      B
+  P      60015  60015
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P16a.n10000.descending.ab1: 60015 tokens, agreement 60015/60015 (100.0%)
+  class  A      B
+  P      60015  60015
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P16a.n10000.interleaved.ab1: 60015 tokens, agreement 60015/60015 (100.0%)
+  class  A      B
+  P      60015  60015
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P16b.n100.ab1: 638 tokens, agreement 638/638 (100.0%)
+  class  A      B
+  P      638    638
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P16b.n1000.ab1: 6038 tokens, agreement 6038/6038 (100.0%)
+  class  A      B
+  P      6038   6038
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P16b.n10000.ab1: 60038 tokens, agreement 60038/60038 (100.0%)
+  class  A      B
+  P      60038  60038
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P16c.n100.ab1: 1215 tokens, agreement 1215/1215 (100.0%)
+  class  A      B
+  P      1215   1215
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P16c.n1000.ab1: 12015 tokens, agreement 12015/12015 (100.0%)
+  class  A      B
+  P      12015  12015
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P16c.n10000.ab1: 120015 tokens, agreement 120015/120015 (100.0%)
+  class  A      B
+  P      120015 120015
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P16d.n100.ab1: 1215 tokens, agreement 1215/1215 (100.0%)
+  class  A      B
+  P      1215   1215
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P16d.n1000.ab1: 12015 tokens, agreement 12015/12015 (100.0%)
+  class  A      B
+  P      12015  12015
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P16d.n10000.ab1: 120015 tokens, agreement 120015/120015 (100.0%)
+  class  A      B
+  P      120015 120015
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P16d2.n100.ab1: 1206 tokens, agreement 1206/1206 (100.0%)
+  class  A      B
+  P      1206   1206
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P16d2.n1000.ab1: 12006 tokens, agreement 12006/12006 (100.0%)
+  class  A      B
+  P      12006  12006
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/P16d2.n10000.ab1: 120006 tokens, agreement 120006/120006 (100.0%)
+  class  A      B
+  P      120006 120006
+  C      0      0
+  R      0      0
+  S      0      0
+  H      0      0
+
+## absys/variants/P13a.eq.ab1: 53 tokens, agreement 53/53 (100.0%)
+  class  A      B
+  P      46     46
+  C      0      0
+  R      7      7
+  S      0      0
+  H      0      0
+
+## absys/variants/P13b.eq.ab1: 97 tokens, agreement 97/97 (100.0%)
+  class  A      B
+  P      90     90
+  C      0      0
+  R      7      7
+  S      0      0
+  H      0      0
+
+## absys/variants/P13c.eq.ab1: 145 tokens, agreement 145/145 (100.0%)
+  class  A      B
+  P      138    138
+  C      0      0
+  R      7      7
+  S      0      0
+  H      0      0
+
+## absys/variants/P13d.eq.ab1: 117 tokens, agreement 117/117 (100.0%)
+  class  A      B
+  P      110    110
+  C      0      0
+  R      7      7
+  S      0      0
+  H      0      0
+
+## per system
+  absys: 668981/669113 (100.0%)
+
+## disagreements by (A, B) class
+  P→R: 120
+  R→P: 12

@@ -1,0 +1,824 @@
+
+## constraints/P13a.pl: 114 tokens, agreement 114/114 (100.0%)
+  class  A      B
+  P      69     69
+  C      0      0
+  R      0      0
+  S      0      0
+  H      45     45
+
+## constraints/P13b.pl: 167 tokens, agreement 167/167 (100.0%)
+  class  A      B
+  P      110    110
+  C      0      0
+  R      0      0
+  S      0      0
+  H      57     57
+
+## constraints/P13c.pl: 219 tokens, agreement 219/219 (100.0%)
+  class  A      B
+  P      154    154
+  C      0      0
+  R      0      0
+  S      0      0
+  H      65     65
+
+## constraints/P13d.pl: 193 tokens, agreement 193/193 (100.0%)
+  class  A      B
+  P      132    132
+  C      0      0
+  R      0      0
+  S      0      0
+  H      61     61
+
+## constraints/P13e.pl: 65 tokens, agreement 65/65 (100.0%)
+  class  A      B
+  P      30     30
+  C      0      0
+  R      0      0
+  S      0      0
+  H      35     35
+
+## constraints/P13f.pl: 65 tokens, agreement 65/65 (100.0%)
+  class  A      B
+  P      30     30
+  C      0      0
+  R      0      0
+  S      0      0
+  H      35     35
+
+## constraints/P14a.pl: 219 tokens, agreement 213/219 (97.3%)
+  class  A      B
+  P      137    143
+  C      6      0
+  R      0      0
+  S      0      0
+  H      76     76
+  tokens 21-26 A=C B=P: :- dynamic count / 1 .
+      A: :- dynamic count/1. | B: mutable counter or engine-handle database declaration
+
+## constraints/P14b.pl: 168 tokens, agreement 168/168 (100.0%)
+  class  A      B
+  P      136    136
+  C      0      0
+  R      0      0
+  S      0      0
+  H      32     32
+
+## constraints/P14c.pl: 281 tokens, agreement 275/281 (97.9%)
+  class  A      B
+  P      167    173
+  C      6      0
+  R      0      0
+  S      0      0
+  H      108    108
+  tokens 28-33 A=C B=P: :- dynamic count / 1 .
+      A: :- dynamic count/1. | B: mutable counter or engine-handle database declaration
+
+## constraints/P15a1.pl: 170 tokens, agreement 169/170 (99.4%)
+  class  A      B
+  P      142    143
+  C      0      0
+  R      0      0
+  S      0      0
+  H      28     27
+  tokens 162-162 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: merge ( A , B , M )
+
+## constraints/P15a2.pl: 170 tokens, agreement 169/170 (99.4%)
+  class  A      B
+  P      142    143
+  C      0      0
+  R      0      0
+  S      0      0
+  H      28     27
+  tokens 162-162 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: merge ( A , B , M )
+
+## constraints/P15b.pl: 258 tokens, agreement 256/258 (99.2%)
+  class  A      B
+  P      213    213
+  C      9      10
+  R      0      0
+  S      0      0
+  H      36     35
+  tokens 30-30 A=P B=C: .
+      A: clause terminator (takes the class of the clause) | B: freeze: clause terminator
+  tokens 250-250 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: position ( E , M , I )
+
+## constraints/P15b2.pl: 258 tokens, agreement 256/258 (99.2%)
+  class  A      B
+  P      213    213
+  C      9      10
+  R      0      0
+  S      0      0
+  H      36     35
+  tokens 30-30 A=P B=C: .
+      A: clause terminator (takes the class of the clause) | B: freeze: clause terminator
+  tokens 250-250 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: position ( E , M , I )
+
+## constraints/P15c-once.pl: 87 tokens, agreement 86/87 (98.9%)
+  class  A      B
+  P      55     55
+  C      4      5
+  R      0      0
+  S      0      0
+  H      28     27
+  tokens 79-79 A=H B=C: .
+      A: clause terminator (takes the class of the clause) | B: once: clause terminator
+
+## constraints/P15c.pl: 84 tokens, agreement 83/84 (98.8%)
+  class  A      B
+  P      56     57
+  C      0      0
+  R      0      0
+  S      0      0
+  H      28     27
+  tokens 76-76 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: grant ( P , Q , G )
+
+## constraints/P15d.pl: 281 tokens, agreement 277/281 (98.6%)
+  class  A      B
+  P      228    232
+  C      0      0
+  R      0      0
+  S      0      0
+  H      53     49
+  tokens 207-207 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: request ( P )
+  tokens 233-233 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: request ( P )
+  tokens 259-259 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: release ( P )
+  tokens 280-280 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: queue ( Queue )
+
+## constraints/P16a.pl: 328 tokens, agreement 278/328 (84.8%)
+  class  A      B
+  P      219    251
+  C      0      9
+  R      47     8
+  S      0      0
+  H      62     60
+  tokens 0-8 A=P B=C: :- use_module ( library ( clpfd ) ) .
+      A: :- use_module(library(clpfd)): the library that gives #= its meaning | B: load the external clpfd mechanism
+  tokens 39-41 A=R B=P: pairs ( Xs
+      A: call of pairs/3, the definition with the carried previous element | B: pairs: pairs ( Xs , X , Ps )
+  tokens 44-46 A=R B=P: , Ps )
+      A: call of pairs/3, the definition with the carried previous element | B: pairs: pairs ( Xs , X , Ps )
+  tokens 48-51 A=R B=P: pairs ( [ ]
+      A: pairs/3 fact (definition with the carried previous element) | B: pairs: definition case or stage information
+  tokens 54-65 A=R B=P: , [ ] ) . pairs ( [ B | T ]
+      A: pairs/3 fact (definition with the carried previous element) | B: pairs: definition case or stage information
+  tokens 68-80 A=R B=P: , [ A - B | Ps ] ) :- pairs ( T
+      A: pairs/3 clause head (definition with the carried previous element) | B: pairs: clause head
+  tokens 83-86 A=R B=P: , Ps ) .
+      A: call of pairs/3, the definition with the carried previous element | B: pairs: pairs ( T , B , Ps )
+  tokens 269-269 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: post ( As )
+  tokens 320-320 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: Xj = K
+
+## constraints/P16b.pl: 324 tokens, agreement 297/324 (91.7%)
+  class  A      B
+  P      252    231
+  C      0      9
+  R      0      15
+  S      0      0
+  H      72     69
+  tokens 0-8 A=P B=C: :- use_module ( library ( clpfd ) ) .
+      A: :- use_module(library(clpfd)): the library that gives #= its meaning | B: load the external clpfd mechanism
+  tokens 33-34 A=P B=R: , Rest
+      A: contribution/3 clause head | B: contribution: extra carried traversal argument
+  tokens 42-44 A=P B=R: Rest = Xs
+      A: if-then-else on the case condition (the problem's "if ... otherwise" c | B: contribution: return the extra continuation suffix
+  tokens 78-79 A=P B=R: , Rest
+      A: if-then-else on the case condition (the problem's "if ... otherwise" c | B: contribution: extra carried traversal argument
+  tokens 138-139 A=P B=R: , R1
+      A: goal contribution/3 | B: contribution: extra carried traversal argument
+  tokens 147-148 A=P B=R: , R2
+      A: goal contribution/3 | B: contribution: extra carried traversal argument
+  tokens 156-157 A=P B=R: , R3
+      A: goal contribution/3 | B: contribution: extra carried traversal argument
+  tokens 165-166 A=P B=R: , _
+      A: goal contribution/3 | B: contribution: extra carried traversal argument
+  tokens 168-168 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: contribution ( M , R3 , _ )
+  tokens 281-281 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: Total # = X1 + X2 + X3 + X4 + X5
+  tokens 316-316 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: X1 = K
+
+## constraints/P16c.pl: 214 tokens, agreement 177/214 (82.7%)
+  class  A      B
+  P      115    134
+  C      0      9
+  R      33     8
+  S      0      0
+  H      66     63
+  tokens 0-8 A=P B=C: :- use_module ( library ( clpfd ) ) .
+      A: :- use_module(library(clpfd)): the library that gives #= its meaning | B: load the external clpfd mechanism
+  tokens 42-44 A=R B=P: succ_chain ( Xs
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( Xs , X )
+  tokens 47-47 A=R B=P: )
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( Xs , X )
+  tokens 49-52 A=R B=P: succ_chain ( [ ]
+      A: succ_chain/2 fact (definition with the carried previous element) | B: succ_chain: definition case or stage information
+  tokens 55-63 A=R B=P: ) . succ_chain ( [ B | T ]
+      A: succ_chain/2 fact (definition with the carried previous element) | B: succ_chain: definition case or stage information
+  tokens 66-67 A=R B=P: ) :-
+      A: succ_chain/2 clause head (definition with the carried previous element | B: succ_chain: clause head
+  tokens 74-77 A=R B=P: , succ_chain ( T
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( T , B )
+  tokens 80-81 A=R B=P: ) .
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( T , B )
+  tokens 136-136 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: succ_chain ( Ys )
+  tokens 171-171 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: X1 = K
+  tokens 206-206 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: Y1 = K
+
+## constraints/P16d.pl: 213 tokens, agreement 176/213 (82.6%)
+  class  A      B
+  P      114    133
+  C      0      9
+  R      33     8
+  S      0      0
+  H      66     63
+  tokens 0-8 A=P B=C: :- use_module ( library ( clpfd ) ) .
+      A: :- use_module(library(clpfd)): the library that gives #= its meaning | B: load the external clpfd mechanism
+  tokens 42-44 A=R B=P: succ_chain ( Xs
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( Xs , X )
+  tokens 47-47 A=R B=P: )
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( Xs , X )
+  tokens 49-52 A=R B=P: succ_chain ( [ ]
+      A: succ_chain/2 fact (definition with the carried previous element) | B: succ_chain: definition case or stage information
+  tokens 55-63 A=R B=P: ) . succ_chain ( [ B | T ]
+      A: succ_chain/2 fact (definition with the carried previous element) | B: succ_chain: definition case or stage information
+  tokens 66-67 A=R B=P: ) :-
+      A: succ_chain/2 clause head (definition with the carried previous element | B: succ_chain: clause head
+  tokens 74-77 A=R B=P: , succ_chain ( T
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( T , B )
+  tokens 80-81 A=R B=P: ) .
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( T , B )
+  tokens 136-136 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: succ_chain ( Ys )
+  tokens 171-171 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: X1 = K
+  tokens 205-205 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: Xn = K
+
+## constraints/P16d2.pl: 166 tokens, agreement 130/166 (78.3%)
+  class  A      B
+  P      81     99
+  C      0      9
+  R      33     8
+  S      0      0
+  H      52     50
+  tokens 0-8 A=P B=C: :- use_module ( library ( clpfd ) ) .
+      A: :- use_module(library(clpfd)): the library that gives #= its meaning | B: load the external clpfd mechanism
+  tokens 32-34 A=R B=P: succ_chain ( Xs
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( Xs , X )
+  tokens 37-37 A=R B=P: )
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( Xs , X )
+  tokens 39-42 A=R B=P: succ_chain ( [ ]
+      A: succ_chain/2 fact (definition with the carried previous element) | B: succ_chain: definition case or stage information
+  tokens 45-53 A=R B=P: ) . succ_chain ( [ B | T ]
+      A: succ_chain/2 fact (definition with the carried previous element) | B: succ_chain: definition case or stage information
+  tokens 56-57 A=R B=P: ) :-
+      A: succ_chain/2 clause head (definition with the carried previous element | B: succ_chain: clause head
+  tokens 64-67 A=R B=P: , succ_chain ( T
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( T , B )
+  tokens 70-71 A=R B=P: ) .
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( T , B )
+  tokens 126-126 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: succ_chain ( Ys )
+  tokens 158-158 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: Xn = X1
+
+## coroutines/P16a.pl: 377 tokens, agreement 335/377 (88.9%)
+  class  A      B
+  P      239    279
+  C      20     21
+  R      47     8
+  S      0      0
+  H      71     69
+  tokens 33-33 A=P B=C: .
+      A: clause terminator (takes the class of the clause) | B: when: clause terminator
+  tokens 88-90 A=R B=P: pairs ( Xs
+      A: call of pairs/3, the definition with the carried previous element | B: pairs: pairs ( Xs , X , Ps )
+  tokens 93-95 A=R B=P: , Ps )
+      A: call of pairs/3, the definition with the carried previous element | B: pairs: pairs ( Xs , X , Ps )
+  tokens 97-100 A=R B=P: pairs ( [ ]
+      A: pairs/3 fact (definition with the carried previous element) | B: pairs: definition case or stage information
+  tokens 103-114 A=R B=P: , [ ] ) . pairs ( [ B | T ]
+      A: pairs/3 fact (definition with the carried previous element) | B: pairs: definition case or stage information
+  tokens 117-129 A=R B=P: , [ A - B | Ps ] ) :- pairs ( T
+      A: pairs/3 clause head (definition with the carried previous element) | B: pairs: clause head
+  tokens 132-135 A=R B=P: , Ps ) .
+      A: call of pairs/3, the definition with the carried previous element | B: pairs: pairs ( T , B , Ps )
+  tokens 318-318 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: post ( As )
+  tokens 369-369 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: Xj = K
+
+## coroutines/P16b.pl: 513 tokens, agreement 493/513 (96.1%)
+  class  A      B
+  P      361    347
+  C      71     73
+  R      0      15
+  S      0      0
+  H      81     78
+  tokens 33-33 A=P B=C: .
+      A: clause terminator (takes the class of the clause) | B: when: clause terminator
+  tokens 129-129 A=P B=C: .
+      A: clause terminator (takes the class of the clause) | B: when: clause terminator
+  tokens 199-200 A=P B=R: , Rest
+      A: contribution/3 clause head | B: contribution: extra carried traversal argument
+  tokens 208-210 A=P B=R: Rest = Xs
+      A: if-then-else on the case condition (the problem's "if ... otherwise" c | B: contribution: return the extra continuation suffix
+  tokens 244-245 A=P B=R: , Rest
+      A: if-then-else on the case condition (the problem's "if ... otherwise" c | B: contribution: extra carried traversal argument
+  tokens 304-305 A=P B=R: , R1
+      A: goal contribution/3 | B: contribution: extra carried traversal argument
+  tokens 313-314 A=P B=R: , R2
+      A: goal contribution/3 | B: contribution: extra carried traversal argument
+  tokens 322-323 A=P B=R: , R3
+      A: goal contribution/3 | B: contribution: extra carried traversal argument
+  tokens 331-332 A=P B=R: , _
+      A: goal contribution/3 | B: contribution: extra carried traversal argument
+  tokens 334-334 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: contribution ( M , R3 , _ )
+  tokens 470-470 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: sum ( T3 , X5 , Total )
+  tokens 505-505 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: X1 = K
+
+## coroutines/P16c.pl: 263 tokens, agreement 234/263 (89.0%)
+  class  A      B
+  P      135    162
+  C      20     21
+  R      33     8
+  S      0      0
+  H      75     72
+  tokens 38-38 A=P B=C: .
+      A: clause terminator (takes the class of the clause) | B: when: clause terminator
+  tokens 91-93 A=R B=P: succ_chain ( Xs
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( Xs , X )
+  tokens 96-96 A=R B=P: )
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( Xs , X )
+  tokens 98-101 A=R B=P: succ_chain ( [ ]
+      A: succ_chain/2 fact (definition with the carried previous element) | B: succ_chain: definition case or stage information
+  tokens 104-112 A=R B=P: ) . succ_chain ( [ B | T ]
+      A: succ_chain/2 fact (definition with the carried previous element) | B: succ_chain: definition case or stage information
+  tokens 115-116 A=R B=P: ) :-
+      A: succ_chain/2 clause head (definition with the carried previous element | B: succ_chain: clause head
+  tokens 123-126 A=R B=P: , succ_chain ( T
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( T , B )
+  tokens 129-130 A=R B=P: ) .
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( T , B )
+  tokens 185-185 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: succ_chain ( Ys )
+  tokens 220-220 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: X1 = K
+  tokens 255-255 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: Y1 = K
+
+## coroutines/P16d.pl: 262 tokens, agreement 233/262 (88.9%)
+  class  A      B
+  P      134    161
+  C      20     21
+  R      33     8
+  S      0      0
+  H      75     72
+  tokens 38-38 A=P B=C: .
+      A: clause terminator (takes the class of the clause) | B: when: clause terminator
+  tokens 91-93 A=R B=P: succ_chain ( Xs
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( Xs , X )
+  tokens 96-96 A=R B=P: )
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( Xs , X )
+  tokens 98-101 A=R B=P: succ_chain ( [ ]
+      A: succ_chain/2 fact (definition with the carried previous element) | B: succ_chain: definition case or stage information
+  tokens 104-112 A=R B=P: ) . succ_chain ( [ B | T ]
+      A: succ_chain/2 fact (definition with the carried previous element) | B: succ_chain: definition case or stage information
+  tokens 115-116 A=R B=P: ) :-
+      A: succ_chain/2 clause head (definition with the carried previous element | B: succ_chain: clause head
+  tokens 123-126 A=R B=P: , succ_chain ( T
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( T , B )
+  tokens 129-130 A=R B=P: ) .
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( T , B )
+  tokens 185-185 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: succ_chain ( Ys )
+  tokens 220-220 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: X1 = K
+  tokens 254-254 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: Xn = K
+
+## coroutines/P16d2.pl: 215 tokens, agreement 187/215 (87.0%)
+  class  A      B
+  P      101    127
+  C      20     21
+  R      33     8
+  S      0      0
+  H      61     59
+  tokens 28-28 A=P B=C: .
+      A: clause terminator (takes the class of the clause) | B: when: clause terminator
+  tokens 81-83 A=R B=P: succ_chain ( Xs
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( Xs , X )
+  tokens 86-86 A=R B=P: )
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( Xs , X )
+  tokens 88-91 A=R B=P: succ_chain ( [ ]
+      A: succ_chain/2 fact (definition with the carried previous element) | B: succ_chain: definition case or stage information
+  tokens 94-102 A=R B=P: ) . succ_chain ( [ B | T ]
+      A: succ_chain/2 fact (definition with the carried previous element) | B: succ_chain: definition case or stage information
+  tokens 105-106 A=R B=P: ) :-
+      A: succ_chain/2 clause head (definition with the carried previous element | B: succ_chain: clause head
+  tokens 113-116 A=R B=P: , succ_chain ( T
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( T , B )
+  tokens 119-120 A=R B=P: ) .
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( T , B )
+  tokens 175-175 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: succ_chain ( Ys )
+  tokens 207-207 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: Xn = X1
+
+## plain/P15a1.pl: 166 tokens, agreement 165/166 (99.4%)
+  class  A      B
+  P      138    139
+  C      0      0
+  R      0      0
+  S      0      0
+  H      28     27
+  tokens 158-158 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: merge ( A , B , M )
+
+## plain/P15a2.pl: 166 tokens, agreement 165/166 (99.4%)
+  class  A      B
+  P      138    139
+  C      0      0
+  R      0      0
+  S      0      0
+  H      28     27
+  tokens 158-158 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: merge ( A , B , M )
+
+## plain/P15b.pl: 242 tokens, agreement 241/242 (99.6%)
+  class  A      B
+  P      206    207
+  C      0      0
+  R      0      0
+  S      0      0
+  H      36     35
+  tokens 234-234 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: position ( E , M , I )
+
+## plain/P15b2.pl: 242 tokens, agreement 241/242 (99.6%)
+  class  A      B
+  P      206    207
+  C      0      0
+  R      0      0
+  S      0      0
+  H      36     35
+  tokens 234-234 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: position ( E , M , I )
+
+## plain/P16a.pl: 348 tokens, agreement 273/348 (78.4%)
+  class  A      B
+  P      224    237
+  C      6      0
+  R      47     42
+  S      0      0
+  H      71     69
+  tokens 5-11 A=P B=R: successor ( A , B ) :-
+      A: successor/2 clause head | B: successor: separately written arithmetic evaluator for available-value
+  tokens 12-17 A=C B=R: nonvar ( A ) , !
+      A: nonvar/1: mode test choosing the direction of the evaluation | B: successor: separately written arithmetic evaluator for available-value
+  tokens 23-36 A=P B=R: , B is A + 1 . successor ( A , B ) :-
+      A: goal: B is A + ... | B: successor: separately written arithmetic evaluator for available-value
+  tokens 41-47 A=P B=R: , A is B - 1 .
+      A: goal: A is B - ... | B: successor: separately written arithmetic evaluator for available-value
+  tokens 59-61 A=R B=P: pairs ( Xs
+      A: call of pairs/3, the definition with the carried previous element | B: pairs: pairs ( Xs , X , Ps )
+  tokens 64-66 A=R B=P: , Ps )
+      A: call of pairs/3, the definition with the carried previous element | B: pairs: pairs ( Xs , X , Ps )
+  tokens 68-71 A=R B=P: pairs ( [ ]
+      A: pairs/3 fact (definition with the carried previous element) | B: pairs: definition case or stage information
+  tokens 74-85 A=R B=P: , [ ] ) . pairs ( [ B | T ]
+      A: pairs/3 fact (definition with the carried previous element) | B: pairs: definition case or stage information
+  tokens 88-100 A=R B=P: , [ A - B | Ps ] ) :- pairs ( T
+      A: pairs/3 clause head (definition with the carried previous element) | B: pairs: clause head
+  tokens 103-106 A=R B=P: , Ps ) .
+      A: call of pairs/3, the definition with the carried previous element | B: pairs: pairs ( T , B , Ps )
+  tokens 289-289 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: post ( As )
+  tokens 340-340 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: Xj = K
+
+## plain/P16b.pl: 431 tokens, agreement 315/431 (73.1%)
+  class  A      B
+  P      327    240
+  C      23     0
+  R      0      113
+  S      0      0
+  H      81     78
+  tokens 5-11 A=P B=R: successor ( A , B ) :-
+      A: successor/2 clause head | B: successor: separately written arithmetic evaluator for available-value
+  tokens 12-17 A=C B=R: nonvar ( A ) , !
+      A: nonvar/1: mode test choosing the direction of the evaluation | B: successor: separately written arithmetic evaluator for available-value
+  tokens 23-36 A=P B=R: , B is A + 1 . successor ( A , B ) :-
+      A: goal: B is A + ... | B: successor: separately written arithmetic evaluator for available-value
+  tokens 41-56 A=P B=R: , A is B - 1 . sum ( A , B , C ) :-
+      A: goal: A is B - ... | B: successor: separately written arithmetic evaluator for available-value
+  tokens 57-67 A=C B=R: nonvar ( A ) , nonvar ( B ) , !
+      A: nonvar/1: mode test choosing the direction of the evaluation | B: sum: separately written arithmetic evaluator for available-value direc
+  tokens 68-83 A=P B=R: , C is A + B . sum ( A , B , C ) :-
+      A: goal: C is A + ... | B: sum: separately written arithmetic evaluator for available-value direc
+  tokens 84-89 A=C B=R: nonvar ( A ) , !
+      A: nonvar/1: mode test choosing the direction of the evaluation | B: sum: separately written arithmetic evaluator for available-value direc
+  tokens 90-111 A=P B=R: , B is C - A . sum ( A , B , C ) :- A is C - B .
+      A: goal: B is C - ... | B: sum: separately written arithmetic evaluator for available-value direc
+  tokens 117-118 A=P B=R: , Rest
+      A: contribution/3 clause head | B: contribution: extra carried traversal argument
+  tokens 126-128 A=P B=R: Rest = Xs
+      A: if-then-else on the case condition (the problem's "if ... otherwise" c | B: contribution: return the extra continuation suffix
+  tokens 162-163 A=P B=R: , Rest
+      A: if-then-else on the case condition (the problem's "if ... otherwise" c | B: contribution: extra carried traversal argument
+  tokens 222-223 A=P B=R: , R1
+      A: goal contribution/3 | B: contribution: extra carried traversal argument
+  tokens 231-232 A=P B=R: , R2
+      A: goal contribution/3 | B: contribution: extra carried traversal argument
+  tokens 240-241 A=P B=R: , R3
+      A: goal contribution/3 | B: contribution: extra carried traversal argument
+  tokens 249-250 A=P B=R: , _
+      A: goal contribution/3 | B: contribution: extra carried traversal argument
+  tokens 252-252 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: contribution ( M , R3 , _ )
+  tokens 388-388 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: sum ( T3 , X5 , Total )
+  tokens 423-423 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: X1 = K
+
+## plain/P16c.pl: 234 tokens, agreement 172/234 (73.5%)
+  class  A      B
+  P      120    120
+  C      6      0
+  R      33     42
+  S      0      0
+  H      75     72
+  tokens 10-16 A=P B=R: successor ( A , B ) :-
+      A: successor/2 clause head | B: successor: separately written arithmetic evaluator for available-value
+  tokens 17-22 A=C B=R: nonvar ( A ) , !
+      A: nonvar/1: mode test choosing the direction of the evaluation | B: successor: separately written arithmetic evaluator for available-value
+  tokens 28-41 A=P B=R: , B is A + 1 . successor ( A , B ) :-
+      A: goal: B is A + ... | B: successor: separately written arithmetic evaluator for available-value
+  tokens 46-52 A=P B=R: , A is B - 1 .
+      A: goal: A is B - ... | B: successor: separately written arithmetic evaluator for available-value
+  tokens 62-64 A=R B=P: succ_chain ( Xs
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( Xs , X )
+  tokens 67-67 A=R B=P: )
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( Xs , X )
+  tokens 69-72 A=R B=P: succ_chain ( [ ]
+      A: succ_chain/2 fact (definition with the carried previous element) | B: succ_chain: definition case or stage information
+  tokens 75-83 A=R B=P: ) . succ_chain ( [ B | T ]
+      A: succ_chain/2 fact (definition with the carried previous element) | B: succ_chain: definition case or stage information
+  tokens 86-87 A=R B=P: ) :-
+      A: succ_chain/2 clause head (definition with the carried previous element | B: succ_chain: clause head
+  tokens 94-97 A=R B=P: , succ_chain ( T
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( T , B )
+  tokens 100-101 A=R B=P: ) .
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( T , B )
+  tokens 156-156 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: succ_chain ( Ys )
+  tokens 191-191 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: X1 = K
+  tokens 226-226 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: Y1 = K
+
+## plain/P16d.pl: 233 tokens, agreement 171/233 (73.4%)
+  class  A      B
+  P      119    119
+  C      6      0
+  R      33     42
+  S      0      0
+  H      75     72
+  tokens 10-16 A=P B=R: successor ( A , B ) :-
+      A: successor/2 clause head | B: successor: separately written arithmetic evaluator for available-value
+  tokens 17-22 A=C B=R: nonvar ( A ) , !
+      A: nonvar/1: mode test choosing the direction of the evaluation | B: successor: separately written arithmetic evaluator for available-value
+  tokens 28-41 A=P B=R: , B is A + 1 . successor ( A , B ) :-
+      A: goal: B is A + ... | B: successor: separately written arithmetic evaluator for available-value
+  tokens 46-52 A=P B=R: , A is B - 1 .
+      A: goal: A is B - ... | B: successor: separately written arithmetic evaluator for available-value
+  tokens 62-64 A=R B=P: succ_chain ( Xs
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( Xs , X )
+  tokens 67-67 A=R B=P: )
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( Xs , X )
+  tokens 69-72 A=R B=P: succ_chain ( [ ]
+      A: succ_chain/2 fact (definition with the carried previous element) | B: succ_chain: definition case or stage information
+  tokens 75-83 A=R B=P: ) . succ_chain ( [ B | T ]
+      A: succ_chain/2 fact (definition with the carried previous element) | B: succ_chain: definition case or stage information
+  tokens 86-87 A=R B=P: ) :-
+      A: succ_chain/2 clause head (definition with the carried previous element | B: succ_chain: clause head
+  tokens 94-97 A=R B=P: , succ_chain ( T
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( T , B )
+  tokens 100-101 A=R B=P: ) .
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( T , B )
+  tokens 156-156 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: succ_chain ( Ys )
+  tokens 191-191 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: X1 = K
+  tokens 225-225 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: Xn = K
+
+## plain/P16d2.pl: 186 tokens, agreement 125/186 (67.2%)
+  class  A      B
+  P      86     85
+  C      6      0
+  R      33     42
+  S      0      0
+  H      61     59
+  tokens 0-6 A=P B=R: successor ( A , B ) :-
+      A: successor/2 clause head | B: successor: separately written arithmetic evaluator for available-value
+  tokens 7-12 A=C B=R: nonvar ( A ) , !
+      A: nonvar/1: mode test choosing the direction of the evaluation | B: successor: separately written arithmetic evaluator for available-value
+  tokens 18-31 A=P B=R: , B is A + 1 . successor ( A , B ) :-
+      A: goal: B is A + ... | B: successor: separately written arithmetic evaluator for available-value
+  tokens 36-42 A=P B=R: , A is B - 1 .
+      A: goal: A is B - ... | B: successor: separately written arithmetic evaluator for available-value
+  tokens 52-54 A=R B=P: succ_chain ( Xs
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( Xs , X )
+  tokens 57-57 A=R B=P: )
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( Xs , X )
+  tokens 59-62 A=R B=P: succ_chain ( [ ]
+      A: succ_chain/2 fact (definition with the carried previous element) | B: succ_chain: definition case or stage information
+  tokens 65-73 A=R B=P: ) . succ_chain ( [ B | T ]
+      A: succ_chain/2 fact (definition with the carried previous element) | B: succ_chain: definition case or stage information
+  tokens 76-77 A=R B=P: ) :-
+      A: succ_chain/2 clause head (definition with the carried previous element | B: succ_chain: clause head
+  tokens 84-87 A=R B=P: , succ_chain ( T
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( T , B )
+  tokens 90-91 A=R B=P: ) .
+      A: call of succ_chain/2, the definition with the carried previous element | B: succ_chain: succ_chain ( T , B )
+  tokens 146-146 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: succ_chain ( Ys )
+  tokens 178-178 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: Xn = X1
+
+## session/P14a-engine.pl: 289 tokens, agreement 261/289 (90.3%)
+  class  A      B
+  P      151    179
+  C      60     34
+  R      2      0
+  S      0      0
+  H      76     76
+  tokens 59-60 A=R B=P: , C1
+      A: , C1) reply argument of the INC case: an argument the problem does not | B: take definition-case head and clause connective
+  tokens 80-87 A=C B=P: :- dynamic counter_engine / 1 . start_counter :-
+      A: :- dynamic counter_engine/1. | B: mutable counter or engine-handle database declaration
+  tokens 99-107 A=C B=P: , assertz ( counter_engine ( E ) ) .
+      A: , assertz(counter_engine(E)): the engine handle kept in the database b | B: problem goal: assertz ( counter_engine ( E ) )
+  tokens 113-116 A=C B=P: counter_engine ( E )
+      A: counter_engine(E): finds the engine | B: problem goal: counter_engine ( E )
+  tokens 135-138 A=C B=P: counter_engine ( E )
+      A: counter_engine(E) | B: problem goal: counter_engine ( E )
+  tokens 169-169 A=C B=P: start_counter
+      A: start_counter: starts the counter process at stage 1 | B: problem goal: start_counter
+
+## session/P14c-engine.pl: 351 tokens, agreement 323/351 (92.0%)
+  class  A      B
+  P      181    209
+  C      60     34
+  R      2      0
+  S      0      0
+  H      108    108
+  tokens 66-67 A=R B=P: , C1
+      A: , C1) reply argument of the INC case: an argument the problem does not | B: take definition-case head and clause connective
+  tokens 87-94 A=C B=P: :- dynamic counter_engine / 1 . start_counter :-
+      A: :- dynamic counter_engine/1. | B: mutable counter or engine-handle database declaration
+  tokens 106-114 A=C B=P: , assertz ( counter_engine ( E ) ) .
+      A: , assertz(counter_engine(E)): the engine handle kept in the database b | B: problem goal: assertz ( counter_engine ( E ) )
+  tokens 120-123 A=C B=P: counter_engine ( E )
+      A: counter_engine(E): finds the engine | B: problem goal: counter_engine ( E )
+  tokens 142-145 A=C B=P: counter_engine ( E )
+      A: counter_engine(E) | B: problem goal: counter_engine ( E )
+  tokens 178-178 A=C B=P: start_counter
+      A: start_counter: starts the counter process at stage 1 | B: problem goal: start_counter
+
+## tabling/P13a.pl: 120 tokens, agreement 120/120 (100.0%)
+  class  A      B
+  P      69     69
+  C      6      6
+  R      0      0
+  S      0      0
+  H      45     45
+
+## tabling/P13b.pl: 177 tokens, agreement 177/177 (100.0%)
+  class  A      B
+  P      110    110
+  C      10     10
+  R      0      0
+  S      0      0
+  H      57     57
+
+## tabling/P13c.pl: 233 tokens, agreement 233/233 (100.0%)
+  class  A      B
+  P      154    154
+  C      14     14
+  R      0      0
+  S      0      0
+  H      65     65
+
+## tabling/P13d.pl: 207 tokens, agreement 207/207 (100.0%)
+  class  A      B
+  P      132    132
+  C      14     14
+  R      0      0
+  S      0      0
+  H      61     61
+
+## tabling/P14b.pl: 174 tokens, agreement 174/174 (100.0%)
+  class  A      B
+  P      136    136
+  C      6      6
+  R      0      0
+  S      0      0
+  H      32     32
+
+## tabling/P15a1.pl: 172 tokens, agreement 171/172 (99.4%)
+  class  A      B
+  P      138    139
+  C      6      6
+  R      0      0
+  S      0      0
+  H      28     27
+  tokens 164-164 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: merge ( A , B , M )
+
+## tabling/P15a2.pl: 172 tokens, agreement 171/172 (99.4%)
+  class  A      B
+  P      138    139
+  C      6      6
+  R      0      0
+  S      0      0
+  H      28     27
+  tokens 164-164 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: merge ( A , B , M )
+
+## tabling/P15b.pl: 256 tokens, agreement 255/256 (99.6%)
+  class  A      B
+  P      206    207
+  C      14     14
+  R      0      0
+  S      0      0
+  H      36     35
+  tokens 248-248 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: position ( E , M , I )
+
+## tabling/P15b2.pl: 256 tokens, agreement 255/256 (99.6%)
+  class  A      B
+  P      206    207
+  C      14     14
+  R      0      0
+  S      0      0
+  H      36     35
+  tokens 248-248 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: position ( E , M , I )
+
+## tabling/P15c-once.pl: 93 tokens, agreement 92/93 (98.9%)
+  class  A      B
+  P      55     55
+  C      10     11
+  R      0      0
+  S      0      0
+  H      28     27
+  tokens 85-85 A=H B=C: .
+      A: clause terminator (takes the class of the clause) | B: once: clause terminator
+
+## tabling/P15c.pl: 90 tokens, agreement 89/90 (98.9%)
+  class  A      B
+  P      56     57
+  C      6      6
+  R      0      0
+  S      0      0
+  H      28     27
+  tokens 82-82 A=H B=P: .
+      A: clause terminator (takes the class of the clause) | B: stage/query goal: grant ( P , Q , G )
+
+## per system
+  constraints: 3833/4044 (94.8%)
+  coroutines: 1482/1630 (90.9%)
+  plain: 1868/2248 (83.1%)
+  session: 584/640 (91.2%)
+  tabling: 1944/1950 (99.7%)
+
+## disagreements by (A, B) class
+  R→P: 346
+  P→R: 232
+  C→P: 64
+  H→P: 57
+  P→C: 53
+  C→R: 47
+  H→C: 2

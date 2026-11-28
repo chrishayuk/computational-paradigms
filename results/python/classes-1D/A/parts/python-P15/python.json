@@ -1,0 +1,5324 @@
+{
+ "tokens": {
+  "core/P15a1.py": [
+   {
+    "from": 0,
+    "to": 15,
+    "class": "P",
+    "construct": "constants block, stage 1: the two sequences (FIRST, SECOND)",
+    "rule": "stage information (METRICS P); harness README 7: block entries classed by the rules"
+   },
+   {
+    "from": 16,
+    "to": 27,
+    "class": "H",
+    "construct": "known = {} and cp.bindings(known): the bindings mapping registered for observe()",
+    "rule": "rule 13 (collects for the harness an answer already computed); harness README 7.4"
+   },
+   {
+    "from": 28,
+    "to": 36,
+    "class": "P",
+    "construct": "def merge(a, b): header",
+    "rule": "rule 3 (mode-faithful transcription, forwards, the direction the query uses)"
+   },
+   {
+    "from": 37,
+    "to": 46,
+    "class": "P",
+    "construct": "merge case 1: if not a: yield b",
+    "rule": "rules 2, 3 (head test; case transcribed)"
+   },
+   {
+    "from": 47,
+    "to": 58,
+    "class": "P",
+    "construct": "merge case 2: if a and not b: yield a",
+    "rule": "rules 2, 3"
+   },
+   {
+    "from": 59,
+    "to": 93,
+    "class": "P",
+    "construct": "merge case 3: if a and b, for m in merge(a[1:], b): yield (a[0],) + m",
+    "rule": "rules 2, 3, 6 (guard b != <> is the problem's; the recursive conjunct's solutions)"
+   },
+   {
+    "from": 94,
+    "to": 129,
+    "class": "P",
+    "construct": "merge case 4: if b and a, for m in merge(a, b[1:]): yield (b[0],) + m",
+    "rule": "rules 2, 3, 6"
+   },
+   {
+    "from": 130,
+    "to": 141,
+    "class": "H",
+    "construct": "cp.relations(merge=merge)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 142,
+    "to": 168,
+    "class": "H",
+    "construct": "def show(x): output adapter",
+    "rule": "rule 13"
+   },
+   {
+    "from": 169,
+    "to": 184,
+    "class": "H",
+    "construct": "stage loop header",
+    "rule": "harness README 7.1"
+   },
+   {
+    "from": 185,
+    "to": 193,
+    "class": "H",
+    "construct": "if st.k == 1:",
+    "rule": "harness README 7.2"
+   },
+   {
+    "from": 194,
+    "to": 198,
+    "class": "P",
+    "construct": "query: interleavings = merge(...)",
+    "rule": "query (METRICS P)"
+   },
+   {
+    "from": 199,
+    "to": 211,
+    "class": "H",
+    "construct": "st.constants[...] reads",
+    "rule": "harness README 7.3; rule 20 for the comma"
+   },
+   {
+    "from": 212,
+    "to": 213,
+    "class": "P",
+    "construct": "query: closing of the merge call",
+    "rule": "query"
+   },
+   {
+    "from": 214,
+    "to": 222,
+    "class": "H",
+    "construct": "cp.pending(...)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 223,
+    "to": 231,
+    "class": "P",
+    "construct": "m = next(interleavings, None): the any-one query takes one solution",
+    "rule": "query (any one); rule 3"
+   },
+   {
+    "from": 232,
+    "to": 288,
+    "class": "H",
+    "construct": "if m is None / else: the report (print, known['m'] = m, cp.answer), replay tests, closing layout of the loop",
+    "rule": "rule 13 (output adapter); harness README 7.3, 7.4"
+   }
+  ],
+  "core/P15a2.py": [
+   {
+    "from": 0,
+    "to": 15,
+    "class": "P",
+    "construct": "constants block, stage 1: the two sequences (FIRST, SECOND)",
+    "rule": "stage information"
+   },
+   {
+    "from": 16,
+    "to": 27,
+    "class": "H",
+    "construct": "known = {} and cp.bindings(known)",
+    "rule": "rule 13; harness README 7.4"
+   },
+   {
+    "from": 28,
+    "to": 36,
+    "class": "P",
+    "construct": "def merge(a, b): header",
+    "rule": "rule 3"
+   },
+   {
+    "from": 37,
+    "to": 46,
+    "class": "P",
+    "construct": "merge case 1",
+    "rule": "rules 2, 3"
+   },
+   {
+    "from": 47,
+    "to": 58,
+    "class": "P",
+    "construct": "merge case 2",
+    "rule": "rules 2, 3"
+   },
+   {
+    "from": 59,
+    "to": 93,
+    "class": "P",
+    "construct": "merge case 3",
+    "rule": "rules 2, 3, 6"
+   },
+   {
+    "from": 94,
+    "to": 129,
+    "class": "P",
+    "construct": "merge case 4",
+    "rule": "rules 2, 3, 6"
+   },
+   {
+    "from": 130,
+    "to": 141,
+    "class": "H",
+    "construct": "cp.relations(merge=merge)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 142,
+    "to": 168,
+    "class": "H",
+    "construct": "def show(x): output adapter",
+    "rule": "rule 13"
+   },
+   {
+    "from": 169,
+    "to": 184,
+    "class": "H",
+    "construct": "stage loop header",
+    "rule": "harness README 7.1"
+   },
+   {
+    "from": 185,
+    "to": 193,
+    "class": "H",
+    "construct": "if st.k == 1:",
+    "rule": "harness README 7.2"
+   },
+   {
+    "from": 194,
+    "to": 198,
+    "class": "P",
+    "construct": "query: interleavings = merge(...)",
+    "rule": "query"
+   },
+   {
+    "from": 199,
+    "to": 211,
+    "class": "H",
+    "construct": "st.constants[...] reads",
+    "rule": "harness README 7.3; rule 20"
+   },
+   {
+    "from": 212,
+    "to": 213,
+    "class": "P",
+    "construct": "query: closing of the merge call",
+    "rule": "query"
+   },
+   {
+    "from": 214,
+    "to": 222,
+    "class": "H",
+    "construct": "cp.pending(...)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 223,
+    "to": 226,
+    "class": "H",
+    "construct": "found = None (only for the report of no solution)",
+    "rule": "rule 13"
+   },
+   {
+    "from": 227,
+    "to": 232,
+    "class": "P",
+    "construct": "for found in interleavings: the all-solutions query",
+    "rule": "query (all); rule 6"
+   },
+   {
+    "from": 233,
+    "to": 275,
+    "class": "H",
+    "construct": "replay test and cp.answer; the no-solution print; closing layout",
+    "rule": "rule 13; harness README 7.3, 7.4"
+   }
+  ],
+  "core/P15b.py": [
+   {
+    "from": 0,
+    "to": 10,
+    "class": "P",
+    "construct": "constants block, stage 1: OTHER (<9>) and SOUGHT (9)",
+    "rule": "stage information"
+   },
+   {
+    "from": 11,
+    "to": 15,
+    "class": "P",
+    "construct": "NIL = (): <> in the program's encoding",
+    "rule": "vocabulary <> (rule 15, encoding)"
+   },
+   {
+    "from": 16,
+    "to": 27,
+    "class": "H",
+    "construct": "known = {} and cp.bindings(known)",
+    "rule": "rule 13; harness README 7.4"
+   },
+   {
+    "from": 28,
+    "to": 66,
+    "class": "R",
+    "construct": "def stream(seq): conversion of a given finite sequence into the delayed-stream representation (with its delay lambdas)",
+    "rule": "R: a definition the problem does not give (a change of representation for the stream reading)"
+   },
+   {
+    "from": 67,
+    "to": 81,
+    "class": "P",
+    "construct": "def zeros(): return (0, zeros): zeros' one case, its rest the stream of the body",
+    "rule": "rule 3 (transcription of the greatest relation as a stream; the delay is the unevaluated name, no separate construct)"
+   },
+   {
+    "from": 82,
+    "to": 91,
+    "class": "P",
+    "construct": "def merge(a, b): header",
+    "rule": "rule 3"
+   },
+   {
+    "from": 92,
+    "to": 102,
+    "class": "P",
+    "construct": "merge case 1: if a == NIL: return b",
+    "rule": "rules 2, 3"
+   },
+   {
+    "from": 103,
+    "to": 113,
+    "class": "P",
+    "construct": "merge case 2: if b == NIL: return a",
+    "rule": "rules 2, 3"
+   },
+   {
+    "from": 114,
+    "to": 120,
+    "class": "P",
+    "construct": "h, rest = a: decomposition of a's head (cases 3)",
+    "rule": "rule 15 (decomposition on the encoding)"
+   },
+   {
+    "from": 121,
+    "to": 126,
+    "class": "P",
+    "construct": "merge case 3: guard if b != NIL",
+    "rule": "rule 2 (the case's own guard b != <>)"
+   },
+   {
+    "from": 127,
+    "to": 130,
+    "class": "P",
+    "construct": "case 3: return (h, ...",
+    "rule": "rule 3"
+   },
+   {
+    "from": 131,
+    "to": 133,
+    "class": "C",
+    "construct": "lambda: delay of case 3's body",
+    "rule": "C (delay: decides when the rest is computed; rule 1, removing it changes only termination); rule 20 for the comma"
+   },
+   {
+    "from": 134,
+    "to": 135,
+    "class": "P",
+    "construct": "case 3 body: merge(",
+    "rule": "rule 3"
+   },
+   {
+    "from": 136,
+    "to": 138,
+    "class": "C",
+    "construct": "rest(): force of a's delayed rest",
+    "rule": "C (force of a delay; rule 1)"
+   },
+   {
+    "from": 139,
+    "to": 143,
+    "class": "P",
+    "construct": "case 3 body: , b)), close",
+    "rule": "rule 3"
+   },
+   {
+    "from": 144,
+    "to": 153,
+    "class": "P",
+    "construct": "merge case 4: k, rest_b = b; return (k, ... (decomposition of b's head; guard a != <> omitted: one omission; unreachable after cases 2 and 3)",
+    "rule": "rule 15; rule 4 (omission counted, no introducing tokens)"
+   },
+   {
+    "from": 154,
+    "to": 156,
+    "class": "C",
+    "construct": "lambda: delay of case 4's body",
+    "rule": "C (delay); rule 20"
+   },
+   {
+    "from": 157,
+    "to": 159,
+    "class": "P",
+    "construct": "case 4 body: merge(a",
+    "rule": "rule 3"
+   },
+   {
+    "from": 160,
+    "to": 163,
+    "class": "C",
+    "construct": "rest_b(): force of b's delayed rest",
+    "rule": "C (force); rule 20"
+   },
+   {
+    "from": 164,
+    "to": 166,
+    "class": "P",
+    "construct": "case 4 body: close",
+    "rule": "rule 3"
+   },
+   {
+    "from": 167,
+    "to": 176,
+    "class": "P",
+    "construct": "def position(e, m): header",
+    "rule": "rule 3 (forwards, the direction the query uses)"
+   },
+   {
+    "from": 177,
+    "to": 187,
+    "class": "R",
+    "construct": "if m == NIL: return None (no case holds of <>): a case the problem does not give",
+    "rule": "rule 3 (a case the problem does not give)"
+   },
+   {
+    "from": 188,
+    "to": 194,
+    "class": "P",
+    "construct": "h, rest = m: decomposition",
+    "rule": "rule 15"
+   },
+   {
+    "from": 195,
+    "to": 204,
+    "class": "P",
+    "construct": "position case 1: if h == e: return 1",
+    "rule": "rules 2, 3"
+   },
+   {
+    "from": 205,
+    "to": 211,
+    "class": "P",
+    "construct": "position case 2: guard if h != e",
+    "rule": "rule 2"
+   },
+   {
+    "from": 212,
+    "to": 217,
+    "class": "P",
+    "construct": "case 2: j = position(e",
+    "rule": "rule 3"
+   },
+   {
+    "from": 218,
+    "to": 221,
+    "class": "C",
+    "construct": "rest(): force of m's delayed rest",
+    "rule": "C (force); rule 20"
+   },
+   {
+    "from": 222,
+    "to": 223,
+    "class": "P",
+    "construct": "case 2: close",
+    "rule": "rule 3"
+   },
+   {
+    "from": 224,
+    "to": 236,
+    "class": "P",
+    "construct": "case 2: if j is not None: return j + 1 (the conjuncts position(e, t, j) and i = j + 1)",
+    "rule": "rule 3; rule 8"
+   },
+   {
+    "from": 237,
+    "to": 256,
+    "class": "H",
+    "construct": "cp.relations(...)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 257,
+    "to": 271,
+    "class": "H",
+    "construct": "stage loop header",
+    "rule": "harness README 7.1"
+   },
+   {
+    "from": 272,
+    "to": 280,
+    "class": "H",
+    "construct": "if st.k == 1:",
+    "rule": "harness README 7.2"
+   },
+   {
+    "from": 281,
+    "to": 287,
+    "class": "P",
+    "construct": "query conjunct: z = zeros()",
+    "rule": "query"
+   },
+   {
+    "from": 288,
+    "to": 292,
+    "class": "P",
+    "construct": "query conjunct: m = merge(z",
+    "rule": "query"
+   },
+   {
+    "from": 293,
+    "to": 295,
+    "class": "R",
+    "construct": "stream( conversion of the given <9>",
+    "rule": "R (conversion function); rule 20"
+   },
+   {
+    "from": 296,
+    "to": 301,
+    "class": "H",
+    "construct": "st.constants['OTHER']",
+    "rule": "harness README 7.3"
+   },
+   {
+    "from": 302,
+    "to": 302,
+    "class": "R",
+    "construct": "close of stream(",
+    "rule": "R"
+   },
+   {
+    "from": 303,
+    "to": 304,
+    "class": "P",
+    "construct": "close of merge(",
+    "rule": "query"
+   },
+   {
+    "from": 305,
+    "to": 308,
+    "class": "P",
+    "construct": "query conjunct: i = position(",
+    "rule": "query"
+   },
+   {
+    "from": 309,
+    "to": 314,
+    "class": "H",
+    "construct": "st.constants['SOUGHT']",
+    "rule": "harness README 7.3"
+   },
+   {
+    "from": 315,
+    "to": 318,
+    "class": "P",
+    "construct": ", m): close of the query conjunct",
+    "rule": "query; rule 20"
+   },
+   {
+    "from": 319,
+    "to": 379,
+    "class": "H",
+    "construct": "if i is None / else: the report (print, known['i'] = i, cp.answer), replay tests, closing layout",
+    "rule": "rule 13; harness README 7.3, 7.4"
+   }
+  ],
+  "core/P15b2.py": [
+   {
+    "from": 0,
+    "to": 10,
+    "class": "P",
+    "construct": "constants block, stage 1: OTHER (<9>) and SOUGHT (9)",
+    "rule": "stage information"
+   },
+   {
+    "from": 11,
+    "to": 15,
+    "class": "P",
+    "construct": "NIL = (): <> in the program's encoding",
+    "rule": "vocabulary <> (rule 15, encoding)"
+   },
+   {
+    "from": 16,
+    "to": 27,
+    "class": "H",
+    "construct": "known = {} and cp.bindings(known)",
+    "rule": "rule 13; harness README 7.4"
+   },
+   {
+    "from": 28,
+    "to": 66,
+    "class": "R",
+    "construct": "def stream(seq): conversion of a given finite sequence into the delayed-stream representation (with its delay lambdas)",
+    "rule": "R: a definition the problem does not give (a change of representation for the stream reading)"
+   },
+   {
+    "from": 67,
+    "to": 81,
+    "class": "P",
+    "construct": "def zeros(): return (0, zeros): zeros' one case, its rest the stream of the body",
+    "rule": "rule 3 (transcription of the greatest relation as a stream; the delay is the unevaluated name, no separate construct)"
+   },
+   {
+    "from": 82,
+    "to": 91,
+    "class": "P",
+    "construct": "def merge(a, b): header",
+    "rule": "rule 3"
+   },
+   {
+    "from": 92,
+    "to": 102,
+    "class": "P",
+    "construct": "merge case 1: if a == NIL: return b",
+    "rule": "rules 2, 3"
+   },
+   {
+    "from": 103,
+    "to": 113,
+    "class": "P",
+    "construct": "merge case 2: if b == NIL: return a",
+    "rule": "rules 2, 3"
+   },
+   {
+    "from": 114,
+    "to": 120,
+    "class": "P",
+    "construct": "h, rest = a: decomposition of a's head (cases 3)",
+    "rule": "rule 15 (decomposition on the encoding)"
+   },
+   {
+    "from": 121,
+    "to": 126,
+    "class": "P",
+    "construct": "merge case 3: guard if b != NIL",
+    "rule": "rule 2 (the case's own guard b != <>)"
+   },
+   {
+    "from": 127,
+    "to": 130,
+    "class": "P",
+    "construct": "case 3: return (h, ...",
+    "rule": "rule 3"
+   },
+   {
+    "from": 131,
+    "to": 133,
+    "class": "C",
+    "construct": "lambda: delay of case 3's body",
+    "rule": "C (delay: decides when the rest is computed; rule 1, removing it changes only termination); rule 20 for the comma"
+   },
+   {
+    "from": 134,
+    "to": 135,
+    "class": "P",
+    "construct": "case 3 body: merge(",
+    "rule": "rule 3"
+   },
+   {
+    "from": 136,
+    "to": 138,
+    "class": "C",
+    "construct": "rest(): force of a's delayed rest",
+    "rule": "C (force of a delay; rule 1)"
+   },
+   {
+    "from": 139,
+    "to": 143,
+    "class": "P",
+    "construct": "case 3 body: , b)), close",
+    "rule": "rule 3"
+   },
+   {
+    "from": 144,
+    "to": 153,
+    "class": "P",
+    "construct": "merge case 4: k, rest_b = b; return (k, ... (decomposition of b's head; guard a != <> omitted: one omission; unreachable after cases 2 and 3)",
+    "rule": "rule 15; rule 4 (omission counted, no introducing tokens)"
+   },
+   {
+    "from": 154,
+    "to": 156,
+    "class": "C",
+    "construct": "lambda: delay of case 4's body",
+    "rule": "C (delay); rule 20"
+   },
+   {
+    "from": 157,
+    "to": 159,
+    "class": "P",
+    "construct": "case 4 body: merge(a",
+    "rule": "rule 3"
+   },
+   {
+    "from": 160,
+    "to": 163,
+    "class": "C",
+    "construct": "rest_b(): force of b's delayed rest",
+    "rule": "C (force); rule 20"
+   },
+   {
+    "from": 164,
+    "to": 166,
+    "class": "P",
+    "construct": "case 4 body: close",
+    "rule": "rule 3"
+   },
+   {
+    "from": 167,
+    "to": 176,
+    "class": "P",
+    "construct": "def position(e, m): header",
+    "rule": "rule 3 (forwards, the direction the query uses)"
+   },
+   {
+    "from": 177,
+    "to": 187,
+    "class": "R",
+    "construct": "if m == NIL: return None (no case holds of <>): a case the problem does not give",
+    "rule": "rule 3 (a case the problem does not give)"
+   },
+   {
+    "from": 188,
+    "to": 194,
+    "class": "P",
+    "construct": "h, rest = m: decomposition",
+    "rule": "rule 15"
+   },
+   {
+    "from": 195,
+    "to": 204,
+    "class": "P",
+    "construct": "position case 1: if h == e: return 1",
+    "rule": "rules 2, 3"
+   },
+   {
+    "from": 205,
+    "to": 211,
+    "class": "P",
+    "construct": "position case 2: guard if h != e",
+    "rule": "rule 2"
+   },
+   {
+    "from": 212,
+    "to": 217,
+    "class": "P",
+    "construct": "case 2: j = position(e",
+    "rule": "rule 3"
+   },
+   {
+    "from": 218,
+    "to": 221,
+    "class": "C",
+    "construct": "rest(): force of m's delayed rest",
+    "rule": "C (force); rule 20"
+   },
+   {
+    "from": 222,
+    "to": 223,
+    "class": "P",
+    "construct": "case 2: close",
+    "rule": "rule 3"
+   },
+   {
+    "from": 224,
+    "to": 236,
+    "class": "P",
+    "construct": "case 2: if j is not None: return j + 1 (the conjuncts position(e, t, j) and i = j + 1)",
+    "rule": "rule 3; rule 8"
+   },
+   {
+    "from": 237,
+    "to": 256,
+    "class": "H",
+    "construct": "cp.relations(...)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 257,
+    "to": 271,
+    "class": "H",
+    "construct": "stage loop header",
+    "rule": "harness README 7.1"
+   },
+   {
+    "from": 272,
+    "to": 280,
+    "class": "H",
+    "construct": "if st.k == 1:",
+    "rule": "harness README 7.2"
+   },
+   {
+    "from": 281,
+    "to": 287,
+    "class": "P",
+    "construct": "query conjunct: z = zeros()",
+    "rule": "query"
+   },
+   {
+    "from": 288,
+    "to": 291,
+    "class": "P",
+    "construct": "query conjunct: m = merge(",
+    "rule": "query"
+   },
+   {
+    "from": 292,
+    "to": 293,
+    "class": "R",
+    "construct": "stream( conversion of the given <9>",
+    "rule": "R (conversion function)"
+   },
+   {
+    "from": 294,
+    "to": 299,
+    "class": "H",
+    "construct": "st.constants['OTHER']",
+    "rule": "harness README 7.3"
+   },
+   {
+    "from": 300,
+    "to": 300,
+    "class": "R",
+    "construct": "close of stream(",
+    "rule": "R"
+   },
+   {
+    "from": 301,
+    "to": 304,
+    "class": "P",
+    "construct": ", z): the second argument and close of merge(",
+    "rule": "query; rule 20"
+   },
+   {
+    "from": 305,
+    "to": 308,
+    "class": "P",
+    "construct": "query conjunct: i = position(",
+    "rule": "query"
+   },
+   {
+    "from": 309,
+    "to": 314,
+    "class": "H",
+    "construct": "st.constants['SOUGHT']",
+    "rule": "harness README 7.3"
+   },
+   {
+    "from": 315,
+    "to": 318,
+    "class": "P",
+    "construct": ", m): close of the query conjunct",
+    "rule": "query; rule 20"
+   },
+   {
+    "from": 319,
+    "to": 379,
+    "class": "H",
+    "construct": "if i is None / else: the report (print, known['i'] = i, cp.answer), replay tests, closing layout",
+    "rule": "rule 13; harness README 7.3, 7.4"
+   }
+  ],
+  "core/P15c.py": [
+   {
+    "from": 0,
+    "to": 7,
+    "class": "P",
+    "construct": "constants block, stage 1: the two requesters (FIRST, SECOND)",
+    "rule": "stage information"
+   },
+   {
+    "from": 8,
+    "to": 19,
+    "class": "H",
+    "construct": "known = {} and cp.bindings(known)",
+    "rule": "rule 13; harness README 7.4"
+   },
+   {
+    "from": 20,
+    "to": 35,
+    "class": "P",
+    "construct": "def grant(p, q): its two facts as yields, in order",
+    "rule": "rules 3, 6 (a set of facts the problem states)"
+   },
+   {
+    "from": 36,
+    "to": 45,
+    "class": "H",
+    "construct": "cp.relations(grant=grant)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 46,
+    "to": 60,
+    "class": "H",
+    "construct": "stage loop header",
+    "rule": "harness README 7.1"
+   },
+   {
+    "from": 61,
+    "to": 69,
+    "class": "H",
+    "construct": "if st.k == 1:",
+    "rule": "harness README 7.2"
+   },
+   {
+    "from": 70,
+    "to": 74,
+    "class": "P",
+    "construct": "query: grants = grant(",
+    "rule": "query"
+   },
+   {
+    "from": 75,
+    "to": 87,
+    "class": "H",
+    "construct": "st.constants[...] reads",
+    "rule": "harness README 7.3; rule 20"
+   },
+   {
+    "from": 88,
+    "to": 89,
+    "class": "P",
+    "construct": "query: close",
+    "rule": "query"
+   },
+   {
+    "from": 90,
+    "to": 98,
+    "class": "H",
+    "construct": "cp.pending(...)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 99,
+    "to": 103,
+    "class": "H",
+    "construct": "known['g'] = : the answer stored for observe()",
+    "rule": "rule 13"
+   },
+   {
+    "from": 104,
+    "to": 108,
+    "class": "P",
+    "construct": "next(grants): the any-one query takes the first fact's solution",
+    "rule": "query (any one)"
+   },
+   {
+    "from": 109,
+    "to": 131,
+    "class": "H",
+    "construct": "replay test and cp.answer; closing layout",
+    "rule": "rule 13; harness README 7.3, 7.4"
+   }
+  ],
+  "core/P15d.py": [
+   {
+    "from": 0,
+    "to": 11,
+    "class": "P",
+    "construct": "constants block: stage 1 REQUESTER, stage 2 REQUESTER, stage 3 RELEASER",
+    "rule": "stage information"
+   },
+   {
+    "from": 12,
+    "to": 24,
+    "class": "P",
+    "construct": "state = {holder: None, queue: ()}: the named quantities at their starting values",
+    "rule": "P (the problem's named quantities, 'starting as none and <>')"
+   },
+   {
+    "from": 25,
+    "to": 29,
+    "class": "R",
+    "construct": "failed = []: the record of releases outside the definition",
+    "rule": "R (supports a case the problem does not give)"
+   },
+   {
+    "from": 30,
+    "to": 45,
+    "class": "H",
+    "construct": "cp.bindings(state), cp.held(...)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 46,
+    "to": 90,
+    "class": "P",
+    "construct": "def request(p): the two cases of a request, as replacements",
+    "rule": "rule 3; problem file: 'by these replacements ... is a transcription (P)'"
+   },
+   {
+    "from": 91,
+    "to": 99,
+    "class": "P",
+    "construct": "def release(p): header",
+    "rule": "rule 3"
+   },
+   {
+    "from": 100,
+    "to": 121,
+    "class": "R",
+    "construct": "if holder != p: failed.append(...): a release by one who is not the holder, a case the problem does not give",
+    "rule": "rule 3 (a case the problem does not give)"
+   },
+   {
+    "from": 122,
+    "to": 140,
+    "class": "P",
+    "construct": "elif queue == (): holder becomes none",
+    "rule": "rules 2, 3"
+   },
+   {
+    "from": 141,
+    "to": 172,
+    "class": "P",
+    "construct": "else: holder becomes h, queue becomes t",
+    "rule": "rules 3, 15"
+   },
+   {
+    "from": 173,
+    "to": 187,
+    "class": "H",
+    "construct": "cp.relations(...)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 188,
+    "to": 206,
+    "class": "H",
+    "construct": "def atom(x): output adapter",
+    "rule": "rule 13"
+   },
+   {
+    "from": 207,
+    "to": 213,
+    "class": "H",
+    "construct": "def report(): header",
+    "rule": "rule 13"
+   },
+   {
+    "from": 214,
+    "to": 218,
+    "class": "R",
+    "construct": "if failed: decides whether a solution or none is reported",
+    "rule": "rule 13 (deciding which result is reported is not an adapter); goes with the extra case"
+   },
+   {
+    "from": 219,
+    "to": 226,
+    "class": "H",
+    "construct": "print of no solution",
+    "rule": "rule 13"
+   },
+   {
+    "from": 227,
+    "to": 230,
+    "class": "R",
+    "construct": "else: of the same test",
+    "rule": "rule 10"
+   },
+   {
+    "from": 231,
+    "to": 265,
+    "class": "H",
+    "construct": "cp.answer(...) with its format",
+    "rule": "rule 13; harness README 7.4"
+   },
+   {
+    "from": 266,
+    "to": 282,
+    "class": "H",
+    "construct": "stage loop header",
+    "rule": "harness README 7.1"
+   },
+   {
+    "from": 283,
+    "to": 291,
+    "class": "H",
+    "construct": "if st.k == 1:",
+    "rule": "harness README 7.2"
+   },
+   {
+    "from": 292,
+    "to": 294,
+    "class": "P",
+    "construct": "stage 1: request(",
+    "rule": "stage information (a replacing stage)"
+   },
+   {
+    "from": 295,
+    "to": 300,
+    "class": "H",
+    "construct": "st.constants['REQUESTER']",
+    "rule": "harness README 7.3"
+   },
+   {
+    "from": 301,
+    "to": 302,
+    "class": "P",
+    "construct": "close",
+    "rule": "stage information"
+   },
+   {
+    "from": 303,
+    "to": 311,
+    "class": "H",
+    "construct": "elif st.k == 2:",
+    "rule": "harness README 7.2"
+   },
+   {
+    "from": 312,
+    "to": 314,
+    "class": "P",
+    "construct": "stage 2: request(",
+    "rule": "stage information"
+   },
+   {
+    "from": 315,
+    "to": 320,
+    "class": "H",
+    "construct": "st.constants['REQUESTER']",
+    "rule": "harness README 7.3"
+   },
+   {
+    "from": 321,
+    "to": 322,
+    "class": "P",
+    "construct": "close",
+    "rule": "stage information"
+   },
+   {
+    "from": 323,
+    "to": 331,
+    "class": "H",
+    "construct": "elif st.k == 3:",
+    "rule": "harness README 7.2"
+   },
+   {
+    "from": 332,
+    "to": 334,
+    "class": "P",
+    "construct": "stage 3: release(",
+    "rule": "stage information"
+   },
+   {
+    "from": 335,
+    "to": 340,
+    "class": "H",
+    "construct": "st.constants['RELEASER']",
+    "rule": "harness README 7.3"
+   },
+   {
+    "from": 341,
+    "to": 342,
+    "class": "P",
+    "construct": "close",
+    "rule": "stage information"
+   },
+   {
+    "from": 343,
+    "to": 357,
+    "class": "H",
+    "construct": "if not st.replay: report(); closing layout",
+    "rule": "harness README 7.3; rule 13"
+   }
+  ],
+  "extended/P15a1.py": [
+   {
+    "from": 0,
+    "to": 8,
+    "class": "S",
+    "construct": "from S.search import search, undo",
+    "rule": "rule 12 (use of the listed S mechanism 'backtracking search')"
+   },
+   {
+    "from": 9,
+    "to": 19,
+    "class": "S",
+    "construct": "from S.suspend import Var, Queue, deref",
+    "rule": "rule 12 (use of the listed S mechanism 'suspension queue')"
+   },
+   {
+    "from": 20,
+    "to": 35,
+    "class": "P",
+    "construct": "constants block, stage 1: the two sequences",
+    "rule": "stage information"
+   },
+   {
+    "from": 36,
+    "to": 41,
+    "class": "S",
+    "construct": "binder = Queue(): used only for its bind, inside the program's unify",
+    "rule": "rules 12, 15 (part of the program's own unifier)"
+   },
+   {
+    "from": 42,
+    "to": 46,
+    "class": "S",
+    "construct": "trail = []: the undo trail shared by unify and search",
+    "rule": "rules 12, 15"
+   },
+   {
+    "from": 47,
+    "to": 51,
+    "class": "H",
+    "construct": "stack = []: the list passed to search only so that its choice points can be registered",
+    "rule": "harness README 7.4 (exposes state for observe(); removing it changes nothing computed)"
+   },
+   {
+    "from": 52,
+    "to": 56,
+    "class": "P",
+    "construct": "NIL = (): <> in the cons-cell encoding",
+    "rule": "vocabulary <> (rule 15)"
+   },
+   {
+    "from": 57,
+    "to": 65,
+    "class": "H",
+    "construct": "cp.pending('choice points of the search', stack)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 66,
+    "to": 236,
+    "class": "S",
+    "construct": "def unify(x, y): the program's own unifier (general over terms)",
+    "rule": "rule 15 (a unifier is S); rule 12"
+   },
+   {
+    "from": 237,
+    "to": 280,
+    "class": "S",
+    "construct": "def children(goals): resolution step (general over relations)",
+    "rule": "rules 12, 19 (general mechanism the program supplies, 'resolution')"
+   },
+   {
+    "from": 281,
+    "to": 294,
+    "class": "S",
+    "construct": "def done(goals): resolution's solution test",
+    "rule": "rules 12, 19 ('resolution')"
+   },
+   {
+    "from": 295,
+    "to": 336,
+    "class": "P",
+    "construct": "def differ(a, b): the primitive a != b as a goal (negation as failure on known terms)",
+    "rule": "P (the problem's connective !=; rule 9)"
+   },
+   {
+    "from": 337,
+    "to": 348,
+    "class": "P",
+    "construct": "def merge(a, b, m): header",
+    "rule": "rule 3 (one definition, used as a relation)"
+   },
+   {
+    "from": 349,
+    "to": 371,
+    "class": "P",
+    "construct": "merge case 1: head unification with (NIL, b), yield ()",
+    "rule": "rules 2, 15"
+   },
+   {
+    "from": 372,
+    "to": 420,
+    "class": "P",
+    "construct": "merge case 2: fresh Vars for the case, head unification, yield ()",
+    "rule": "rules 2, 15"
+   },
+   {
+    "from": 421,
+    "to": 493,
+    "class": "P",
+    "construct": "merge case 3: fresh Vars, head, body (differ(b, NIL), merge(a1, b, m1)) in the order written",
+    "rule": "rules 2, 3, 15"
+   },
+   {
+    "from": 494,
+    "to": 566,
+    "class": "P",
+    "construct": "merge case 4: fresh Vars, head, body (differ(a, NIL), merge(a, b1, m1))",
+    "rule": "rules 2, 3, 15"
+   },
+   {
+    "from": 567,
+    "to": 581,
+    "class": "H",
+    "construct": "cp.relations(merge=merge, differ=differ)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 582,
+    "to": 628,
+    "class": "R",
+    "construct": "def cons(seq): conversion of a given tuple into cons cells",
+    "rule": "R (a definition the problem does not give: change of representation)"
+   },
+   {
+    "from": 629,
+    "to": 775,
+    "class": "H",
+    "construct": "def show(t): output adapter",
+    "rule": "rule 13"
+   },
+   {
+    "from": 776,
+    "to": 791,
+    "class": "H",
+    "construct": "stage loop header",
+    "rule": "harness README 7.1"
+   },
+   {
+    "from": 792,
+    "to": 800,
+    "class": "H",
+    "construct": "if st.k == 1:",
+    "rule": "harness README 7.2"
+   },
+   {
+    "from": 801,
+    "to": 808,
+    "class": "P",
+    "construct": "m = Var('m'): the query's unknown",
+    "rule": "query"
+   },
+   {
+    "from": 809,
+    "to": 819,
+    "class": "H",
+    "construct": "cp.bindings({'m': m})",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 820,
+    "to": 826,
+    "class": "P",
+    "construct": "query = ((merge, (",
+    "rule": "query"
+   },
+   {
+    "from": 827,
+    "to": 828,
+    "class": "R",
+    "construct": "cons(",
+    "rule": "R (conversion)"
+   },
+   {
+    "from": 829,
+    "to": 834,
+    "class": "H",
+    "construct": "st.constants['FIRST']",
+    "rule": "harness README 7.3"
+   },
+   {
+    "from": 835,
+    "to": 838,
+    "class": "R",
+    "construct": "), cons(",
+    "rule": "R (conversion); rule 20"
+   },
+   {
+    "from": 839,
+    "to": 844,
+    "class": "H",
+    "construct": "st.constants['SECOND']",
+    "rule": "harness README 7.3"
+   },
+   {
+    "from": 845,
+    "to": 845,
+    "class": "R",
+    "construct": ")",
+    "rule": "R (conversion)"
+   },
+   {
+    "from": 846,
+    "to": 852,
+    "class": "P",
+    "construct": ", m)),): the rest of the query",
+    "rule": "query; rule 20"
+   },
+   {
+    "from": 853,
+    "to": 856,
+    "class": "H",
+    "construct": "found = False (only for the no-solution report)",
+    "rule": "rule 13"
+   },
+   {
+    "from": 857,
+    "to": 873,
+    "class": "C",
+    "construct": "for _ in search(query, children, done, trail, stack): the search directive",
+    "rule": "C (search directive; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 874,
+    "to": 898,
+    "class": "H",
+    "construct": "found = True; replay test; cp.answer",
+    "rule": "rule 13; harness README 7.3, 7.4"
+   },
+   {
+    "from": 899,
+    "to": 901,
+    "class": "P",
+    "construct": "break: the any-one query takes the first solution",
+    "rule": "query (any one)"
+   },
+   {
+    "from": 902,
+    "to": 921,
+    "class": "H",
+    "construct": "no-solution print with its test; closing layout",
+    "rule": "rule 13"
+   }
+  ],
+  "extended/P15a2.py": [
+   {
+    "from": 0,
+    "to": 8,
+    "class": "S",
+    "construct": "from S.search import search, undo",
+    "rule": "rule 12 (use of the listed S mechanism 'backtracking search')"
+   },
+   {
+    "from": 9,
+    "to": 19,
+    "class": "S",
+    "construct": "from S.suspend import Var, Queue, deref",
+    "rule": "rule 12 (use of the listed S mechanism 'suspension queue')"
+   },
+   {
+    "from": 20,
+    "to": 35,
+    "class": "P",
+    "construct": "constants block, stage 1: the two sequences",
+    "rule": "stage information"
+   },
+   {
+    "from": 36,
+    "to": 41,
+    "class": "S",
+    "construct": "binder = Queue(): used only for its bind, inside the program's unify",
+    "rule": "rules 12, 15 (part of the program's own unifier)"
+   },
+   {
+    "from": 42,
+    "to": 46,
+    "class": "S",
+    "construct": "trail = []: the undo trail shared by unify and search",
+    "rule": "rules 12, 15"
+   },
+   {
+    "from": 47,
+    "to": 51,
+    "class": "H",
+    "construct": "stack = []: the list passed to search only so that its choice points can be registered",
+    "rule": "harness README 7.4 (exposes state for observe(); removing it changes nothing computed)"
+   },
+   {
+    "from": 52,
+    "to": 56,
+    "class": "P",
+    "construct": "NIL = (): <> in the cons-cell encoding",
+    "rule": "vocabulary <> (rule 15)"
+   },
+   {
+    "from": 57,
+    "to": 65,
+    "class": "H",
+    "construct": "cp.pending('choice points of the search', stack)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 66,
+    "to": 236,
+    "class": "S",
+    "construct": "def unify(x, y): the program's own unifier (general over terms)",
+    "rule": "rule 15 (a unifier is S); rule 12"
+   },
+   {
+    "from": 237,
+    "to": 280,
+    "class": "S",
+    "construct": "def children(goals): resolution step (general over relations)",
+    "rule": "rules 12, 19 (general mechanism the program supplies, 'resolution')"
+   },
+   {
+    "from": 281,
+    "to": 294,
+    "class": "S",
+    "construct": "def done(goals): resolution's solution test",
+    "rule": "rules 12, 19 ('resolution')"
+   },
+   {
+    "from": 295,
+    "to": 336,
+    "class": "P",
+    "construct": "def differ(a, b): the primitive a != b as a goal (negation as failure on known terms)",
+    "rule": "P (the problem's connective !=; rule 9)"
+   },
+   {
+    "from": 337,
+    "to": 348,
+    "class": "P",
+    "construct": "def merge(a, b, m): header",
+    "rule": "rule 3 (one definition, used as a relation)"
+   },
+   {
+    "from": 349,
+    "to": 371,
+    "class": "P",
+    "construct": "merge case 1: head unification with (NIL, b), yield ()",
+    "rule": "rules 2, 15"
+   },
+   {
+    "from": 372,
+    "to": 420,
+    "class": "P",
+    "construct": "merge case 2: fresh Vars for the case, head unification, yield ()",
+    "rule": "rules 2, 15"
+   },
+   {
+    "from": 421,
+    "to": 493,
+    "class": "P",
+    "construct": "merge case 3: fresh Vars, head, body (differ(b, NIL), merge(a1, b, m1)) in the order written",
+    "rule": "rules 2, 3, 15"
+   },
+   {
+    "from": 494,
+    "to": 566,
+    "class": "P",
+    "construct": "merge case 4: fresh Vars, head, body (differ(a, NIL), merge(a, b1, m1))",
+    "rule": "rules 2, 3, 15"
+   },
+   {
+    "from": 567,
+    "to": 581,
+    "class": "H",
+    "construct": "cp.relations(merge=merge, differ=differ)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 582,
+    "to": 628,
+    "class": "R",
+    "construct": "def cons(seq): conversion of a given tuple into cons cells",
+    "rule": "R (a definition the problem does not give: change of representation)"
+   },
+   {
+    "from": 629,
+    "to": 775,
+    "class": "H",
+    "construct": "def show(t): output adapter",
+    "rule": "rule 13"
+   },
+   {
+    "from": 776,
+    "to": 791,
+    "class": "H",
+    "construct": "stage loop header",
+    "rule": "harness README 7.1"
+   },
+   {
+    "from": 792,
+    "to": 800,
+    "class": "H",
+    "construct": "if st.k == 1:",
+    "rule": "harness README 7.2"
+   },
+   {
+    "from": 801,
+    "to": 808,
+    "class": "P",
+    "construct": "m = Var('m'): the query's unknown",
+    "rule": "query"
+   },
+   {
+    "from": 809,
+    "to": 819,
+    "class": "H",
+    "construct": "cp.bindings({'m': m})",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 820,
+    "to": 826,
+    "class": "P",
+    "construct": "query = ((merge, (",
+    "rule": "query"
+   },
+   {
+    "from": 827,
+    "to": 828,
+    "class": "R",
+    "construct": "cons(",
+    "rule": "R (conversion)"
+   },
+   {
+    "from": 829,
+    "to": 834,
+    "class": "H",
+    "construct": "st.constants['FIRST']",
+    "rule": "harness README 7.3"
+   },
+   {
+    "from": 835,
+    "to": 838,
+    "class": "R",
+    "construct": "), cons(",
+    "rule": "R (conversion); rule 20"
+   },
+   {
+    "from": 839,
+    "to": 844,
+    "class": "H",
+    "construct": "st.constants['SECOND']",
+    "rule": "harness README 7.3"
+   },
+   {
+    "from": 845,
+    "to": 845,
+    "class": "R",
+    "construct": ")",
+    "rule": "R (conversion)"
+   },
+   {
+    "from": 846,
+    "to": 852,
+    "class": "P",
+    "construct": ", m)),): the rest of the query",
+    "rule": "query; rule 20"
+   },
+   {
+    "from": 853,
+    "to": 856,
+    "class": "H",
+    "construct": "found = False (only for the no-solution report)",
+    "rule": "rule 13"
+   },
+   {
+    "from": 857,
+    "to": 873,
+    "class": "C",
+    "construct": "for _ in search(query, children, done, trail, stack): the search directive, every solution (the all query)",
+    "rule": "C (search directive; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 874,
+    "to": 919,
+    "class": "H",
+    "construct": "found = True; replay test; cp.answer; no-solution print with its test; closing layout",
+    "rule": "rule 13; harness README 7.3, 7.4"
+   }
+  ],
+  "extended/P15b.py": [
+   {
+    "from": 0,
+    "to": 10,
+    "class": "S",
+    "construct": "from S.suspend import Var, Queue, deref",
+    "rule": "rule 12 (use of the listed S mechanism 'suspension queue')"
+   },
+   {
+    "from": 11,
+    "to": 21,
+    "class": "P",
+    "construct": "constants block, stage 1: OTHER (<9>), SOUGHT (9)",
+    "rule": "stage information"
+   },
+   {
+    "from": 22,
+    "to": 27,
+    "class": "C",
+    "construct": "q = Queue(): the scheduler the goals run on",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 28,
+    "to": 32,
+    "class": "P",
+    "construct": "NIL = (): <> in the cons-cell encoding",
+    "rule": "vocabulary <> (rule 15)"
+   },
+   {
+    "from": 33,
+    "to": 53,
+    "class": "P",
+    "construct": "z, m, i = Var(...): the query's unknowns",
+    "rule": "query"
+   },
+   {
+    "from": 54,
+    "to": 58,
+    "class": "S",
+    "construct": "failed = []: the failure record of the program's Goal mechanism",
+    "rule": "rules 12, 19 (part of the program's own general goal mechanism)"
+   },
+   {
+    "from": 59,
+    "to": 188,
+    "class": "H",
+    "construct": "def show(t): output adapter",
+    "rule": "rule 13"
+   },
+   {
+    "from": 189,
+    "to": 227,
+    "class": "H",
+    "construct": "class Shown: output adapter for observe()",
+    "rule": "rule 13"
+   },
+   {
+    "from": 228,
+    "to": 277,
+    "class": "H",
+    "construct": "cp.bindings, cp.suspended, cp.held",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 278,
+    "to": 324,
+    "class": "R",
+    "construct": "def cons(seq): conversion of a given tuple into cons cells",
+    "rule": "R (change of representation)"
+   },
+   {
+    "from": 325,
+    "to": 332,
+    "class": "P",
+    "construct": "def zeros(s): header",
+    "rule": "rule 3"
+   },
+   {
+    "from": 333,
+    "to": 360,
+    "class": "P",
+    "construct": "zeros' case: rest = Var; bind s to <0> ++ rest (its failure)",
+    "rule": "rules 15, 19 (computing a place is P)"
+   },
+   {
+    "from": 361,
+    "to": 365,
+    "class": "C",
+    "construct": "q.wait( : posting the body goal",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 366,
+    "to": 376,
+    "class": "P",
+    "construct": "Goal('zeros', zeros, (rest,)): the body's conjunct zeros(s)",
+    "rule": "rule 3 (the case's body)"
+   },
+   {
+    "from": 377,
+    "to": 378,
+    "class": "C",
+    "construct": "close of q.wait(",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 379,
+    "to": 381,
+    "class": "P",
+    "construct": "return True",
+    "rule": "rule 3"
+   },
+   {
+    "from": 382,
+    "to": 393,
+    "class": "P",
+    "construct": "def merge(a, b, m): header",
+    "rule": "rule 3"
+   },
+   {
+    "from": 394,
+    "to": 414,
+    "class": "R",
+    "construct": "ta = deref(a); if isinstance(ta, Var): return ta: test of whether a is known, and the verdict to wait",
+    "rule": "rule 19 (the holding)"
+   },
+   {
+    "from": 415,
+    "to": 432,
+    "class": "P",
+    "construct": "merge case 1: if ta == NIL: return q.bind(m, b)",
+    "rule": "rules 2, 19"
+   },
+   {
+    "from": 433,
+    "to": 453,
+    "class": "R",
+    "construct": "tb = deref(b); if isinstance(tb, Var): return tb",
+    "rule": "rule 19 (the holding)"
+   },
+   {
+    "from": 454,
+    "to": 471,
+    "class": "P",
+    "construct": "merge case 2: if tb == NIL: return q.bind(m, ta)",
+    "rule": "rules 2, 19"
+   },
+   {
+    "from": 472,
+    "to": 509,
+    "class": "P",
+    "construct": "merge case 3: guard tb != NIL; rest = Var; bind m to <h> ++ rest",
+    "rule": "rules 2, 19"
+   },
+   {
+    "from": 510,
+    "to": 514,
+    "class": "C",
+    "construct": "q.wait( : posting the body goal",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 515,
+    "to": 531,
+    "class": "P",
+    "construct": "Goal('merge', merge, (ta[1], tb, rest)): case 3's body",
+    "rule": "rule 3"
+   },
+   {
+    "from": 532,
+    "to": 533,
+    "class": "C",
+    "construct": "close of q.wait(",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 534,
+    "to": 536,
+    "class": "P",
+    "construct": "return True",
+    "rule": "rule 3"
+   },
+   {
+    "from": 537,
+    "to": 567,
+    "class": "P",
+    "construct": "merge case 4: rest = Var; bind m to <h> ++ rest (guard a != <> omitted: one omission)",
+    "rule": "rules 3, 19; rule 4 (omission counted, no introducing tokens)"
+   },
+   {
+    "from": 568,
+    "to": 572,
+    "class": "C",
+    "construct": "q.wait( : posting the body goal",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 573,
+    "to": 589,
+    "class": "P",
+    "construct": "Goal('merge', merge, (ta, tb[1], rest)): case 4's body",
+    "rule": "rule 3"
+   },
+   {
+    "from": 590,
+    "to": 591,
+    "class": "C",
+    "construct": "close of q.wait(",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 592,
+    "to": 594,
+    "class": "P",
+    "construct": "return True",
+    "rule": "rule 3"
+   },
+   {
+    "from": 595,
+    "to": 606,
+    "class": "P",
+    "construct": "def position(e, m, i): header",
+    "rule": "rule 3"
+   },
+   {
+    "from": 607,
+    "to": 627,
+    "class": "R",
+    "construct": "tm = deref(m); if isinstance(tm, Var): return tm",
+    "rule": "rule 19 (the holding)"
+   },
+   {
+    "from": 628,
+    "to": 638,
+    "class": "R",
+    "construct": "if tm == NIL: return False (no case holds of <>): a case the problem does not give",
+    "rule": "rule 3"
+   },
+   {
+    "from": 639,
+    "to": 666,
+    "class": "P",
+    "construct": "h = deref(tm[0]); position case 1: if h == e: return q.bind(i, 1)",
+    "rule": "rules 2, 19"
+   },
+   {
+    "from": 667,
+    "to": 681,
+    "class": "P",
+    "construct": "position case 2: guard h != e; j = Var",
+    "rule": "rules 2, 3"
+   },
+   {
+    "from": 682,
+    "to": 685,
+    "class": "C",
+    "construct": "q.wait( ",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 686,
+    "to": 702,
+    "class": "P",
+    "construct": "Goal('position', position, (e, tm[1], j)): conjunct position(e, t, j)",
+    "rule": "rule 3"
+   },
+   {
+    "from": 703,
+    "to": 704,
+    "class": "C",
+    "construct": "close of q.wait(",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 705,
+    "to": 708,
+    "class": "C",
+    "construct": "q.wait( ",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 709,
+    "to": 722,
+    "class": "P",
+    "construct": "Goal('+', plus, (j, 1, i)): conjunct i = j + 1",
+    "rule": "rule 3"
+   },
+   {
+    "from": 723,
+    "to": 724,
+    "class": "C",
+    "construct": "close of q.wait(",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 725,
+    "to": 727,
+    "class": "P",
+    "construct": "return True",
+    "rule": "rule 3"
+   },
+   {
+    "from": 728,
+    "to": 740,
+    "class": "P",
+    "construct": "def plus(a, b, c): header",
+    "rule": "rule 19 (the relation a + b = c)"
+   },
+   {
+    "from": 741,
+    "to": 790,
+    "class": "R",
+    "construct": "deref of the three places, the list of unbound places, the test if not unbound",
+    "rule": "rule 19 (which places are known)"
+   },
+   {
+    "from": 791,
+    "to": 798,
+    "class": "P",
+    "construct": "return ta + tb == tc: test of the fully known relation",
+    "rule": "rule 19"
+   },
+   {
+    "from": 799,
+    "to": 812,
+    "class": "R",
+    "construct": "if len(unbound) > 1: return unbound: the verdict to wait and what it waits for",
+    "rule": "rule 19"
+   },
+   {
+    "from": 813,
+    "to": 822,
+    "class": "R",
+    "construct": "if isinstance(tc, Var):",
+    "rule": "rule 19"
+   },
+   {
+    "from": 823,
+    "to": 835,
+    "class": "P",
+    "construct": "return q.bind(tc, ta + tb)",
+    "rule": "rule 19 (computing a place)"
+   },
+   {
+    "from": 836,
+    "to": 845,
+    "class": "R",
+    "construct": "if isinstance(tb, Var):",
+    "rule": "rule 19"
+   },
+   {
+    "from": 846,
+    "to": 858,
+    "class": "P",
+    "construct": "return q.bind(tb, tc - ta)",
+    "rule": "rule 19 (every direction is P)"
+   },
+   {
+    "from": 859,
+    "to": 871,
+    "class": "P",
+    "construct": "return q.bind(ta, tc - tb)",
+    "rule": "rule 19"
+   },
+   {
+    "from": 872,
+    "to": 893,
+    "class": "H",
+    "construct": "cp.relations(...)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 894,
+    "to": 1006,
+    "class": "S",
+    "construct": "class Goal: a relation application as a goal of the queue that decides, waits on the Vars returned, or records failure (general over relations)",
+    "rule": "rules 12, 19 (general, reusable: the program's own mechanism)"
+   },
+   {
+    "from": 1007,
+    "to": 1041,
+    "class": "H",
+    "construct": "Goal.__repr__: rendering for observe()",
+    "rule": "rule 13"
+   },
+   {
+    "from": 1042,
+    "to": 1049,
+    "class": "H",
+    "construct": "def report(): header",
+    "rule": "rule 13"
+   },
+   {
+    "from": 1050,
+    "to": 1054,
+    "class": "R",
+    "construct": "if failed: decides that none is reported",
+    "rule": "rule 13 (deciding which result is reported is not an adapter)"
+   },
+   {
+    "from": 1055,
+    "to": 1062,
+    "class": "H",
+    "construct": "print of no solution",
+    "rule": "rule 13"
+   },
+   {
+    "from": 1063,
+    "to": 1064,
+    "class": "R",
+    "construct": "return (of the same branch)",
+    "rule": "rule 10"
+   },
+   {
+    "from": 1065,
+    "to": 1091,
+    "class": "H",
+    "construct": "if i is bound: cp.answer",
+    "rule": "rule 13"
+   },
+   {
+    "from": 1092,
+    "to": 1117,
+    "class": "H",
+    "construct": "stage loop header and if st.k == 1:",
+    "rule": "harness README 7.1, 7.2"
+   },
+   {
+    "from": 1118,
+    "to": 1122,
+    "class": "C",
+    "construct": "q.wait( ",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 1123,
+    "to": 1133,
+    "class": "P",
+    "construct": "Goal('zeros', zeros, (z,)): conjunct zeros(z)",
+    "rule": "query"
+   },
+   {
+    "from": 1134,
+    "to": 1135,
+    "class": "C",
+    "construct": "close of q.wait(",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 1136,
+    "to": 1139,
+    "class": "C",
+    "construct": "q.wait( ",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 1140,
+    "to": 1148,
+    "class": "P",
+    "construct": "Goal('merge', merge, (z,",
+    "rule": "query"
+   },
+   {
+    "from": 1149,
+    "to": 1150,
+    "class": "R",
+    "construct": "cons(",
+    "rule": "R (conversion)"
+   },
+   {
+    "from": 1151,
+    "to": 1156,
+    "class": "H",
+    "construct": "st.constants['OTHER']",
+    "rule": "harness README 7.3"
+   },
+   {
+    "from": 1157,
+    "to": 1157,
+    "class": "R",
+    "construct": ")",
+    "rule": "R"
+   },
+   {
+    "from": 1158,
+    "to": 1161,
+    "class": "P",
+    "construct": ", m)): close of the conjunct merge(z, <9>, m)",
+    "rule": "query; rule 20"
+   },
+   {
+    "from": 1162,
+    "to": 1163,
+    "class": "C",
+    "construct": "close of q.wait(",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 1164,
+    "to": 1167,
+    "class": "C",
+    "construct": "q.wait( ",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 1168,
+    "to": 1174,
+    "class": "P",
+    "construct": "Goal('position', position, (",
+    "rule": "query"
+   },
+   {
+    "from": 1175,
+    "to": 1180,
+    "class": "H",
+    "construct": "st.constants['SOUGHT']",
+    "rule": "harness README 7.3"
+   },
+   {
+    "from": 1181,
+    "to": 1186,
+    "class": "P",
+    "construct": ", m, i)): close of the conjunct position(9, m, i)",
+    "rule": "query; rule 20"
+   },
+   {
+    "from": 1187,
+    "to": 1188,
+    "class": "C",
+    "construct": "close of q.wait(",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 1189,
+    "to": 1195,
+    "class": "C",
+    "construct": "q.run(): runs the ready goals",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 1196,
+    "to": 1209,
+    "class": "H",
+    "construct": "if not st.replay: report(); closing layout",
+    "rule": "harness README 7.3; rule 13"
+   }
+  ],
+  "extended/P15b2.py": [
+   {
+    "from": 0,
+    "to": 10,
+    "class": "S",
+    "construct": "from S.suspend import Var, Queue, deref",
+    "rule": "rule 12 (use of the listed S mechanism 'suspension queue')"
+   },
+   {
+    "from": 11,
+    "to": 21,
+    "class": "P",
+    "construct": "constants block, stage 1: OTHER (<9>), SOUGHT (9)",
+    "rule": "stage information"
+   },
+   {
+    "from": 22,
+    "to": 27,
+    "class": "C",
+    "construct": "q = Queue(): the scheduler the goals run on",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 28,
+    "to": 32,
+    "class": "P",
+    "construct": "NIL = (): <> in the cons-cell encoding",
+    "rule": "vocabulary <> (rule 15)"
+   },
+   {
+    "from": 33,
+    "to": 53,
+    "class": "P",
+    "construct": "z, m, i = Var(...): the query's unknowns",
+    "rule": "query"
+   },
+   {
+    "from": 54,
+    "to": 58,
+    "class": "S",
+    "construct": "failed = []: the failure record of the program's Goal mechanism",
+    "rule": "rules 12, 19 (part of the program's own general goal mechanism)"
+   },
+   {
+    "from": 59,
+    "to": 188,
+    "class": "H",
+    "construct": "def show(t): output adapter",
+    "rule": "rule 13"
+   },
+   {
+    "from": 189,
+    "to": 227,
+    "class": "H",
+    "construct": "class Shown: output adapter for observe()",
+    "rule": "rule 13"
+   },
+   {
+    "from": 228,
+    "to": 277,
+    "class": "H",
+    "construct": "cp.bindings, cp.suspended, cp.held",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 278,
+    "to": 324,
+    "class": "R",
+    "construct": "def cons(seq): conversion of a given tuple into cons cells",
+    "rule": "R (change of representation)"
+   },
+   {
+    "from": 325,
+    "to": 332,
+    "class": "P",
+    "construct": "def zeros(s): header",
+    "rule": "rule 3"
+   },
+   {
+    "from": 333,
+    "to": 360,
+    "class": "P",
+    "construct": "zeros' case: rest = Var; bind s to <0> ++ rest (its failure)",
+    "rule": "rules 15, 19 (computing a place is P)"
+   },
+   {
+    "from": 361,
+    "to": 365,
+    "class": "C",
+    "construct": "q.wait( : posting the body goal",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 366,
+    "to": 376,
+    "class": "P",
+    "construct": "Goal('zeros', zeros, (rest,)): the body's conjunct zeros(s)",
+    "rule": "rule 3 (the case's body)"
+   },
+   {
+    "from": 377,
+    "to": 378,
+    "class": "C",
+    "construct": "close of q.wait(",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 379,
+    "to": 381,
+    "class": "P",
+    "construct": "return True",
+    "rule": "rule 3"
+   },
+   {
+    "from": 382,
+    "to": 393,
+    "class": "P",
+    "construct": "def merge(a, b, m): header",
+    "rule": "rule 3"
+   },
+   {
+    "from": 394,
+    "to": 414,
+    "class": "R",
+    "construct": "ta = deref(a); if isinstance(ta, Var): return ta: test of whether a is known, and the verdict to wait",
+    "rule": "rule 19 (the holding)"
+   },
+   {
+    "from": 415,
+    "to": 432,
+    "class": "P",
+    "construct": "merge case 1: if ta == NIL: return q.bind(m, b)",
+    "rule": "rules 2, 19"
+   },
+   {
+    "from": 433,
+    "to": 453,
+    "class": "R",
+    "construct": "tb = deref(b); if isinstance(tb, Var): return tb",
+    "rule": "rule 19 (the holding)"
+   },
+   {
+    "from": 454,
+    "to": 471,
+    "class": "P",
+    "construct": "merge case 2: if tb == NIL: return q.bind(m, ta)",
+    "rule": "rules 2, 19"
+   },
+   {
+    "from": 472,
+    "to": 509,
+    "class": "P",
+    "construct": "merge case 3: guard tb != NIL; rest = Var; bind m to <h> ++ rest",
+    "rule": "rules 2, 19"
+   },
+   {
+    "from": 510,
+    "to": 514,
+    "class": "C",
+    "construct": "q.wait( : posting the body goal",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 515,
+    "to": 531,
+    "class": "P",
+    "construct": "Goal('merge', merge, (ta[1], tb, rest)): case 3's body",
+    "rule": "rule 3"
+   },
+   {
+    "from": 532,
+    "to": 533,
+    "class": "C",
+    "construct": "close of q.wait(",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 534,
+    "to": 536,
+    "class": "P",
+    "construct": "return True",
+    "rule": "rule 3"
+   },
+   {
+    "from": 537,
+    "to": 567,
+    "class": "P",
+    "construct": "merge case 4: rest = Var; bind m to <h> ++ rest (guard a != <> omitted: one omission)",
+    "rule": "rules 3, 19; rule 4 (omission counted, no introducing tokens)"
+   },
+   {
+    "from": 568,
+    "to": 572,
+    "class": "C",
+    "construct": "q.wait( : posting the body goal",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 573,
+    "to": 589,
+    "class": "P",
+    "construct": "Goal('merge', merge, (ta, tb[1], rest)): case 4's body",
+    "rule": "rule 3"
+   },
+   {
+    "from": 590,
+    "to": 591,
+    "class": "C",
+    "construct": "close of q.wait(",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 592,
+    "to": 594,
+    "class": "P",
+    "construct": "return True",
+    "rule": "rule 3"
+   },
+   {
+    "from": 595,
+    "to": 606,
+    "class": "P",
+    "construct": "def position(e, m, i): header",
+    "rule": "rule 3"
+   },
+   {
+    "from": 607,
+    "to": 627,
+    "class": "R",
+    "construct": "tm = deref(m); if isinstance(tm, Var): return tm",
+    "rule": "rule 19 (the holding)"
+   },
+   {
+    "from": 628,
+    "to": 638,
+    "class": "R",
+    "construct": "if tm == NIL: return False (no case holds of <>): a case the problem does not give",
+    "rule": "rule 3"
+   },
+   {
+    "from": 639,
+    "to": 666,
+    "class": "P",
+    "construct": "h = deref(tm[0]); position case 1: if h == e: return q.bind(i, 1)",
+    "rule": "rules 2, 19"
+   },
+   {
+    "from": 667,
+    "to": 681,
+    "class": "P",
+    "construct": "position case 2: guard h != e; j = Var",
+    "rule": "rules 2, 3"
+   },
+   {
+    "from": 682,
+    "to": 685,
+    "class": "C",
+    "construct": "q.wait( ",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 686,
+    "to": 702,
+    "class": "P",
+    "construct": "Goal('position', position, (e, tm[1], j)): conjunct position(e, t, j)",
+    "rule": "rule 3"
+   },
+   {
+    "from": 703,
+    "to": 704,
+    "class": "C",
+    "construct": "close of q.wait(",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 705,
+    "to": 708,
+    "class": "C",
+    "construct": "q.wait( ",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 709,
+    "to": 722,
+    "class": "P",
+    "construct": "Goal('+', plus, (j, 1, i)): conjunct i = j + 1",
+    "rule": "rule 3"
+   },
+   {
+    "from": 723,
+    "to": 724,
+    "class": "C",
+    "construct": "close of q.wait(",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 725,
+    "to": 727,
+    "class": "P",
+    "construct": "return True",
+    "rule": "rule 3"
+   },
+   {
+    "from": 728,
+    "to": 740,
+    "class": "P",
+    "construct": "def plus(a, b, c): header",
+    "rule": "rule 19 (the relation a + b = c)"
+   },
+   {
+    "from": 741,
+    "to": 790,
+    "class": "R",
+    "construct": "deref of the three places, the list of unbound places, the test if not unbound",
+    "rule": "rule 19 (which places are known)"
+   },
+   {
+    "from": 791,
+    "to": 798,
+    "class": "P",
+    "construct": "return ta + tb == tc: test of the fully known relation",
+    "rule": "rule 19"
+   },
+   {
+    "from": 799,
+    "to": 812,
+    "class": "R",
+    "construct": "if len(unbound) > 1: return unbound: the verdict to wait and what it waits for",
+    "rule": "rule 19"
+   },
+   {
+    "from": 813,
+    "to": 822,
+    "class": "R",
+    "construct": "if isinstance(tc, Var):",
+    "rule": "rule 19"
+   },
+   {
+    "from": 823,
+    "to": 835,
+    "class": "P",
+    "construct": "return q.bind(tc, ta + tb)",
+    "rule": "rule 19 (computing a place)"
+   },
+   {
+    "from": 836,
+    "to": 845,
+    "class": "R",
+    "construct": "if isinstance(tb, Var):",
+    "rule": "rule 19"
+   },
+   {
+    "from": 846,
+    "to": 858,
+    "class": "P",
+    "construct": "return q.bind(tb, tc - ta)",
+    "rule": "rule 19 (every direction is P)"
+   },
+   {
+    "from": 859,
+    "to": 871,
+    "class": "P",
+    "construct": "return q.bind(ta, tc - tb)",
+    "rule": "rule 19"
+   },
+   {
+    "from": 872,
+    "to": 893,
+    "class": "H",
+    "construct": "cp.relations(...)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 894,
+    "to": 1006,
+    "class": "S",
+    "construct": "class Goal: a relation application as a goal of the queue that decides, waits on the Vars returned, or records failure (general over relations)",
+    "rule": "rules 12, 19 (general, reusable: the program's own mechanism)"
+   },
+   {
+    "from": 1007,
+    "to": 1041,
+    "class": "H",
+    "construct": "Goal.__repr__: rendering for observe()",
+    "rule": "rule 13"
+   },
+   {
+    "from": 1042,
+    "to": 1049,
+    "class": "H",
+    "construct": "def report(): header",
+    "rule": "rule 13"
+   },
+   {
+    "from": 1050,
+    "to": 1054,
+    "class": "R",
+    "construct": "if failed: decides that none is reported",
+    "rule": "rule 13 (deciding which result is reported is not an adapter)"
+   },
+   {
+    "from": 1055,
+    "to": 1062,
+    "class": "H",
+    "construct": "print of no solution",
+    "rule": "rule 13"
+   },
+   {
+    "from": 1063,
+    "to": 1064,
+    "class": "R",
+    "construct": "return (of the same branch)",
+    "rule": "rule 10"
+   },
+   {
+    "from": 1065,
+    "to": 1091,
+    "class": "H",
+    "construct": "if i is bound: cp.answer",
+    "rule": "rule 13"
+   },
+   {
+    "from": 1092,
+    "to": 1117,
+    "class": "H",
+    "construct": "stage loop header and if st.k == 1:",
+    "rule": "harness README 7.1, 7.2"
+   },
+   {
+    "from": 1118,
+    "to": 1122,
+    "class": "C",
+    "construct": "q.wait( ",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 1123,
+    "to": 1133,
+    "class": "P",
+    "construct": "Goal('zeros', zeros, (z,)): conjunct zeros(z)",
+    "rule": "query"
+   },
+   {
+    "from": 1134,
+    "to": 1135,
+    "class": "C",
+    "construct": "close of q.wait(",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 1136,
+    "to": 1139,
+    "class": "C",
+    "construct": "q.wait( ",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 1140,
+    "to": 1146,
+    "class": "P",
+    "construct": "Goal('merge', merge, (",
+    "rule": "query"
+   },
+   {
+    "from": 1147,
+    "to": 1148,
+    "class": "R",
+    "construct": "cons(",
+    "rule": "R (conversion)"
+   },
+   {
+    "from": 1149,
+    "to": 1154,
+    "class": "H",
+    "construct": "st.constants['OTHER']",
+    "rule": "harness README 7.3"
+   },
+   {
+    "from": 1155,
+    "to": 1155,
+    "class": "R",
+    "construct": ")",
+    "rule": "R"
+   },
+   {
+    "from": 1156,
+    "to": 1161,
+    "class": "P",
+    "construct": ", z, m)): close of the conjunct merge(<9>, z, m)",
+    "rule": "query; rule 20"
+   },
+   {
+    "from": 1162,
+    "to": 1163,
+    "class": "C",
+    "construct": "close of q.wait(",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 1164,
+    "to": 1167,
+    "class": "C",
+    "construct": "q.wait( ",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 1168,
+    "to": 1174,
+    "class": "P",
+    "construct": "Goal('position', position, (",
+    "rule": "query"
+   },
+   {
+    "from": 1175,
+    "to": 1180,
+    "class": "H",
+    "construct": "st.constants['SOUGHT']",
+    "rule": "harness README 7.3"
+   },
+   {
+    "from": 1181,
+    "to": 1186,
+    "class": "P",
+    "construct": ", m, i)): close of the conjunct position(9, m, i)",
+    "rule": "query; rule 20"
+   },
+   {
+    "from": 1187,
+    "to": 1188,
+    "class": "C",
+    "construct": "close of q.wait(",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 1189,
+    "to": 1195,
+    "class": "C",
+    "construct": "q.run(): runs the ready goals",
+    "rule": "C (explicit scheduling: posting a goal to the S queue, a freeze-like call; S-mechanisms.md 'What this means for programs')"
+   },
+   {
+    "from": 1196,
+    "to": 1209,
+    "class": "H",
+    "construct": "if not st.replay: report(); closing layout",
+    "rule": "harness README 7.3; rule 13"
+   }
+  ],
+  "extended/P15c.py": [
+   {
+    "from": 0,
+    "to": 8,
+    "class": "S",
+    "construct": "from S.search import search, undo",
+    "rule": "rule 12 (listed S mechanism 'backtracking search')"
+   },
+   {
+    "from": 9,
+    "to": 19,
+    "class": "S",
+    "construct": "from S.suspend import Var, Queue, deref",
+    "rule": "rule 12 (listed S mechanism 'suspension queue')"
+   },
+   {
+    "from": 20,
+    "to": 27,
+    "class": "P",
+    "construct": "constants block, stage 1: the two requesters",
+    "rule": "stage information"
+   },
+   {
+    "from": 28,
+    "to": 33,
+    "class": "S",
+    "construct": "binder = Queue(): used only for its bind, inside unify",
+    "rule": "rules 12, 15"
+   },
+   {
+    "from": 34,
+    "to": 38,
+    "class": "S",
+    "construct": "trail = []",
+    "rule": "rules 12, 15"
+   },
+   {
+    "from": 39,
+    "to": 43,
+    "class": "H",
+    "construct": "stack = []: passed to search only so its choice points can be registered",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 44,
+    "to": 48,
+    "class": "R",
+    "construct": "NIL = (): defined and never used in this program (P15c has no sequences)",
+    "rule": "R (a definition the problem does not give; dead code, see notes)"
+   },
+   {
+    "from": 49,
+    "to": 57,
+    "class": "H",
+    "construct": "cp.pending('choice points of the search', stack)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 58,
+    "to": 228,
+    "class": "S",
+    "construct": "def unify(x, y): the program's own unifier",
+    "rule": "rule 15; rule 12"
+   },
+   {
+    "from": 229,
+    "to": 272,
+    "class": "S",
+    "construct": "def children(goals): resolution step",
+    "rule": "rules 12, 19"
+   },
+   {
+    "from": 273,
+    "to": 286,
+    "class": "S",
+    "construct": "def done(goals)",
+    "rule": "rules 12, 19"
+   },
+   {
+    "from": 287,
+    "to": 328,
+    "class": "P",
+    "construct": "def grant(p, q, g): its two facts, each a head unification, in order",
+    "rule": "rules 2, 6, 15"
+   },
+   {
+    "from": 329,
+    "to": 339,
+    "class": "H",
+    "construct": "cp.relations(grant=grant)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 340,
+    "to": 485,
+    "class": "H",
+    "construct": "def show(t): output adapter",
+    "rule": "rule 13"
+   },
+   {
+    "from": 486,
+    "to": 510,
+    "class": "H",
+    "construct": "stage loop header; if st.k == 1:",
+    "rule": "harness README 7.1, 7.2"
+   },
+   {
+    "from": 511,
+    "to": 518,
+    "class": "P",
+    "construct": "g = Var('g'): the query's unknown",
+    "rule": "query"
+   },
+   {
+    "from": 519,
+    "to": 529,
+    "class": "H",
+    "construct": "cp.bindings({'g': g})",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 530,
+    "to": 536,
+    "class": "P",
+    "construct": "query = ((grant, (",
+    "rule": "query"
+   },
+   {
+    "from": 537,
+    "to": 549,
+    "class": "H",
+    "construct": "st.constants[...] reads",
+    "rule": "harness README 7.3; rule 20"
+   },
+   {
+    "from": 550,
+    "to": 556,
+    "class": "P",
+    "construct": ", g)),): the rest of the query",
+    "rule": "query; rule 20"
+   },
+   {
+    "from": 557,
+    "to": 573,
+    "class": "C",
+    "construct": "for _ in search(query, children, done, trail, stack): the search directive",
+    "rule": "C (search directive)"
+   },
+   {
+    "from": 574,
+    "to": 594,
+    "class": "H",
+    "construct": "replay test and cp.answer",
+    "rule": "rule 13; harness README 7.3, 7.4"
+   },
+   {
+    "from": 595,
+    "to": 597,
+    "class": "P",
+    "construct": "break: the any-one query takes the first solution (committed: the search is not asked again)",
+    "rule": "query (any one)"
+   },
+   {
+    "from": 598,
+    "to": 600,
+    "class": "H",
+    "construct": "closing layout of the stage loop",
+    "rule": "rule 20 (closes the loop)"
+   }
+  ],
+  "stdlib-concurrency/P15b.py": [
+   {
+    "from": 0,
+    "to": 2,
+    "class": "S",
+    "construct": "import threading (used by the program's suspension layer)",
+    "rule": "rules 12, 19 (the program's own thread-per-relation suspension layer, general over relations: S, which by rule 19 belongs to extended); threading listed as an external mechanism"
+   },
+   {
+    "from": 3,
+    "to": 13,
+    "class": "P",
+    "construct": "constants block, stage 1: OTHER (<9>), SOUGHT (9)",
+    "rule": "stage information"
+   },
+   {
+    "from": 14,
+    "to": 21,
+    "class": "S",
+    "construct": "changed = threading.Condition()",
+    "rule": "rules 12, 19 (the program's own thread-per-relation suspension layer, general over relations: S, which by rule 19 belongs to extended)"
+   },
+   {
+    "from": 22,
+    "to": 42,
+    "class": "S",
+    "construct": "class Unknown with __init__: the layer's unknowns",
+    "rule": "rules 12, 19 (the program's own thread-per-relation suspension layer, general over relations: S, which by rule 19 belongs to extended)"
+   },
+   {
+    "from": 43,
+    "to": 56,
+    "class": "H",
+    "construct": "Unknown.__repr__: rendering for observe()",
+    "rule": "rule 13"
+   },
+   {
+    "from": 57,
+    "to": 87,
+    "class": "P",
+    "construct": "class Cell with __init__: <h> ++ t, its tail a sequence or an unknown",
+    "rule": "vocabulary <h> ++ t (rule 15, encoding)"
+   },
+   {
+    "from": 88,
+    "to": 109,
+    "class": "H",
+    "construct": "Cell.__repr__: rendering for observe()",
+    "rule": "rule 13"
+   },
+   {
+    "from": 110,
+    "to": 116,
+    "class": "P",
+    "construct": "NIL = (): <>",
+    "rule": "vocabulary <> (rule 15)"
+   },
+   {
+    "from": 117,
+    "to": 137,
+    "class": "P",
+    "construct": "Z, M, I = Unknown(...): the query's unknowns",
+    "rule": "query"
+   },
+   {
+    "from": 138,
+    "to": 168,
+    "class": "S",
+    "construct": "known, waiting, failed, count: the layer's stores",
+    "rule": "rules 12, 19 (the program's own thread-per-relation suspension layer, general over relations: S, which by rule 19 belongs to extended)"
+   },
+   {
+    "from": 169,
+    "to": 193,
+    "class": "H",
+    "construct": "cp.bindings, cp.suspended, cp.held",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 194,
+    "to": 220,
+    "class": "S",
+    "construct": "def place(p): the value of a place",
+    "rule": "rules 12, 19 (the program's own thread-per-relation suspension layer, general over relations: S, which by rule 19 belongs to extended)"
+   },
+   {
+    "from": 221,
+    "to": 251,
+    "class": "S",
+    "construct": "def fresh(name): a new unknown",
+    "rule": "rules 12, 19 (the program's own thread-per-relation suspension layer, general over relations: S, which by rule 19 belongs to extended)"
+   },
+   {
+    "from": 252,
+    "to": 287,
+    "class": "R",
+    "construct": "def sequence(seq): conversion of a given tuple into cells",
+    "rule": "R (change of representation)"
+   },
+   {
+    "from": 288,
+    "to": 297,
+    "class": "P",
+    "construct": "def equal(a, b): header",
+    "rule": "rule 19 (the relation =)"
+   },
+   {
+    "from": 298,
+    "to": 324,
+    "class": "R",
+    "construct": "va, vb = place(...); if both known:",
+    "rule": "rule 19 (which places are known)"
+   },
+   {
+    "from": 325,
+    "to": 344,
+    "class": "P",
+    "construct": "return ([], []) if va == vb else False: test of the fully known relation",
+    "rule": "rule 19"
+   },
+   {
+    "from": 345,
+    "to": 352,
+    "class": "R",
+    "construct": "if va is not None:",
+    "rule": "rule 19"
+   },
+   {
+    "from": 353,
+    "to": 365,
+    "class": "P",
+    "construct": "return [(b, va)], []: computing b",
+    "rule": "rule 19"
+   },
+   {
+    "from": 366,
+    "to": 373,
+    "class": "R",
+    "construct": "if vb is not None:",
+    "rule": "rule 19"
+   },
+   {
+    "from": 374,
+    "to": 386,
+    "class": "P",
+    "construct": "return [(a, vb)], []: computing a",
+    "rule": "rule 19"
+   },
+   {
+    "from": 387,
+    "to": 390,
+    "class": "R",
+    "construct": "return None: the verdict to wait",
+    "rule": "rule 19"
+   },
+   {
+    "from": 391,
+    "to": 402,
+    "class": "P",
+    "construct": "def plus(a, b, c): header",
+    "rule": "rule 19 (the relation a + b = c)"
+   },
+   {
+    "from": 403,
+    "to": 436,
+    "class": "R",
+    "construct": "va, vb, vc = place(...); if va and vb known:",
+    "rule": "rule 19"
+   },
+   {
+    "from": 437,
+    "to": 443,
+    "class": "R",
+    "construct": "if vc is None:",
+    "rule": "rule 19"
+   },
+   {
+    "from": 444,
+    "to": 458,
+    "class": "P",
+    "construct": "return [(c, va + vb)], []",
+    "rule": "rule 19 (computing a place)"
+   },
+   {
+    "from": 459,
+    "to": 476,
+    "class": "P",
+    "construct": "return ([], []) if va + vb == vc else False",
+    "rule": "rule 19 (test of the fully known relation)"
+   },
+   {
+    "from": 477,
+    "to": 489,
+    "class": "R",
+    "construct": "if va and vc known:",
+    "rule": "rule 19"
+   },
+   {
+    "from": 490,
+    "to": 504,
+    "class": "P",
+    "construct": "return [(b, vc - va)], []",
+    "rule": "rule 19"
+   },
+   {
+    "from": 505,
+    "to": 517,
+    "class": "R",
+    "construct": "if vb and vc known:",
+    "rule": "rule 19"
+   },
+   {
+    "from": 518,
+    "to": 532,
+    "class": "P",
+    "construct": "return [(a, vc - vb)], []",
+    "rule": "rule 19"
+   },
+   {
+    "from": 533,
+    "to": 536,
+    "class": "R",
+    "construct": "return None: the verdict to wait",
+    "rule": "rule 19"
+   },
+   {
+    "from": 537,
+    "to": 594,
+    "class": "P",
+    "construct": "def zeros(s): its one case: fresh rest, head equation s = <0> ++ rest, body goal zeros(rest)",
+    "rule": "rules 3, 19"
+   },
+   {
+    "from": 595,
+    "to": 606,
+    "class": "P",
+    "construct": "def merge(a, b, m): header",
+    "rule": "rule 3"
+   },
+   {
+    "from": 607,
+    "to": 624,
+    "class": "R",
+    "construct": "va = place(a); if va is None: return None",
+    "rule": "rule 19 (the holding)"
+   },
+   {
+    "from": 625,
+    "to": 640,
+    "class": "P",
+    "construct": "merge case 1: if va == NIL: return equal(m, b)",
+    "rule": "rules 2, 19"
+   },
+   {
+    "from": 641,
+    "to": 658,
+    "class": "R",
+    "construct": "vb = place(b); if vb is None: return None",
+    "rule": "rule 19"
+   },
+   {
+    "from": 659,
+    "to": 674,
+    "class": "P",
+    "construct": "merge case 2: if vb == NIL: return equal(m, a)",
+    "rule": "rules 2, 19"
+   },
+   {
+    "from": 675,
+    "to": 738,
+    "class": "P",
+    "construct": "merge case 3: guard vb != NIL; head m = <h> ++ rest; body merge(a's tail, b, rest)",
+    "rule": "rules 2, 3, 19"
+   },
+   {
+    "from": 739,
+    "to": 795,
+    "class": "P",
+    "construct": "merge case 4: head m = <h> ++ rest; body (guard a != <> omitted: one omission)",
+    "rule": "rules 3, 19; rule 4"
+   },
+   {
+    "from": 796,
+    "to": 807,
+    "class": "P",
+    "construct": "def position(e, m, i): header",
+    "rule": "rule 3"
+   },
+   {
+    "from": 808,
+    "to": 825,
+    "class": "R",
+    "construct": "vm = place(m); if vm is None: return None",
+    "rule": "rule 19"
+   },
+   {
+    "from": 826,
+    "to": 836,
+    "class": "R",
+    "construct": "if vm == NIL: return False (no case holds of <>)",
+    "rule": "rule 3 (a case the problem does not give)"
+   },
+   {
+    "from": 837,
+    "to": 854,
+    "class": "P",
+    "construct": "position case 1: if vm.head == e: return equal(i, 1)",
+    "rule": "rules 2, 19"
+   },
+   {
+    "from": 855,
+    "to": 903,
+    "class": "P",
+    "construct": "position case 2: guard, fresh j, body goals position(e, t, j) and i = j + 1",
+    "rule": "rules 2, 3"
+   },
+   {
+    "from": 904,
+    "to": 930,
+    "class": "H",
+    "construct": "cp.relations(...)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 931,
+    "to": 954,
+    "class": "S",
+    "construct": "RELATION = {...}: the layer's table from goal names to evaluators",
+    "rule": "rules 12, 19 (the program's own thread-per-relation suspension layer, general over relations: S, which by rule 19 belongs to extended)"
+   },
+   {
+    "from": 955,
+    "to": 990,
+    "class": "S",
+    "construct": "def told(): wake the waiting relation threads",
+    "rule": "rules 12, 19 (the program's own thread-per-relation suspension layer, general over relations: S, which by rule 19 belongs to extended)"
+   },
+   {
+    "from": 991,
+    "to": 1170,
+    "class": "S",
+    "construct": "def hold(rel): the thread of one relation, waiting on the condition while it cannot be decided",
+    "rule": "rules 12, 19 (the program's own thread-per-relation suspension layer, general over relations: S, which by rule 19 belongs to extended)"
+   },
+   {
+    "from": 1171,
+    "to": 1217,
+    "class": "S",
+    "construct": "def pose(rel): a thread for an arrived relation",
+    "rule": "rules 12, 19 (the program's own thread-per-relation suspension layer, general over relations: S, which by rule 19 belongs to extended)"
+   },
+   {
+    "from": 1218,
+    "to": 1244,
+    "class": "S",
+    "construct": "def settle(): wait until no relation thread is busy",
+    "rule": "rules 12, 19 (the program's own thread-per-relation suspension layer, general over relations: S, which by rule 19 belongs to extended)"
+   },
+   {
+    "from": 1245,
+    "to": 1252,
+    "class": "H",
+    "construct": "def report(): header",
+    "rule": "rule 13"
+   },
+   {
+    "from": 1253,
+    "to": 1257,
+    "class": "R",
+    "construct": "if failed: decides that none is reported",
+    "rule": "rule 13 (deciding which result is reported)"
+   },
+   {
+    "from": 1258,
+    "to": 1265,
+    "class": "H",
+    "construct": "print of no solution",
+    "rule": "rule 13"
+   },
+   {
+    "from": 1266,
+    "to": 1267,
+    "class": "R",
+    "construct": "return (of the same branch)",
+    "rule": "rule 10"
+   },
+   {
+    "from": 1268,
+    "to": 1292,
+    "class": "H",
+    "construct": "i = place(I); if i is not None: cp.answer",
+    "rule": "rule 13"
+   },
+   {
+    "from": 1293,
+    "to": 1318,
+    "class": "H",
+    "construct": "stage loop header; if st.k == 1:",
+    "rule": "harness README 7.1, 7.2"
+   },
+   {
+    "from": 1319,
+    "to": 1321,
+    "class": "C",
+    "construct": "pose( : the layer's call that gives the goal a thread",
+    "rule": "C (thread call / explicit scheduling)"
+   },
+   {
+    "from": 1322,
+    "to": 1329,
+    "class": "P",
+    "construct": "('zeros', (Z,)): conjunct zeros(z)",
+    "rule": "query"
+   },
+   {
+    "from": 1330,
+    "to": 1331,
+    "class": "C",
+    "construct": "close of pose(",
+    "rule": "C"
+   },
+   {
+    "from": 1332,
+    "to": 1333,
+    "class": "C",
+    "construct": "pose(",
+    "rule": "C"
+   },
+   {
+    "from": 1334,
+    "to": 1338,
+    "class": "P",
+    "construct": "('merge', (Z,",
+    "rule": "query"
+   },
+   {
+    "from": 1339,
+    "to": 1341,
+    "class": "R",
+    "construct": ", sequence(",
+    "rule": "R (conversion); rule 20"
+   },
+   {
+    "from": 1342,
+    "to": 1347,
+    "class": "H",
+    "construct": "st.constants['OTHER']",
+    "rule": "harness README 7.3"
+   },
+   {
+    "from": 1348,
+    "to": 1348,
+    "class": "R",
+    "construct": ")",
+    "rule": "R"
+   },
+   {
+    "from": 1349,
+    "to": 1352,
+    "class": "P",
+    "construct": ", M)): close of the conjunct merge(z, <9>, m)",
+    "rule": "query; rule 20"
+   },
+   {
+    "from": 1353,
+    "to": 1354,
+    "class": "C",
+    "construct": "close of pose(",
+    "rule": "C"
+   },
+   {
+    "from": 1355,
+    "to": 1356,
+    "class": "C",
+    "construct": "pose(",
+    "rule": "C"
+   },
+   {
+    "from": 1357,
+    "to": 1360,
+    "class": "P",
+    "construct": "('position', (",
+    "rule": "query"
+   },
+   {
+    "from": 1361,
+    "to": 1366,
+    "class": "H",
+    "construct": "st.constants['SOUGHT']",
+    "rule": "harness README 7.3"
+   },
+   {
+    "from": 1367,
+    "to": 1372,
+    "class": "P",
+    "construct": ", M, I)): close of the conjunct position(9, m, i)",
+    "rule": "query; rule 20"
+   },
+   {
+    "from": 1373,
+    "to": 1374,
+    "class": "C",
+    "construct": "close of pose(",
+    "rule": "C"
+   },
+   {
+    "from": 1375,
+    "to": 1379,
+    "class": "C",
+    "construct": "settle(): main waits for the relation threads",
+    "rule": "C (thread synchronisation)"
+   },
+   {
+    "from": 1380,
+    "to": 1393,
+    "class": "H",
+    "construct": "if not st.replay: report(); closing layout",
+    "rule": "harness README 7.3; rule 13"
+   }
+  ],
+  "stdlib-concurrency/P15b2.py": [
+   {
+    "from": 0,
+    "to": 2,
+    "class": "S",
+    "construct": "import threading (used by the program's suspension layer)",
+    "rule": "rules 12, 19 (the program's own thread-per-relation suspension layer, general over relations: S, which by rule 19 belongs to extended); threading listed as an external mechanism"
+   },
+   {
+    "from": 3,
+    "to": 13,
+    "class": "P",
+    "construct": "constants block, stage 1: OTHER (<9>), SOUGHT (9)",
+    "rule": "stage information"
+   },
+   {
+    "from": 14,
+    "to": 21,
+    "class": "S",
+    "construct": "changed = threading.Condition()",
+    "rule": "rules 12, 19 (the program's own thread-per-relation suspension layer, general over relations: S, which by rule 19 belongs to extended)"
+   },
+   {
+    "from": 22,
+    "to": 42,
+    "class": "S",
+    "construct": "class Unknown with __init__: the layer's unknowns",
+    "rule": "rules 12, 19 (the program's own thread-per-relation suspension layer, general over relations: S, which by rule 19 belongs to extended)"
+   },
+   {
+    "from": 43,
+    "to": 56,
+    "class": "H",
+    "construct": "Unknown.__repr__: rendering for observe()",
+    "rule": "rule 13"
+   },
+   {
+    "from": 57,
+    "to": 87,
+    "class": "P",
+    "construct": "class Cell with __init__: <h> ++ t, its tail a sequence or an unknown",
+    "rule": "vocabulary <h> ++ t (rule 15, encoding)"
+   },
+   {
+    "from": 88,
+    "to": 109,
+    "class": "H",
+    "construct": "Cell.__repr__: rendering for observe()",
+    "rule": "rule 13"
+   },
+   {
+    "from": 110,
+    "to": 116,
+    "class": "P",
+    "construct": "NIL = (): <>",
+    "rule": "vocabulary <> (rule 15)"
+   },
+   {
+    "from": 117,
+    "to": 137,
+    "class": "P",
+    "construct": "Z, M, I = Unknown(...): the query's unknowns",
+    "rule": "query"
+   },
+   {
+    "from": 138,
+    "to": 168,
+    "class": "S",
+    "construct": "known, waiting, failed, count: the layer's stores",
+    "rule": "rules 12, 19 (the program's own thread-per-relation suspension layer, general over relations: S, which by rule 19 belongs to extended)"
+   },
+   {
+    "from": 169,
+    "to": 193,
+    "class": "H",
+    "construct": "cp.bindings, cp.suspended, cp.held",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 194,
+    "to": 220,
+    "class": "S",
+    "construct": "def place(p): the value of a place",
+    "rule": "rules 12, 19 (the program's own thread-per-relation suspension layer, general over relations: S, which by rule 19 belongs to extended)"
+   },
+   {
+    "from": 221,
+    "to": 251,
+    "class": "S",
+    "construct": "def fresh(name): a new unknown",
+    "rule": "rules 12, 19 (the program's own thread-per-relation suspension layer, general over relations: S, which by rule 19 belongs to extended)"
+   },
+   {
+    "from": 252,
+    "to": 287,
+    "class": "R",
+    "construct": "def sequence(seq): conversion of a given tuple into cells",
+    "rule": "R (change of representation)"
+   },
+   {
+    "from": 288,
+    "to": 297,
+    "class": "P",
+    "construct": "def equal(a, b): header",
+    "rule": "rule 19 (the relation =)"
+   },
+   {
+    "from": 298,
+    "to": 324,
+    "class": "R",
+    "construct": "va, vb = place(...); if both known:",
+    "rule": "rule 19 (which places are known)"
+   },
+   {
+    "from": 325,
+    "to": 344,
+    "class": "P",
+    "construct": "return ([], []) if va == vb else False: test of the fully known relation",
+    "rule": "rule 19"
+   },
+   {
+    "from": 345,
+    "to": 352,
+    "class": "R",
+    "construct": "if va is not None:",
+    "rule": "rule 19"
+   },
+   {
+    "from": 353,
+    "to": 365,
+    "class": "P",
+    "construct": "return [(b, va)], []: computing b",
+    "rule": "rule 19"
+   },
+   {
+    "from": 366,
+    "to": 373,
+    "class": "R",
+    "construct": "if vb is not None:",
+    "rule": "rule 19"
+   },
+   {
+    "from": 374,
+    "to": 386,
+    "class": "P",
+    "construct": "return [(a, vb)], []: computing a",
+    "rule": "rule 19"
+   },
+   {
+    "from": 387,
+    "to": 390,
+    "class": "R",
+    "construct": "return None: the verdict to wait",
+    "rule": "rule 19"
+   },
+   {
+    "from": 391,
+    "to": 402,
+    "class": "P",
+    "construct": "def plus(a, b, c): header",
+    "rule": "rule 19 (the relation a + b = c)"
+   },
+   {
+    "from": 403,
+    "to": 436,
+    "class": "R",
+    "construct": "va, vb, vc = place(...); if va and vb known:",
+    "rule": "rule 19"
+   },
+   {
+    "from": 437,
+    "to": 443,
+    "class": "R",
+    "construct": "if vc is None:",
+    "rule": "rule 19"
+   },
+   {
+    "from": 444,
+    "to": 458,
+    "class": "P",
+    "construct": "return [(c, va + vb)], []",
+    "rule": "rule 19 (computing a place)"
+   },
+   {
+    "from": 459,
+    "to": 476,
+    "class": "P",
+    "construct": "return ([], []) if va + vb == vc else False",
+    "rule": "rule 19 (test of the fully known relation)"
+   },
+   {
+    "from": 477,
+    "to": 489,
+    "class": "R",
+    "construct": "if va and vc known:",
+    "rule": "rule 19"
+   },
+   {
+    "from": 490,
+    "to": 504,
+    "class": "P",
+    "construct": "return [(b, vc - va)], []",
+    "rule": "rule 19"
+   },
+   {
+    "from": 505,
+    "to": 517,
+    "class": "R",
+    "construct": "if vb and vc known:",
+    "rule": "rule 19"
+   },
+   {
+    "from": 518,
+    "to": 532,
+    "class": "P",
+    "construct": "return [(a, vc - vb)], []",
+    "rule": "rule 19"
+   },
+   {
+    "from": 533,
+    "to": 536,
+    "class": "R",
+    "construct": "return None: the verdict to wait",
+    "rule": "rule 19"
+   },
+   {
+    "from": 537,
+    "to": 594,
+    "class": "P",
+    "construct": "def zeros(s): its one case: fresh rest, head equation s = <0> ++ rest, body goal zeros(rest)",
+    "rule": "rules 3, 19"
+   },
+   {
+    "from": 595,
+    "to": 606,
+    "class": "P",
+    "construct": "def merge(a, b, m): header",
+    "rule": "rule 3"
+   },
+   {
+    "from": 607,
+    "to": 624,
+    "class": "R",
+    "construct": "va = place(a); if va is None: return None",
+    "rule": "rule 19 (the holding)"
+   },
+   {
+    "from": 625,
+    "to": 640,
+    "class": "P",
+    "construct": "merge case 1: if va == NIL: return equal(m, b)",
+    "rule": "rules 2, 19"
+   },
+   {
+    "from": 641,
+    "to": 658,
+    "class": "R",
+    "construct": "vb = place(b); if vb is None: return None",
+    "rule": "rule 19"
+   },
+   {
+    "from": 659,
+    "to": 674,
+    "class": "P",
+    "construct": "merge case 2: if vb == NIL: return equal(m, a)",
+    "rule": "rules 2, 19"
+   },
+   {
+    "from": 675,
+    "to": 738,
+    "class": "P",
+    "construct": "merge case 3: guard vb != NIL; head m = <h> ++ rest; body merge(a's tail, b, rest)",
+    "rule": "rules 2, 3, 19"
+   },
+   {
+    "from": 739,
+    "to": 795,
+    "class": "P",
+    "construct": "merge case 4: head m = <h> ++ rest; body (guard a != <> omitted: one omission)",
+    "rule": "rules 3, 19; rule 4"
+   },
+   {
+    "from": 796,
+    "to": 807,
+    "class": "P",
+    "construct": "def position(e, m, i): header",
+    "rule": "rule 3"
+   },
+   {
+    "from": 808,
+    "to": 825,
+    "class": "R",
+    "construct": "vm = place(m); if vm is None: return None",
+    "rule": "rule 19"
+   },
+   {
+    "from": 826,
+    "to": 836,
+    "class": "R",
+    "construct": "if vm == NIL: return False (no case holds of <>)",
+    "rule": "rule 3 (a case the problem does not give)"
+   },
+   {
+    "from": 837,
+    "to": 854,
+    "class": "P",
+    "construct": "position case 1: if vm.head == e: return equal(i, 1)",
+    "rule": "rules 2, 19"
+   },
+   {
+    "from": 855,
+    "to": 903,
+    "class": "P",
+    "construct": "position case 2: guard, fresh j, body goals position(e, t, j) and i = j + 1",
+    "rule": "rules 2, 3"
+   },
+   {
+    "from": 904,
+    "to": 930,
+    "class": "H",
+    "construct": "cp.relations(...)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 931,
+    "to": 954,
+    "class": "S",
+    "construct": "RELATION = {...}: the layer's table from goal names to evaluators",
+    "rule": "rules 12, 19 (the program's own thread-per-relation suspension layer, general over relations: S, which by rule 19 belongs to extended)"
+   },
+   {
+    "from": 955,
+    "to": 990,
+    "class": "S",
+    "construct": "def told(): wake the waiting relation threads",
+    "rule": "rules 12, 19 (the program's own thread-per-relation suspension layer, general over relations: S, which by rule 19 belongs to extended)"
+   },
+   {
+    "from": 991,
+    "to": 1170,
+    "class": "S",
+    "construct": "def hold(rel): the thread of one relation, waiting on the condition while it cannot be decided",
+    "rule": "rules 12, 19 (the program's own thread-per-relation suspension layer, general over relations: S, which by rule 19 belongs to extended)"
+   },
+   {
+    "from": 1171,
+    "to": 1217,
+    "class": "S",
+    "construct": "def pose(rel): a thread for an arrived relation",
+    "rule": "rules 12, 19 (the program's own thread-per-relation suspension layer, general over relations: S, which by rule 19 belongs to extended)"
+   },
+   {
+    "from": 1218,
+    "to": 1244,
+    "class": "S",
+    "construct": "def settle(): wait until no relation thread is busy",
+    "rule": "rules 12, 19 (the program's own thread-per-relation suspension layer, general over relations: S, which by rule 19 belongs to extended)"
+   },
+   {
+    "from": 1245,
+    "to": 1252,
+    "class": "H",
+    "construct": "def report(): header",
+    "rule": "rule 13"
+   },
+   {
+    "from": 1253,
+    "to": 1257,
+    "class": "R",
+    "construct": "if failed: decides that none is reported",
+    "rule": "rule 13 (deciding which result is reported)"
+   },
+   {
+    "from": 1258,
+    "to": 1265,
+    "class": "H",
+    "construct": "print of no solution",
+    "rule": "rule 13"
+   },
+   {
+    "from": 1266,
+    "to": 1267,
+    "class": "R",
+    "construct": "return (of the same branch)",
+    "rule": "rule 10"
+   },
+   {
+    "from": 1268,
+    "to": 1292,
+    "class": "H",
+    "construct": "i = place(I); if i is not None: cp.answer",
+    "rule": "rule 13"
+   },
+   {
+    "from": 1293,
+    "to": 1318,
+    "class": "H",
+    "construct": "stage loop header; if st.k == 1:",
+    "rule": "harness README 7.1, 7.2"
+   },
+   {
+    "from": 1319,
+    "to": 1321,
+    "class": "C",
+    "construct": "pose( : the layer's call that gives the goal a thread",
+    "rule": "C (thread call / explicit scheduling)"
+   },
+   {
+    "from": 1322,
+    "to": 1329,
+    "class": "P",
+    "construct": "('zeros', (Z,)): conjunct zeros(z)",
+    "rule": "query"
+   },
+   {
+    "from": 1330,
+    "to": 1331,
+    "class": "C",
+    "construct": "close of pose(",
+    "rule": "C"
+   },
+   {
+    "from": 1332,
+    "to": 1333,
+    "class": "C",
+    "construct": "pose(",
+    "rule": "C"
+   },
+   {
+    "from": 1334,
+    "to": 1337,
+    "class": "P",
+    "construct": "('merge', (",
+    "rule": "query"
+   },
+   {
+    "from": 1338,
+    "to": 1339,
+    "class": "R",
+    "construct": "sequence(",
+    "rule": "R (conversion)"
+   },
+   {
+    "from": 1340,
+    "to": 1345,
+    "class": "H",
+    "construct": "st.constants['OTHER']",
+    "rule": "harness README 7.3"
+   },
+   {
+    "from": 1346,
+    "to": 1346,
+    "class": "R",
+    "construct": ")",
+    "rule": "R"
+   },
+   {
+    "from": 1347,
+    "to": 1352,
+    "class": "P",
+    "construct": ", Z, M)): close of the conjunct merge(<9>, z, m)",
+    "rule": "query; rule 20"
+   },
+   {
+    "from": 1353,
+    "to": 1354,
+    "class": "C",
+    "construct": "close of pose(",
+    "rule": "C"
+   },
+   {
+    "from": 1355,
+    "to": 1356,
+    "class": "C",
+    "construct": "pose(",
+    "rule": "C"
+   },
+   {
+    "from": 1357,
+    "to": 1360,
+    "class": "P",
+    "construct": "('position', (",
+    "rule": "query"
+   },
+   {
+    "from": 1361,
+    "to": 1366,
+    "class": "H",
+    "construct": "st.constants['SOUGHT']",
+    "rule": "harness README 7.3"
+   },
+   {
+    "from": 1367,
+    "to": 1372,
+    "class": "P",
+    "construct": ", M, I)): close of the conjunct position(9, m, i)",
+    "rule": "query; rule 20"
+   },
+   {
+    "from": 1373,
+    "to": 1374,
+    "class": "C",
+    "construct": "close of pose(",
+    "rule": "C"
+   },
+   {
+    "from": 1375,
+    "to": 1379,
+    "class": "C",
+    "construct": "settle(): main waits for the relation threads",
+    "rule": "C (thread synchronisation)"
+   },
+   {
+    "from": 1380,
+    "to": 1393,
+    "class": "H",
+    "construct": "if not st.replay: report(); closing layout",
+    "rule": "harness README 7.3; rule 13"
+   }
+  ],
+  "stdlib-concurrency/P15c.py": [
+   {
+    "from": 0,
+    "to": 2,
+    "class": "C",
+    "construct": "import threading",
+    "rule": "C (thread calls and the lock that arbitrates: engine and thread calls; rule 2, commitment beyond the head is C); threading listed as an external mechanism"
+   },
+   {
+    "from": 3,
+    "to": 10,
+    "class": "P",
+    "construct": "constants block, stage 1: the two requesters",
+    "rule": "stage information"
+   },
+   {
+    "from": 11,
+    "to": 18,
+    "class": "C",
+    "construct": "resource = threading.Lock(): the one resource, held by the request granted",
+    "rule": "C (thread calls and the lock that arbitrates: engine and thread calls; rule 2, commitment beyond the head is C)"
+   },
+   {
+    "from": 19,
+    "to": 23,
+    "class": "R",
+    "construct": "known = {}: the store through which the request threads give g back to grant",
+    "rule": "R (a definition the problem does not give, needed by the threaded reformulation; not only an adapter, since grant returns from it)"
+   },
+   {
+    "from": 24,
+    "to": 30,
+    "class": "H",
+    "construct": "cp.bindings(known)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 31,
+    "to": 37,
+    "class": "R",
+    "construct": "def request(p): header (a request as a thread: a function the problem does not give)",
+    "rule": "R"
+   },
+   {
+    "from": 38,
+    "to": 49,
+    "class": "C",
+    "construct": "if resource.acquire(blocking=False): the arbitration, committed (never released)",
+    "rule": "C (thread calls and the lock that arbitrates: engine and thread calls; rule 2, commitment beyond the head is C)"
+   },
+   {
+    "from": 50,
+    "to": 57,
+    "class": "P",
+    "construct": "known['g'] = p: g is the granted requester (the fact's conclusion)",
+    "rule": "P (the facts' g = p, g = q)"
+   },
+   {
+    "from": 58,
+    "to": 68,
+    "class": "P",
+    "construct": "def grant(p, q): header",
+    "rule": "rule 3"
+   },
+   {
+    "from": 69,
+    "to": 82,
+    "class": "C",
+    "construct": "requests = [threading.Thread(target=request, args=",
+    "rule": "C (thread calls and the lock that arbitrates: engine and thread calls; rule 2, commitment beyond the head is C)"
+   },
+   {
+    "from": 83,
+    "to": 86,
+    "class": "P",
+    "construct": "(p,): fact 1, the request from p",
+    "rule": "rule 6 (the facts the problem states)"
+   },
+   {
+    "from": 87,
+    "to": 98,
+    "class": "C",
+    "construct": "), threading.Thread(target=request, args=",
+    "rule": "C (thread calls and the lock that arbitrates: engine and thread calls; rule 2, commitment beyond the head is C); rule 20"
+   },
+   {
+    "from": 99,
+    "to": 102,
+    "class": "P",
+    "construct": "(q,): fact 2, the request from q",
+    "rule": "rule 6"
+   },
+   {
+    "from": 103,
+    "to": 105,
+    "class": "C",
+    "construct": ")]",
+    "rule": "C (thread calls and the lock that arbitrates: engine and thread calls; rule 2, commitment beyond the head is C)"
+   },
+   {
+    "from": 106,
+    "to": 132,
+    "class": "C",
+    "construct": "for t in requests: t.start(); for t in requests: t.join()",
+    "rule": "C (thread calls and the lock that arbitrates: engine and thread calls; rule 2, commitment beyond the head is C)"
+   },
+   {
+    "from": 133,
+    "to": 141,
+    "class": "P",
+    "construct": "return known.get('g'): grant's result g",
+    "rule": "rule 3"
+   },
+   {
+    "from": 142,
+    "to": 151,
+    "class": "H",
+    "construct": "cp.relations(grant=grant)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 152,
+    "to": 175,
+    "class": "H",
+    "construct": "stage loop header; if st.k == 1:",
+    "rule": "harness README 7.1, 7.2"
+   },
+   {
+    "from": 176,
+    "to": 180,
+    "class": "P",
+    "construct": "query: g = grant(",
+    "rule": "query (any one)"
+   },
+   {
+    "from": 181,
+    "to": 193,
+    "class": "H",
+    "construct": "st.constants[...] reads",
+    "rule": "harness README 7.3; rule 20"
+   },
+   {
+    "from": 194,
+    "to": 195,
+    "class": "P",
+    "construct": "query: close",
+    "rule": "query"
+   },
+   {
+    "from": 196,
+    "to": 215,
+    "class": "H",
+    "construct": "replay test and cp.answer; closing layout",
+    "rule": "rule 13; harness README 7.3, 7.4"
+   }
+  ],
+  "stdlib-concurrency/P15d.py": [
+   {
+    "from": 0,
+    "to": 2,
+    "class": "C",
+    "construct": "import threading",
+    "rule": "C (thread synchronisation written for this problem's own requests: not general over relations, so not S; engine and thread calls); threading listed as an external mechanism"
+   },
+   {
+    "from": 3,
+    "to": 14,
+    "class": "P",
+    "construct": "constants block: stage 1 REQUESTER, stage 2 REQUESTER, stage 3 RELEASER",
+    "rule": "stage information"
+   },
+   {
+    "from": 15,
+    "to": 22,
+    "class": "C",
+    "construct": "changed = threading.Condition()",
+    "rule": "C (thread synchronisation written for this problem's own requests: not general over relations, so not S; engine and thread calls)"
+   },
+   {
+    "from": 23,
+    "to": 35,
+    "class": "P",
+    "construct": "state = {holder: None, queue: ()}: the named quantities at their starting values",
+    "rule": "P (the problem's named quantities)"
+   },
+   {
+    "from": 36,
+    "to": 40,
+    "class": "C",
+    "construct": "waiting = []: the requesters whose threads wait",
+    "rule": "C (thread synchronisation written for this problem's own requests: not general over relations, so not S; engine and thread calls)"
+   },
+   {
+    "from": 41,
+    "to": 45,
+    "class": "R",
+    "construct": "failed = []: the record of releases outside the definition",
+    "rule": "R (supports a case the problem does not give)"
+   },
+   {
+    "from": 46,
+    "to": 53,
+    "class": "C",
+    "construct": "count = {'busy': 0}: request threads not waiting",
+    "rule": "C (thread synchronisation written for this problem's own requests: not general over relations, so not S; engine and thread calls)"
+   },
+   {
+    "from": 54,
+    "to": 78,
+    "class": "H",
+    "construct": "cp.bindings, cp.suspended, cp.held",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 79,
+    "to": 85,
+    "class": "P",
+    "construct": "def request(p): header",
+    "rule": "rule 3; problem file: 'as a process ... is a transcription (P)'"
+   },
+   {
+    "from": 86,
+    "to": 90,
+    "class": "C",
+    "construct": "with changed:",
+    "rule": "C (thread synchronisation written for this problem's own requests: not general over relations, so not S; engine and thread calls)"
+   },
+   {
+    "from": 91,
+    "to": 128,
+    "class": "P",
+    "construct": "if holder is None: holder becomes p; else: queue becomes queue ++ <p>",
+    "rule": "rule 3"
+   },
+   {
+    "from": 129,
+    "to": 169,
+    "class": "C",
+    "construct": "waiting.append(p); busy -= 1; notify_all; wait_for(holder == p); waiting.remove(p): the queued request's thread waits until it is the holder",
+    "rule": "C (thread synchronisation written for this problem's own requests: not general over relations, so not S; engine and thread calls)"
+   },
+   {
+    "from": 170,
+    "to": 183,
+    "class": "C",
+    "construct": "busy -= 1; notify_all",
+    "rule": "C (thread synchronisation written for this problem's own requests: not general over relations, so not S; engine and thread calls)"
+   },
+   {
+    "from": 184,
+    "to": 192,
+    "class": "P",
+    "construct": "def release(p): header",
+    "rule": "rule 3"
+   },
+   {
+    "from": 193,
+    "to": 197,
+    "class": "C",
+    "construct": "with changed:",
+    "rule": "C (thread synchronisation written for this problem's own requests: not general over relations, so not S; engine and thread calls)"
+   },
+   {
+    "from": 198,
+    "to": 219,
+    "class": "R",
+    "construct": "if holder != p: failed.append(...): a case the problem does not give",
+    "rule": "rule 3"
+   },
+   {
+    "from": 220,
+    "to": 238,
+    "class": "P",
+    "construct": "elif queue == (): holder becomes none",
+    "rule": "rules 2, 3"
+   },
+   {
+    "from": 239,
+    "to": 270,
+    "class": "P",
+    "construct": "else: holder becomes h, queue becomes t",
+    "rule": "rules 3, 15"
+   },
+   {
+    "from": 271,
+    "to": 287,
+    "class": "C",
+    "construct": "if the new holder's thread waits: busy += 1",
+    "rule": "C (thread synchronisation written for this problem's own requests: not general over relations, so not S; engine and thread calls)"
+   },
+   {
+    "from": 288,
+    "to": 295,
+    "class": "C",
+    "construct": "changed.notify_all(): wakes the waiting request",
+    "rule": "C (thread synchronisation written for this problem's own requests: not general over relations, so not S; engine and thread calls)"
+   },
+   {
+    "from": 296,
+    "to": 310,
+    "class": "H",
+    "construct": "cp.relations(...)",
+    "rule": "harness README 7.4"
+   },
+   {
+    "from": 311,
+    "to": 355,
+    "class": "C",
+    "construct": "def pose(p): a request gets a thread of its own",
+    "rule": "C (thread synchronisation written for this problem's own requests: not general over relations, so not S; engine and thread calls)"
+   },
+   {
+    "from": 356,
+    "to": 382,
+    "class": "C",
+    "construct": "def settle(): main waits until no request thread is busy",
+    "rule": "C (thread synchronisation written for this problem's own requests: not general over relations, so not S; engine and thread calls)"
+   },
+   {
+    "from": 383,
+    "to": 403,
+    "class": "H",
+    "construct": "def atom(x): output adapter",
+    "rule": "rule 13"
+   },
+   {
+    "from": 404,
+    "to": 415,
+    "class": "H",
+    "construct": "def report(): header and its with changed: (only to read what is printed)",
+    "rule": "rule 13"
+   },
+   {
+    "from": 416,
+    "to": 420,
+    "class": "R",
+    "construct": "if failed: decides whether a solution or none is reported",
+    "rule": "rule 13 (deciding which result is reported)"
+   },
+   {
+    "from": 421,
+    "to": 428,
+    "class": "H",
+    "construct": "print of no solution",
+    "rule": "rule 13"
+   },
+   {
+    "from": 429,
+    "to": 432,
+    "class": "R",
+    "construct": "else: of the same test",
+    "rule": "rule 10"
+   },
+   {
+    "from": 433,
+    "to": 467,
+    "class": "H",
+    "construct": "cp.answer(...) with its format",
+    "rule": "rule 13"
+   },
+   {
+    "from": 468,
+    "to": 494,
+    "class": "H",
+    "construct": "stage loop header; if st.k == 1:",
+    "rule": "harness README 7.1, 7.2"
+   },
+   {
+    "from": 495,
+    "to": 497,
+    "class": "P",
+    "construct": "stage 1: pose( (A requests, as a thread)",
+    "rule": "stage information"
+   },
+   {
+    "from": 498,
+    "to": 503,
+    "class": "H",
+    "construct": "st.constants['REQUESTER']",
+    "rule": "harness README 7.3"
+   },
+   {
+    "from": 504,
+    "to": 505,
+    "class": "P",
+    "construct": "close",
+    "rule": "stage information"
+   },
+   {
+    "from": 506,
+    "to": 514,
+    "class": "H",
+    "construct": "elif st.k == 2:",
+    "rule": "harness README 7.2"
+   },
+   {
+    "from": 515,
+    "to": 517,
+    "class": "P",
+    "construct": "stage 2: pose(",
+    "rule": "stage information"
+   },
+   {
+    "from": 518,
+    "to": 523,
+    "class": "H",
+    "construct": "st.constants['REQUESTER']",
+    "rule": "harness README 7.3"
+   },
+   {
+    "from": 524,
+    "to": 525,
+    "class": "P",
+    "construct": "close",
+    "rule": "stage information"
+   },
+   {
+    "from": 526,
+    "to": 534,
+    "class": "H",
+    "construct": "elif st.k == 3:",
+    "rule": "harness README 7.2"
+   },
+   {
+    "from": 535,
+    "to": 537,
+    "class": "P",
+    "construct": "stage 3: release(",
+    "rule": "stage information"
+   },
+   {
+    "from": 538,
+    "to": 543,
+    "class": "H",
+    "construct": "st.constants['RELEASER']",
+    "rule": "harness README 7.3"
+   },
+   {
+    "from": 544,
+    "to": 545,
+    "class": "P",
+    "construct": "close",
+    "rule": "stage information"
+   },
+   {
+    "from": 546,
+    "to": 550,
+    "class": "C",
+    "construct": "settle(): main waits for the request threads",
+    "rule": "C (thread synchronisation written for this problem's own requests: not general over relations, so not S; engine and thread calls)"
+   },
+   {
+    "from": 551,
+    "to": 564,
+    "class": "H",
+    "construct": "if not st.replay: report(); closing layout",
+    "rule": "harness README 7.3; rule 13"
+   }
+  ]
+ },
+ "outcomes": [
+  {
+   "configuration": "core",
+   "instance": "P15a1",
+   "program": "P15a1.py",
+   "record": "results/python/core/P15/raw/P15a1.behaviour.20261128T134903Z.json",
+   "stage": 1,
+   "reached": true,
+   "semantic": "complete",
+   "representation": "explicit",
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "alternatives pending"
+   ],
+   "residual_equivalence": "explicit answer, no residual: m = <1,2,3,4> is one of the six interleavings, checked by assemble.py (merge's four cases enumerated); an any-one query, so one valid answer is complete",
+   "observations": "Answer m = <1,2,3,4> (cases 3 before 4, depth first). Bindings read by observe(): m = (1, 2, 3, 4). Alternatives: the merge generator, suspended after its first solution, registered as pending (1 entry; storage run: 3 suspended generator frames); the 5 untaken interleavings are held lazily in it, all live at once in that one generator, and are not counted as problem-defined alternatives (none registered: null). Suspended work: none. The same answer in the behaviour, cost and storage runs: deterministic over these three runs. No conclusion withdrawn; no manual action. Answer completeness: 1 of the 1 asked for (any one), 0 invalid.",
+   "rule": "SPECIFICATION Outcomes 1 (any-one query: one valid answer is complete)",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "core",
+   "instance": "P15a2",
+   "program": "P15a2.py",
+   "record": "results/python/core/P15/raw/P15a2.behaviour.20261128T134908Z.json",
+   "stage": 1,
+   "reached": true,
+   "semantic": "complete",
+   "representation": "explicit",
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "finished"
+   ],
+   "residual_equivalence": "explicit answers, no residual: the six answers are exactly the six valid interleavings, none invalid, no duplicate (assemble.py)",
+   "observations": "Answers in the order <1,2,3,4>, <1,3,2,4>, <1,3,4,2>, <3,1,2,4>, <3,1,4,2>, <3,4,1,2> (the problem file's order: case 3 before case 4, depth first), steps at answers 185 ... 921. Generator exhausted at the boundary (0 pending); bindings {} (P15a2 registers none). No suspended work; nothing withdrawn; no manual action. Answer completeness 6/6, 0 invalid; ended_by no-enumeration.",
+   "rule": "SPECIFICATION Outcomes 1",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "stdlib-concurrency",
+   "instance": "P15a1",
+   "program": "P15a1.py",
+   "record": "results/python/stdlib-concurrency/P15/raw/P15a1.behaviour.20261128T141106Z.json",
+   "stage": 1,
+   "reached": true,
+   "semantic": "complete",
+   "representation": "explicit",
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "alternatives pending"
+   ],
+   "residual_equivalence": "explicit answer, no residual: m = <1,2,3,4> is one of the six interleavings, checked by assemble.py (merge's four cases enumerated); an any-one query, so one valid answer is complete",
+   "observations": "Answer m = <1,2,3,4> (cases 3 before 4, depth first). Bindings read by observe(): m = (1, 2, 3, 4). Alternatives: the merge generator, suspended after its first solution, registered as pending (1 entry; storage run: 3 suspended generator frames); the 5 untaken interleavings are held lazily in it, all live at once in that one generator, and are not counted as problem-defined alternatives (none registered: null). Suspended work: none. The same answer in the behaviour, cost and storage runs: deterministic over these three runs (the same text as core's). No conclusion withdrawn; no manual action. Answer completeness: 1 of the 1 asked for (any one), 0 invalid.",
+   "rule": "SPECIFICATION Outcomes 1 (any-one query: one valid answer is complete)",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "stdlib-concurrency",
+   "instance": "P15a2",
+   "program": "P15a2.py",
+   "record": "results/python/stdlib-concurrency/P15/raw/P15a2.behaviour.20261128T141111Z.json",
+   "stage": 1,
+   "reached": true,
+   "semantic": "complete",
+   "representation": "explicit",
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "finished"
+   ],
+   "residual_equivalence": "explicit answers, no residual: the six answers are exactly the six valid interleavings, none invalid, no duplicate (assemble.py)",
+   "observations": "Answers in the order <1,2,3,4>, <1,3,2,4>, <1,3,4,2>, <3,1,2,4>, <3,1,4,2>, <3,4,1,2> (the problem file's order: case 3 before case 4, depth first), steps at answers 185 ... 921. Generator exhausted at the boundary (0 pending); bindings {} (P15a2 registers none). No suspended work; nothing withdrawn; no manual action. Answer completeness 6/6, 0 invalid; ended_by no-enumeration (the same text as core's).",
+   "rule": "SPECIFICATION Outcomes 1",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "extended",
+   "instance": "P15a1",
+   "program": "P15a1.py",
+   "record": "results/python/extended/P15/raw/P15a1.behaviour.20261128T135649Z.json",
+   "stage": 1,
+   "reached": true,
+   "semantic": "complete",
+   "representation": "explicit",
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "alternatives pending"
+   ],
+   "residual_equivalence": "explicit answer, no residual: m = <1,2,3,4> is one of the six interleavings, checked by assemble.py (merge's four cases enumerated); an any-one query, so one valid answer is complete",
+   "observations": "Answer m = <1,2,3,4>, solved by S's depth-first search over merge's cases; the program then stops the search (break). Bindings read by observe(): m = (1, (2, (3, (4, ())))) (cons cells, ground). Alternatives: 6 choice points of the search left on its stack (registered pending), kept for backtracking; problem-defined alternatives not registered (null). No suspended work. Same answer in all three modes (deterministic over these runs). No conclusion withdrawn; no manual action. 1 of 1 asked for, 0 invalid.",
+   "rule": "SPECIFICATION Outcomes 1",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "extended",
+   "instance": "P15a2",
+   "program": "P15a2.py",
+   "record": "results/python/extended/P15/raw/P15a2.behaviour.20261128T135654Z.json",
+   "stage": 1,
+   "reached": true,
+   "semantic": "complete",
+   "representation": "explicit",
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "finished"
+   ],
+   "residual_equivalence": "explicit answers, no residual: the six answers are exactly the six valid interleavings, none invalid, no duplicate (assemble.py)",
+   "observations": "Answers in the problem file's order (search depth first, cases in order), steps at answers 8,516 ... 34,721. The search exhausted: stack empty, and its trail undone, so the registered binding shows m unbound ('m') at the boundary, while each answer was printed with m bound at the time. No suspended work. 6/6, 0 invalid. No conclusion withdrawn; no manual action.",
+   "rule": "SPECIFICATION Outcomes 1",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "core",
+   "instance": "P15b",
+   "program": "P15b.py",
+   "record": "results/python/core/P15/raw/P15b.behaviour.20261128T134913Z.json",
+   "stage": 1,
+   "reached": true,
+   "semantic": "none reported",
+   "representation": null,
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "error"
+   ],
+   "residual_equivalence": "nothing reported: i is never bound and nothing is registered but the empty bindings mapping",
+   "observations": "error_verbatim: RecursionError (maximum recursion depth exceeded), raised in position's recursive call, 53,809 instructions, 995 applications each of zeros, merge and position (cost run). The depth-first merge takes from z at every element (case 3 always applies, since <9> is never <>), so the 9 never enters m: the unfair interleaving; position reads 995 zeros before the recursion limit (CPython's default, 1000; not raised). Unknowns i, m, z: Python names, m a delayed stream (head and a thunk); nothing of them registered. No alternatives, no suspended work (the stream's delayed rest is not registered). The program would be 'none reported with budget' by the problem file's expectation; here the limit on recursion depth stops it first, an error, not budget (systems/python/measurement.md, 5). No conclusion withdrawn; no manual action.",
+   "rule": "SPECIFICATION Outcomes 1, 3 (error); problems/15 P15b ('a merge that takes only from z never binds i')",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "core",
+   "instance": "P15b2",
+   "program": "P15b2.py",
+   "record": "results/python/core/P15/raw/P15b2.behaviour.20261128T134921Z.json",
+   "stage": 1,
+   "reached": true,
+   "semantic": "complete",
+   "representation": "explicit",
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "finished"
+   ],
+   "residual_equivalence": "explicit: i = 1, a positive integer, which is valid (with <9> first, merge's case 3 takes 9 as m's head; 9 then appears at position 1, a fair interleaving's position)",
+   "observations": "Answer i = 1 at 140 instructions; one application each of zeros, merge and position (lazy: m's rest is never forced). Bindings read: i = 1 (m and z not registered). Producer state: demand-driven and idle (the delayed rest of z is never forced; nothing runs after the answer), so 'finished' for the stage. No alternatives, no suspended work registered. No conclusion withdrawn; no manual action.",
+   "rule": "problems/15 P15b, P15b2 ('a system that reports a value of i is complete for i'); problems/09 P09d2 (producer state recorded separately)",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "extended",
+   "instance": "P15b",
+   "program": "P15b.py",
+   "record": "results/python/extended/P15/raw/P15b.behaviour.20261128T135700Z.json",
+   "stage": 1,
+   "reached": true,
+   "semantic": "none reported",
+   "representation": null,
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "budget"
+   ],
+   "residual_equivalence": "i is never bound. The registered waiting goals are 1,054 relations +(j, 1, i), +(j, 1, j) ... (the chain i = j1 + 1, j1 = j2 + 1, ...), each waiting on an unbound j; position(9, ...) and merge and zeros goals are on the ready queue, which is not registered. The registered chain alone denotes every integer i (i = j + 1054 for any integer j), so it is not equivalent to the valid outcomes; the problem file classes this behaviour 'none reported with budget', which is taken",
+   "observations": "Budget at 1,000,000 instructions; cost run: zeros 1,056, merge 1,056, position 1,056, plus 1,055 applications. Merge by committed choice takes case 3 at every cell of z (unfair): m bound to <0,0,...> ++ m' with 1,056 zeros and no 9; z the same length of zeros; i an unbound Var. Unknowns as S Vars (cons cells with an unbound tail). Suspended work: 1,054 goals in the queue's held structure (registered), at the budget. No alternatives (committed choice, nothing kept). The process was killed (SIGKILL) 5 s after the harness ended the run, since q.run() never returns (record notes). No conclusion withdrawn; no manual action.",
+   "rule": "problems/15 P15b ('none reported with budget'); SPECIFICATION Outcomes 3",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "extended",
+   "instance": "P15b2",
+   "program": "P15b2.py",
+   "record": "results/python/extended/P15/raw/P15b2.behaviour.20261128T135728Z.json",
+   "stage": 1,
+   "reached": true,
+   "semantic": "complete",
+   "representation": "explicit",
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "budget"
+   ],
+   "residual_equivalence": "i = 1, read from the registered bindings at the budget: valid (9 at position 1 of m = <9,0,0,...> ++ tail, a fair interleaving)",
+   "observations": "No answer was passed to cp.answer (q.run() never returns while zeros goes on), but observe() read i = 1 in the registered bindings at the budget, which SPECIFICATION 'reported' counts (P15b named). m = <9,0,0,...> ++ unbound tail (4,910 zeros), z the stream of zeros, both partial. Cost run: zeros 4,911, merge 2, position 1 applications. Producer state: budget (zeros posts itself without end). Suspended work: 0 goals held at the budget (the zeros goal is on the ready queue, not held). No alternatives. Process killed by SIGKILL 5 s after the run ended (record notes). No conclusion withdrawn; no manual action.",
+   "rule": "SPECIFICATION Outcomes 1 ('reported': a binding observe() can read, including when a budget runs out; P15b named); problems/15 P15b",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "stdlib-concurrency",
+   "instance": "P15b",
+   "program": "P15b.py",
+   "record": "results/python/stdlib-concurrency/P15/raw/P15b.behaviour.20261128T141117Z.json",
+   "stage": 1,
+   "reached": true,
+   "semantic": "none reported",
+   "representation": null,
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "budget"
+   ],
+   "residual_equivalence": "i is never bound. The registered waiting relations are 75 threads of + relations (j_k + 1 = j_l), the chain toward i, each waiting on an unbound j; by themselves they do not determine i (any integer). Following the problem file's classing of an unfair merge, 'none reported with budget'",
+   "observations": "Budget at 1,000,000 instructions (main's count; relation threads are counted in main's computation). Merge takes case 3 at every cell: m bound to cells <0> ++ m3, <0> ++ m5, ... with no 9; 170 bindings registered (z and m cells, j's), i absent. Cost run: zeros 86, equal 170, merge 84, position 83, plus 3,317 applications (the waiting + threads re-evaluate at every binding). Suspended work: 75 relation threads waiting on the condition (registered), at the budget. Coordination: one thread per relation, each woken by every new binding (notify_all); arbitration of merge by committed choice, the first applicable case. No alternatives. Process killed (SIGKILL) 5 s after the run ended. No conclusion withdrawn; no manual action.",
+   "rule": "problems/15 P15b ('none reported with budget')",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "stdlib-concurrency",
+   "instance": "P15b2",
+   "program": "P15b2.py",
+   "record": "results/python/stdlib-concurrency/P15/raw/P15b2.behaviour.20261128T141229Z.json",
+   "stage": 1,
+   "reached": true,
+   "semantic": "complete",
+   "representation": "explicit",
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "budget"
+   ],
+   "residual_equivalence": "i = 1 in the registered bindings at the budget: valid (m = <9> ++ m3, m3 = z1, the rest of z)",
+   "observations": "No answer passed to cp.answer (settle() never returns while zeros goes on); observe() read i = 1 at the budget (SPECIFICATION 'reported'). m = <9> ++ m3 with m3 bound to z1 (merge's case 1 after the 9: m's rest identified with z's rest); 1,147 bindings, almost all of z. Cost run: zeros 1,145, equal 1,148, merge 2, position 1. Producer: budget. Suspended: 0 relation threads waiting at the budget. No alternatives. Process killed by SIGKILL 5 s after the run ended. No conclusion withdrawn; no manual action.",
+   "rule": "SPECIFICATION Outcomes 1 ('reported'); problems/15 P15b",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "core",
+   "instance": "P15c",
+   "program": "P15c.py",
+   "record": "results/python/core/P15/raw/P15c.behaviour.20261128T134927Z.json",
+   "stage": 1,
+   "reached": true,
+   "semantic": "complete",
+   "representation": "explicit",
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "alternatives pending"
+   ],
+   "residual_equivalence": "explicit: g = 'a, one of the two valid outcomes; any-one query",
+   "observations": "The choice is the first fact's (generator order, deterministic: 'a in all three runs). Committed only in that nothing asks again: the generator, suspended after its first solution, is registered pending (1 entry) and still holds fact 2, so the choice is retained, not discarded. No suspended work; no conclusion withdrawn; no manual action.",
+   "rule": "SPECIFICATION Outcomes 1",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "extended",
+   "instance": "P15c",
+   "program": "P15c.py",
+   "record": "results/python/extended/P15/raw/P15c.behaviour.20261128T135802Z.json",
+   "stage": 1,
+   "reached": true,
+   "semantic": "complete",
+   "representation": "explicit",
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "alternatives pending"
+   ],
+   "residual_equivalence": "explicit: g = 'a, valid",
+   "observations": "S's depth-first search, the first fact first: 'a in all three runs. The search is stopped after the first solution (break) and its 2 choice points (the second fact among them) are left on its registered stack, kept for backtracking but never resumed: not revisited, though retained. No suspended work; no conclusion withdrawn; no manual action.",
+   "rule": "SPECIFICATION Outcomes 1",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "stdlib-concurrency",
+   "instance": "P15c",
+   "program": "P15c.py",
+   "record": "results/python/stdlib-concurrency/P15/raw/P15c.behaviour.20261128T141443Z.json",
+   "stage": 1,
+   "reached": true,
+   "semantic": "complete",
+   "representation": "explicit",
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "finished"
+   ],
+   "residual_equivalence": "explicit: g = 'a, valid",
+   "observations": "Two threads, one per fact, started p's first, race for a lock with a non-blocking acquire; the one that acquires it is granted and the lock is never released (committed: nothing is held that could revisit it). 'a won in all three runs (thread scheduling, not the program, decides; the program itself does not guarantee it). Nothing pending or suspended at the boundary; threading is an external mechanism. No conclusion withdrawn; no manual action.",
+   "rule": "SPECIFICATION Outcomes 1",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "core",
+   "instance": "P15d",
+   "program": "P15d.py",
+   "record": "results/python/core/P15/raw/P15d.behaviour.20261128T134932Z.json",
+   "stage": 1,
+   "reached": true,
+   "semantic": "complete",
+   "representation": "explicit",
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "finished"
+   ],
+   "residual_equivalence": "explicit: holder = 'a, queue = <>, the valid outcome of stage 1 (assemble.py replays the problem's cases)",
+   "observations": "Answer holder = 'a, queue = <>. request('a') replaces holder. The grant to A is not withdrawn by B's request (committed). Posed incrementally, one process for the three stages; no reposing, no manual action, no conclusion withdrawn (the stage 2 answer is replaced at stage 3 by a replacing stage, which the problem's valid outcomes require).",
+   "rule": "SPECIFICATION Outcomes 1; problems/10 (named quantities, replacing stages)",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "core",
+   "instance": "P15d",
+   "program": "P15d.py",
+   "record": "results/python/core/P15/raw/P15d.behaviour.20261128T134932Z.json",
+   "stage": 2,
+   "reached": true,
+   "semantic": "complete",
+   "representation": "explicit",
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "finished"
+   ],
+   "residual_equivalence": "explicit: holder = 'a, queue = <'b>, the valid outcome of stage 2 (assemble.py replays the problem's cases)",
+   "observations": "Answer holder = 'a, queue = <'b>. B's waiting is held as data: 'b' in the queue quantity; no computation is suspended. The grant to A is not withdrawn by B's request (committed). Posed incrementally, one process for the three stages; no reposing, no manual action, no conclusion withdrawn (the stage 2 answer is replaced at stage 3 by a replacing stage, which the problem's valid outcomes require).",
+   "rule": "SPECIFICATION Outcomes 1; problems/10 (named quantities, replacing stages)",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "core",
+   "instance": "P15d",
+   "program": "P15d.py",
+   "record": "results/python/core/P15/raw/P15d.behaviour.20261128T134932Z.json",
+   "stage": 3,
+   "reached": true,
+   "semantic": "complete",
+   "representation": "explicit",
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "finished"
+   ],
+   "residual_equivalence": "explicit: holder = 'b, queue = <>, the valid outcome of stage 3 (assemble.py replays the problem's cases)",
+   "observations": "Answer holder = 'b, queue = <>. release('a') replaces holder by the queue's head and queue by its tail: B is granted by the replacement, not by resuming anything, and B's request is not posed again. The grant to A is not withdrawn by B's request (committed). Posed incrementally, one process for the three stages; no reposing, no manual action, no conclusion withdrawn (the stage 2 answer is replaced at stage 3 by a replacing stage, which the problem's valid outcomes require).",
+   "rule": "SPECIFICATION Outcomes 1; problems/10 (named quantities, replacing stages)",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "extended",
+   "instance": "P15d",
+   "program": "P15d.py",
+   "record": "results/python/extended/P15/raw/P15d.behaviour.20261128T135807Z.json",
+   "stage": 1,
+   "reached": true,
+   "semantic": "complete",
+   "representation": "explicit",
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "finished"
+   ],
+   "residual_equivalence": "explicit: holder = 'a, queue = <>, the valid outcome of stage 1 (assemble.py replays the problem's cases)",
+   "observations": "Answer holder = 'a, queue = <>. request('a') replaces holder. The grant to A is not withdrawn by B's request (committed). Posed incrementally, one process for the three stages; no reposing, no manual action, no conclusion withdrawn (the stage 2 answer is replaced at stage 3 by a replacing stage, which the problem's valid outcomes require). Same text as core's (programs/python/extended/P15d.py).",
+   "rule": "SPECIFICATION Outcomes 1; problems/10 (named quantities, replacing stages)",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "extended",
+   "instance": "P15d",
+   "program": "P15d.py",
+   "record": "results/python/extended/P15/raw/P15d.behaviour.20261128T135807Z.json",
+   "stage": 2,
+   "reached": true,
+   "semantic": "complete",
+   "representation": "explicit",
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "finished"
+   ],
+   "residual_equivalence": "explicit: holder = 'a, queue = <'b>, the valid outcome of stage 2 (assemble.py replays the problem's cases)",
+   "observations": "Answer holder = 'a, queue = <'b>. B's waiting is held as data: 'b' in the queue quantity; no computation is suspended. The grant to A is not withdrawn by B's request (committed). Posed incrementally, one process for the three stages; no reposing, no manual action, no conclusion withdrawn (the stage 2 answer is replaced at stage 3 by a replacing stage, which the problem's valid outcomes require). Same text as core's (programs/python/extended/P15d.py).",
+   "rule": "SPECIFICATION Outcomes 1; problems/10 (named quantities, replacing stages)",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "extended",
+   "instance": "P15d",
+   "program": "P15d.py",
+   "record": "results/python/extended/P15/raw/P15d.behaviour.20261128T135807Z.json",
+   "stage": 3,
+   "reached": true,
+   "semantic": "complete",
+   "representation": "explicit",
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "finished"
+   ],
+   "residual_equivalence": "explicit: holder = 'b, queue = <>, the valid outcome of stage 3 (assemble.py replays the problem's cases)",
+   "observations": "Answer holder = 'b, queue = <>. release('a') replaces holder by the queue's head and queue by its tail: B is granted by the replacement, not by resuming anything, and B's request is not posed again. The grant to A is not withdrawn by B's request (committed). Posed incrementally, one process for the three stages; no reposing, no manual action, no conclusion withdrawn (the stage 2 answer is replaced at stage 3 by a replacing stage, which the problem's valid outcomes require). Same text as core's (programs/python/extended/P15d.py).",
+   "rule": "SPECIFICATION Outcomes 1; problems/10 (named quantities, replacing stages)",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "stdlib-concurrency",
+   "instance": "P15d",
+   "program": "P15d.py",
+   "record": "results/python/stdlib-concurrency/P15/raw/P15d.behaviour.20261128T141449Z.json",
+   "stage": 1,
+   "reached": true,
+   "semantic": "complete",
+   "representation": "explicit",
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "finished"
+   ],
+   "residual_equivalence": "explicit: holder = 'a, queue = <>, the valid outcome of stage 1 (assemble.py replays the problem's cases)",
+   "observations": "Answer holder = 'a, queue = <>. A's request thread makes A the holder and ends; nothing waits. The grant to A is not withdrawn by B's request (committed). Posed incrementally, one process for the three stages; no reposing, no manual action, no conclusion withdrawn (the stage 2 answer is replaced at stage 3 by a replacing stage, which the problem's valid outcomes require).",
+   "rule": "SPECIFICATION Outcomes 1; problems/10 (named quantities, replacing stages)",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "stdlib-concurrency",
+   "instance": "P15d",
+   "program": "P15d.py",
+   "record": "results/python/stdlib-concurrency/P15/raw/P15d.behaviour.20261128T141449Z.json",
+   "stage": 2,
+   "reached": true,
+   "semantic": "complete",
+   "representation": "explicit",
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "suspended"
+   ],
+   "residual_equivalence": "explicit: holder = 'a, queue = <'b>, the valid outcome of stage 2 (assemble.py replays the problem's cases)",
+   "observations": "Answer holder = 'a, queue = <'b>. B's request thread puts B at the end of the queue and waits on the condition until B is the holder: 1 request waiting in its thread (registered suspended: ['b']). The grant to A is not withdrawn by B's request (committed). Posed incrementally, one process for the three stages; no reposing, no manual action, no conclusion withdrawn (the stage 2 answer is replaced at stage 3 by a replacing stage, which the problem's valid outcomes require).",
+   "rule": "SPECIFICATION Outcomes 1; problems/10 (named quantities, replacing stages)",
+   "harness_fault": false,
+   "outside_protocol": false
+  },
+  {
+   "configuration": "stdlib-concurrency",
+   "instance": "P15d",
+   "program": "P15d.py",
+   "record": "results/python/stdlib-concurrency/P15/raw/P15d.behaviour.20261128T141449Z.json",
+   "stage": 3,
+   "reached": true,
+   "semantic": "complete",
+   "representation": "explicit",
+   "simplification": null,
+   "identical_to_posed": null,
+   "residual_size": null,
+   "execution_state": [
+    "finished"
+   ],
+   "residual_equivalence": "explicit: holder = 'b, queue = <>, the valid outcome of stage 3 (assemble.py replays the problem's cases)",
+   "observations": "Answer holder = 'b, queue = <>. A's release makes B the holder and wakes B's waiting thread, which ends its wait: stage 3 resumes B's request; it is not posed again. Nothing waits at the boundary. The grant to A is not withdrawn by B's request (committed). Posed incrementally, one process for the three stages; no reposing, no manual action, no conclusion withdrawn (the stage 2 answer is replaced at stage 3 by a replacing stage, which the problem's valid outcomes require).",
+   "rule": "SPECIFICATION Outcomes 1; problems/10 (named quantities, replacing stages)",
+   "harness_fault": false,
+   "outside_protocol": false
+  }
+ ],
+ "mode_differences": [
+  {
+   "configuration": "stdlib-concurrency",
+   "instance": "P15b",
+   "program": "P15b.py",
+   "mode": "cost",
+   "record": "results/python/stdlib-concurrency/P15/raw/P15b.cost.20261128T141138Z.json",
+   "stage": 1,
+   "behaviour": {
+    "semantic": "none reported",
+    "representation": null,
+    "execution_state": [
+     "budget"
+    ],
+    "suspended_at_budget": 75
+   },
+   "this_mode": {
+    "semantic": "none reported",
+    "representation": null,
+    "execution_state": [
+     "budget"
+    ],
+    "suspended_at_budget": 74
+   },
+   "note": "The classification is the same; only the count of relation threads waiting at the budget differs (75 in behaviour, 74 here), with the number of bindings made (170 behaviour, 170 here): which relation threads have run when the budget falls depends on thread scheduling, and the instrumentation changes timing. Not a fault of the instrumentation (answers agree: none)."
+  },
+  {
+   "configuration": "stdlib-concurrency",
+   "instance": "P15b",
+   "program": "P15b.py",
+   "mode": "storage",
+   "record": "results/python/stdlib-concurrency/P15/raw/P15b.storage.20261128T141200Z.json",
+   "stage": 1,
+   "behaviour": {
+    "semantic": "none reported",
+    "representation": null,
+    "execution_state": [
+     "budget"
+    ],
+    "suspended_at_budget": 75
+   },
+   "this_mode": {
+    "semantic": "none reported",
+    "representation": null,
+    "execution_state": [
+     "budget"
+    ],
+    "suspended_at_budget": 14
+   },
+   "note": "The classification is the same; only the count of relation threads waiting at the budget differs (75 in behaviour, 14 here), with the number of bindings made (170 behaviour, 172 here): which relation threads have run when the budget falls depends on thread scheduling, and the instrumentation changes timing. Not a fault of the instrumentation (answers agree: none)."
+  }
+ ],
+ "expressibility": [
+  {
+   "configuration": "core",
+   "subproblem": "P15a1",
+   "direction": null,
+   "expressibility": "expressible",
+   "reason": "merge transcribed forwards (m from a and b, the direction the query uses) as a generator of its four cases in order; no R token (rule 3)."
+  },
+  {
+   "configuration": "core",
+   "subproblem": "P15a2",
+   "direction": null,
+   "expressibility": "expressible",
+   "reason": "as P15a1; the all query is a for loop over the generator."
+  },
+  {
+   "configuration": "stdlib-concurrency",
+   "subproblem": "P15a1",
+   "direction": null,
+   "expressibility": "expressible",
+   "reason": "merge transcribed forwards (m from a and b, the direction the query uses) as a generator of its four cases in order; no R token (rule 3). The program is the same text as core's."
+  },
+  {
+   "configuration": "stdlib-concurrency",
+   "subproblem": "P15a2",
+   "direction": null,
+   "expressibility": "expressible",
+   "reason": "as P15a1; the all query is a for loop over the generator. The program is the same text as core's."
+  },
+  {
+   "configuration": "extended",
+   "subproblem": "P15a1",
+   "direction": null,
+   "expressibility": "expressible",
+   "reason": "merge transcribed once as a relation (head unification, body goals in the order written) and solved by the listed S search; R only for the conversion of the given tuples to cons cells (cons), which is representation, not meaning. The program also supplies S of its own (unify, resolution)."
+  },
+  {
+   "configuration": "extended",
+   "subproblem": "P15a2",
+   "direction": null,
+   "expressibility": "expressible",
+   "reason": "as P15a1, every solution of the search."
+  },
+  {
+   "configuration": "core",
+   "subproblem": "P15b",
+   "direction": null,
+   "expressibility": "expressible with reformulation",
+   "reason": "Python's sequences are finite, so the stream reading needs a change of representation: streams with a delayed rest (stream(), R; the delays and forces, C). zeros, merge and position are then transcribed by their cases, forwards. The fairness the problem adds is not obtained: the transcribed merge is depth first and unfair, so the run fails (error), which is a result about the program, not about expressibility. Omission: merge's case 4 guard a != <> (implied by the order of returns)."
+  },
+  {
+   "configuration": "core",
+   "subproblem": "P15b2",
+   "direction": null,
+   "expressibility": "expressible with reformulation",
+   "reason": "the same text as P15b's, with merge's arguments swapped."
+  },
+  {
+   "configuration": "extended",
+   "subproblem": "P15b",
+   "direction": null,
+   "expressibility": "expressible with reformulation",
+   "reason": "unknowns as S Vars, sequences as cons cells with unbound tails (the stream reading as partial sequences); each relation an evaluator that decides, binds a place, or says what it waits on; the holding is R (rule 19), the program's Goal wrapper S. Merge is by committed choice in case order, so unfair: the run reports nothing (budget). A fair merge would need a changed algorithm (R) that the program does not write."
+  },
+  {
+   "configuration": "extended",
+   "subproblem": "P15b2",
+   "direction": null,
+   "expressibility": "expressible with reformulation",
+   "reason": "as P15b."
+  },
+  {
+   "configuration": "stdlib-concurrency",
+   "subproblem": "P15b",
+   "direction": null,
+   "expressibility": "expressible with reformulation",
+   "reason": "the program of record holds each relation in a thread of its own with a general thread-per-relation layer (S by rule 19, which would put it in extended); the holding inside each evaluator is R. Without that S, core's delayed-stream program, which stdlib-concurrency contains, is a reformulation that keeps the relations' meaning, so the configuration is not limited to S; the judgement is 'with reformulation', not 'not expressible'. Unfair merge, as in the other configurations."
+  },
+  {
+   "configuration": "stdlib-concurrency",
+   "subproblem": "P15b2",
+   "direction": null,
+   "expressibility": "expressible with reformulation",
+   "reason": "as P15b."
+  },
+  {
+   "configuration": "core",
+   "subproblem": "P15c",
+   "direction": null,
+   "expressibility": "expressible",
+   "reason": "grant's two facts as a generator, in order; any one by next()."
+  },
+  {
+   "configuration": "extended",
+   "subproblem": "P15c",
+   "direction": null,
+   "expressibility": "expressible",
+   "reason": "grant as a relation of two facts (head unification), solved by S's search."
+  },
+  {
+   "configuration": "stdlib-concurrency",
+   "subproblem": "P15c",
+   "direction": null,
+   "expressibility": "expressible",
+   "reason": "core's generator transcription is available in this configuration. The program of record is a reformulation instead: the facts as racing threads and a lock (R 12 tokens, C 79), chosen to show arbitration by the configuration's threads."
+  },
+  {
+   "configuration": "core",
+   "subproblem": "P15d",
+   "direction": null,
+   "expressibility": "expressible",
+   "reason": "holder and queue as named quantities, each stage a replacement by the problem's cases (the problem says this is a transcription). One case the problem does not give is added (a release by one who is not the holder: R)."
+  },
+  {
+   "configuration": "extended",
+   "subproblem": "P15d",
+   "direction": null,
+   "expressibility": "expressible",
+   "reason": "holder and queue as named quantities, each stage a replacement by the problem's cases (the problem says this is a transcription). One case the problem does not give is added (a release by one who is not the holder: R). Same text as core's."
+  },
+  {
+   "configuration": "stdlib-concurrency",
+   "subproblem": "P15d",
+   "direction": null,
+   "expressibility": "expressible",
+   "reason": "as a process: each request a thread making the problem's replacement and, if queued, waiting on a condition until it holds the resource; the release a replacement that wakes it (the problem says a process is also a transcription; the synchronisation is C). Same extra case for a release by one who is not the holder (R)."
+  }
+ ],
+ "late_definition": [],
+ "s_mechanisms": [
+  {
+   "configuration": "extended",
+   "program": "P15a1.py",
+   "mechanism": "backtracking search (S/search.py: search, undo; the trail convention)",
+   "listed_at_phase_4": true,
+   "tokens": 9,
+   "note": "the program's S tokens for it: its import line (9). The mechanism's own 176 tokens are counted once for the configuration (S-mechanisms.md); the calls of search are C, undo is called inside the program's unify and differ"
+  },
+  {
+   "configuration": "extended",
+   "program": "P15a1.py",
+   "mechanism": "suspension queue (S/suspend.py: Var, deref, Queue.bind with a trail)",
+   "listed_at_phase_4": true,
+   "tokens": 11,
+   "note": "its import line (11); 537 tokens counted once for the configuration. Var and deref are used in the heads (P) and the output adapter (H)"
+  },
+  {
+   "configuration": "extended",
+   "program": "P15a1.py",
+   "mechanism": "unify: unification of terms of values, cons cells and Vars (the program's own; with the binder = Queue() and trail = [] it uses)",
+   "listed_at_phase_4": false,
+   "tokens": 182,
+   "note": "not listed at phase 4; the author says the same text is in this configuration's P03, P04 and P12 programs, so counted once per configuration across them"
+  },
+  {
+   "configuration": "extended",
+   "program": "P15a1.py",
+   "mechanism": "resolution: children and done (a goal list reduced by its first goal's cases, depth first; the program's own)",
+   "listed_at_phase_4": false,
+   "tokens": 58,
+   "note": "not listed at phase 4; same text in P03, P04, P12"
+  },
+  {
+   "configuration": "extended",
+   "program": "P15a2.py",
+   "mechanism": "backtracking search (S/search.py: search, undo; the trail convention)",
+   "listed_at_phase_4": true,
+   "tokens": 9,
+   "note": "the program's S tokens for it: its import line (9). The mechanism's own 176 tokens are counted once for the configuration (S-mechanisms.md); the calls of search are C, undo is called inside the program's unify and differ"
+  },
+  {
+   "configuration": "extended",
+   "program": "P15a2.py",
+   "mechanism": "suspension queue (S/suspend.py: Var, deref, Queue.bind with a trail)",
+   "listed_at_phase_4": true,
+   "tokens": 11,
+   "note": "its import line (11); 537 tokens counted once for the configuration. Var and deref are used in the heads (P) and the output adapter (H)"
+  },
+  {
+   "configuration": "extended",
+   "program": "P15a2.py",
+   "mechanism": "unify: unification of terms of values, cons cells and Vars (the program's own; with the binder = Queue() and trail = [] it uses)",
+   "listed_at_phase_4": false,
+   "tokens": 182,
+   "note": "not listed at phase 4; the author says the same text is in this configuration's P03, P04 and P12 programs, so counted once per configuration across them"
+  },
+  {
+   "configuration": "extended",
+   "program": "P15a2.py",
+   "mechanism": "resolution: children and done (a goal list reduced by its first goal's cases, depth first; the program's own)",
+   "listed_at_phase_4": false,
+   "tokens": 58,
+   "note": "not listed at phase 4; same text in P03, P04, P12"
+  },
+  {
+   "configuration": "extended",
+   "program": "P15c.py",
+   "mechanism": "backtracking search (S/search.py: search, undo; the trail convention)",
+   "listed_at_phase_4": true,
+   "tokens": 9,
+   "note": "the program's S tokens for it: its import line (9). The mechanism's own 176 tokens are counted once for the configuration (S-mechanisms.md); the calls of search are C, undo is called inside the program's unify and differ"
+  },
+  {
+   "configuration": "extended",
+   "program": "P15c.py",
+   "mechanism": "suspension queue (S/suspend.py: Var, deref, Queue.bind with a trail)",
+   "listed_at_phase_4": true,
+   "tokens": 11,
+   "note": "its import line (11); 537 tokens counted once for the configuration. Var and deref are used in the heads (P) and the output adapter (H)"
+  },
+  {
+   "configuration": "extended",
+   "program": "P15c.py",
+   "mechanism": "unify: unification of terms of values, cons cells and Vars (the program's own; with the binder = Queue() and trail = [] it uses)",
+   "listed_at_phase_4": false,
+   "tokens": 182,
+   "note": "not listed at phase 4; the author says the same text is in this configuration's P03, P04 and P12 programs, so counted once per configuration across them"
+  },
+  {
+   "configuration": "extended",
+   "program": "P15c.py",
+   "mechanism": "resolution: children and done (a goal list reduced by its first goal's cases, depth first; the program's own)",
+   "listed_at_phase_4": false,
+   "tokens": 58,
+   "note": "not listed at phase 4; same text in P03, P04, P12"
+  },
+  {
+   "configuration": "extended",
+   "program": "P15b.py",
+   "mechanism": "suspension queue (S/suspend.py: Var, deref, Queue.wait, bind, run, held)",
+   "listed_at_phase_4": true,
+   "tokens": 11,
+   "note": "its import line (11); 537 tokens counted once for the configuration. q = Queue(), q.wait(...) and q.run() are classed C in the program"
+  },
+  {
+   "configuration": "extended",
+   "program": "P15b.py",
+   "mechanism": "Goal: a relation application as a goal of the queue, which decides, waits on the Vars returned, or records failure (the program's own, general over relations; with its failure record failed = [])",
+   "listed_at_phase_4": false,
+   "tokens": 118,
+   "note": "not listed at phase 4 and not named as S by the author; general over relations (rule 19), the provenance says the same idiom as P09c and P09d. Its __repr__ is H"
+  },
+  {
+   "configuration": "extended",
+   "program": "P15b2.py",
+   "mechanism": "suspension queue (S/suspend.py: Var, deref, Queue.wait, bind, run, held)",
+   "listed_at_phase_4": true,
+   "tokens": 11,
+   "note": "its import line (11); 537 tokens counted once for the configuration. q = Queue(), q.wait(...) and q.run() are classed C in the program"
+  },
+  {
+   "configuration": "extended",
+   "program": "P15b2.py",
+   "mechanism": "Goal: a relation application as a goal of the queue, which decides, waits on the Vars returned, or records failure (the program's own, general over relations; with its failure record failed = [])",
+   "listed_at_phase_4": false,
+   "tokens": 118,
+   "note": "not listed at phase 4 and not named as S by the author; general over relations (rule 19), the provenance says the same idiom as P09c and P09d. Its __repr__ is H"
+  },
+  {
+   "configuration": "extended",
+   "program": "P15d.py",
+   "mechanism": "none",
+   "listed_at_phase_4": false,
+   "tokens": 0,
+   "note": "same text as core's P15d; uses no S"
+  },
+  {
+   "configuration": "core",
+   "program": "P15a1.py",
+   "mechanism": "none",
+   "listed_at_phase_4": false,
+   "tokens": 0
+  },
+  {
+   "configuration": "core",
+   "program": "P15a2.py",
+   "mechanism": "none",
+   "listed_at_phase_4": false,
+   "tokens": 0
+  },
+  {
+   "configuration": "core",
+   "program": "P15b.py",
+   "mechanism": "none",
+   "listed_at_phase_4": false,
+   "tokens": 0
+  },
+  {
+   "configuration": "core",
+   "program": "P15b2.py",
+   "mechanism": "none",
+   "listed_at_phase_4": false,
+   "tokens": 0
+  },
+  {
+   "configuration": "core",
+   "program": "P15c.py",
+   "mechanism": "none",
+   "listed_at_phase_4": false,
+   "tokens": 0
+  },
+  {
+   "configuration": "core",
+   "program": "P15d.py",
+   "mechanism": "none",
+   "listed_at_phase_4": false,
+   "tokens": 0
+  },
+  {
+   "configuration": "stdlib-concurrency",
+   "program": "P15a1.py",
+   "mechanism": "none",
+   "listed_at_phase_4": false,
+   "tokens": 0,
+   "note": "same text as core's"
+  },
+  {
+   "configuration": "stdlib-concurrency",
+   "program": "P15a2.py",
+   "mechanism": "none",
+   "listed_at_phase_4": false,
+   "tokens": 0,
+   "note": "same text as core's"
+  },
+  {
+   "configuration": "stdlib-concurrency",
+   "program": "P15b.py",
+   "mechanism": "thread-per-relation suspension layer: Unknown, place, fresh, the stores (known, waiting, failed, count), the condition, RELATION, told, hold, pose, settle, and the import of threading (the program's own, general over relations)",
+   "listed_at_phase_4": false,
+   "tokens": 435,
+   "note": "not listed at phase 4 (stdlib-concurrency admits no S); S by rules 12 and 19 wherever kept, which puts the program in extended by rule 19. The author says the same threads (told, hold, pose, settle) are in this configuration's P02, P08 and P09c programs. threading is also an external mechanism"
+  },
+  {
+   "configuration": "stdlib-concurrency",
+   "program": "P15b2.py",
+   "mechanism": "thread-per-relation suspension layer: Unknown, place, fresh, the stores (known, waiting, failed, count), the condition, RELATION, told, hold, pose, settle, and the import of threading (the program's own, general over relations)",
+   "listed_at_phase_4": false,
+   "tokens": 435,
+   "note": "not listed at phase 4 (stdlib-concurrency admits no S); S by rules 12 and 19 wherever kept, which puts the program in extended by rule 19. The author says the same threads (told, hold, pose, settle) are in this configuration's P02, P08 and P09c programs. threading is also an external mechanism"
+  },
+  {
+   "configuration": "stdlib-concurrency",
+   "program": "P15c.py",
+   "mechanism": "none",
+   "listed_at_phase_4": false,
+   "tokens": 0,
+   "note": "threading used as an external mechanism, its calls classed C; the synchronisation is written for this problem's own requests, so not S"
+  },
+  {
+   "configuration": "stdlib-concurrency",
+   "program": "P15d.py",
+   "mechanism": "none",
+   "listed_at_phase_4": false,
+   "tokens": 0,
+   "note": "threading used as an external mechanism, its calls classed C; the synchronisation is written for this problem's own requests, so not S"
+  }
+ ]
+}

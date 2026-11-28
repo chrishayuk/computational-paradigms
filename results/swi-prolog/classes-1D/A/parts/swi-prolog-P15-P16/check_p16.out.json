@@ -1,0 +1,8416 @@
+{
+ "constraints/P16/raw/P16a.n100.ascending.behaviour.20261128T114358Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n100.ascending.cost.20261128T114402Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n100.ascending.storage.20261128T114406Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n100.descending.behaviour.20261128T114410Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n100.descending.cost.20261128T114413Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n100.descending.storage.20261128T114416Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n100.interleaved.behaviour.20261128T114419Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n100.interleaved.cost.20261128T114423Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n100.interleaved.storage.20261128T114426Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n1000.ascending.behaviour.20261128T114430Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n1000.ascending.cost.20261128T114434Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n1000.ascending.storage.20261128T114437Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n1000.descending.behaviour.20261128T114441Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n1000.descending.cost.20261128T114446Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n1000.descending.storage.20261128T114449Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n1000.interleaved.behaviour.20261128T114455Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n1000.interleaved.cost.20261128T114501Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n1000.interleaved.storage.20261128T114507Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n10000.ascending.behaviour.20261128T114511Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n10000.ascending.cost.20261128T114519Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n10000.ascending.storage.20261128T114524Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n10000.descending.behaviour.20261128T114528Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n10000.descending.cost.20261128T114532Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n10000.descending.storage.20261128T114536Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n10000.interleaved.behaviour.20261128T114540Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n10000.interleaved.cost.20261128T114544Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16a.n10000.interleaved.storage.20261128T114548Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16b.n100.behaviour.20261128T114553Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 100,
+   "succ_goals": 100,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 101,
+   "succ_goals": 100,
+   "sum_goals": 0,
+   "sumN_terms": [
+    5
+   ],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sumN ('Total', ['_A', '_Z', '_Y1', '_X2', '_W3'])",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=250",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16b.n100.cost.20261128T114557Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 100,
+   "succ_goals": 100,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 101,
+   "succ_goals": 100,
+   "sum_goals": 0,
+   "sumN_terms": [
+    5
+   ],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sumN ('Total', ['_A', '_Z', '_Y1', '_X2', '_W3'])",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=250",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16b.n100.storage.20261128T114600Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 100,
+   "succ_goals": 100,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 101,
+   "succ_goals": 100,
+   "sum_goals": 0,
+   "sumN_terms": [
+    5
+   ],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sumN ('Total', ['_A', '_Z', '_Y1', '_X2', '_W3'])",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=250",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16b.n1000.behaviour.20261128T114605Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1000,
+   "succ_goals": 1000,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1001,
+   "succ_goals": 1000,
+   "sum_goals": 0,
+   "sumN_terms": [
+    5
+   ],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sumN ('Total', ['_A', '_Q9', '_G19', '_W28', '_M38'])",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=2500",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16b.n1000.cost.20261128T114609Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1000,
+   "succ_goals": 1000,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1001,
+   "succ_goals": 1000,
+   "sum_goals": 0,
+   "sumN_terms": [
+    5
+   ],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sumN ('Total', ['_A', '_Q9', '_G19', '_W28', '_M38'])",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=2500",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16b.n1000.storage.20261128T114612Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1000,
+   "succ_goals": 1000,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1001,
+   "succ_goals": 1000,
+   "sum_goals": 0,
+   "sumN_terms": [
+    5
+   ],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sumN ('Total', ['_A', '_Q9', '_G19', '_W28', '_M38'])",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=2500",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16b.n10000.behaviour.20261128T114616Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 10000,
+   "succ_goals": 10000,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 10001,
+   "succ_goals": 10000,
+   "sum_goals": 0,
+   "sumN_terms": [
+    5
+   ],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sumN ('Total', ['_A', '_E96', '_I192', '_M288', '_Q384'])",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=25000",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16b.n10000.cost.20261128T114622Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 10000,
+   "succ_goals": 10000,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 10001,
+   "succ_goals": 10000,
+   "sum_goals": 0,
+   "sumN_terms": [
+    5
+   ],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sumN ('Total', ['_A', '_E96', '_I192', '_M288', '_Q384'])",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=25000",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16b.n10000.storage.20261128T114628Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 10000,
+   "succ_goals": 10000,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 10001,
+   "succ_goals": 10000,
+   "sum_goals": 0,
+   "sumN_terms": [
+    5
+   ],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sumN ('Total', ['_A', '_E96', '_I192', '_M288', '_Q384'])",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=25000",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16c.n100.behaviour.20261128T114634Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16c.n100.cost.20261128T114638Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16c.n100.storage.20261128T114641Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": false,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16c.n1000.behaviour.20261128T114644Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16c.n1000.cost.20261128T114648Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16c.n1000.storage.20261128T114652Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16c.n10000.behaviour.20261128T114655Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16c.n10000.cost.20261128T114705Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16c.n10000.storage.20261128T114715Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16d.n100.behaviour.20261128T114725Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16d.n100.cost.20261128T114729Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16d.n100.storage.20261128T114733Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16d.n1000.behaviour.20261128T114736Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16d.n1000.cost.20261128T114741Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16d.n1000.storage.20261128T114745Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16d.n10000.behaviour.20261128T114750Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16d.n10000.cost.20261128T114757Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16d.n10000.storage.20261128T114805Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16d2.n100.behaviour.20261128T114814Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16d2.n100.cost.20261128T114817Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16d2.n100.storage.20261128T114819Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16d2.n1000.behaviour.20261128T114822Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16d2.n1000.cost.20261128T114825Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16d2.n1000.storage.20261128T114827Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16d2.n10000.behaviour.20261128T114830Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16d2.n10000.cost.20261128T114837Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "constraints/P16/raw/P16d2.n10000.storage.20261128T114844Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n100.ascending.behaviour.20261128T115640Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n100.ascending.cost.20261128T115642Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n100.ascending.storage.20261128T115644Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": false,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n100.descending.behaviour.20261128T115646Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n100.descending.cost.20261128T115648Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n100.descending.storage.20261128T115650Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": false,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n100.interleaved.behaviour.20261128T115652Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n100.interleaved.cost.20261128T115654Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n100.interleaved.storage.20261128T115656Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n1000.ascending.behaviour.20261128T115659Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n1000.ascending.cost.20261128T115701Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n1000.ascending.storage.20261128T115703Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": false,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n1000.descending.behaviour.20261128T115705Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n1000.descending.cost.20261128T115707Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n1000.descending.storage.20261128T115709Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": false,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n1000.interleaved.behaviour.20261128T115712Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n1000.interleaved.cost.20261128T115714Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n1000.interleaved.storage.20261128T115716Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": false,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n10000.ascending.behaviour.20261128T115718Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n10000.ascending.cost.20261128T115722Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n10000.ascending.storage.20261128T115726Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": false,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n10000.descending.behaviour.20261128T115729Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n10000.descending.cost.20261128T115733Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n10000.descending.storage.20261128T115736Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": false,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n10000.interleaved.behaviour.20261128T115740Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n10000.interleaved.cost.20261128T115744Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16a.n10000.interleaved.storage.20261128T115748Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": false,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16b.n100.behaviour.20261128T115751Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 100,
+   "succ_goals": 100,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 104,
+   "succ_goals": 100,
+   "sum_goals": 4,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sum chain ok=True",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=250",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16b.n100.cost.20261128T115753Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 100,
+   "succ_goals": 100,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 104,
+   "succ_goals": 100,
+   "sum_goals": 4,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sum chain ok=True",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=250",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16b.n100.storage.20261128T115756Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 100,
+   "succ_goals": 100,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 104,
+   "succ_goals": 100,
+   "sum_goals": 4,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sum chain ok=True",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": false,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16b.n1000.behaviour.20261128T115758Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1000,
+   "succ_goals": 1000,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1004,
+   "succ_goals": 1000,
+   "sum_goals": 4,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sum chain ok=True",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=2500",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16b.n1000.cost.20261128T115801Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1000,
+   "succ_goals": 1000,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1004,
+   "succ_goals": 1000,
+   "sum_goals": 4,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sum chain ok=True",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=2500",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16b.n1000.storage.20261128T115804Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1000,
+   "succ_goals": 1000,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1004,
+   "succ_goals": 1000,
+   "sum_goals": 4,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sum chain ok=True",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": false,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16b.n10000.behaviour.20261128T115807Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 10000,
+   "succ_goals": 10000,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 10004,
+   "succ_goals": 10000,
+   "sum_goals": 4,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sum chain ok=True",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=25000",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16b.n10000.cost.20261128T115812Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 10000,
+   "succ_goals": 10000,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 10004,
+   "succ_goals": 10000,
+   "sum_goals": 4,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sum chain ok=True",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=25000",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16b.n10000.storage.20261128T115817Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 10000,
+   "succ_goals": 10000,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 10004,
+   "succ_goals": 10000,
+   "sum_goals": 4,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sum chain ok=True",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": false,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16c.n100.behaviour.20261128T115822Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16c.n100.cost.20261128T115825Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16c.n100.storage.20261128T115827Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16c.n1000.behaviour.20261128T115830Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16c.n1000.cost.20261128T115833Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16c.n1000.storage.20261128T115836Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16c.n10000.behaviour.20261128T115839Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16c.n10000.cost.20261128T115846Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16c.n10000.storage.20261128T115854Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16d.n100.behaviour.20261128T115859Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16d.n100.cost.20261128T115902Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16d.n100.storage.20261128T115905Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16d.n1000.behaviour.20261128T115908Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16d.n1000.cost.20261128T115910Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16d.n1000.storage.20261128T115914Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16d.n10000.behaviour.20261128T115918Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16d.n10000.cost.20261128T115925Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16d.n10000.storage.20261128T115932Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16d2.n100.behaviour.20261128T115938Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16d2.n100.cost.20261128T115941Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16d2.n100.storage.20261128T115946Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16d2.n1000.behaviour.20261128T115948Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16d2.n1000.cost.20261128T115952Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16d2.n1000.storage.20261128T115956Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16d2.n10000.behaviour.20261128T115959Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16d2.n10000.cost.20261128T120007Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "coroutines/P16/raw/P16d2.n10000.storage.20261128T120016Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n100.ascending.behaviour.20261128T123449Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n100.ascending.cost.20261128T123453Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n100.ascending.storage.20261128T123456Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n100.descending.behaviour.20261128T123459Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n100.descending.cost.20261128T123503Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n100.descending.storage.20261128T123507Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n100.interleaved.behaviour.20261128T123510Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n100.interleaved.cost.20261128T123514Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n100.interleaved.storage.20261128T123517Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n1000.ascending.behaviour.20261128T123521Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n1000.ascending.cost.20261128T123525Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n1000.ascending.storage.20261128T123528Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n1000.descending.behaviour.20261128T123532Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n1000.descending.cost.20261128T123535Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n1000.descending.storage.20261128T123538Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n1000.interleaved.behaviour.20261128T123541Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n1000.interleaved.cost.20261128T123544Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n1000.interleaved.storage.20261128T123548Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n10000.ascending.behaviour.20261128T123551Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n10000.ascending.cost.20261128T123555Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n10000.ascending.storage.20261128T123558Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n10000.descending.behaviour.20261128T123602Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n10000.descending.cost.20261128T123605Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n10000.descending.storage.20261128T123609Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n10000.interleaved.behaviour.20261128T123613Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n10000.interleaved.cost.20261128T123616Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16a.n10000.interleaved.storage.20261128T123620Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16b.n100.behaviour.20261128T123624Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16b.n100.cost.20261128T123627Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16b.n100.storage.20261128T123631Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16b.n1000.behaviour.20261128T123635Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16b.n1000.cost.20261128T123639Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16b.n1000.storage.20261128T123643Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16b.n10000.behaviour.20261128T123647Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16b.n10000.cost.20261128T123652Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16b.n10000.storage.20261128T123656Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16c.n100.behaviour.20261128T123700Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16c.n100.cost.20261128T123704Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16c.n100.storage.20261128T123708Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16c.n1000.behaviour.20261128T123712Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16c.n1000.cost.20261128T123716Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16c.n1000.storage.20261128T123720Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16c.n10000.behaviour.20261128T123724Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16c.n10000.cost.20261128T123728Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16c.n10000.storage.20261128T123732Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16d.n100.behaviour.20261128T123736Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16d.n100.cost.20261128T123740Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16d.n100.storage.20261128T123744Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16d.n1000.behaviour.20261128T123748Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16d.n1000.cost.20261128T123753Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16d.n1000.storage.20261128T123757Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16d.n10000.behaviour.20261128T123801Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16d.n10000.cost.20261128T123806Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16d.n10000.storage.20261128T123811Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16d2.n100.behaviour.20261128T123817Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16d2.n100.cost.20261128T123821Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16d2.n100.storage.20261128T123826Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16d2.n1000.behaviour.20261128T123830Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16d2.n1000.cost.20261128T123834Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16d2.n1000.storage.20261128T123838Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16d2.n10000.behaviour.20261128T123842Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16d2.n10000.cost.20261128T123847Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "plain/P16/raw/P16d2.n10000.storage.20261128T123850Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n100.ascending.behaviour.20261128T124737Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n100.ascending.cost.20261128T124742Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n100.ascending.storage.20261128T124747Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n100.descending.behaviour.20261128T124751Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n100.descending.cost.20261128T124756Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n100.descending.storage.20261128T124800Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n100.interleaved.behaviour.20261128T124805Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n100.interleaved.cost.20261128T124809Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n100.interleaved.storage.20261128T124813Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n1000.ascending.behaviour.20261128T124818Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n1000.ascending.cost.20261128T124823Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n1000.ascending.storage.20261128T124828Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n1000.descending.behaviour.20261128T124833Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n1000.descending.cost.20261128T124838Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n1000.descending.storage.20261128T124843Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n1000.interleaved.behaviour.20261128T124848Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n1000.interleaved.cost.20261128T124853Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n1000.interleaved.storage.20261128T124858Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n10000.ascending.behaviour.20261128T124903Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n10000.ascending.cost.20261128T124909Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n10000.ascending.storage.20261128T124917Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n10000.descending.behaviour.20261128T124924Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n10000.descending.cost.20261128T124930Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n10000.descending.storage.20261128T124937Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n10000.interleaved.behaviour.20261128T124943Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n10000.interleaved.cost.20261128T124950Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16a.n10000.interleaved.storage.20261128T124956Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16b.n100.behaviour.20261128T125003Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 100,
+   "succ_goals": 100,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 101,
+   "succ_goals": 100,
+   "sum_goals": 0,
+   "sumN_terms": [
+    5
+   ],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sumN ('Total', ['_A', '_Z', '_Y1', '_X2', '_W3'])",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=250",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16b.n100.cost.20261128T125009Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 100,
+   "succ_goals": 100,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 101,
+   "succ_goals": 100,
+   "sum_goals": 0,
+   "sumN_terms": [
+    5
+   ],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sumN ('Total', ['_A', '_Z', '_Y1', '_X2', '_W3'])",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=250",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16b.n100.storage.20261128T125014Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 100,
+   "succ_goals": 100,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 101,
+   "succ_goals": 100,
+   "sum_goals": 0,
+   "sumN_terms": [
+    5
+   ],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sumN ('Total', ['_A', '_Z', '_Y1', '_X2', '_W3'])",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=250",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16b.n1000.behaviour.20261128T125020Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1000,
+   "succ_goals": 1000,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1001,
+   "succ_goals": 1000,
+   "sum_goals": 0,
+   "sumN_terms": [
+    5
+   ],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sumN ('Total', ['_A', '_Q9', '_G19', '_W28', '_M38'])",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=2500",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16b.n1000.cost.20261128T125025Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1000,
+   "succ_goals": 1000,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1001,
+   "succ_goals": 1000,
+   "sum_goals": 0,
+   "sumN_terms": [
+    5
+   ],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sumN ('Total', ['_A', '_Q9', '_G19', '_W28', '_M38'])",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=2500",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16b.n1000.storage.20261128T125031Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1000,
+   "succ_goals": 1000,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1001,
+   "succ_goals": 1000,
+   "sum_goals": 0,
+   "sumN_terms": [
+    5
+   ],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sumN ('Total', ['_A', '_Q9', '_G19', '_W28', '_M38'])",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=2500",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16b.n10000.behaviour.20261128T125037Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 10000,
+   "succ_goals": 10000,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 10001,
+   "succ_goals": 10000,
+   "sum_goals": 0,
+   "sumN_terms": [
+    5
+   ],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sumN ('Total', ['_A', '_E96', '_I192', '_M288', '_Q384'])",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=25000",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16b.n10000.cost.20261128T125046Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 10000,
+   "succ_goals": 10000,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 10001,
+   "succ_goals": 10000,
+   "sum_goals": 0,
+   "sumN_terms": [
+    5
+   ],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sumN ('Total', ['_A', '_E96', '_I192', '_M288', '_Q384'])",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=25000",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16b.n10000.storage.20261128T125055Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 10000,
+   "succ_goals": 10000,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 10001,
+   "succ_goals": 10000,
+   "sum_goals": 0,
+   "sumN_terms": [
+    5
+   ],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; sumN ('Total', ['_A', '_E96', '_I192', '_M288', '_Q384'])",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Total=25000",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16c.n100.behaviour.20261128T125104Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16c.n100.cost.20261128T125109Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16c.n100.storage.20261128T125114Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16c.n1000.behaviour.20261128T125119Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16c.n1000.cost.20261128T125125Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16c.n1000.storage.20261128T125131Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16c.n10000.behaviour.20261128T125137Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16c.n10000.cost.20261128T125148Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16c.n10000.storage.20261128T125159Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 1,
+   "goals": 0,
+   "succ_goals": 0,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 0,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16d.n100.behaviour.20261128T125211Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16d.n100.cost.20261128T125216Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16d.n100.storage.20261128T125222Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 99,
+   "succ_goals": 99,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16d.n1000.behaviour.20261128T125227Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16d.n1000.cost.20261128T125233Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16d.n1000.storage.20261128T125239Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 999,
+   "succ_goals": 999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16d.n10000.behaviour.20261128T125245Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16d.n10000.cost.20261128T125257Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16d.n10000.storage.20261128T125308Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 9999,
+   "succ_goals": 9999,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 1,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": true,
+   "answers": 0,
+   "valid_none": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16d2.n100.behaviour.20261128T125320Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16d2.n100.cost.20261128T125324Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16d2.n100.storage.20261128T125328Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 198,
+   "succ_goals": 198,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16d2.n1000.behaviour.20261128T125332Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16d2.n1000.cost.20261128T125337Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16d2.n1000.storage.20261128T125342Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 1998,
+   "succ_goals": 1998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16d2.n10000.behaviour.20261128T125347Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16d2.n10000.cost.20261128T125356Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "session/P16/raw/P16d2.n10000.storage.20261128T125405Z.json": {
+  "1": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": true,
+   "free_roots": 2,
+   "equivalent": true,
+   "msg": "X:ok; Y:ok",
+   "explicit": false,
+   "attempts": 1
+  },
+  "2": {
+   "reached": true,
+   "answers": 1,
+   "goals": 19998,
+   "succ_goals": 19998,
+   "sum_goals": 0,
+   "sumN_terms": [],
+   "other": [],
+   "consistent": false,
+   "valid_none": true,
+   "equivalent": true,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n100.ascending.behaviour.20261128T131718Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n100.ascending.cost.20261128T131723Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n100.ascending.storage.20261128T131727Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n100.descending.behaviour.20261128T131731Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n100.descending.cost.20261128T131735Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n100.descending.storage.20261128T131739Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n100.interleaved.behaviour.20261128T131743Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n100.interleaved.cost.20261128T131748Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n100.interleaved.storage.20261128T131752Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n1000.ascending.behaviour.20261128T131755Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n1000.ascending.cost.20261128T131800Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n1000.ascending.storage.20261128T131804Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n1000.descending.behaviour.20261128T131808Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n1000.descending.cost.20261128T131812Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n1000.descending.storage.20261128T131816Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n1000.interleaved.behaviour.20261128T131820Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n1000.interleaved.cost.20261128T131824Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n1000.interleaved.storage.20261128T131829Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n10000.ascending.behaviour.20261128T131833Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n10000.ascending.cost.20261128T131837Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n10000.ascending.storage.20261128T131841Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n10000.descending.behaviour.20261128T131845Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n10000.descending.cost.20261128T131849Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n10000.descending.storage.20261128T131853Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n10000.interleaved.behaviour.20261128T131858Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n10000.interleaved.cost.20261128T131901Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16a.n10000.interleaved.storage.20261128T131906Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16b.n100.behaviour.20261128T131910Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16b.n100.cost.20261128T131914Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16b.n100.storage.20261128T131919Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16b.n1000.behaviour.20261128T131924Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16b.n1000.cost.20261128T131928Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16b.n1000.storage.20261128T131933Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16b.n10000.behaviour.20261128T131937Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16b.n10000.cost.20261128T131942Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16b.n10000.storage.20261128T131947Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16c.n100.behaviour.20261128T131951Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16c.n100.cost.20261128T131956Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16c.n100.storage.20261128T132000Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16c.n1000.behaviour.20261128T132004Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16c.n1000.cost.20261128T132009Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16c.n1000.storage.20261128T132014Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16c.n10000.behaviour.20261128T132018Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16c.n10000.cost.20261128T132024Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16c.n10000.storage.20261128T132028Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16d.n100.behaviour.20261128T132033Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16d.n100.cost.20261128T132037Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16d.n100.storage.20261128T132042Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16d.n1000.behaviour.20261128T132046Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16d.n1000.cost.20261128T132050Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16d.n1000.storage.20261128T132054Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16d.n10000.behaviour.20261128T132058Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16d.n10000.cost.20261128T132102Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16d.n10000.storage.20261128T132107Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  },
+  "3": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16d2.n100.behaviour.20261128T132111Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16d2.n100.cost.20261128T132114Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16d2.n100.storage.20261128T132117Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16d2.n1000.behaviour.20261128T132120Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16d2.n1000.cost.20261128T132123Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16d2.n1000.storage.20261128T132126Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16d2.n10000.behaviour.20261128T132129Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16d2.n10000.cost.20261128T132132Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ },
+ "tabling/P16/raw/P16d2.n10000.storage.20261128T132135Z.json": {
+  "1": {
+   "reached": true,
+   "error": true,
+   "attempts": 1
+  },
+  "2": {
+   "reached": false,
+   "attempts": 1
+  }
+ }
+}

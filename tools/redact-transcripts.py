@@ -78,7 +78,9 @@ PARAPHRASES = ["two one-line entries about absys source papers and commit traile
                "titles on access to Absys sources and on commit trailers",
                "two titles, about Absys sources and commit trailers",
                "two lines about commit trailers and Absys sources",
-               "about a different project's sources and commit trailers"]
+               "about a different project's sources and commit trailers",
+               "two one-line entries about absys sources and commit trailers",
+               "two one-line entries: Absys source access, and commit trailers"]
 SEP = r"(?:\s|\\n)+"
 PARA = re.compile("|".join(SEP.join(re.escape(w) for w in p.split()) for p in PARAPHRASES), re.I)
 

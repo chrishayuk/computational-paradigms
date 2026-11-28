@@ -72,6 +72,33 @@ S belong in an extended configuration, not in *core* or
 *stdlib-concurrency* as listed. This is **classification-sensitive**
 (`results/BATCH-1C.md`).
 
+## Batch 1D (P13–P16)
+
+Read from `results/python/classes-1D/{A,B}/python.json`, `s_mechanisms`.
+As in batch 1C, A counts a listed mechanism by its import (9–11 tokens), B
+by its file (176, 537).
+
+| mechanism | configuration | problems | listed at phase 4 | A: tokens per program | B: tokens per program |
+|---|---|---|---|---|---|
+| backtracking search | extended | P13a–d, P15a, P15c | yes | 9 (import) | 176 (file) |
+| suspension queue | extended | P13a–d, P14, P15, P16 | yes | 11 (import) | 537 (file) |
+| unification of terms | extended | P13a–d, P15a, P15c | no | 182–183 | 172–258 (B: with the goal-list resolution, in P13) |
+| resolution over a goal list | extended | P13a–d, P15a, P15c | no | 58–70 | 58 (in P13 counted with unification) |
+| a relation application as a goal of the queue | extended | P15b, P15b2 | no | 118 | 116 |
+| a relation as a goal of the queue (`Relation`) | extended | P16 | no | 190 | 196 |
+| name-to-variable interning | extended | P16b | no | not S | 34 |
+| propagation by need: held relations indexed by the unknowns they wait for | core, stdlib-concurrency | P16 | no | 317 | 330–334 |
+| thread-per-relation layer | stdlib-concurrency | P15b, P15b2 | no | 435 | 437 |
+
+In batch 1D **both classifiers** class as program-supplied S the P16
+holding code of *core* and *stdlib-concurrency* and the P15b thread layer
+of *stdlib-concurrency*. By rule 19, those programs belong in an extended
+configuration, not in *core* or *stdlib-concurrency* as listed; B judges
+P16 *not expressible* in *core* and *stdlib-concurrency* for that reason,
+A *expressible with reformulation*. The ALGOL 60 P16 programs hold their
+relations by code of the same kind, which both classifiers class R
+(`results/BATCH-1D.md`).
+
 ## Cumulative cost
 
 Python's listed mechanisms are 1,973 tokens, written once. By batch 1B,

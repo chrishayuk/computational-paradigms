@@ -1,0 +1,34 @@
+{
+  "texts": 19,
+  "frozen_tokens": 9025,
+  "tokens_by_class": {
+    "P": 3647,
+    "H": 3581,
+    "C": 663,
+    "S": 1032,
+    "R": 102
+  },
+  "records": 241,
+  "behaviour_records": 81,
+  "behaviour_stages": 111,
+  "mode_comparisons": 220,
+  "mode_differences": 1,
+  "semantics": {
+    "complete": 82,
+    "none reported": 24,
+    "unsound": 5
+  },
+  "execution": {
+    "finished": 58,
+    "error": 24,
+    "budget": 5,
+    "suspended": 24
+  },
+  "outside_protocol_behaviour_entries": 2,
+  "local_s_sizes": {
+    "extended/P13a.py": 258,
+    "extended/P13b.py": 258,
+    "extended/P13c.py": 258,
+    "extended/P13d.py": 258
+  }
+}

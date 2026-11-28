@@ -1,0 +1,635 @@
+
+## report/P13a.alg: 611 tokens, agreement 611/611 (100.0%)
+  class  A      B
+  P      164    164
+  C      0      0
+  R      0      0
+  S      0      0
+  H      447    447
+
+## report/P13b.alg: 758 tokens, agreement 758/758 (100.0%)
+  class  A      B
+  P      223    223
+  C      0      0
+  R      0      0
+  S      0      0
+  H      535    535
+
+## report/P13c.alg: 892 tokens, agreement 892/892 (100.0%)
+  class  A      B
+  P      312    312
+  C      0      0
+  R      0      0
+  S      0      0
+  H      580    580
+
+## report/P13d.alg: 814 tokens, agreement 814/814 (100.0%)
+  class  A      B
+  P      264    264
+  C      0      0
+  R      0      0
+  S      0      0
+  H      550    550
+
+## report/P13e.alg: 442 tokens, agreement 442/442 (100.0%)
+  class  A      B
+  P      75     75
+  C      0      0
+  R      0      0
+  S      0      0
+  H      367    367
+
+## report/P13f.alg: 519 tokens, agreement 519/519 (100.0%)
+  class  A      B
+  P      76     76
+  C      0      0
+  R      0      0
+  S      0      0
+  H      443    443
+
+## report/P14a.alg: 587 tokens, agreement 587/587 (100.0%)
+  class  A      B
+  P      102    102
+  C      0      0
+  R      0      0
+  S      0      0
+  H      485    485
+
+## report/P14b.alg: 781 tokens, agreement 781/781 (100.0%)
+  class  A      B
+  P      286    286
+  C      0      0
+  R      0      0
+  S      0      0
+  H      495    495
+
+## report/P15a1.alg: 970 tokens, agreement 962/970 (99.2%)
+  class  A      B
+  P      350    349
+  C      19     19
+  R      15     22
+  S      0      0
+  H      586    580
+  tokens 734-738 A=H B=R: ; procedure found ; begin
+      A: found: callback that prints the answer (output adapter) | B: found: answer callback with early exit
+  tokens 767-768 A=H B=R: end found
+      A: found: end | B: found: answer callback with early exit
+  tokens 786-786 A=P B=H: 0
+      A: top := 0: the empty cell store | B: initialise observation counters
+
+## report/P15a2.alg: 964 tokens, agreement 948/964 (98.3%)
+  class  A      B
+  P      350    349
+  C      12     12
+  R      15     0
+  S      0      0
+  H      587    603
+  tokens 249-250 A=R B=H: , found
+      A: formal parameter found (continuation) | B: extra answer callback argument/declaration/invocation
+  tokens 264-266 A=R B=H: ; procedure found
+      A: specification of the continuation found | B: formal answer callback declaration
+  tokens 302-303 A=R B=H: ; found
+      A: solution passed to the continuation found | B: extra answer callback argument/declaration/invocation
+  tokens 327-328 A=R B=H: ; found
+      A: solution passed to the continuation found | B: extra answer callback argument/declaration/invocation
+  tokens 379-380 A=R B=H: , found
+      A: continuation found passed on | B: extra answer callback argument/declaration/invocation
+  tokens 438-439 A=R B=H: , found
+      A: continuation found passed on | B: extra answer callback argument/declaration/invocation
+  tokens 782-782 A=P B=H: 0
+      A: top := 0: the empty cell store | B: initialise observation counters
+  tokens 812-813 A=R B=H: , found
+      A: continuation found passed to the query | B: extra answer callback argument/declaration/invocation
+
+## report/P15b.alg: 991 tokens, agreement 966/991 (97.5%)
+  class  A      B
+  P      434    457
+  C      19     19
+  R      47     23
+  S      0      0
+  H      491    492
+  tokens 428-437 A=R B=P: ; if m = 0 then position := 0 else
+      A: position on the empty sequence: 0 for no solution (no such case in the | B: position: forward case dispatch, recursion, and no-solution sentinel
+  tokens 482-488 A=R B=P: if j = 0 then 0 else
+      A: propagation of the failure value 0 | B: position: forward case dispatch, recursion, and no-solution sentinel
+  tokens 684-690 A=R B=P: ; if iv ≠ 0 then begin
+      A: test of the failure value 0 of position | B: accept a successful position result
+  tokens 792-792 A=P B=H: 0
+      A: top := 0: the empty cell store | B: initialise observation counters
+
+## report/P15b2.alg: 991 tokens, agreement 966/991 (97.5%)
+  class  A      B
+  P      434    457
+  C      19     19
+  R      47     23
+  S      0      0
+  H      491    492
+  tokens 428-437 A=R B=P: ; if m = 0 then position := 0 else
+      A: position on the empty sequence: 0 for no solution (no such case in the | B: position: forward case dispatch, recursion, and no-solution sentinel
+  tokens 482-488 A=R B=P: if j = 0 then 0 else
+      A: propagation of the failure value 0 | B: position: forward case dispatch, recursion, and no-solution sentinel
+  tokens 684-690 A=R B=P: ; if iv ≠ 0 then begin
+      A: test of the failure value 0 of position | B: accept a successful position result
+  tokens 792-792 A=P B=H: 0
+      A: top := 0: the empty cell store | B: initialise observation counters
+
+## report/P15c.alg: 475 tokens, agreement 468/475 (98.5%)
+  class  A      B
+  P      65     65
+  C      7      7
+  R      11     18
+  S      0      0
+  H      392    385
+  tokens 256-260 A=H B=R: ; procedure found ; begin
+      A: found: callback that prints the answer (output adapter) | B: found: extra answer callback with early exit
+  tokens 289-290 A=H B=R: end found
+      A: found: end | B: found: extra answer callback with early exit
+
+## report/P15d.alg: 900 tokens, agreement 879/900 (97.7%)
+  class  A      B
+  P      235    253
+  C      0      0
+  R      20     0
+  S      0      0
+  H      645    647
+  tokens 35-37 A=R B=P: ; Boolean undefined
+      A: Boolean undefined: the flag of the added undefined-stage case | B: declarations for requests, named quantities and sequence encoding
+  tokens 516-516 A=P B=H: 0
+      A: top := 0: the empty cell store | B: initialise operation observation counters
+  tokens 561-564 A=R B=P: ; undefined := false
+      A: undefined := false: the added case's flag reset | B: read request/release stage and initialise its definedness verdict
+  tokens 623-625 A=R B=P: undefined := true
+      A: added case: release by one who is not the holder | B: release cases: require current holder, then clear or dequeue
+  tokens 667-675 A=R B=P: undefined := true ; if ¬ undefined then begin
+      A: added case: a stage that is neither a request nor a release | B: release cases: require current holder, then clear or dequeue
+  tokens 703-703 A=R B=H: end
+      A: close of the answer guard | B: print already computed holder and queue
+
+## report/P16a.alg: 1771 tokens, agreement 1715/1771 (96.8%)
+  class  A      B
+  P      248    233
+  C      0      0
+  R      591    561
+  S      0      0
+  H      932    977
+  tokens 40-43 A=R B=H: ; order := 1
+      A: a default arrival order, a case the problem does not give | B: read instance line and arrival-order codes (source line 11)
+  tokens 61-64 A=P B=H: ; order := code
+      A: the arrival order taken from the instance line | B: read instance line and arrival-order codes (source line 12)
+  tokens 83-84 A=P B=R: ; begin
+      A: the inner block whose arrays are sized from n | B: P16-specific relation holding / store plumbing (source line 15)
+  tokens 87-90 A=R B=H: , nheld , nknown
+      A: declaration of a variable of the holding store | B: declaration of observation-only counter nheld
+  tokens 141-142 A=P B=R: , val
+      A: declaration of the values of the unknowns | B: P16-specific relation holding / store plumbing (source line 18)
+  tokens 274-279 A=P B=R: val [ u ] := v
+      A: the unknown takes the value computed for it | B: record a newly known P16 unknown and enqueue it
+  tokens 287-292 A=R B=H: ; nknown := nknown + 1
+      A: the unknown is marked known | B: observation-only counter update nknown
+  tokens 328-333 A=R B=H: ; nheld := nheld - 1
+      A: procedure decide: a held relation is no longer held | B: observation-only counter update nheld
+  tokens 704-710 A=R B=H: ; ex [ nr ] := 0
+      A: procedure pose: a relation is stored as held, listed, examined and fol | B: initialize newly posed relation examination counter
+  tokens 1267-1270 A=R B=H: nheld := nknown :=
+      A: initialising the holding store (the counters' zeroing is in the same s | B: initialize observation-only counter nheld
+  tokens 1273-1282 A=R B=H: sx := sw := sd := fx := mostx :=
+      A: initialising the holding store (the counters' zeroing is in the same s | B: initialize observation-only counter sx
+  tokens 1769-1769 A=P B=R: end
+      A: the inner block whose arrays are sized from n | B: P16-specific relation holding / store plumbing (source line 225)
+
+## report/P16b.alg: 2055 tokens, agreement 2005/2055 (97.6%)
+  class  A      B
+  P      271    260
+  C      0      0
+  R      712    684
+  S      0      0
+  H      1072   1111
+  tokens 76-77 A=P B=R: ; begin
+      A: the inner block whose arrays are sized from n | B: P16-specific relation holding / store plumbing (source line 15)
+  tokens 80-83 A=R B=H: , nheld , nknown
+      A: declaration of a variable of the holding store | B: declaration of observation-only counter nheld
+  tokens 140-141 A=P B=R: , val
+      A: declaration of the values of the unknowns | B: P16-specific relation holding / store plumbing (source line 18)
+  tokens 280-285 A=P B=R: val [ u ] := v
+      A: the unknown takes the value computed for it | B: record a newly known P16 unknown and enqueue it
+  tokens 293-298 A=R B=H: ; nknown := nknown + 1
+      A: the unknown is marked known | B: observation-only counter update nknown
+  tokens 334-339 A=R B=H: ; nheld := nheld - 1
+      A: procedure decide: a held relation is no longer held | B: observation-only counter update nheld
+  tokens 867-873 A=R B=H: ; ex [ nr ] := 0
+      A: procedure pose: a relation is stored as held, listed, examined and fol | B: initialize newly posed relation examination counter
+  tokens 1557-1560 A=R B=H: nheld := nknown :=
+      A: initialising the holding store (the counters' zeroing is in the same s | B: initialize observation-only counter nheld
+  tokens 1563-1574 A=R B=H: sx := sw := sd := tx := fx := mostx :=
+      A: initialising the holding store (the counters' zeroing is in the same s | B: initialize observation-only counter sx
+  tokens 2053-2053 A=P B=R: end
+      A: the inner block whose arrays are sized from n | B: P16-specific relation holding / store plumbing (source line 259)
+
+## report/P16c.alg: 1807 tokens, agreement 1755/1807 (97.1%)
+  class  A      B
+  P      198    187
+  C      0      0
+  R      591    561
+  S      0      0
+  H      1018   1059
+  tokens 79-80 A=P B=R: ; begin
+      A: the inner block whose arrays are sized from n | B: P16-specific relation holding / store plumbing (source line 15)
+  tokens 83-86 A=R B=H: , nheld , nknown
+      A: declaration of a variable of the holding store | B: declaration of observation-only counter nheld
+  tokens 141-142 A=P B=R: , val
+      A: declaration of the values of the unknowns | B: P16-specific relation holding / store plumbing (source line 18)
+  tokens 274-279 A=P B=R: val [ u ] := v
+      A: the unknown takes the value computed for it | B: record a newly known P16 unknown and enqueue it
+  tokens 287-292 A=R B=H: ; nknown := nknown + 1
+      A: the unknown is marked known | B: observation-only counter update nknown
+  tokens 328-333 A=R B=H: ; nheld := nheld - 1
+      A: procedure decide: a held relation is no longer held | B: observation-only counter update nheld
+  tokens 721-727 A=R B=H: ; ex [ nr ] := 0
+      A: procedure pose: a relation is stored as held, listed, examined and fol | B: initialize newly posed relation examination counter
+  tokens 1305-1308 A=R B=H: nheld := nknown :=
+      A: initialising the holding store (the counters' zeroing is in the same s | B: initialize observation-only counter nheld
+  tokens 1311-1324 A=R B=H: sx := sxx := sxy := sw := sd := fx := mostx :=
+      A: initialising the holding store (the counters' zeroing is in the same s | B: initialize observation-only counter sx
+  tokens 1805-1805 A=P B=R: end
+      A: the inner block whose arrays are sized from n | B: P16-specific relation holding / store plumbing (source line 226)
+
+## report/P16d.alg: 1805 tokens, agreement 1753/1805 (97.1%)
+  class  A      B
+  P      196    185
+  C      0      0
+  R      591    561
+  S      0      0
+  H      1018   1059
+  tokens 79-80 A=P B=R: ; begin
+      A: the inner block whose arrays are sized from n | B: P16-specific relation holding / store plumbing (source line 15)
+  tokens 83-86 A=R B=H: , nheld , nknown
+      A: declaration of a variable of the holding store | B: declaration of observation-only counter nheld
+  tokens 141-142 A=P B=R: , val
+      A: declaration of the values of the unknowns | B: P16-specific relation holding / store plumbing (source line 18)
+  tokens 274-279 A=P B=R: val [ u ] := v
+      A: the unknown takes the value computed for it | B: record a newly known P16 unknown and enqueue it
+  tokens 287-292 A=R B=H: ; nknown := nknown + 1
+      A: the unknown is marked known | B: observation-only counter update nknown
+  tokens 328-333 A=R B=H: ; nheld := nheld - 1
+      A: procedure decide: a held relation is no longer held | B: observation-only counter update nheld
+  tokens 721-727 A=R B=H: ; ex [ nr ] := 0
+      A: procedure pose: a relation is stored as held, listed, examined and fol | B: initialize newly posed relation examination counter
+  tokens 1305-1308 A=R B=H: nheld := nknown :=
+      A: initialising the holding store (the counters' zeroing is in the same s | B: initialize observation-only counter nheld
+  tokens 1311-1324 A=R B=H: sx := sxx := sxy := sw := sd := fx := mostx :=
+      A: initialising the holding store (the counters' zeroing is in the same s | B: initialize observation-only counter sx
+  tokens 1803-1803 A=P B=R: end
+      A: the inner block whose arrays are sized from n | B: P16-specific relation holding / store plumbing (source line 226)
+
+## report/P16d2.alg: 1809 tokens, agreement 1755/1809 (97.0%)
+  class  A      B
+  P      181    168
+  C      0      0
+  R      618    590
+  S      0      0
+  H      1010   1051
+  tokens 79-80 A=P B=R: ; begin
+      A: the inner block whose arrays are sized from n | B: P16-specific relation holding / store plumbing (source line 15)
+  tokens 83-86 A=R B=H: , nheld , nknown
+      A: declaration of a variable of the holding store | B: declaration of observation-only counter nheld
+  tokens 93-94 A=P B=R: , kval
+      A: declaration of the stage constant k | B: P16-specific relation holding / store plumbing (source line 16)
+  tokens 141-142 A=P B=R: , val
+      A: declaration of the values of the unknowns | B: P16-specific relation holding / store plumbing (source line 18)
+  tokens 274-279 A=P B=R: val [ u ] := v
+      A: the unknown takes the value computed for it | B: record a newly known P16 unknown and enqueue it
+  tokens 287-292 A=R B=H: ; nknown := nknown + 1
+      A: the unknown is marked known | B: observation-only counter update nknown
+  tokens 328-333 A=R B=H: ; nheld := nheld - 1
+      A: procedure decide: a held relation is no longer held | B: observation-only counter update nheld
+  tokens 762-768 A=R B=H: ; ex [ nr ] := 0
+      A: procedure pose: a relation is stored as held, listed, examined and fol | B: initialize newly posed relation examination counter
+  tokens 1341-1344 A=R B=H: nheld := nknown :=
+      A: initialising the holding store (the counters' zeroing is in the same s | B: initialize observation-only counter nheld
+  tokens 1347-1360 A=R B=H: sx := sxx := sxy := sw := sd := fx := mostx :=
+      A: initialising the holding store (the counters' zeroing is in the same s | B: initialize observation-only counter sx
+  tokens 1807-1807 A=P B=R: end
+      A: the inner block whose arrays are sized from n | B: P16-specific relation holding / store plumbing (source line 221)
+
+## x1/P13a.a60: 562 tokens, agreement 562/562 (100.0%)
+  class  A      B
+  P      161    161
+  C      0      0
+  R      0      0
+  S      0      0
+  H      401    401
+
+## x1/P13b.a60: 707 tokens, agreement 707/707 (100.0%)
+  class  A      B
+  P      220    220
+  C      0      0
+  R      0      0
+  S      0      0
+  H      487    487
+
+## x1/P13c.a60: 843 tokens, agreement 843/843 (100.0%)
+  class  A      B
+  P      309    309
+  C      0      0
+  R      0      0
+  S      0      0
+  H      534    534
+
+## x1/P13d.a60: 765 tokens, agreement 765/765 (100.0%)
+  class  A      B
+  P      261    261
+  C      0      0
+  R      0      0
+  S      0      0
+  H      504    504
+
+## x1/P13e.a60: 400 tokens, agreement 400/400 (100.0%)
+  class  A      B
+  P      75     75
+  C      0      0
+  R      0      0
+  S      0      0
+  H      325    325
+
+## x1/P13f.a60: 466 tokens, agreement 466/466 (100.0%)
+  class  A      B
+  P      76     76
+  C      0      0
+  R      0      0
+  S      0      0
+  H      390    390
+
+## x1/P14a.a60: 541 tokens, agreement 541/541 (100.0%)
+  class  A      B
+  P      99     99
+  C      0      0
+  R      0      0
+  S      0      0
+  H      442    442
+
+## x1/P14b.a60: 734 tokens, agreement 734/734 (100.0%)
+  class  A      B
+  P      280    280
+  C      0      0
+  R      0      0
+  S      0      0
+  H      454    454
+
+## x1/P15a1.a60: 918 tokens, agreement 910/918 (99.1%)
+  class  A      B
+  P      341    340
+  C      18     18
+  R      15     22
+  S      0      0
+  H      544    538
+  tokens 677-681 A=H B=R: ; procedure found ; begin
+      A: found: callback that prints the answer (output adapter) | B: found: answer callback with early exit
+  tokens 709-710 A=H B=R: end found
+      A: found: end | B: found: answer callback with early exit
+  tokens 728-728 A=P B=H: 0
+      A: top := 0: the empty cell store | B: initialise observation counters
+
+## x1/P15a2.a60: 913 tokens, agreement 897/913 (98.2%)
+  class  A      B
+  P      341    340
+  C      12     12
+  R      15     0
+  S      0      0
+  H      545    561
+  tokens 225-226 A=R B=H: , found
+      A: formal parameter found (continuation) | B: extra answer callback argument/declaration/invocation
+  tokens 240-242 A=R B=H: ; procedure found
+      A: specification of the continuation found | B: formal answer callback declaration
+  tokens 278-279 A=R B=H: ; found
+      A: solution passed to the continuation found | B: extra answer callback argument/declaration/invocation
+  tokens 303-304 A=R B=H: ; found
+      A: solution passed to the continuation found | B: extra answer callback argument/declaration/invocation
+  tokens 355-356 A=R B=H: , found
+      A: continuation found passed on | B: extra answer callback argument/declaration/invocation
+  tokens 414-415 A=R B=H: , found
+      A: continuation found passed on | B: extra answer callback argument/declaration/invocation
+  tokens 725-725 A=P B=H: 0
+      A: top := 0: the empty cell store | B: initialise observation counters
+  tokens 752-753 A=R B=H: , found
+      A: continuation found passed to the query | B: extra answer callback argument/declaration/invocation
+
+## x1/P15b.a60: 948 tokens, agreement 923/948 (97.4%)
+  class  A      B
+  P      425    448
+  C      18     18
+  R      47     23
+  S      0      0
+  H      458    459
+  tokens 425-434 A=R B=P: ; if m = 0 then position := 0 else
+      A: position on the empty sequence: 0 for no solution (no such case in the | B: position: forward case dispatch, recursion, and no-solution sentinel
+  tokens 479-485 A=R B=P: if j = 0 then 0 else
+      A: propagation of the failure value 0 | B: position: forward case dispatch, recursion, and no-solution sentinel
+  tokens 659-665 A=R B=P: ; if iv ≠ 0 then begin
+      A: test of the failure value 0 of position | B: accept a successful position result
+  tokens 748-748 A=P B=H: 0
+      A: top := 0: the empty cell store | B: initialise observation counters
+
+## x1/P15b2.a60: 948 tokens, agreement 923/948 (97.4%)
+  class  A      B
+  P      425    448
+  C      18     18
+  R      47     23
+  S      0      0
+  H      458    459
+  tokens 425-434 A=R B=P: ; if m = 0 then position := 0 else
+      A: position on the empty sequence: 0 for no solution (no such case in the | B: position: forward case dispatch, recursion, and no-solution sentinel
+  tokens 479-485 A=R B=P: if j = 0 then 0 else
+      A: propagation of the failure value 0 | B: position: forward case dispatch, recursion, and no-solution sentinel
+  tokens 659-665 A=R B=P: ; if iv ≠ 0 then begin
+      A: test of the failure value 0 of position | B: accept a successful position result
+  tokens 748-748 A=P B=H: 0
+      A: top := 0: the empty cell store | B: initialise observation counters
+
+## x1/P15c.a60: 439 tokens, agreement 432/439 (98.4%)
+  class  A      B
+  P      59     59
+  C      6      6
+  R      11     18
+  S      0      0
+  H      363    356
+  tokens 234-238 A=H B=R: ; procedure found ; begin
+      A: found: callback that prints the answer (output adapter) | B: found: extra answer callback with early exit
+  tokens 266-267 A=H B=R: end found
+      A: found: end | B: found: extra answer callback with early exit
+
+## x1/P15d.a60: 852 tokens, agreement 831/852 (97.5%)
+  class  A      B
+  P      229    247
+  C      0      0
+  R      20     0
+  S      0      0
+  H      603    605
+  tokens 35-37 A=R B=P: ; boolean undefined
+      A: Boolean undefined: the flag of the added undefined-stage case | B: declarations for requests, named quantities and sequence encoding
+  tokens 469-469 A=P B=H: 0
+      A: top := 0: the empty cell store | B: initialise operation observation counters
+  tokens 502-505 A=R B=P: ; undefined := false
+      A: undefined := false: the added case's flag reset | B: read request/release stage and initialise its definedness verdict
+  tokens 564-566 A=R B=P: undefined := true
+      A: added case: release by one who is not the holder | B: release cases: require current holder, then clear or dequeue
+  tokens 608-616 A=R B=P: undefined := true ; if ¬ undefined then begin
+      A: added case: a stage that is neither a request nor a release | B: release cases: require current holder, then clear or dequeue
+  tokens 642-642 A=R B=H: end
+      A: close of the answer guard | B: print already computed holder and queue
+
+## x1/P16a.a60: 1680 tokens, agreement 1624/1680 (96.7%)
+  class  A      B
+  P      245    230
+  C      0      0
+  R      591    561
+  S      0      0
+  H      844    889
+  tokens 31-34 A=R B=H: ; order := 1
+      A: a default arrival order, a case the problem does not give | B: read instance line and arrival-order codes (source line 11)
+  tokens 49-52 A=P B=H: ; order := code
+      A: the arrival order taken from the instance line | B: read instance line and arrival-order codes (source line 12)
+  tokens 71-72 A=P B=R: ; begin
+      A: the inner block whose arrays are sized from n | B: P16-specific relation holding / store plumbing (source line 15)
+  tokens 75-78 A=R B=H: , nheld , nknown
+      A: declaration of a variable of the holding store | B: declaration of observation-only counter nheld
+  tokens 129-130 A=P B=R: , val
+      A: declaration of the values of the unknowns | B: P16-specific relation holding / store plumbing (source line 18)
+  tokens 262-267 A=P B=R: val [ u ] := v
+      A: the unknown takes the value computed for it | B: record a newly known P16 unknown and enqueue it
+  tokens 275-280 A=R B=H: ; nknown := nknown + 1
+      A: the unknown is marked known | B: observation-only counter update nknown
+  tokens 316-321 A=R B=H: ; nheld := nheld - 1
+      A: procedure decide: a held relation is no longer held | B: observation-only counter update nheld
+  tokens 692-698 A=R B=H: ; ex [ nr ] := 0
+      A: procedure pose: a relation is stored as held, listed, examined and fol | B: initialize newly posed relation examination counter
+  tokens 1205-1208 A=R B=H: nheld := nknown :=
+      A: initialising the holding store (the counters' zeroing is in the same s | B: initialize observation-only counter nheld
+  tokens 1211-1220 A=R B=H: sx := sw := sd := fx := mostx :=
+      A: initialising the holding store (the counters' zeroing is in the same s | B: initialize observation-only counter sx
+  tokens 1678-1678 A=P B=R: end
+      A: the inner block whose arrays are sized from n | B: P16 relation-store block closure
+
+## x1/P16b.a60: 1960 tokens, agreement 1910/1960 (97.4%)
+  class  A      B
+  P      268    257
+  C      0      0
+  R      712    684
+  S      0      0
+  H      980    1019
+  tokens 64-65 A=P B=R: ; begin
+      A: the inner block whose arrays are sized from n | B: P16-specific relation holding / store plumbing (source line 15)
+  tokens 68-71 A=R B=H: , nheld , nknown
+      A: declaration of a variable of the holding store | B: declaration of observation-only counter nheld
+  tokens 128-129 A=P B=R: , val
+      A: declaration of the values of the unknowns | B: P16-specific relation holding / store plumbing (source line 18)
+  tokens 268-273 A=P B=R: val [ u ] := v
+      A: the unknown takes the value computed for it | B: record a newly known P16 unknown and enqueue it
+  tokens 281-286 A=R B=H: ; nknown := nknown + 1
+      A: the unknown is marked known | B: observation-only counter update nknown
+  tokens 322-327 A=R B=H: ; nheld := nheld - 1
+      A: procedure decide: a held relation is no longer held | B: observation-only counter update nheld
+  tokens 855-861 A=R B=H: ; ex [ nr ] := 0
+      A: procedure pose: a relation is stored as held, listed, examined and fol | B: initialize newly posed relation examination counter
+  tokens 1489-1492 A=R B=H: nheld := nknown :=
+      A: initialising the holding store (the counters' zeroing is in the same s | B: initialize observation-only counter nheld
+  tokens 1495-1506 A=R B=H: sx := sw := sd := tx := fx := mostx :=
+      A: initialising the holding store (the counters' zeroing is in the same s | B: initialize observation-only counter sx
+  tokens 1958-1958 A=P B=R: end
+      A: the inner block whose arrays are sized from n | B: P16 relation-store block closure
+
+## x1/P16c.a60: 1711 tokens, agreement 1659/1711 (97.0%)
+  class  A      B
+  P      192    181
+  C      0      0
+  R      591    561
+  S      0      0
+  H      928    969
+  tokens 67-68 A=P B=R: ; begin
+      A: the inner block whose arrays are sized from n | B: P16-specific relation holding / store plumbing (source line 15)
+  tokens 71-74 A=R B=H: , nheld , nknown
+      A: declaration of a variable of the holding store | B: declaration of observation-only counter nheld
+  tokens 129-130 A=P B=R: , val
+      A: declaration of the values of the unknowns | B: P16-specific relation holding / store plumbing (source line 18)
+  tokens 262-267 A=P B=R: val [ u ] := v
+      A: the unknown takes the value computed for it | B: record a newly known P16 unknown and enqueue it
+  tokens 275-280 A=R B=H: ; nknown := nknown + 1
+      A: the unknown is marked known | B: observation-only counter update nknown
+  tokens 316-321 A=R B=H: ; nheld := nheld - 1
+      A: procedure decide: a held relation is no longer held | B: observation-only counter update nheld
+  tokens 709-715 A=R B=H: ; ex [ nr ] := 0
+      A: procedure pose: a relation is stored as held, listed, examined and fol | B: initialize newly posed relation examination counter
+  tokens 1241-1244 A=R B=H: nheld := nknown :=
+      A: initialising the holding store (the counters' zeroing is in the same s | B: initialize observation-only counter nheld
+  tokens 1247-1260 A=R B=H: sx := sxx := sxy := sw := sd := fx := mostx :=
+      A: initialising the holding store (the counters' zeroing is in the same s | B: initialize observation-only counter sx
+  tokens 1709-1709 A=P B=R: end
+      A: the inner block whose arrays are sized from n | B: P16 relation-store block closure
+
+## x1/P16d.a60: 1709 tokens, agreement 1657/1709 (97.0%)
+  class  A      B
+  P      190    179
+  C      0      0
+  R      591    561
+  S      0      0
+  H      928    969
+  tokens 67-68 A=P B=R: ; begin
+      A: the inner block whose arrays are sized from n | B: P16-specific relation holding / store plumbing (source line 15)
+  tokens 71-74 A=R B=H: , nheld , nknown
+      A: declaration of a variable of the holding store | B: declaration of observation-only counter nheld
+  tokens 129-130 A=P B=R: , val
+      A: declaration of the values of the unknowns | B: P16-specific relation holding / store plumbing (source line 18)
+  tokens 262-267 A=P B=R: val [ u ] := v
+      A: the unknown takes the value computed for it | B: record a newly known P16 unknown and enqueue it
+  tokens 275-280 A=R B=H: ; nknown := nknown + 1
+      A: the unknown is marked known | B: observation-only counter update nknown
+  tokens 316-321 A=R B=H: ; nheld := nheld - 1
+      A: procedure decide: a held relation is no longer held | B: observation-only counter update nheld
+  tokens 709-715 A=R B=H: ; ex [ nr ] := 0
+      A: procedure pose: a relation is stored as held, listed, examined and fol | B: initialize newly posed relation examination counter
+  tokens 1241-1244 A=R B=H: nheld := nknown :=
+      A: initialising the holding store (the counters' zeroing is in the same s | B: initialize observation-only counter nheld
+  tokens 1247-1260 A=R B=H: sx := sxx := sxy := sw := sd := fx := mostx :=
+      A: initialising the holding store (the counters' zeroing is in the same s | B: initialize observation-only counter sx
+  tokens 1707-1707 A=P B=R: end
+      A: the inner block whose arrays are sized from n | B: P16 relation-store block closure
+
+## x1/P16d2.a60: 1719 tokens, agreement 1665/1719 (96.9%)
+  class  A      B
+  P      181    168
+  C      0      0
+  R      618    590
+  S      0      0
+  H      920    961
+  tokens 67-68 A=P B=R: ; begin
+      A: the inner block whose arrays are sized from n | B: P16-specific relation holding / store plumbing (source line 15)
+  tokens 71-74 A=R B=H: , nheld , nknown
+      A: declaration of a variable of the holding store | B: declaration of observation-only counter nheld
+  tokens 81-82 A=P B=R: , kval
+      A: declaration of the stage constant k | B: P16-specific relation holding / store plumbing (source line 16)
+  tokens 129-130 A=P B=R: , val
+      A: declaration of the values of the unknowns | B: P16-specific relation holding / store plumbing (source line 18)
+  tokens 262-267 A=P B=R: val [ u ] := v
+      A: the unknown takes the value computed for it | B: record a newly known P16 unknown and enqueue it
+  tokens 275-280 A=R B=H: ; nknown := nknown + 1
+      A: the unknown is marked known | B: observation-only counter update nknown
+  tokens 316-321 A=R B=H: ; nheld := nheld - 1
+      A: procedure decide: a held relation is no longer held | B: observation-only counter update nheld
+  tokens 750-756 A=R B=H: ; ex [ nr ] := 0
+      A: procedure pose: a relation is stored as held, listed, examined and fol | B: initialize newly posed relation examination counter
+  tokens 1277-1280 A=R B=H: nheld := nknown :=
+      A: initialising the holding store (the counters' zeroing is in the same s | B: initialize observation-only counter nheld
+  tokens 1283-1296 A=R B=H: sx := sxx := sxy := sw := sd := fx := mostx :=
+      A: initialising the holding store (the counters' zeroing is in the same s | B: initialize observation-only counter sx
+  tokens 1717-1717 A=P B=R: end
+      A: the inner block whose arrays are sized from n | B: P16 relation-store block closure
+
+## per system
+  report: 19576/19942 (98.2%)
+  x1: 18449/18815 (98.1%)
+
+## disagreements by (A, B) class
+  R→H: 438
+  R→P: 134
+  P→R: 114
+  H→R: 28
+  P→H: 18

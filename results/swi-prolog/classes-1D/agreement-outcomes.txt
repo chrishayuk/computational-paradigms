@@ -1,0 +1,39 @@
+stages: 497 (A 497, B 497)
+  reached: 497/497
+  semantic: 491/497
+  representation: 488/497
+  simplification: 494/497
+  identical_to_posed: 485/497
+  execution_state: 497/497
+
+differences (stage, axis, A, B):
+   | ('constraints', 'P13c.n100000', 'P13c.pl', 1) | semantic | ['none reported'] | ['unsound']
+   | ('constraints', 'P13c.n100000', 'P13c.pl', 1) | representation | [None] | ['solved form']
+   | ('constraints', 'P15b2', 'P15b2.pl', 1) | representation | ['residual'] | ['explicit']
+   | ('constraints', 'P15b2', 'P15b2.pl', 1) | simplification | ['reducible'] | [None]
+   | ('constraints', 'P15b2', 'P15b2.pl', 1) | identical_to_posed | ['false'] | [None]
+   | ('constraints', 'P16d2.n100', 'P16d2.pl', 2) | identical_to_posed | ['true'] | ['false']
+   | ('constraints', 'P16d2.n1000', 'P16d2.pl', 2) | identical_to_posed | ['true'] | ['false']
+   | ('constraints', 'P16d2.n10000', 'P16d2.pl', 2) | identical_to_posed | ['true'] | ['false']
+   | ('coroutines', 'P13c.n100000', 'P13c.pl', 1) | semantic | ['none reported'] | ['unsound']
+   | ('coroutines', 'P13c.n100000', 'P13c.pl', 1) | representation | [None] | ['solved form']
+   | ('coroutines', 'P15b2', 'P15b2.pl', 1) | representation | ['residual'] | ['explicit']
+   | ('coroutines', 'P15b2', 'P15b2.pl', 1) | simplification | ['reducible'] | [None]
+   | ('coroutines', 'P15b2', 'P15b2.pl', 1) | identical_to_posed | ['false'] | [None]
+   | ('coroutines', 'P16d2.n100', 'P16d2.pl', 2) | identical_to_posed | ['true'] | ['false']
+   | ('coroutines', 'P16d2.n1000', 'P16d2.pl', 2) | identical_to_posed | ['true'] | ['false']
+   | ('coroutines', 'P16d2.n10000', 'P16d2.pl', 2) | identical_to_posed | ['true'] | ['false']
+   | ('plain', 'P13c.n10000', 'P13c.pl', 1) | semantic | ['none reported'] | ['unsound']
+   | ('plain', 'P13c.n10000', 'P13c.pl', 1) | representation | [None] | ['solved form']
+   | ('plain', 'P13c.n100000', 'P13c.pl', 1) | semantic | ['none reported'] | ['unsound']
+   | ('plain', 'P13c.n100000', 'P13c.pl', 1) | representation | [None] | ['solved form']
+   | ('session', 'P13c.n10000', 'P13c.pl', 1) | semantic | ['none reported'] | ['unsound']
+   | ('session', 'P13c.n10000', 'P13c.pl', 1) | representation | [None] | ['solved form']
+   | ('session', 'P13c.n100000', 'P13c.pl', 1) | semantic | ['none reported'] | ['unsound']
+   | ('session', 'P13c.n100000', 'P13c.pl', 1) | representation | [None] | ['solved form']
+   | ('session', 'P15b2', 'P15b2.pl', 1) | representation | ['residual'] | ['explicit']
+   | ('session', 'P15b2', 'P15b2.pl', 1) | simplification | ['reducible'] | [None]
+   | ('session', 'P15b2', 'P15b2.pl', 1) | identical_to_posed | ['false'] | [None]
+   | ('session', 'P16d2.n100', 'P16d2.pl', 2) | identical_to_posed | ['true'] | ['false']
+   | ('session', 'P16d2.n1000', 'P16d2.pl', 2) | identical_to_posed | ['true'] | ['false']
+   | ('session', 'P16d2.n10000', 'P16d2.pl', 2) | identical_to_posed | ['true'] | ['false']

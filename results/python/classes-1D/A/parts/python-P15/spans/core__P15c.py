@@ -1,0 +1,15 @@
+SPANS = [
+    (0, "P", "constants block, stage 1: the two requesters (FIRST, SECOND)", "stage information"),
+    (8, "H", "known = {} and cp.bindings(known)", "rule 13; harness README 7.4"),
+    (20, "P", "def grant(p, q): its two facts as yields, in order", "rules 3, 6 (a set of facts the problem states)"),
+    (36, "H", "cp.relations(grant=grant)", "harness README 7.4"),
+    (46, "H", "stage loop header", "harness README 7.1"),
+    (61, "H", "if st.k == 1:", "harness README 7.2"),
+    (70, "P", "query: grants = grant(", "query"),
+    (75, "H", "st.constants[...] reads", "harness README 7.3; rule 20"),
+    (88, "P", "query: close", "query"),
+    (90, "H", "cp.pending(...)", "harness README 7.4"),
+    (99, "H", "known['g'] = : the answer stored for observe()", "rule 13"),
+    (104, "P", "next(grants): the any-one query takes the first fact's solution", "query (any one)"),
+    (109, "H", "replay test and cp.answer; closing layout", "rule 13; harness README 7.3, 7.4"),
+]

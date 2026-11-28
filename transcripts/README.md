@@ -152,6 +152,41 @@ were also in those agents' notes (`results/<system>/classes-1C/A/parts/`),
 and were redacted there with the same marker before the notes were
 committed. The script now matches the known wordings regardless of case.
 
+## Batch 1D
+
+`batch-1D/`, by the same rules and the same script.
+
+| file | role | agent |
+|---|---|---|
+| `implementation-<system>.jsonl` | implementation authors, batch 1D (audit: `programs/AUDIT-1D.md`) | Claude |
+| `classifier-A-<system>-<problems>.jsonl` | classifier A, one agent per system and range of problems | Claude |
+| `classifier-B-<system>-<problems>.jsonl` | classifier B (`codex exec --json`) | Codex |
+| `briefs/` | each role's brief, as rendered for it | |
+
+| transcript | bookkeeping entries dropped | paraphrase redacted |
+|---|---|---|
+| `implementation-absys.jsonl` | 87 | 0 |
+| `implementation-swi-prolog.jsonl` | 80 | 0 |
+| `implementation-python.jsonl` | 121 | 0 |
+| `implementation-algol-60.jsonl` | 125 | 0 |
+| `classifier-A-absys-P13-P15.jsonl` | 66 | 1 |
+| `classifier-A-absys-P16.jsonl` | 60 | 1 |
+| `classifier-A-swi-prolog-P13-P14.jsonl` | 72 | 0 |
+| `classifier-A-swi-prolog-P15-P16.jsonl` | 96 | 0 |
+| `classifier-A-python-P13-P14.jsonl` | 84 | 0 |
+| `classifier-A-python-P15.jsonl` | 80 | 0 |
+| `classifier-A-python-P16.jsonl` | 66 | 0 |
+| `classifier-A-algol-60-P13-P14.jsonl` | 85 | 0 |
+| `classifier-A-algol-60-P15.jsonl` | 62 | 0 |
+| `classifier-A-algol-60-P16.jsonl` | 67 | 0 |
+| Codex logs and briefs | — | — |
+
+The Claude agents' disclosures that the memory index was put into their
+context are kept (ten of the fourteen). The two paraphrases, both by Absys
+classifiers, were also in those agents' notes
+(`results/absys/classes-1D/A/parts/`) and were redacted there with the same
+marker before the notes were committed.
+
 ## Correction to the batch 1A redaction
 
 The batch 1A screen looked for one wording of what the memory index's

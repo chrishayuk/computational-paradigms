@@ -1,0 +1,30 @@
+{
+  "distinct_texts": 11,
+  "tokens": {
+    "C": 258,
+    "H": 2800,
+    "P": 3021,
+    "R": 1495,
+    "S": 3002
+  },
+  "records_checked": 189,
+  "behaviour_runs": 63,
+  "behaviour_stages": 153,
+  "semantic": {
+    "complete": 153
+  },
+  "representation": {
+    "residual": 99,
+    "explicit": 54
+  },
+  "simplification": {
+    "reduced": 81,
+    "reducible": 9,
+    "inconsistency undetected": 9
+  },
+  "execution": {
+    "suspended": 108,
+    "finished": 45
+  },
+  "mode_differences": 0
+}

@@ -1,0 +1,7423 @@
+{
+"constraints/P15a1.pl": [
+{
+"from": 0,
+"to": 8,
+"class": "P",
+"construct": "constant merge_first/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 9,
+"to": 17,
+"class": "P",
+"construct": "constant merge_second/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 18,
+"to": 27,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 28,
+"to": 45,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 46,
+"to": 62,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 63,
+"to": 69,
+"class": "P",
+"construct": "goal dif/2",
+"rule": "rule 1: the problem's disequality, by dif/2 (rule 9: built-in equivalent in the directions used; coroutines extension, listed)"
+},
+{
+"from": 70,
+"to": 78,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 79,
+"to": 79,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 80,
+"to": 96,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 97,
+"to": 103,
+"class": "P",
+"construct": "goal dif/2",
+"rule": "rule 1: the problem's disequality, by dif/2 (rule 9: built-in equivalent in the directions used; coroutines extension, listed)"
+},
+{
+"from": 104,
+"to": 112,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 113,
+"to": 113,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 114,
+"to": 122,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 123,
+"to": 133,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 134,
+"to": 142,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 143,
+"to": 152,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 153,
+"to": 161,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 162,
+"to": 162,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 163,
+"to": 169,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"constraints/P15a2.pl": [
+{
+"from": 0,
+"to": 8,
+"class": "P",
+"construct": "constant merge_first/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 9,
+"to": 17,
+"class": "P",
+"construct": "constant merge_second/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 18,
+"to": 27,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 28,
+"to": 45,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 46,
+"to": 62,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 63,
+"to": 69,
+"class": "P",
+"construct": "goal dif/2",
+"rule": "rule 1: the problem's disequality, by dif/2 (rule 9: built-in equivalent in the directions used; coroutines extension, listed)"
+},
+{
+"from": 70,
+"to": 78,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 79,
+"to": 79,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 80,
+"to": 96,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 97,
+"to": 103,
+"class": "P",
+"construct": "goal dif/2",
+"rule": "rule 1: the problem's disequality, by dif/2 (rule 9: built-in equivalent in the directions used; coroutines extension, listed)"
+},
+{
+"from": 104,
+"to": 112,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 113,
+"to": 113,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 114,
+"to": 122,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 123,
+"to": 133,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 134,
+"to": 142,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 143,
+"to": 152,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 153,
+"to": 161,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 162,
+"to": 162,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 163,
+"to": 169,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"constraints/P15b.pl": [
+{
+"from": 0,
+"to": 6,
+"class": "P",
+"construct": "constant merge_second/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 7,
+"to": 11,
+"class": "P",
+"construct": "constant position_of/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 12,
+"to": 20,
+"class": "P",
+"construct": "zeros/1 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 21,
+"to": 23,
+"class": "C",
+"construct": "freeze/2: the goal waits until its variable is bound (the call and its condition)",
+"rule": "METRICS C: coroutine and freeze calls, delay declarations; rule 10"
+},
+{
+"from": 24,
+"to": 28,
+"class": "P",
+"construct": "goal zeros/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 29,
+"to": 29,
+"class": "C",
+"construct": "freeze/2: the goal waits until its variable is bound (closing)",
+"rule": "rule 10"
+},
+{
+"from": 30,
+"to": 30,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 31,
+"to": 40,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 41,
+"to": 58,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 59,
+"to": 75,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 76,
+"to": 82,
+"class": "P",
+"construct": "goal dif/2",
+"rule": "rule 1: the problem's disequality, by dif/2 (rule 9: built-in equivalent in the directions used; coroutines extension, listed)"
+},
+{
+"from": 83,
+"to": 91,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 92,
+"to": 92,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 93,
+"to": 109,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 110,
+"to": 116,
+"class": "P",
+"construct": "goal dif/2",
+"rule": "rule 1: the problem's disequality, by dif/2 (rule 9: built-in equivalent in the directions used; coroutines extension, listed)"
+},
+{
+"from": 117,
+"to": 125,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 126,
+"to": 126,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 127,
+"to": 139,
+"class": "P",
+"construct": "position/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 140,
+"to": 152,
+"class": "P",
+"construct": "position/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 153,
+"to": 158,
+"class": "P",
+"construct": "goal dif/2",
+"rule": "rule 1: the problem's disequality, by dif/2 (rule 9: built-in equivalent in the directions used; coroutines extension, listed)"
+},
+{
+"from": 159,
+"to": 167,
+"class": "P",
+"construct": "goal position/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 168,
+"to": 173,
+"class": "P",
+"construct": "goal: I is J + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 174,
+"to": 174,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 175,
+"to": 187,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 188,
+"to": 202,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 203,
+"to": 211,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 212,
+"to": 221,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 222,
+"to": 225,
+"class": "C",
+"construct": "freeze/2: the goal waits until its variable is bound (the call and its condition)",
+"rule": "METRICS C: coroutine and freeze calls, delay declarations; rule 10"
+},
+{
+"from": 226,
+"to": 230,
+"class": "P",
+"construct": "goal zeros/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 231,
+"to": 231,
+"class": "C",
+"construct": "freeze/2: the goal waits until its variable is bound (closing)",
+"rule": "rule 10"
+},
+{
+"from": 232,
+"to": 240,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 241,
+"to": 249,
+"class": "P",
+"construct": "goal position/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 250,
+"to": 250,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 251,
+"to": 257,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"constraints/P15b2.pl": [
+{
+"from": 0,
+"to": 6,
+"class": "P",
+"construct": "constant merge_first/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 7,
+"to": 11,
+"class": "P",
+"construct": "constant position_of/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 12,
+"to": 20,
+"class": "P",
+"construct": "zeros/1 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 21,
+"to": 23,
+"class": "C",
+"construct": "freeze/2: the goal waits until its variable is bound (the call and its condition)",
+"rule": "METRICS C: coroutine and freeze calls, delay declarations; rule 10"
+},
+{
+"from": 24,
+"to": 28,
+"class": "P",
+"construct": "goal zeros/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 29,
+"to": 29,
+"class": "C",
+"construct": "freeze/2: the goal waits until its variable is bound (closing)",
+"rule": "rule 10"
+},
+{
+"from": 30,
+"to": 30,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 31,
+"to": 40,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 41,
+"to": 58,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 59,
+"to": 75,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 76,
+"to": 82,
+"class": "P",
+"construct": "goal dif/2",
+"rule": "rule 1: the problem's disequality, by dif/2 (rule 9: built-in equivalent in the directions used; coroutines extension, listed)"
+},
+{
+"from": 83,
+"to": 91,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 92,
+"to": 92,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 93,
+"to": 109,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 110,
+"to": 116,
+"class": "P",
+"construct": "goal dif/2",
+"rule": "rule 1: the problem's disequality, by dif/2 (rule 9: built-in equivalent in the directions used; coroutines extension, listed)"
+},
+{
+"from": 117,
+"to": 125,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 126,
+"to": 126,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 127,
+"to": 139,
+"class": "P",
+"construct": "position/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 140,
+"to": 152,
+"class": "P",
+"construct": "position/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 153,
+"to": 158,
+"class": "P",
+"construct": "goal dif/2",
+"rule": "rule 1: the problem's disequality, by dif/2 (rule 9: built-in equivalent in the directions used; coroutines extension, listed)"
+},
+{
+"from": 159,
+"to": 167,
+"class": "P",
+"construct": "goal position/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 168,
+"to": 173,
+"class": "P",
+"construct": "goal: I is J + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 174,
+"to": 174,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 175,
+"to": 187,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 188,
+"to": 202,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 203,
+"to": 211,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 212,
+"to": 221,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 222,
+"to": 225,
+"class": "C",
+"construct": "freeze/2: the goal waits until its variable is bound (the call and its condition)",
+"rule": "METRICS C: coroutine and freeze calls, delay declarations; rule 10"
+},
+{
+"from": 226,
+"to": 230,
+"class": "P",
+"construct": "goal zeros/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 231,
+"to": 231,
+"class": "C",
+"construct": "freeze/2: the goal waits until its variable is bound (closing)",
+"rule": "rule 10"
+},
+{
+"from": 232,
+"to": 240,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 241,
+"to": 249,
+"class": "P",
+"construct": "goal position/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 250,
+"to": 250,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 251,
+"to": 257,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"constraints/P15c-once.pl": [
+{
+"from": 0,
+"to": 4,
+"class": "P",
+"construct": "constant first_request/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 5,
+"to": 9,
+"class": "P",
+"construct": "constant second_request/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 10,
+"to": 18,
+"class": "P",
+"construct": "grant/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 19,
+"to": 27,
+"class": "P",
+"construct": "grant/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 28,
+"to": 36,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 37,
+"to": 47,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 48,
+"to": 56,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 57,
+"to": 66,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 67,
+"to": 69,
+"class": "C",
+"construct": "once/1: commitment to the first solution of the goal inside",
+"rule": "METRICS C (commitment beyond the definition, rule 2); rule 10 for the goal inside"
+},
+{
+"from": 70,
+"to": 77,
+"class": "P",
+"construct": "goal grant/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 78,
+"to": 78,
+"class": "C",
+"construct": "once/1: closing",
+"rule": "rule 10"
+},
+{
+"from": 79,
+"to": 79,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 80,
+"to": 86,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"constraints/P15c.pl": [
+{
+"from": 0,
+"to": 4,
+"class": "P",
+"construct": "constant first_request/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 5,
+"to": 9,
+"class": "P",
+"construct": "constant second_request/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 10,
+"to": 18,
+"class": "P",
+"construct": "grant/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 19,
+"to": 27,
+"class": "P",
+"construct": "grant/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 28,
+"to": 36,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 37,
+"to": 47,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 48,
+"to": 56,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 57,
+"to": 66,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 67,
+"to": 75,
+"class": "P",
+"construct": "goal grant/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 76,
+"to": 76,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 77,
+"to": 83,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"constraints/P15d.pl": [
+{
+"from": 0,
+"to": 6,
+"class": "P",
+"construct": "constant requests/2 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 7,
+"to": 13,
+"class": "P",
+"construct": "constant requests/2 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 14,
+"to": 20,
+"class": "P",
+"construct": "constant releases/2 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 21,
+"to": 30,
+"class": "P",
+"construct": ":- dynamic holder/1, queue/1: the named quantities made replaceable",
+"rule": "rule 11 does not apply (holder/1 and queue/1 are defined, so it does not change how an undefined relation behaves); it declares the problem's named quantities as replaceable state, rule 1"
+},
+{
+"from": 31,
+"to": 35,
+"class": "P",
+"construct": "holder/1 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 36,
+"to": 41,
+"class": "P",
+"construct": "queue/1 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 42,
+"to": 46,
+"class": "P",
+"construct": "holder_becomes/1 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 47,
+"to": 53,
+"class": "P",
+"construct": "goal retractall/1",
+"rule": "P15d: \"q becomes e\" by these replacements is a transcription (problem file); core database built-ins"
+},
+{
+"from": 54,
+"to": 61,
+"class": "P",
+"construct": "goal assertz/1",
+"rule": "P15d: \"q becomes e\" by these replacements is a transcription (problem file); core database built-ins"
+},
+{
+"from": 62,
+"to": 62,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 63,
+"to": 67,
+"class": "P",
+"construct": "queue_becomes/1 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 68,
+"to": 74,
+"class": "P",
+"construct": "goal retractall/1",
+"rule": "P15d: \"q becomes e\" by these replacements is a transcription (problem file); core database built-ins"
+},
+{
+"from": 75,
+"to": 82,
+"class": "P",
+"construct": "goal assertz/1",
+"rule": "P15d: \"q becomes e\" by these replacements is a transcription (problem file); core database built-ins"
+},
+{
+"from": 83,
+"to": 83,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 84,
+"to": 88,
+"class": "P",
+"construct": "request/1 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 89,
+"to": 92,
+"class": "P",
+"construct": "goal holder/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 93,
+"to": 124,
+"class": "P",
+"construct": "if-then-else on the case condition (the problem's \"if ... otherwise\" cases)",
+"rule": "rule 2 and rule 3 (case dispatch on the problem's condition is P); rule 10"
+},
+{
+"from": 125,
+"to": 125,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 126,
+"to": 130,
+"class": "P",
+"construct": "release/1 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 131,
+"to": 134,
+"class": "P",
+"construct": "goal holder/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 135,
+"to": 139,
+"class": "P",
+"construct": "goal queue/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 140,
+"to": 169,
+"class": "P",
+"construct": "if-then-else on the case condition (the problem's \"if ... otherwise\" cases)",
+"rule": "rule 2 and rule 3 (case dispatch on the problem's condition is P); rule 10"
+},
+{
+"from": 170,
+"to": 170,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 171,
+"to": 181,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 182,
+"to": 190,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 191,
+"to": 201,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 202,
+"to": 206,
+"class": "P",
+"construct": "goal request/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 207,
+"to": 207,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 208,
+"to": 216,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 217,
+"to": 227,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 228,
+"to": 232,
+"class": "P",
+"construct": "goal request/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 233,
+"to": 233,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 234,
+"to": 242,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 243,
+"to": 253,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 254,
+"to": 258,
+"class": "P",
+"construct": "goal release/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 259,
+"to": 259,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 260,
+"to": 270,
+"class": "H",
+"construct": "query/2 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 271,
+"to": 274,
+"class": "P",
+"construct": "goal holder/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 275,
+"to": 279,
+"class": "P",
+"construct": "goal queue/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 280,
+"to": 280,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+}
+],
+"constraints/P16a.pl": [
+{
+"from": 0,
+"to": 8,
+"class": "P",
+"construct": ":- use_module(library(clpfd)): the library that gives #= its meaning",
+"rule": "rule 12 (library outside the core, counted as its tokens and listed under external mechanisms); P since the arithmetic relations it serves are the problem's (rule 1)"
+},
+{
+"from": 9,
+"to": 13,
+"class": "P",
+"construct": "constant xj_value/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 14,
+"to": 20,
+"class": "P",
+"construct": "successor/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 21,
+"to": 26,
+"class": "P",
+"construct": "goal: B # = A ...",
+"rule": "rule 1: the problem's arithmetic relation, as a clpfd constraint (library(clpfd), listed under external mechanisms; rule 12)"
+},
+{
+"from": 27,
+"to": 27,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 28,
+"to": 38,
+"class": "P",
+"construct": "pairs/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 39,
+"to": 46,
+"class": "R",
+"construct": "call of pairs/3, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 47,
+"to": 47,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 48,
+"to": 58,
+"class": "R",
+"construct": "pairs/3 fact (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says)"
+},
+{
+"from": 59,
+"to": 77,
+"class": "R",
+"construct": "pairs/3 clause head (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says: O'Keefe idiom so that first-argument indexing keeps it deterministic)"
+},
+{
+"from": 78,
+"to": 85,
+"class": "R",
+"construct": "call of pairs/3, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 86,
+"to": 86,
+"class": "R",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 87,
+"to": 95,
+"class": "P",
+"construct": "arrival/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 96,
+"to": 104,
+"class": "P",
+"construct": "arrival/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 105,
+"to": 110,
+"class": "P",
+"construct": "goal reverse/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 111,
+"to": 111,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 112,
+"to": 120,
+"class": "P",
+"construct": "arrival/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 121,
+"to": 128,
+"class": "P",
+"construct": "goal odd_even/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 129,
+"to": 137,
+"class": "P",
+"construct": "goal append/3",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 138,
+"to": 138,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 139,
+"to": 150,
+"class": "P",
+"construct": "odd_even/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 151,
+"to": 167,
+"class": "P",
+"construct": "odd_even/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 168,
+"to": 175,
+"class": "P",
+"construct": "goal odd_even/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 176,
+"to": 176,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 177,
+"to": 182,
+"class": "P",
+"construct": "post/1 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 183,
+"to": 193,
+"class": "P",
+"construct": "post/1 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 194,
+"to": 199,
+"class": "P",
+"construct": "goal successor/2",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 200,
+"to": 204,
+"class": "P",
+"construct": "goal post/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 205,
+"to": 205,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 206,
+"to": 214,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 215,
+"to": 225,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 226,
+"to": 231,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 232,
+"to": 240,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 241,
+"to": 247,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 248,
+"to": 254,
+"class": "P",
+"construct": "goal pairs/2",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 255,
+"to": 263,
+"class": "P",
+"construct": "goal arrival/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 264,
+"to": 268,
+"class": "P",
+"construct": "goal post/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 269,
+"to": 269,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 270,
+"to": 280,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 281,
+"to": 289,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 290,
+"to": 296,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 297,
+"to": 306,
+"class": "P",
+"construct": "goal: J is ( N ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 307,
+"to": 315,
+"class": "P",
+"construct": "goal nth1/3",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 316,
+"to": 319,
+"class": "P",
+"construct": "goal: Xj = K",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 320,
+"to": 320,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 321,
+"to": 327,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"constraints/P16b.pl": [
+{
+"from": 0,
+"to": 8,
+"class": "P",
+"construct": ":- use_module(library(clpfd)): the library that gives #= its meaning",
+"rule": "rule 12 (library outside the core, counted as its tokens and listed under external mechanisms); P since the arithmetic relations it serves are the problem's (rule 1)"
+},
+{
+"from": 9,
+"to": 13,
+"class": "P",
+"construct": "constant x1_value/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 14,
+"to": 20,
+"class": "P",
+"construct": "successor/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 21,
+"to": 26,
+"class": "P",
+"construct": "goal: B # = A ...",
+"rule": "rule 1: the problem's arithmetic relation, as a clpfd constraint (library(clpfd), listed under external mechanisms; rule 12)"
+},
+{
+"from": 27,
+"to": 27,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 28,
+"to": 36,
+"class": "P",
+"construct": "contribution/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 37,
+"to": 81,
+"class": "P",
+"construct": "if-then-else on the case condition (the problem's \"if ... otherwise\" cases)",
+"rule": "rule 2 and rule 3 (case dispatch on the problem's condition is P); rule 10"
+},
+{
+"from": 82,
+"to": 82,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 83,
+"to": 93,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 94,
+"to": 106,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 107,
+"to": 112,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 113,
+"to": 118,
+"class": "P",
+"construct": "goal: M is N // ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 119,
+"to": 124,
+"class": "P",
+"construct": "goal: N1 is N + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 125,
+"to": 131,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 132,
+"to": 140,
+"class": "P",
+"construct": "goal contribution/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 141,
+"to": 149,
+"class": "P",
+"construct": "goal contribution/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 150,
+"to": 158,
+"class": "P",
+"construct": "goal contribution/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 159,
+"to": 167,
+"class": "P",
+"construct": "goal contribution/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 168,
+"to": 168,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 169,
+"to": 181,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 182,
+"to": 187,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 188,
+"to": 193,
+"class": "P",
+"construct": "goal: M is N // ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 194,
+"to": 199,
+"class": "P",
+"construct": "goal: I2 is M + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 200,
+"to": 207,
+"class": "P",
+"construct": "goal: I3 is 2 * ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 208,
+"to": 215,
+"class": "P",
+"construct": "goal: I4 is 3 * ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 216,
+"to": 223,
+"class": "P",
+"construct": "goal: I5 is 4 * ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 224,
+"to": 231,
+"class": "P",
+"construct": "goal: Xs = [ X1 ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 232,
+"to": 240,
+"class": "P",
+"construct": "goal nth1/3",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 241,
+"to": 249,
+"class": "P",
+"construct": "goal nth1/3",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 250,
+"to": 258,
+"class": "P",
+"construct": "goal nth1/3",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 259,
+"to": 267,
+"class": "P",
+"construct": "goal nth1/3",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 268,
+"to": 280,
+"class": "P",
+"construct": "goal: Total # = X1 ...",
+"rule": "rule 1: the problem's arithmetic relation, as a clpfd constraint (library(clpfd), listed under external mechanisms; rule 12)"
+},
+{
+"from": 281,
+"to": 281,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 282,
+"to": 294,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 295,
+"to": 303,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 304,
+"to": 311,
+"class": "P",
+"construct": "goal: Xs = [ X1 ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 312,
+"to": 315,
+"class": "P",
+"construct": "goal: X1 = K",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 316,
+"to": 316,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 317,
+"to": 323,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"constraints/P16c.pl": [
+{
+"from": 0,
+"to": 8,
+"class": "P",
+"construct": ":- use_module(library(clpfd)): the library that gives #= its meaning",
+"rule": "rule 12 (library outside the core, counted as its tokens and listed under external mechanisms); P since the arithmetic relations it serves are the problem's (rule 1)"
+},
+{
+"from": 9,
+"to": 13,
+"class": "P",
+"construct": "constant x1_value/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 14,
+"to": 18,
+"class": "P",
+"construct": "constant y1_value/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 19,
+"to": 25,
+"class": "P",
+"construct": "successor/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 26,
+"to": 31,
+"class": "P",
+"construct": "goal: B # = A ...",
+"rule": "rule 1: the problem's arithmetic relation, as a clpfd constraint (library(clpfd), listed under external mechanisms; rule 12)"
+},
+{
+"from": 32,
+"to": 32,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 33,
+"to": 41,
+"class": "P",
+"construct": "succ_chain/1 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 42,
+"to": 47,
+"class": "R",
+"construct": "call of succ_chain/2, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 48,
+"to": 48,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 49,
+"to": 56,
+"class": "R",
+"construct": "succ_chain/2 fact (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says)"
+},
+{
+"from": 57,
+"to": 67,
+"class": "R",
+"construct": "succ_chain/2 clause head (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says: O'Keefe idiom so that first-argument indexing keeps it deterministic)"
+},
+{
+"from": 68,
+"to": 73,
+"class": "P",
+"construct": "goal successor/2",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 74,
+"to": 80,
+"class": "R",
+"construct": "call of succ_chain/2, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 81,
+"to": 81,
+"class": "R",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 82,
+"to": 92,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 93,
+"to": 105,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 106,
+"to": 111,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 112,
+"to": 118,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 119,
+"to": 125,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 126,
+"to": 130,
+"class": "P",
+"construct": "goal succ_chain/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 131,
+"to": 135,
+"class": "P",
+"construct": "goal succ_chain/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 136,
+"to": 136,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 137,
+"to": 149,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 150,
+"to": 158,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 159,
+"to": 166,
+"class": "P",
+"construct": "goal: Xs = [ X1 ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 167,
+"to": 170,
+"class": "P",
+"construct": "goal: X1 = K",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 171,
+"to": 171,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 172,
+"to": 184,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 185,
+"to": 193,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 194,
+"to": 201,
+"class": "P",
+"construct": "goal: Ys = [ Y1 ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 202,
+"to": 205,
+"class": "P",
+"construct": "goal: Y1 = K",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 206,
+"to": 206,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 207,
+"to": 213,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"constraints/P16d.pl": [
+{
+"from": 0,
+"to": 8,
+"class": "P",
+"construct": ":- use_module(library(clpfd)): the library that gives #= its meaning",
+"rule": "rule 12 (library outside the core, counted as its tokens and listed under external mechanisms); P since the arithmetic relations it serves are the problem's (rule 1)"
+},
+{
+"from": 9,
+"to": 13,
+"class": "P",
+"construct": "constant x1_value/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 14,
+"to": 18,
+"class": "P",
+"construct": "constant xn_value/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 19,
+"to": 25,
+"class": "P",
+"construct": "successor/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 26,
+"to": 31,
+"class": "P",
+"construct": "goal: B # = A ...",
+"rule": "rule 1: the problem's arithmetic relation, as a clpfd constraint (library(clpfd), listed under external mechanisms; rule 12)"
+},
+{
+"from": 32,
+"to": 32,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 33,
+"to": 41,
+"class": "P",
+"construct": "succ_chain/1 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 42,
+"to": 47,
+"class": "R",
+"construct": "call of succ_chain/2, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 48,
+"to": 48,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 49,
+"to": 56,
+"class": "R",
+"construct": "succ_chain/2 fact (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says)"
+},
+{
+"from": 57,
+"to": 67,
+"class": "R",
+"construct": "succ_chain/2 clause head (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says: O'Keefe idiom so that first-argument indexing keeps it deterministic)"
+},
+{
+"from": 68,
+"to": 73,
+"class": "P",
+"construct": "goal successor/2",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 74,
+"to": 80,
+"class": "R",
+"construct": "call of succ_chain/2, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 81,
+"to": 81,
+"class": "R",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 82,
+"to": 92,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 93,
+"to": 105,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 106,
+"to": 111,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 112,
+"to": 118,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 119,
+"to": 125,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 126,
+"to": 130,
+"class": "P",
+"construct": "goal succ_chain/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 131,
+"to": 135,
+"class": "P",
+"construct": "goal succ_chain/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 136,
+"to": 136,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 137,
+"to": 149,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 150,
+"to": 158,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 159,
+"to": 166,
+"class": "P",
+"construct": "goal: Xs = [ X1 ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 167,
+"to": 170,
+"class": "P",
+"construct": "goal: X1 = K",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 171,
+"to": 171,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 172,
+"to": 184,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 185,
+"to": 193,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 194,
+"to": 200,
+"class": "P",
+"construct": "goal last/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 201,
+"to": 204,
+"class": "P",
+"construct": "goal: Xn = K",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 205,
+"to": 205,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 206,
+"to": 212,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"constraints/P16d2.pl": [
+{
+"from": 0,
+"to": 8,
+"class": "P",
+"construct": ":- use_module(library(clpfd)): the library that gives #= its meaning",
+"rule": "rule 12 (library outside the core, counted as its tokens and listed under external mechanisms); P since the arithmetic relations it serves are the problem's (rule 1)"
+},
+{
+"from": 9,
+"to": 15,
+"class": "P",
+"construct": "successor/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 16,
+"to": 21,
+"class": "P",
+"construct": "goal: B # = A ...",
+"rule": "rule 1: the problem's arithmetic relation, as a clpfd constraint (library(clpfd), listed under external mechanisms; rule 12)"
+},
+{
+"from": 22,
+"to": 22,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 23,
+"to": 31,
+"class": "P",
+"construct": "succ_chain/1 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 32,
+"to": 37,
+"class": "R",
+"construct": "call of succ_chain/2, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 38,
+"to": 38,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 39,
+"to": 46,
+"class": "R",
+"construct": "succ_chain/2 fact (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says)"
+},
+{
+"from": 47,
+"to": 57,
+"class": "R",
+"construct": "succ_chain/2 clause head (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says: O'Keefe idiom so that first-argument indexing keeps it deterministic)"
+},
+{
+"from": 58,
+"to": 63,
+"class": "P",
+"construct": "goal successor/2",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 64,
+"to": 70,
+"class": "R",
+"construct": "call of succ_chain/2, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 71,
+"to": 71,
+"class": "R",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 72,
+"to": 82,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 83,
+"to": 95,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 96,
+"to": 101,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 102,
+"to": 108,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 109,
+"to": 115,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 116,
+"to": 120,
+"class": "P",
+"construct": "goal succ_chain/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 121,
+"to": 125,
+"class": "P",
+"construct": "goal succ_chain/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 126,
+"to": 126,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 127,
+"to": 139,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 140,
+"to": 146,
+"class": "P",
+"construct": "goal: Xs = [ X1 ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 147,
+"to": 153,
+"class": "P",
+"construct": "goal last/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 154,
+"to": 157,
+"class": "P",
+"construct": "goal: Xn = X1",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 158,
+"to": 158,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 159,
+"to": 165,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"coroutines/P16a.pl": [
+{
+"from": 0,
+"to": 4,
+"class": "P",
+"construct": "constant xj_value/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 5,
+"to": 11,
+"class": "P",
+"construct": "successor/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 12,
+"to": 24,
+"class": "C",
+"construct": "when/2: the goal waits until its condition holds (the call and its condition)",
+"rule": "METRICS C: coroutine and freeze calls, delay declarations; rule 10"
+},
+{
+"from": 25,
+"to": 31,
+"class": "P",
+"construct": "goal successor_known/2",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 32,
+"to": 32,
+"class": "C",
+"construct": "when/2: the goal waits until its condition holds (closing)",
+"rule": "rule 10"
+},
+{
+"from": 33,
+"to": 33,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 34,
+"to": 40,
+"class": "P",
+"construct": "successor_known/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 41,
+"to": 44,
+"class": "C",
+"construct": "nonvar/1: mode test choosing the direction of the evaluation",
+"rule": "rule 1 and rule 2: a guard beyond the case's own head that only orders or avoids an instantiation error (C); by analogy rule 19 would call it R"
+},
+{
+"from": 45,
+"to": 46,
+"class": "C",
+"construct": "cut committing to the direction chosen by nonvar/1",
+"rule": "METRICS C (cuts); rule 2 (a red cut is C)"
+},
+{
+"from": 47,
+"to": 51,
+"class": "H",
+"construct": "h_count/1: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 52,
+"to": 57,
+"class": "P",
+"construct": "goal: B is A + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 58,
+"to": 58,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 59,
+"to": 65,
+"class": "P",
+"construct": "successor_known/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 66,
+"to": 69,
+"class": "H",
+"construct": "h_count/1: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 70,
+"to": 75,
+"class": "P",
+"construct": "goal: A is B - ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 76,
+"to": 76,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 77,
+"to": 87,
+"class": "P",
+"construct": "pairs/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 88,
+"to": 95,
+"class": "R",
+"construct": "call of pairs/3, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 96,
+"to": 96,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 97,
+"to": 107,
+"class": "R",
+"construct": "pairs/3 fact (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says)"
+},
+{
+"from": 108,
+"to": 126,
+"class": "R",
+"construct": "pairs/3 clause head (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says: O'Keefe idiom so that first-argument indexing keeps it deterministic)"
+},
+{
+"from": 127,
+"to": 134,
+"class": "R",
+"construct": "call of pairs/3, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 135,
+"to": 135,
+"class": "R",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 136,
+"to": 144,
+"class": "P",
+"construct": "arrival/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 145,
+"to": 153,
+"class": "P",
+"construct": "arrival/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 154,
+"to": 159,
+"class": "P",
+"construct": "goal reverse/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 160,
+"to": 160,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 161,
+"to": 169,
+"class": "P",
+"construct": "arrival/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 170,
+"to": 177,
+"class": "P",
+"construct": "goal odd_even/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 178,
+"to": 186,
+"class": "P",
+"construct": "goal append/3",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 187,
+"to": 187,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 188,
+"to": 199,
+"class": "P",
+"construct": "odd_even/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 200,
+"to": 216,
+"class": "P",
+"construct": "odd_even/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 217,
+"to": 224,
+"class": "P",
+"construct": "goal odd_even/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 225,
+"to": 225,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 226,
+"to": 231,
+"class": "P",
+"construct": "post/1 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 232,
+"to": 242,
+"class": "P",
+"construct": "post/1 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 243,
+"to": 248,
+"class": "P",
+"construct": "goal successor/2",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 249,
+"to": 253,
+"class": "P",
+"construct": "goal post/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 254,
+"to": 254,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 255,
+"to": 263,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 264,
+"to": 274,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 275,
+"to": 280,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 281,
+"to": 289,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 290,
+"to": 296,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 297,
+"to": 303,
+"class": "P",
+"construct": "goal pairs/2",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 304,
+"to": 312,
+"class": "P",
+"construct": "goal arrival/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 313,
+"to": 317,
+"class": "P",
+"construct": "goal post/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 318,
+"to": 318,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 319,
+"to": 329,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 330,
+"to": 338,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 339,
+"to": 345,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 346,
+"to": 355,
+"class": "P",
+"construct": "goal: J is ( N ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 356,
+"to": 364,
+"class": "P",
+"construct": "goal nth1/3",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 365,
+"to": 368,
+"class": "P",
+"construct": "goal: Xj = K",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 369,
+"to": 369,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 370,
+"to": 376,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"coroutines/P16b.pl": [
+{
+"from": 0,
+"to": 4,
+"class": "P",
+"construct": "constant x1_value/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 5,
+"to": 11,
+"class": "P",
+"construct": "successor/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 12,
+"to": 24,
+"class": "C",
+"construct": "when/2: the goal waits until its condition holds (the call and its condition)",
+"rule": "METRICS C: coroutine and freeze calls, delay declarations; rule 10"
+},
+{
+"from": 25,
+"to": 31,
+"class": "P",
+"construct": "goal successor_known/2",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 32,
+"to": 32,
+"class": "C",
+"construct": "when/2: the goal waits until its condition holds (closing)",
+"rule": "rule 10"
+},
+{
+"from": 33,
+"to": 33,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 34,
+"to": 40,
+"class": "P",
+"construct": "successor_known/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 41,
+"to": 44,
+"class": "C",
+"construct": "nonvar/1: mode test choosing the direction of the evaluation",
+"rule": "rule 1 and rule 2: a guard beyond the case's own head that only orders or avoids an instantiation error (C); by analogy rule 19 would call it R"
+},
+{
+"from": 45,
+"to": 46,
+"class": "C",
+"construct": "cut committing to the direction chosen by nonvar/1",
+"rule": "METRICS C (cuts); rule 2 (a red cut is C)"
+},
+{
+"from": 47,
+"to": 51,
+"class": "H",
+"construct": "h_count/1: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 52,
+"to": 57,
+"class": "P",
+"construct": "goal: B is A + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 58,
+"to": 58,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 59,
+"to": 65,
+"class": "P",
+"construct": "successor_known/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 66,
+"to": 69,
+"class": "H",
+"construct": "h_count/1: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 70,
+"to": 75,
+"class": "P",
+"construct": "goal: A is B - ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 76,
+"to": 76,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 77,
+"to": 85,
+"class": "P",
+"construct": "sum/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 86,
+"to": 118,
+"class": "C",
+"construct": "when/2: the goal waits until its condition holds (the call and its condition)",
+"rule": "METRICS C: coroutine and freeze calls, delay declarations; rule 10"
+},
+{
+"from": 119,
+"to": 127,
+"class": "P",
+"construct": "goal sum_known/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 128,
+"to": 128,
+"class": "C",
+"construct": "when/2: the goal waits until its condition holds (closing)",
+"rule": "rule 10"
+},
+{
+"from": 129,
+"to": 129,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 130,
+"to": 138,
+"class": "P",
+"construct": "sum_known/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 139,
+"to": 142,
+"class": "C",
+"construct": "nonvar/1: mode test choosing the direction of the evaluation",
+"rule": "rule 1 and rule 2: a guard beyond the case's own head that only orders or avoids an instantiation error (C); by analogy rule 19 would call it R"
+},
+{
+"from": 143,
+"to": 147,
+"class": "C",
+"construct": "nonvar/1: mode test choosing the direction of the evaluation",
+"rule": "rule 1 and rule 2: a guard beyond the case's own head that only orders or avoids an instantiation error (C); by analogy rule 19 would call it R"
+},
+{
+"from": 148,
+"to": 149,
+"class": "C",
+"construct": "cut committing to the direction chosen by nonvar/1",
+"rule": "METRICS C (cuts); rule 2 (a red cut is C)"
+},
+{
+"from": 150,
+"to": 155,
+"class": "P",
+"construct": "goal: C is A + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 156,
+"to": 156,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 157,
+"to": 165,
+"class": "P",
+"construct": "sum_known/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 166,
+"to": 169,
+"class": "C",
+"construct": "nonvar/1: mode test choosing the direction of the evaluation",
+"rule": "rule 1 and rule 2: a guard beyond the case's own head that only orders or avoids an instantiation error (C); by analogy rule 19 would call it R"
+},
+{
+"from": 170,
+"to": 171,
+"class": "C",
+"construct": "cut committing to the direction chosen by nonvar/1",
+"rule": "METRICS C (cuts); rule 2 (a red cut is C)"
+},
+{
+"from": 172,
+"to": 177,
+"class": "P",
+"construct": "goal: B is C - ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 178,
+"to": 178,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 179,
+"to": 187,
+"class": "P",
+"construct": "sum_known/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 188,
+"to": 192,
+"class": "P",
+"construct": "goal: A is C - ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 193,
+"to": 193,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 194,
+"to": 202,
+"class": "P",
+"construct": "contribution/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 203,
+"to": 247,
+"class": "P",
+"construct": "if-then-else on the case condition (the problem's \"if ... otherwise\" cases)",
+"rule": "rule 2 and rule 3 (case dispatch on the problem's condition is P); rule 10"
+},
+{
+"from": 248,
+"to": 248,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 249,
+"to": 259,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 260,
+"to": 272,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 273,
+"to": 278,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 279,
+"to": 284,
+"class": "P",
+"construct": "goal: M is N // ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 285,
+"to": 290,
+"class": "P",
+"construct": "goal: N1 is N + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 291,
+"to": 297,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 298,
+"to": 306,
+"class": "P",
+"construct": "goal contribution/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 307,
+"to": 315,
+"class": "P",
+"construct": "goal contribution/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 316,
+"to": 324,
+"class": "P",
+"construct": "goal contribution/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 325,
+"to": 333,
+"class": "P",
+"construct": "goal contribution/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 334,
+"to": 334,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 335,
+"to": 347,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 348,
+"to": 353,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 354,
+"to": 359,
+"class": "P",
+"construct": "goal: M is N // ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 360,
+"to": 365,
+"class": "P",
+"construct": "goal: I2 is M + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 366,
+"to": 373,
+"class": "P",
+"construct": "goal: I3 is 2 * ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 374,
+"to": 381,
+"class": "P",
+"construct": "goal: I4 is 3 * ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 382,
+"to": 389,
+"class": "P",
+"construct": "goal: I5 is 4 * ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 390,
+"to": 397,
+"class": "P",
+"construct": "goal: Xs = [ X1 ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 398,
+"to": 406,
+"class": "P",
+"construct": "goal nth1/3",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 407,
+"to": 415,
+"class": "P",
+"construct": "goal nth1/3",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 416,
+"to": 424,
+"class": "P",
+"construct": "goal nth1/3",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 425,
+"to": 433,
+"class": "P",
+"construct": "goal nth1/3",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 434,
+"to": 442,
+"class": "P",
+"construct": "goal sum/3: posing the relation",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 443,
+"to": 451,
+"class": "P",
+"construct": "goal sum/3: posing the relation",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 452,
+"to": 460,
+"class": "P",
+"construct": "goal sum/3: posing the relation",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 461,
+"to": 469,
+"class": "P",
+"construct": "goal sum/3: posing the relation",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 470,
+"to": 470,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 471,
+"to": 483,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 484,
+"to": 492,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 493,
+"to": 500,
+"class": "P",
+"construct": "goal: Xs = [ X1 ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 501,
+"to": 504,
+"class": "P",
+"construct": "goal: X1 = K",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 505,
+"to": 505,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 506,
+"to": 512,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"coroutines/P16c.pl": [
+{
+"from": 0,
+"to": 4,
+"class": "P",
+"construct": "constant x1_value/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 5,
+"to": 9,
+"class": "P",
+"construct": "constant y1_value/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 10,
+"to": 16,
+"class": "P",
+"construct": "successor/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 17,
+"to": 29,
+"class": "C",
+"construct": "when/2: the goal waits until its condition holds (the call and its condition)",
+"rule": "METRICS C: coroutine and freeze calls, delay declarations; rule 10"
+},
+{
+"from": 30,
+"to": 36,
+"class": "P",
+"construct": "goal successor_known/2",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 37,
+"to": 37,
+"class": "C",
+"construct": "when/2: the goal waits until its condition holds (closing)",
+"rule": "rule 10"
+},
+{
+"from": 38,
+"to": 38,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 39,
+"to": 45,
+"class": "P",
+"construct": "successor_known/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 46,
+"to": 49,
+"class": "C",
+"construct": "nonvar/1: mode test choosing the direction of the evaluation",
+"rule": "rule 1 and rule 2: a guard beyond the case's own head that only orders or avoids an instantiation error (C); by analogy rule 19 would call it R"
+},
+{
+"from": 50,
+"to": 51,
+"class": "C",
+"construct": "cut committing to the direction chosen by nonvar/1",
+"rule": "METRICS C (cuts); rule 2 (a red cut is C)"
+},
+{
+"from": 52,
+"to": 56,
+"class": "H",
+"construct": "h_count/1: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 57,
+"to": 62,
+"class": "P",
+"construct": "goal: B is A + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 63,
+"to": 63,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 64,
+"to": 70,
+"class": "P",
+"construct": "successor_known/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 71,
+"to": 74,
+"class": "H",
+"construct": "h_count/1: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 75,
+"to": 80,
+"class": "P",
+"construct": "goal: A is B - ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 81,
+"to": 81,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 82,
+"to": 90,
+"class": "P",
+"construct": "succ_chain/1 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 91,
+"to": 96,
+"class": "R",
+"construct": "call of succ_chain/2, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 97,
+"to": 97,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 98,
+"to": 105,
+"class": "R",
+"construct": "succ_chain/2 fact (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says)"
+},
+{
+"from": 106,
+"to": 116,
+"class": "R",
+"construct": "succ_chain/2 clause head (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says: O'Keefe idiom so that first-argument indexing keeps it deterministic)"
+},
+{
+"from": 117,
+"to": 122,
+"class": "P",
+"construct": "goal successor/2",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 123,
+"to": 129,
+"class": "R",
+"construct": "call of succ_chain/2, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 130,
+"to": 130,
+"class": "R",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 131,
+"to": 141,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 142,
+"to": 154,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 155,
+"to": 160,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 161,
+"to": 167,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 168,
+"to": 174,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 175,
+"to": 179,
+"class": "P",
+"construct": "goal succ_chain/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 180,
+"to": 184,
+"class": "P",
+"construct": "goal succ_chain/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 185,
+"to": 185,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 186,
+"to": 198,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 199,
+"to": 207,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 208,
+"to": 215,
+"class": "P",
+"construct": "goal: Xs = [ X1 ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 216,
+"to": 219,
+"class": "P",
+"construct": "goal: X1 = K",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 220,
+"to": 220,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 221,
+"to": 233,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 234,
+"to": 242,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 243,
+"to": 250,
+"class": "P",
+"construct": "goal: Ys = [ Y1 ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 251,
+"to": 254,
+"class": "P",
+"construct": "goal: Y1 = K",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 255,
+"to": 255,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 256,
+"to": 262,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"coroutines/P16d.pl": [
+{
+"from": 0,
+"to": 4,
+"class": "P",
+"construct": "constant x1_value/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 5,
+"to": 9,
+"class": "P",
+"construct": "constant xn_value/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 10,
+"to": 16,
+"class": "P",
+"construct": "successor/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 17,
+"to": 29,
+"class": "C",
+"construct": "when/2: the goal waits until its condition holds (the call and its condition)",
+"rule": "METRICS C: coroutine and freeze calls, delay declarations; rule 10"
+},
+{
+"from": 30,
+"to": 36,
+"class": "P",
+"construct": "goal successor_known/2",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 37,
+"to": 37,
+"class": "C",
+"construct": "when/2: the goal waits until its condition holds (closing)",
+"rule": "rule 10"
+},
+{
+"from": 38,
+"to": 38,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 39,
+"to": 45,
+"class": "P",
+"construct": "successor_known/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 46,
+"to": 49,
+"class": "C",
+"construct": "nonvar/1: mode test choosing the direction of the evaluation",
+"rule": "rule 1 and rule 2: a guard beyond the case's own head that only orders or avoids an instantiation error (C); by analogy rule 19 would call it R"
+},
+{
+"from": 50,
+"to": 51,
+"class": "C",
+"construct": "cut committing to the direction chosen by nonvar/1",
+"rule": "METRICS C (cuts); rule 2 (a red cut is C)"
+},
+{
+"from": 52,
+"to": 56,
+"class": "H",
+"construct": "h_count/1: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 57,
+"to": 62,
+"class": "P",
+"construct": "goal: B is A + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 63,
+"to": 63,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 64,
+"to": 70,
+"class": "P",
+"construct": "successor_known/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 71,
+"to": 74,
+"class": "H",
+"construct": "h_count/1: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 75,
+"to": 80,
+"class": "P",
+"construct": "goal: A is B - ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 81,
+"to": 81,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 82,
+"to": 90,
+"class": "P",
+"construct": "succ_chain/1 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 91,
+"to": 96,
+"class": "R",
+"construct": "call of succ_chain/2, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 97,
+"to": 97,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 98,
+"to": 105,
+"class": "R",
+"construct": "succ_chain/2 fact (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says)"
+},
+{
+"from": 106,
+"to": 116,
+"class": "R",
+"construct": "succ_chain/2 clause head (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says: O'Keefe idiom so that first-argument indexing keeps it deterministic)"
+},
+{
+"from": 117,
+"to": 122,
+"class": "P",
+"construct": "goal successor/2",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 123,
+"to": 129,
+"class": "R",
+"construct": "call of succ_chain/2, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 130,
+"to": 130,
+"class": "R",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 131,
+"to": 141,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 142,
+"to": 154,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 155,
+"to": 160,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 161,
+"to": 167,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 168,
+"to": 174,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 175,
+"to": 179,
+"class": "P",
+"construct": "goal succ_chain/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 180,
+"to": 184,
+"class": "P",
+"construct": "goal succ_chain/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 185,
+"to": 185,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 186,
+"to": 198,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 199,
+"to": 207,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 208,
+"to": 215,
+"class": "P",
+"construct": "goal: Xs = [ X1 ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 216,
+"to": 219,
+"class": "P",
+"construct": "goal: X1 = K",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 220,
+"to": 220,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 221,
+"to": 233,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 234,
+"to": 242,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 243,
+"to": 249,
+"class": "P",
+"construct": "goal last/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 250,
+"to": 253,
+"class": "P",
+"construct": "goal: Xn = K",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 254,
+"to": 254,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 255,
+"to": 261,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"coroutines/P16d2.pl": [
+{
+"from": 0,
+"to": 6,
+"class": "P",
+"construct": "successor/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 7,
+"to": 19,
+"class": "C",
+"construct": "when/2: the goal waits until its condition holds (the call and its condition)",
+"rule": "METRICS C: coroutine and freeze calls, delay declarations; rule 10"
+},
+{
+"from": 20,
+"to": 26,
+"class": "P",
+"construct": "goal successor_known/2",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 27,
+"to": 27,
+"class": "C",
+"construct": "when/2: the goal waits until its condition holds (closing)",
+"rule": "rule 10"
+},
+{
+"from": 28,
+"to": 28,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 29,
+"to": 35,
+"class": "P",
+"construct": "successor_known/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 36,
+"to": 39,
+"class": "C",
+"construct": "nonvar/1: mode test choosing the direction of the evaluation",
+"rule": "rule 1 and rule 2: a guard beyond the case's own head that only orders or avoids an instantiation error (C); by analogy rule 19 would call it R"
+},
+{
+"from": 40,
+"to": 41,
+"class": "C",
+"construct": "cut committing to the direction chosen by nonvar/1",
+"rule": "METRICS C (cuts); rule 2 (a red cut is C)"
+},
+{
+"from": 42,
+"to": 46,
+"class": "H",
+"construct": "h_count/1: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 47,
+"to": 52,
+"class": "P",
+"construct": "goal: B is A + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 53,
+"to": 53,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 54,
+"to": 60,
+"class": "P",
+"construct": "successor_known/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 61,
+"to": 64,
+"class": "H",
+"construct": "h_count/1: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 65,
+"to": 70,
+"class": "P",
+"construct": "goal: A is B - ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 71,
+"to": 71,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 72,
+"to": 80,
+"class": "P",
+"construct": "succ_chain/1 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 81,
+"to": 86,
+"class": "R",
+"construct": "call of succ_chain/2, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 87,
+"to": 87,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 88,
+"to": 95,
+"class": "R",
+"construct": "succ_chain/2 fact (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says)"
+},
+{
+"from": 96,
+"to": 106,
+"class": "R",
+"construct": "succ_chain/2 clause head (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says: O'Keefe idiom so that first-argument indexing keeps it deterministic)"
+},
+{
+"from": 107,
+"to": 112,
+"class": "P",
+"construct": "goal successor/2",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 113,
+"to": 119,
+"class": "R",
+"construct": "call of succ_chain/2, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 120,
+"to": 120,
+"class": "R",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 121,
+"to": 131,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 132,
+"to": 144,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 145,
+"to": 150,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 151,
+"to": 157,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 158,
+"to": 164,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 165,
+"to": 169,
+"class": "P",
+"construct": "goal succ_chain/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 170,
+"to": 174,
+"class": "P",
+"construct": "goal succ_chain/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 175,
+"to": 175,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 176,
+"to": 188,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 189,
+"to": 195,
+"class": "P",
+"construct": "goal: Xs = [ X1 ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 196,
+"to": 202,
+"class": "P",
+"construct": "goal last/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 203,
+"to": 206,
+"class": "P",
+"construct": "goal: Xn = X1",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 207,
+"to": 207,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 208,
+"to": 214,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"plain/P15a1.pl": [
+{
+"from": 0,
+"to": 8,
+"class": "P",
+"construct": "constant merge_first/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 9,
+"to": 17,
+"class": "P",
+"construct": "constant merge_second/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 18,
+"to": 27,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 28,
+"to": 45,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 46,
+"to": 62,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 63,
+"to": 67,
+"class": "P",
+"construct": "goal: B \\\\ = [ ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 68,
+"to": 76,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 77,
+"to": 77,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 78,
+"to": 94,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 95,
+"to": 99,
+"class": "P",
+"construct": "goal: A \\\\ = [ ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 100,
+"to": 108,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 109,
+"to": 109,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 110,
+"to": 118,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 119,
+"to": 129,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 130,
+"to": 138,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 139,
+"to": 148,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 149,
+"to": 157,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 158,
+"to": 158,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 159,
+"to": 165,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"plain/P15a2.pl": [
+{
+"from": 0,
+"to": 8,
+"class": "P",
+"construct": "constant merge_first/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 9,
+"to": 17,
+"class": "P",
+"construct": "constant merge_second/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 18,
+"to": 27,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 28,
+"to": 45,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 46,
+"to": 62,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 63,
+"to": 67,
+"class": "P",
+"construct": "goal: B \\\\ = [ ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 68,
+"to": 76,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 77,
+"to": 77,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 78,
+"to": 94,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 95,
+"to": 99,
+"class": "P",
+"construct": "goal: A \\\\ = [ ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 100,
+"to": 108,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 109,
+"to": 109,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 110,
+"to": 118,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 119,
+"to": 129,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 130,
+"to": 138,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 139,
+"to": 148,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 149,
+"to": 157,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 158,
+"to": 158,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 159,
+"to": 165,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"plain/P15b.pl": [
+{
+"from": 0,
+"to": 6,
+"class": "P",
+"construct": "constant merge_second/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 7,
+"to": 11,
+"class": "P",
+"construct": "constant position_of/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 12,
+"to": 20,
+"class": "P",
+"construct": "zeros/1 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 21,
+"to": 24,
+"class": "P",
+"construct": "goal zeros/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 25,
+"to": 25,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 26,
+"to": 35,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 36,
+"to": 53,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 54,
+"to": 70,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 71,
+"to": 75,
+"class": "P",
+"construct": "goal: B \\\\ = [ ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 76,
+"to": 84,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 85,
+"to": 85,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 86,
+"to": 102,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 103,
+"to": 107,
+"class": "P",
+"construct": "goal: A \\\\ = [ ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 108,
+"to": 116,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 117,
+"to": 117,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 118,
+"to": 130,
+"class": "P",
+"construct": "position/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 131,
+"to": 143,
+"class": "P",
+"construct": "position/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 144,
+"to": 147,
+"class": "P",
+"construct": "goal: H \\\\ = E",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 148,
+"to": 156,
+"class": "P",
+"construct": "goal position/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 157,
+"to": 162,
+"class": "P",
+"construct": "goal: I is J + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 163,
+"to": 163,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 164,
+"to": 176,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 177,
+"to": 191,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 192,
+"to": 200,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 201,
+"to": 210,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 211,
+"to": 215,
+"class": "P",
+"construct": "goal zeros/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 216,
+"to": 224,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 225,
+"to": 233,
+"class": "P",
+"construct": "goal position/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 234,
+"to": 234,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 235,
+"to": 241,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"plain/P15b2.pl": [
+{
+"from": 0,
+"to": 6,
+"class": "P",
+"construct": "constant merge_first/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 7,
+"to": 11,
+"class": "P",
+"construct": "constant position_of/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 12,
+"to": 20,
+"class": "P",
+"construct": "zeros/1 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 21,
+"to": 24,
+"class": "P",
+"construct": "goal zeros/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 25,
+"to": 25,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 26,
+"to": 35,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 36,
+"to": 53,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 54,
+"to": 70,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 71,
+"to": 75,
+"class": "P",
+"construct": "goal: B \\\\ = [ ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 76,
+"to": 84,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 85,
+"to": 85,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 86,
+"to": 102,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 103,
+"to": 107,
+"class": "P",
+"construct": "goal: A \\\\ = [ ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 108,
+"to": 116,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 117,
+"to": 117,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 118,
+"to": 130,
+"class": "P",
+"construct": "position/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 131,
+"to": 143,
+"class": "P",
+"construct": "position/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 144,
+"to": 147,
+"class": "P",
+"construct": "goal: H \\\\ = E",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 148,
+"to": 156,
+"class": "P",
+"construct": "goal position/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 157,
+"to": 162,
+"class": "P",
+"construct": "goal: I is J + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 163,
+"to": 163,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 164,
+"to": 176,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 177,
+"to": 191,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 192,
+"to": 200,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 201,
+"to": 210,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 211,
+"to": 215,
+"class": "P",
+"construct": "goal zeros/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 216,
+"to": 224,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 225,
+"to": 233,
+"class": "P",
+"construct": "goal position/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 234,
+"to": 234,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 235,
+"to": 241,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"plain/P16a.pl": [
+{
+"from": 0,
+"to": 4,
+"class": "P",
+"construct": "constant xj_value/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 5,
+"to": 11,
+"class": "P",
+"construct": "successor/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 12,
+"to": 15,
+"class": "C",
+"construct": "nonvar/1: mode test choosing the direction of the evaluation",
+"rule": "rule 1 and rule 2: a guard beyond the case's own head that only orders or avoids an instantiation error (C); by analogy rule 19 would call it R"
+},
+{
+"from": 16,
+"to": 17,
+"class": "C",
+"construct": "cut committing to the direction chosen by nonvar/1",
+"rule": "METRICS C (cuts); rule 2 (a red cut is C)"
+},
+{
+"from": 18,
+"to": 22,
+"class": "H",
+"construct": "h_count/1: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 23,
+"to": 28,
+"class": "P",
+"construct": "goal: B is A + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 29,
+"to": 29,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 30,
+"to": 36,
+"class": "P",
+"construct": "successor/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 37,
+"to": 40,
+"class": "H",
+"construct": "h_count/1: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 41,
+"to": 46,
+"class": "P",
+"construct": "goal: A is B - ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 47,
+"to": 47,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 48,
+"to": 58,
+"class": "P",
+"construct": "pairs/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 59,
+"to": 66,
+"class": "R",
+"construct": "call of pairs/3, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 67,
+"to": 67,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 68,
+"to": 78,
+"class": "R",
+"construct": "pairs/3 fact (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says)"
+},
+{
+"from": 79,
+"to": 97,
+"class": "R",
+"construct": "pairs/3 clause head (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says: O'Keefe idiom so that first-argument indexing keeps it deterministic)"
+},
+{
+"from": 98,
+"to": 105,
+"class": "R",
+"construct": "call of pairs/3, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 106,
+"to": 106,
+"class": "R",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 107,
+"to": 115,
+"class": "P",
+"construct": "arrival/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 116,
+"to": 124,
+"class": "P",
+"construct": "arrival/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 125,
+"to": 130,
+"class": "P",
+"construct": "goal reverse/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 131,
+"to": 131,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 132,
+"to": 140,
+"class": "P",
+"construct": "arrival/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 141,
+"to": 148,
+"class": "P",
+"construct": "goal odd_even/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 149,
+"to": 157,
+"class": "P",
+"construct": "goal append/3",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 158,
+"to": 158,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 159,
+"to": 170,
+"class": "P",
+"construct": "odd_even/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 171,
+"to": 187,
+"class": "P",
+"construct": "odd_even/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 188,
+"to": 195,
+"class": "P",
+"construct": "goal odd_even/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 196,
+"to": 196,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 197,
+"to": 202,
+"class": "P",
+"construct": "post/1 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 203,
+"to": 213,
+"class": "P",
+"construct": "post/1 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 214,
+"to": 219,
+"class": "P",
+"construct": "goal successor/2",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 220,
+"to": 224,
+"class": "P",
+"construct": "goal post/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 225,
+"to": 225,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 226,
+"to": 234,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 235,
+"to": 245,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 246,
+"to": 251,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 252,
+"to": 260,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 261,
+"to": 267,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 268,
+"to": 274,
+"class": "P",
+"construct": "goal pairs/2",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 275,
+"to": 283,
+"class": "P",
+"construct": "goal arrival/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 284,
+"to": 288,
+"class": "P",
+"construct": "goal post/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 289,
+"to": 289,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 290,
+"to": 300,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 301,
+"to": 309,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 310,
+"to": 316,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 317,
+"to": 326,
+"class": "P",
+"construct": "goal: J is ( N ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 327,
+"to": 335,
+"class": "P",
+"construct": "goal nth1/3",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 336,
+"to": 339,
+"class": "P",
+"construct": "goal: Xj = K",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 340,
+"to": 340,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 341,
+"to": 347,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"plain/P16b.pl": [
+{
+"from": 0,
+"to": 4,
+"class": "P",
+"construct": "constant x1_value/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 5,
+"to": 11,
+"class": "P",
+"construct": "successor/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 12,
+"to": 15,
+"class": "C",
+"construct": "nonvar/1: mode test choosing the direction of the evaluation",
+"rule": "rule 1 and rule 2: a guard beyond the case's own head that only orders or avoids an instantiation error (C); by analogy rule 19 would call it R"
+},
+{
+"from": 16,
+"to": 17,
+"class": "C",
+"construct": "cut committing to the direction chosen by nonvar/1",
+"rule": "METRICS C (cuts); rule 2 (a red cut is C)"
+},
+{
+"from": 18,
+"to": 22,
+"class": "H",
+"construct": "h_count/1: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 23,
+"to": 28,
+"class": "P",
+"construct": "goal: B is A + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 29,
+"to": 29,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 30,
+"to": 36,
+"class": "P",
+"construct": "successor/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 37,
+"to": 40,
+"class": "H",
+"construct": "h_count/1: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 41,
+"to": 46,
+"class": "P",
+"construct": "goal: A is B - ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 47,
+"to": 47,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 48,
+"to": 56,
+"class": "P",
+"construct": "sum/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 57,
+"to": 60,
+"class": "C",
+"construct": "nonvar/1: mode test choosing the direction of the evaluation",
+"rule": "rule 1 and rule 2: a guard beyond the case's own head that only orders or avoids an instantiation error (C); by analogy rule 19 would call it R"
+},
+{
+"from": 61,
+"to": 65,
+"class": "C",
+"construct": "nonvar/1: mode test choosing the direction of the evaluation",
+"rule": "rule 1 and rule 2: a guard beyond the case's own head that only orders or avoids an instantiation error (C); by analogy rule 19 would call it R"
+},
+{
+"from": 66,
+"to": 67,
+"class": "C",
+"construct": "cut committing to the direction chosen by nonvar/1",
+"rule": "METRICS C (cuts); rule 2 (a red cut is C)"
+},
+{
+"from": 68,
+"to": 73,
+"class": "P",
+"construct": "goal: C is A + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 74,
+"to": 74,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 75,
+"to": 83,
+"class": "P",
+"construct": "sum/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 84,
+"to": 87,
+"class": "C",
+"construct": "nonvar/1: mode test choosing the direction of the evaluation",
+"rule": "rule 1 and rule 2: a guard beyond the case's own head that only orders or avoids an instantiation error (C); by analogy rule 19 would call it R"
+},
+{
+"from": 88,
+"to": 89,
+"class": "C",
+"construct": "cut committing to the direction chosen by nonvar/1",
+"rule": "METRICS C (cuts); rule 2 (a red cut is C)"
+},
+{
+"from": 90,
+"to": 95,
+"class": "P",
+"construct": "goal: B is C - ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 96,
+"to": 96,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 97,
+"to": 105,
+"class": "P",
+"construct": "sum/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 106,
+"to": 110,
+"class": "P",
+"construct": "goal: A is C - ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 111,
+"to": 111,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 112,
+"to": 120,
+"class": "P",
+"construct": "contribution/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 121,
+"to": 165,
+"class": "P",
+"construct": "if-then-else on the case condition (the problem's \"if ... otherwise\" cases)",
+"rule": "rule 2 and rule 3 (case dispatch on the problem's condition is P); rule 10"
+},
+{
+"from": 166,
+"to": 166,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 167,
+"to": 177,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 178,
+"to": 190,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 191,
+"to": 196,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 197,
+"to": 202,
+"class": "P",
+"construct": "goal: M is N // ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 203,
+"to": 208,
+"class": "P",
+"construct": "goal: N1 is N + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 209,
+"to": 215,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 216,
+"to": 224,
+"class": "P",
+"construct": "goal contribution/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 225,
+"to": 233,
+"class": "P",
+"construct": "goal contribution/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 234,
+"to": 242,
+"class": "P",
+"construct": "goal contribution/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 243,
+"to": 251,
+"class": "P",
+"construct": "goal contribution/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 252,
+"to": 252,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 253,
+"to": 265,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 266,
+"to": 271,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 272,
+"to": 277,
+"class": "P",
+"construct": "goal: M is N // ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 278,
+"to": 283,
+"class": "P",
+"construct": "goal: I2 is M + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 284,
+"to": 291,
+"class": "P",
+"construct": "goal: I3 is 2 * ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 292,
+"to": 299,
+"class": "P",
+"construct": "goal: I4 is 3 * ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 300,
+"to": 307,
+"class": "P",
+"construct": "goal: I5 is 4 * ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 308,
+"to": 315,
+"class": "P",
+"construct": "goal: Xs = [ X1 ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 316,
+"to": 324,
+"class": "P",
+"construct": "goal nth1/3",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 325,
+"to": 333,
+"class": "P",
+"construct": "goal nth1/3",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 334,
+"to": 342,
+"class": "P",
+"construct": "goal nth1/3",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 343,
+"to": 351,
+"class": "P",
+"construct": "goal nth1/3",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 352,
+"to": 360,
+"class": "P",
+"construct": "goal sum/3: posing the relation",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 361,
+"to": 369,
+"class": "P",
+"construct": "goal sum/3: posing the relation",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 370,
+"to": 378,
+"class": "P",
+"construct": "goal sum/3: posing the relation",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 379,
+"to": 387,
+"class": "P",
+"construct": "goal sum/3: posing the relation",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 388,
+"to": 388,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 389,
+"to": 401,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 402,
+"to": 410,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 411,
+"to": 418,
+"class": "P",
+"construct": "goal: Xs = [ X1 ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 419,
+"to": 422,
+"class": "P",
+"construct": "goal: X1 = K",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 423,
+"to": 423,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 424,
+"to": 430,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"plain/P16c.pl": [
+{
+"from": 0,
+"to": 4,
+"class": "P",
+"construct": "constant x1_value/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 5,
+"to": 9,
+"class": "P",
+"construct": "constant y1_value/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 10,
+"to": 16,
+"class": "P",
+"construct": "successor/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 17,
+"to": 20,
+"class": "C",
+"construct": "nonvar/1: mode test choosing the direction of the evaluation",
+"rule": "rule 1 and rule 2: a guard beyond the case's own head that only orders or avoids an instantiation error (C); by analogy rule 19 would call it R"
+},
+{
+"from": 21,
+"to": 22,
+"class": "C",
+"construct": "cut committing to the direction chosen by nonvar/1",
+"rule": "METRICS C (cuts); rule 2 (a red cut is C)"
+},
+{
+"from": 23,
+"to": 27,
+"class": "H",
+"construct": "h_count/1: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 28,
+"to": 33,
+"class": "P",
+"construct": "goal: B is A + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 34,
+"to": 34,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 35,
+"to": 41,
+"class": "P",
+"construct": "successor/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 42,
+"to": 45,
+"class": "H",
+"construct": "h_count/1: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 46,
+"to": 51,
+"class": "P",
+"construct": "goal: A is B - ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 52,
+"to": 52,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 53,
+"to": 61,
+"class": "P",
+"construct": "succ_chain/1 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 62,
+"to": 67,
+"class": "R",
+"construct": "call of succ_chain/2, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 68,
+"to": 68,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 69,
+"to": 76,
+"class": "R",
+"construct": "succ_chain/2 fact (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says)"
+},
+{
+"from": 77,
+"to": 87,
+"class": "R",
+"construct": "succ_chain/2 clause head (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says: O'Keefe idiom so that first-argument indexing keeps it deterministic)"
+},
+{
+"from": 88,
+"to": 93,
+"class": "P",
+"construct": "goal successor/2",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 94,
+"to": 100,
+"class": "R",
+"construct": "call of succ_chain/2, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 101,
+"to": 101,
+"class": "R",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 102,
+"to": 112,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 113,
+"to": 125,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 126,
+"to": 131,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 132,
+"to": 138,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 139,
+"to": 145,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 146,
+"to": 150,
+"class": "P",
+"construct": "goal succ_chain/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 151,
+"to": 155,
+"class": "P",
+"construct": "goal succ_chain/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 156,
+"to": 156,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 157,
+"to": 169,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 170,
+"to": 178,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 179,
+"to": 186,
+"class": "P",
+"construct": "goal: Xs = [ X1 ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 187,
+"to": 190,
+"class": "P",
+"construct": "goal: X1 = K",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 191,
+"to": 191,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 192,
+"to": 204,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 205,
+"to": 213,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 214,
+"to": 221,
+"class": "P",
+"construct": "goal: Ys = [ Y1 ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 222,
+"to": 225,
+"class": "P",
+"construct": "goal: Y1 = K",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 226,
+"to": 226,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 227,
+"to": 233,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"plain/P16d.pl": [
+{
+"from": 0,
+"to": 4,
+"class": "P",
+"construct": "constant x1_value/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 5,
+"to": 9,
+"class": "P",
+"construct": "constant xn_value/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 10,
+"to": 16,
+"class": "P",
+"construct": "successor/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 17,
+"to": 20,
+"class": "C",
+"construct": "nonvar/1: mode test choosing the direction of the evaluation",
+"rule": "rule 1 and rule 2: a guard beyond the case's own head that only orders or avoids an instantiation error (C); by analogy rule 19 would call it R"
+},
+{
+"from": 21,
+"to": 22,
+"class": "C",
+"construct": "cut committing to the direction chosen by nonvar/1",
+"rule": "METRICS C (cuts); rule 2 (a red cut is C)"
+},
+{
+"from": 23,
+"to": 27,
+"class": "H",
+"construct": "h_count/1: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 28,
+"to": 33,
+"class": "P",
+"construct": "goal: B is A + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 34,
+"to": 34,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 35,
+"to": 41,
+"class": "P",
+"construct": "successor/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 42,
+"to": 45,
+"class": "H",
+"construct": "h_count/1: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 46,
+"to": 51,
+"class": "P",
+"construct": "goal: A is B - ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 52,
+"to": 52,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 53,
+"to": 61,
+"class": "P",
+"construct": "succ_chain/1 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 62,
+"to": 67,
+"class": "R",
+"construct": "call of succ_chain/2, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 68,
+"to": 68,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 69,
+"to": 76,
+"class": "R",
+"construct": "succ_chain/2 fact (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says)"
+},
+{
+"from": 77,
+"to": 87,
+"class": "R",
+"construct": "succ_chain/2 clause head (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says: O'Keefe idiom so that first-argument indexing keeps it deterministic)"
+},
+{
+"from": 88,
+"to": 93,
+"class": "P",
+"construct": "goal successor/2",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 94,
+"to": 100,
+"class": "R",
+"construct": "call of succ_chain/2, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 101,
+"to": 101,
+"class": "R",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 102,
+"to": 112,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 113,
+"to": 125,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 126,
+"to": 131,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 132,
+"to": 138,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 139,
+"to": 145,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 146,
+"to": 150,
+"class": "P",
+"construct": "goal succ_chain/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 151,
+"to": 155,
+"class": "P",
+"construct": "goal succ_chain/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 156,
+"to": 156,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 157,
+"to": 169,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 170,
+"to": 178,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 179,
+"to": 186,
+"class": "P",
+"construct": "goal: Xs = [ X1 ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 187,
+"to": 190,
+"class": "P",
+"construct": "goal: X1 = K",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 191,
+"to": 191,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 192,
+"to": 204,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 205,
+"to": 213,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 214,
+"to": 220,
+"class": "P",
+"construct": "goal last/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 221,
+"to": 224,
+"class": "P",
+"construct": "goal: Xn = K",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 225,
+"to": 225,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 226,
+"to": 232,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"plain/P16d2.pl": [
+{
+"from": 0,
+"to": 6,
+"class": "P",
+"construct": "successor/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 7,
+"to": 10,
+"class": "C",
+"construct": "nonvar/1: mode test choosing the direction of the evaluation",
+"rule": "rule 1 and rule 2: a guard beyond the case's own head that only orders or avoids an instantiation error (C); by analogy rule 19 would call it R"
+},
+{
+"from": 11,
+"to": 12,
+"class": "C",
+"construct": "cut committing to the direction chosen by nonvar/1",
+"rule": "METRICS C (cuts); rule 2 (a red cut is C)"
+},
+{
+"from": 13,
+"to": 17,
+"class": "H",
+"construct": "h_count/1: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 18,
+"to": 23,
+"class": "P",
+"construct": "goal: B is A + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 24,
+"to": 24,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 25,
+"to": 31,
+"class": "P",
+"construct": "successor/2 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 32,
+"to": 35,
+"class": "H",
+"construct": "h_count/1: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 36,
+"to": 41,
+"class": "P",
+"construct": "goal: A is B - ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 42,
+"to": 42,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 43,
+"to": 51,
+"class": "P",
+"construct": "succ_chain/1 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 52,
+"to": 57,
+"class": "R",
+"construct": "call of succ_chain/2, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 58,
+"to": 58,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 59,
+"to": 66,
+"class": "R",
+"construct": "succ_chain/2 fact (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says)"
+},
+{
+"from": 67,
+"to": 77,
+"class": "R",
+"construct": "succ_chain/2 clause head (definition with the carried previous element)",
+"rule": "rule 5 (extra argument added for determinism, as the program says: O'Keefe idiom so that first-argument indexing keeps it deterministic)"
+},
+{
+"from": 78,
+"to": 83,
+"class": "P",
+"construct": "goal successor/2",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 84,
+"to": 90,
+"class": "R",
+"construct": "call of succ_chain/2, the definition with the carried previous element",
+"rule": "rule 5 (an extra argument added for determinism/efficiency is R)"
+},
+{
+"from": 91,
+"to": 91,
+"class": "R",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 92,
+"to": 102,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 103,
+"to": 115,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 116,
+"to": 121,
+"class": "H",
+"construct": "h_param/2: harness call",
+"rule": "harness README 12 (H predicates); METRICS H"
+},
+{
+"from": 122,
+"to": 128,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 129,
+"to": 135,
+"class": "P",
+"construct": "goal length/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 136,
+"to": 140,
+"class": "P",
+"construct": "goal succ_chain/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 141,
+"to": 145,
+"class": "P",
+"construct": "goal succ_chain/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 146,
+"to": 146,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 147,
+"to": 159,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 160,
+"to": 166,
+"class": "P",
+"construct": "goal: Xs = [ X1 ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 167,
+"to": 173,
+"class": "P",
+"construct": "goal last/2",
+"rule": "rule 1 (P: the problem's relation, information or query); rule 9/12: built-in of library(lists), listed under external mechanisms"
+},
+{
+"from": 174,
+"to": 177,
+"class": "P",
+"construct": "goal: Xn = X1",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 178,
+"to": 178,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 179,
+"to": 185,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"tabling/P15a1.pl": [
+{
+"from": 0,
+"to": 8,
+"class": "P",
+"construct": "constant merge_first/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 9,
+"to": 17,
+"class": "P",
+"construct": "constant merge_second/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 18,
+"to": 23,
+"class": "C",
+"construct": ":- table directive",
+"rule": "METRICS C (tabling declarations)"
+},
+{
+"from": 24,
+"to": 33,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 34,
+"to": 51,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 52,
+"to": 68,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 69,
+"to": 73,
+"class": "P",
+"construct": "goal: B \\\\ = [ ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 74,
+"to": 82,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 83,
+"to": 83,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 84,
+"to": 100,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 101,
+"to": 105,
+"class": "P",
+"construct": "goal: A \\\\ = [ ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 106,
+"to": 114,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 115,
+"to": 115,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 116,
+"to": 124,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 125,
+"to": 135,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 136,
+"to": 144,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 145,
+"to": 154,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 155,
+"to": 163,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 164,
+"to": 164,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 165,
+"to": 171,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"tabling/P15a2.pl": [
+{
+"from": 0,
+"to": 8,
+"class": "P",
+"construct": "constant merge_first/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 9,
+"to": 17,
+"class": "P",
+"construct": "constant merge_second/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 18,
+"to": 23,
+"class": "C",
+"construct": ":- table directive",
+"rule": "METRICS C (tabling declarations)"
+},
+{
+"from": 24,
+"to": 33,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 34,
+"to": 51,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 52,
+"to": 68,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 69,
+"to": 73,
+"class": "P",
+"construct": "goal: B \\\\ = [ ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 74,
+"to": 82,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 83,
+"to": 83,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 84,
+"to": 100,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 101,
+"to": 105,
+"class": "P",
+"construct": "goal: A \\\\ = [ ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 106,
+"to": 114,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 115,
+"to": 115,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 116,
+"to": 124,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 125,
+"to": 135,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 136,
+"to": 144,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 145,
+"to": 154,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 155,
+"to": 163,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 164,
+"to": 164,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 165,
+"to": 171,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"tabling/P15b.pl": [
+{
+"from": 0,
+"to": 6,
+"class": "P",
+"construct": "constant merge_second/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 7,
+"to": 11,
+"class": "P",
+"construct": "constant position_of/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 12,
+"to": 25,
+"class": "C",
+"construct": ":- table directive",
+"rule": "METRICS C (tabling declarations)"
+},
+{
+"from": 26,
+"to": 34,
+"class": "P",
+"construct": "zeros/1 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 35,
+"to": 38,
+"class": "P",
+"construct": "goal zeros/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 39,
+"to": 39,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 40,
+"to": 49,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 50,
+"to": 67,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 68,
+"to": 84,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 85,
+"to": 89,
+"class": "P",
+"construct": "goal: B \\\\ = [ ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 90,
+"to": 98,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 99,
+"to": 99,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 100,
+"to": 116,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 117,
+"to": 121,
+"class": "P",
+"construct": "goal: A \\\\ = [ ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 122,
+"to": 130,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 131,
+"to": 131,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 132,
+"to": 144,
+"class": "P",
+"construct": "position/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 145,
+"to": 157,
+"class": "P",
+"construct": "position/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 158,
+"to": 161,
+"class": "P",
+"construct": "goal: H \\\\ = E",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 162,
+"to": 170,
+"class": "P",
+"construct": "goal position/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 171,
+"to": 176,
+"class": "P",
+"construct": "goal: I is J + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 177,
+"to": 177,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 178,
+"to": 190,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 191,
+"to": 205,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 206,
+"to": 214,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 215,
+"to": 224,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 225,
+"to": 229,
+"class": "P",
+"construct": "goal zeros/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 230,
+"to": 238,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 239,
+"to": 247,
+"class": "P",
+"construct": "goal position/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 248,
+"to": 248,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 249,
+"to": 255,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"tabling/P15b2.pl": [
+{
+"from": 0,
+"to": 6,
+"class": "P",
+"construct": "constant merge_first/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 7,
+"to": 11,
+"class": "P",
+"construct": "constant position_of/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 12,
+"to": 25,
+"class": "C",
+"construct": ":- table directive",
+"rule": "METRICS C (tabling declarations)"
+},
+{
+"from": 26,
+"to": 34,
+"class": "P",
+"construct": "zeros/1 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 35,
+"to": 38,
+"class": "P",
+"construct": "goal zeros/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 39,
+"to": 39,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 40,
+"to": 49,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 50,
+"to": 67,
+"class": "P",
+"construct": "merge/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 68,
+"to": 84,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 85,
+"to": 89,
+"class": "P",
+"construct": "goal: B \\\\ = [ ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 90,
+"to": 98,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 99,
+"to": 99,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 100,
+"to": 116,
+"class": "P",
+"construct": "merge/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 117,
+"to": 121,
+"class": "P",
+"construct": "goal: A \\\\ = [ ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 122,
+"to": 130,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 131,
+"to": 131,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 132,
+"to": 144,
+"class": "P",
+"construct": "position/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 145,
+"to": 157,
+"class": "P",
+"construct": "position/3 clause head",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information"
+},
+{
+"from": 158,
+"to": 161,
+"class": "P",
+"construct": "goal: H \\\\ = E",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 162,
+"to": 170,
+"class": "P",
+"construct": "goal position/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 171,
+"to": 176,
+"class": "P",
+"construct": "goal: I is J + ...",
+"rule": "rule 1 (equality/arithmetic connective of the problem, P); rule 8 (evaluation in the direction used)"
+},
+{
+"from": 177,
+"to": 177,
+"class": "P",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 178,
+"to": 190,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 191,
+"to": 205,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 206,
+"to": 214,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 215,
+"to": 224,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 225,
+"to": 229,
+"class": "P",
+"construct": "goal zeros/1",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 230,
+"to": 238,
+"class": "P",
+"construct": "goal merge/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 239,
+"to": 247,
+"class": "P",
+"construct": "goal position/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 248,
+"to": 248,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 249,
+"to": 255,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"tabling/P15c-once.pl": [
+{
+"from": 0,
+"to": 4,
+"class": "P",
+"construct": "constant first_request/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 5,
+"to": 9,
+"class": "P",
+"construct": "constant second_request/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 10,
+"to": 15,
+"class": "C",
+"construct": ":- table directive",
+"rule": "METRICS C (tabling declarations)"
+},
+{
+"from": 16,
+"to": 24,
+"class": "P",
+"construct": "grant/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 25,
+"to": 33,
+"class": "P",
+"construct": "grant/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 34,
+"to": 42,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 43,
+"to": 53,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 54,
+"to": 62,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 63,
+"to": 72,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 73,
+"to": 75,
+"class": "C",
+"construct": "once/1: commitment to the first solution of the goal inside",
+"rule": "METRICS C (commitment beyond the definition, rule 2); rule 10 for the goal inside"
+},
+{
+"from": 76,
+"to": 83,
+"class": "P",
+"construct": "goal grant/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 84,
+"to": 84,
+"class": "C",
+"construct": "once/1: closing",
+"rule": "rule 10"
+},
+{
+"from": 85,
+"to": 85,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 86,
+"to": 92,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+],
+"tabling/P15c.pl": [
+{
+"from": 0,
+"to": 4,
+"class": "P",
+"construct": "constant first_request/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 5,
+"to": 9,
+"class": "P",
+"construct": "constant second_request/1 (this stage's information)",
+"rule": "METRICS P (the information of each stage); harness README 2.5"
+},
+{
+"from": 10,
+"to": 15,
+"class": "C",
+"construct": ":- table directive",
+"rule": "METRICS C (tabling declarations)"
+},
+{
+"from": 16,
+"to": 24,
+"class": "P",
+"construct": "grant/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 25,
+"to": 33,
+"class": "P",
+"construct": "grant/3 fact",
+"rule": "rule 1 / rule 3: transcription of the problem's definition or of the stage's information (rule 6: a set of facts the problem states)"
+},
+{
+"from": 34,
+"to": 42,
+"class": "H",
+"construct": "unknowns/2 fact",
+"rule": "harness README 12 (the whole of each unknowns/2 fact is H)"
+},
+{
+"from": 43,
+"to": 53,
+"class": "H",
+"construct": "stage/3 clause head with :-",
+"rule": "harness README 12 (heads of stage/3 and query/2, with their :-)"
+},
+{
+"from": 54,
+"to": 62,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 63,
+"to": 72,
+"class": "P",
+"construct": "memberchk/2 reading this stage's constant (the stage's information)",
+"rule": "rule 1 (removing it changes the solutions); rule 9 (memberchk/2 built-in, library(lists), listed)"
+},
+{
+"from": 73,
+"to": 81,
+"class": "P",
+"construct": "goal grant/3",
+"rule": "rule 1 (P: the problem's relation, information or query)"
+},
+{
+"from": 82,
+"to": 82,
+"class": "H",
+"construct": "clause terminator (takes the class of the clause)",
+"rule": "rule 10 (the tokens that close a construct take its class)"
+},
+{
+"from": 83,
+"to": 89,
+"class": "H",
+"construct": "query/2 fact",
+"rule": "harness README 12 (query/2 clause: head, H)"
+}
+]
+}

@@ -1,0 +1,469 @@
+### absys/P14/raw/P14a.behaviour.20261128T110352Z.json | programs/absys/absys/P14a.ab1 | mode behaviour | complete True | notes None
+ S1 att1 posed=fresh/first-stage cab=False wall=0.262 cpu=None rss=None exit={'status': None, 'signal': None} safety=False/none
+   comp main states ['suspended'] | a derivation prints suspended processes | err None
+    query q cap 20 ended exhausted nans 1 ans0 {'index': 1, 'verbatim': "  derivation #2 (hibernating)\n    procedures  run\n    ms = ['inc'&t1]\n    t1 = u₁   (suspended: t1 = u₁)\n    suspended   t1 = u₁;  run(u₁, 1)  (waits for its key: u₁)\n"}
+    steps stage None restated None restart None to_end None budget_exh False rep None
+    alts bnd 1 atbud None peak None
+    susp bnd 2 peak None items {'susp_equations': 1, 'susp_applications': 1, 'susp_relations': 0, 'susp_negations': 0}
+   obs bindings {'r1': '#2: r1 does not occur\n', 'r2': '#2: r2 does not occur\n'}
+   raw 1 derivation:
+  derivation #2 (hibernating)
+    procedures  run
+    ms = ['inc'&t1]
+    t1 = u₁   (suspended: t1 = u₁)
+    suspended   t1 = u₁;  run(u₁, 1)  (waits for its key: u₁)
+#2: r1 does not occur
+#2: r2 does not occur
+
+ S2 att1 posed=incremental/configuration cab=False wall=0.008 cpu=None rss=None exit={'status': None, 'signal': None} safety=False/none
+   comp main states ['suspended'] | a derivation prints suspended processes | err None
+    query q cap 20 ended exhausted nans 1 ans0 {'index': 1, 'verbatim': "  derivation #5 (hibernating)\n    procedures  run\n    ms = ['inc';'inc'&t2]\n    t1 = ['inc'&t2]\n    t2 = u₂   (suspended: t2 = u₂)\n    suspended   t2 = u₂;  run(u₂, 2)  (waits for its key: u₂)\n"}
+    steps stage None restated None restart None to_end None budget_exh False rep None
+    alts bnd 1 atbud None peak None
+    susp bnd 2 peak None items {'susp_equations': 1, 'susp_applications': 1, 'susp_relations': 0, 'susp_negations': 0}
+   obs bindings {'r1': '#5: r1 does not occur\n', 'r2': '#5: r2 does not occur\n'}
+   raw 1 derivation:
+  derivation #5 (hibernating)
+    procedures  run
+    ms = ['inc';'inc'&t2]
+    t1 = ['inc'&t2]
+    t2 = u₂   (suspended: t2 = u₂)
+    suspended   t2 = u₂;  run(u₂, 2)  (waits for its key: u₂)
+#5: r1 does not occur
+#5: r2 does not occur
+
+ S3 att1 posed=incremental/configuration cab=False wall=0.01 cpu=None rss=None exit={'status': None, 'signal': None} safety=False/none
+   comp main states ['suspended'] | a derivation prints suspended processes | err None
+    query q cap 20 ended exhausted nans 1 ans0 {'index': 1, 'verbatim': "  derivation #9 (hibernating)\n    procedures  run\n    ms = ['inc';'inc';['read';2]&t3]\n    t1 = ['inc';['read';2]&t3]\n    t2 = [['read';2]&t3]\n    r1 = 2\n    t3 = w₃   (suspended: t3 = w₃)\n    suspended   t3 = w₃;  run(w₃, 2)  (waits for its key: w₃)\n"}
+    steps stage None restated None restart None to_end None budget_exh False rep None
+    alts bnd 1 atbud None peak None
+    susp bnd 2 peak None items {'susp_equations': 1, 'susp_applications': 1, 'susp_relations': 0, 'susp_negations': 0}
+   obs bindings {'r1': '#9: r1 = 2\n', 'r2': '#9: r2 does not occur\n'}
+   raw 1 derivation:
+  derivation #9 (hibernating)
+    procedures  run
+    ms = ['inc';'inc';['read';2]&t3]
+    t1 = ['inc';['read';2]&t3]
+    t2 = [['read';2]&t3]
+    r1 = 2
+    t3 = w₃   (suspended: t3 = w₃)
+    suspended   t3 = w₃;  run(w₃, 2)  (waits for its key: w₃)
+#9: r1 = 2
+#9: r2 does not occur
+
+ S4 att1 posed=incremental/configuration cab=False wall=0.002 cpu=None rss=None exit={'status': None, 'signal': None} safety=False/none
+   comp main states ['suspended'] | a derivation prints suspended processes | err None
+    query q cap 20 ended exhausted nans 1 ans0 {'index': 1, 'verbatim': "  derivation #11 (hibernating)\n    procedures  run\n    ms = ['inc';'inc';['read';2];'inc'&t4]\n    t1 = ['inc';['read';2];'inc'&t4]\n    t2 = [['read';2];'inc'&t4]\n    r1 = 2\n    t3 = ['inc'&t4]\n    t4 = u₄   (suspended: t4 = u₄)\n    suspended   t4 = u₄;  run(u₄, 3)  (waits for its key: u₄)\n"}
+    steps stage None restated None restart None to_end None budget_exh False rep None
+    alts bnd 1 atbud None peak None
+    susp bnd 2 peak None items {'susp_equations': 1, 'susp_applications': 1, 'susp_relations': 0, 'susp_negations': 0}
+   obs bindings {'r1': '#11: r1 = 2\n', 'r2': '#11: r2 does not occur\n'}
+   raw 1 derivation:
+  derivation #11 (hibernating)
+    procedures  run
+    ms = ['inc';'inc';['read';2];'inc'&t4]
+    t1 = ['inc';['read';2];'inc'&t4]
+    t2 = [['read';2];'inc'&t4]
+    r1 = 2
+    t3 = ['inc'&t4]
+    t4 = u₄   (suspended: t4 = u₄)
+    suspended   t4 = u₄;  run(u₄, 3)  (waits for its key: u₄)
+#11: r1 = 2
+#11: r2 does not occur
+
+ S5 att1 posed=incremental/configuration cab=False wall=0.002 cpu=None rss=None exit={'status': 0, 'signal': None} safety=False/none
+   comp main states ['suspended'] | a derivation prints suspended processes | err None
+    query q cap 20 ended exhausted nans 1 ans0 {'index': 1, 'verbatim': "  derivation #15 (hibernating)\n    procedures  run\n    ms = ['inc';'inc';['read';2];'inc';['read';3]&t5]\n    t1 = ['inc';['read';2];'inc';['read';3]&t5]\n    t2 = [['read';2];'inc';['read';3]&t5]\n    r1 = 2\n    t3 = ['inc';['read';3]&t5]\n    t4 = [['read';3]&t5]\n    r2 = 3\n    t5 = w₅   (suspended: t5 = w₅)\n    suspended   t5 = w₅;  run(w₅, 3)  (waits for its key...[409]
+    steps stage None restated None restart None to_end None budget_exh False rep None
+    alts bnd 1 atbud None peak None
+    susp bnd 2 peak None items {'susp_equations': 1, 'susp_applications': 1, 'susp_relations': 0, 'susp_negations': 0}
+   obs bindings {'r1': '#15: r1 = 2\n', 'r2': '#15: r2 = 3\n'}
+   raw 1 derivation:
+  derivation #15 (hibernating)
+    procedures  run
+    ms = ['inc';'inc';['read';2];'inc';['read';3]&t5]
+    t1 = ['inc';['read';2];'inc';['read';3]&t5]
+    t2 = [['read';2];'inc';['read';3]&t5]
+    r1 = 2
+    t3 = ['inc';['read';3]&t5]
+    t4 = [['read';3]&t5]
+    r2 = 3
+    t5 = w₅   (suspended: t5 = w₅)
+    suspended   t5 = w₅;  run(w₅, 3)  (waits for its key: w₅)
+#15: r1 = 2
+#15: r2 = 3
+
+### absys/P14/raw/P14b.behaviour.20261128T110404Z.json | programs/absys/absys/P14b.ab1 | mode behaviour | complete True | notes None
+ S1 att1 posed=fresh/first-stage cab=False wall=0.137 cpu=None rss=None exit={'status': 0, 'signal': None} safety=False/none
+   comp main states ['finished'] | no derivation is still elaborating, none prints a suspended process, and no error was reported | err None
+    query q cap 20 ended exhausted nans 1 ans0 {'index': 1, 'verbatim': '  derivation #16 (hibernating)\n    procedures  run\n    r1 = 2\n    r2 = 3\n'}
+    steps stage None restated None restart None to_end None budget_exh False rep None
+    alts bnd 1 atbud None peak None
+    susp bnd 0 peak None items {'susp_equations': 0, 'susp_applications': 0, 'susp_relations': 0, 'susp_negations': 0}
+   obs bindings {'r1': '#16: r1 = 2\n', 'r2': '#16: r2 = 3\n'}
+   raw 1 derivation:
+  derivation #16 (hibernating)
+    procedures  run
+    r1 = 2
+    r2 = 3
+#16: r1 = 2
+#16: r2 = 3
+
+### absys/P14/raw/P14c.behaviour.20261128T110412Z.json | programs/absys/absys/P14c.ab1 | mode behaviour | complete True | notes None
+ S1 att1 posed=fresh/first-stage cab=False wall=0.091 cpu=None rss=None exit={'status': None, 'signal': None} safety=False/none
+   comp main states ['suspended'] | a derivation prints suspended processes | err None
+    query q cap 20 ended exhausted nans 1 ans0 {'index': 1, 'verbatim': "  derivation #2 (hibernating)\n    procedures  run\n    ms = ['inc'&t1]\n    t1 = u₁   (suspended: t1 = u₁)\n    suspended   t1 = u₁;  run(u₁, 1)  (waits for its key: u₁)\n"}
+    steps stage None restated None restart None to_end None budget_exh False rep None
+    alts bnd 1 atbud None peak None
+    susp bnd 2 peak None items {'susp_equations': 1, 'susp_applications': 1, 'susp_relations': 0, 'susp_negations': 0}
+   obs bindings {'r1': '#2: r1 does not occur\n', 'r2': '#2: r2 does not occur\n', 'r3': '#2: r3 does not occur\n'}
+   raw 1 derivation:
+  derivation #2 (hibernating)
+    procedures  run
+    ms = ['inc'&t1]
+    t1 = u₁   (suspended: t1 = u₁)
+    suspended   t1 = u₁;  run(u₁, 1)  (waits for its key: u₁)
+#2: r1 does not occur
+#2: r2 does not occur
+#2: r3 does not occur
+
+ S2 att1 posed=incremental/configuration cab=False wall=0.001 cpu=None rss=None exit={'status': None, 'signal': None} safety=False/none
+   comp main states ['suspended'] | a derivation prints suspended processes | err None
+    query q cap 20 ended exhausted nans 1 ans0 {'index': 1, 'verbatim': "  derivation #5 (hibernating)\n    procedures  run\n    ms = ['inc';'inc'&t2]\n    t1 = ['inc'&t2]\n    t2 = u₂   (suspended: t2 = u₂)\n    suspended   t2 = u₂;  run(u₂, 2)  (waits for its key: u₂)\n"}
+    steps stage None restated None restart None to_end None budget_exh False rep None
+    alts bnd 1 atbud None peak None
+    susp bnd 2 peak None items {'susp_equations': 1, 'susp_applications': 1, 'susp_relations': 0, 'susp_negations': 0}
+   obs bindings {'r1': '#5: r1 does not occur\n', 'r2': '#5: r2 does not occur\n', 'r3': '#5: r3 does not occur\n'}
+   raw 1 derivation:
+  derivation #5 (hibernating)
+    procedures  run
+    ms = ['inc';'inc'&t2]
+    t1 = ['inc'&t2]
+    t2 = u₂   (suspended: t2 = u₂)
+    suspended   t2 = u₂;  run(u₂, 2)  (waits for its key: u₂)
+#5: r1 does not occur
+#5: r2 does not occur
+#5: r3 does not occur
+
+ S3 att1 posed=incremental/configuration cab=False wall=0.001 cpu=None rss=None exit={'status': None, 'signal': None} safety=False/none
+   comp main states ['suspended'] | a derivation prints suspended processes | err None
+    query q cap 20 ended exhausted nans 1 ans0 {'index': 1, 'verbatim': "  derivation #9 (hibernating)\n    procedures  run\n    ms = ['inc';'inc';['read';2]&t3]\n    t1 = ['inc';['read';2]&t3]\n    t2 = [['read';2]&t3]\n    r1 = 2\n    t3 = w₃   (suspended: t3 = w₃)\n    suspended   t3 = w₃;  run(w₃, 2)  (waits for its key: w₃)\n"}
+    steps stage None restated None restart None to_end None budget_exh False rep None
+    alts bnd 1 atbud None peak None
+    susp bnd 2 peak None items {'susp_equations': 1, 'susp_applications': 1, 'susp_relations': 0, 'susp_negations': 0}
+   obs bindings {'r1': '#9: r1 = 2\n', 'r2': '#9: r2 does not occur\n', 'r3': '#9: r3 does not occur\n'}
+   raw 1 derivation:
+  derivation #9 (hibernating)
+    procedures  run
+    ms = ['inc';'inc';['read';2]&t3]
+    t1 = ['inc';['read';2]&t3]
+    t2 = [['read';2]&t3]
+    r1 = 2
+    t3 = w₃   (suspended: t3 = w₃)
+    suspended   t3 = w₃;  run(w₃, 2)  (waits for its key: w₃)
+#9: r1 = 2
+#9: r2 does not occur
+#9: r3 does not occur
+
+ S4 att1 posed=incremental/configuration cab=False wall=0.001 cpu=None rss=None exit={'status': None, 'signal': None} safety=False/none
+   comp main states ['suspended'] | a derivation prints suspended processes | err None
+    query q cap 20 ended exhausted nans 1 ans0 {'index': 1, 'verbatim': "  derivation #11 (hibernating)\n    procedures  run\n    ms = ['inc';'inc';['read';2];'inc'&t4]\n    t1 = ['inc';['read';2];'inc'&t4]\n    t2 = [['read';2];'inc'&t4]\n    r1 = 2\n    t3 = ['inc'&t4]\n    t4 = u₄   (suspended: t4 = u₄)\n    suspended   t4 = u₄;  run(u₄, 3)  (waits for its key: u₄)\n"}
+    steps stage None restated None restart None to_end None budget_exh False rep None
+    alts bnd 1 atbud None peak None
+    susp bnd 2 peak None items {'susp_equations': 1, 'susp_applications': 1, 'susp_relations': 0, 'susp_negations': 0}
+   obs bindings {'r1': '#11: r1 = 2\n', 'r2': '#11: r2 does not occur\n', 'r3': '#11: r3 does not occur\n'}
+   raw 1 derivation:
+  derivation #11 (hibernating)
+    procedures  run
+    ms = ['inc';'inc';['read';2];'inc'&t4]
+    t1 = ['inc';['read';2];'inc'&t4]
+    t2 = [['read';2];'inc'&t4]
+    r1 = 2
+    t3 = ['inc'&t4]
+    t4 = u₄   (suspended: t4 = u₄)
+    suspended   t4 = u₄;  run(u₄, 3)  (waits for its key: u₄)
+#11: r1 = 2
+#11: r2 does not occur
+#11: r3 does not occur
+
+ S5 att1 posed=incremental/configuration cab=False wall=0.002 cpu=None rss=None exit={'status': None, 'signal': None} safety=False/none
+   comp main states ['suspended'] | a derivation prints suspended processes | err None
+    query q cap 20 ended exhausted nans 1 ans0 {'index': 1, 'verbatim': "  derivation #15 (hibernating)\n    procedures  run\n    ms = ['inc';'inc';['read';2];'inc';['read';3]&t5]\n    t1 = ['inc';['read';2];'inc';['read';3]&t5]\n    t2 = [['read';2];'inc';['read';3]&t5]\n    r1 = 2\n    t3 = ['inc';['read';3]&t5]\n    t4 = [['read';3]&t5]\n    r2 = 3\n    t5 = w₅   (suspended: t5 = w₅)\n    suspended   t5 = w₅;  run(w₅, 3)  (waits for its key...[409]
+    steps stage None restated None restart None to_end None budget_exh False rep None
+    alts bnd 1 atbud None peak None
+    susp bnd 2 peak None items {'susp_equations': 1, 'susp_applications': 1, 'susp_relations': 0, 'susp_negations': 0}
+   obs bindings {'r1': '#15: r1 = 2\n', 'r2': '#15: r2 = 3\n', 'r3': '#15: r3 does not occur\n'}
+   raw 1 derivation:
+  derivation #15 (hibernating)
+    procedures  run
+    ms = ['inc';'inc';['read';2];'inc';['read';3]&t5]
+    t1 = ['inc';['read';2];'inc';['read';3]&t5]
+    t2 = [['read';2];'inc';['read';3]&t5]
+    r1 = 2
+    t3 = ['inc';['read';3]&t5]
+    t4 = [['read';3]&t5]
+    r2 = 3
+    t5 = w₅   (suspended: t5 = w₅)
+    suspended   t5 = w₅;  run(w₅, 3)  (waits for its key: w₅)
+#15: r1 = 2
+#15: r2 = 3
+#15: r3 does not occur
+
+ S6 att1 posed=incremental/configuration cab=False wall=0.005 cpu=None rss=None exit={'status': None, 'signal': None} safety=False/none
+   comp main states ['suspended'] | a derivation prints suspended processes | err None
+    query q cap 20 ended exhausted nans 1 ans0 {'index': 1, 'verbatim': "  derivation #17 (hibernating)\n    procedures  run\n    ms = ['inc';'inc';['read';2];'inc';['read';3];'inc'&t6]\n    t1 = ['inc';['read';2];'inc';['read';3];'inc'&t6]\n    t2 = [['read';2];'inc';['read';3];'inc'&t6]\n    r1 = 2\n    t3 = ['inc';['read';3];'inc'&t6]\n    t4 = [['read';3];'inc'&t6]\n    r2 = 3\n    t5 = ['inc'&t6]\n    t6 = u₆   (suspended: t6 = u₆)\n    s...[460]
+    steps stage None restated None restart None to_end None budget_exh False rep None
+    alts bnd 1 atbud None peak None
+    susp bnd 2 peak None items {'susp_equations': 1, 'susp_applications': 1, 'susp_relations': 0, 'susp_negations': 0}
+   obs bindings {'r1': '#17: r1 = 2\n', 'r2': '#17: r2 = 3\n', 'r3': '#17: r3 does not occur\n'}
+   raw 1 derivation:
+  derivation #17 (hibernating)
+    procedures  run
+    ms = ['inc';'inc';['read';2];'inc';['read';3];'inc'&t6]
+    t1 = ['inc';['read';2];'inc';['read';3];'inc'&t6]
+    t2 = [['read';2];'inc';['read';3];'inc'&t6]
+    r1 = 2
+    t3 = ['inc';['read';3];'inc'&t6]
+    t4 = [['read';3];'inc'&t6]
+    r2 = 3
+    t5 = ['inc'&t6]
+    t6 = u₆   (suspended: t6 = u₆)
+    suspended   t6 = u₆;  run(u₆, 4)  (waits for its key: u₆)
+#17: r1 = 2
+#17: r2 = 3
+#17: r3 does not occur
+
+ S7 att1 posed=incremental/configuration cab=False wall=0.002 cpu=None rss=None exit={'status': 0, 'signal': None} safety=False/none
+   comp main states ['suspended'] | a derivation prints suspended processes | err None
+    query q cap 20 ended exhausted nans 1 ans0 {'index': 1, 'verbatim': "  derivation #21 (hibernating)\n    procedures  run\n    ms = ['inc';'inc';['read';2];'inc';['read';3];'inc';['read';4]&t7]\n    t1 = ['inc';['read';2];'inc';['read';3];'inc';['read';4]&t7]\n    t2 = [['read';2];'inc';['read';3];'inc';['read';4]&t7]\n    r1 = 2\n    t3 = ['inc';['read';3];'inc';['read';4]&t7]\n    t4 = [['read';3];'inc';['read';4]&t7]\n    r2 = 3\n    t5 ...[564]
+    steps stage None restated None restart None to_end None budget_exh False rep None
+    alts bnd 1 atbud None peak None
+    susp bnd 2 peak None items {'susp_equations': 1, 'susp_applications': 1, 'susp_relations': 0, 'susp_negations': 0}
+   obs bindings {'r1': '#21: r1 = 2\n', 'r2': '#21: r2 = 3\n', 'r3': '#21: r3 = 4\n'}
+   raw 1 derivation:
+  derivation #21 (hibernating)
+    procedures  run
+    ms = ['inc';'inc';['read';2];'inc';['read';3];'inc';['read';4]&t7]
+    t1 = ['inc';['read';2];'inc';['read';3];'inc';['read';4]&t7]
+    t2 = [['read';2];'inc';['read';3];'inc';['read';4]&t7]
+    r1 = 2
+    t3 = ['inc';['read';3];'inc';['read';4]&t7]
+    t4 = [['read';3];'inc';['read';4]&t7]
+    r2 = 3
+    t5 = ['inc';['read';4]&t7]
+    t6 = [['read';4]&t7]
+    r3 = 4
+    t7 = w₇   (suspended: t7 = w₇)
+    suspended   t7 = w₇;  run(w₇, 4)  (waits for its key: w₇)
+#21: r1 = 2
+#21: r2 = 3
+#21: r3 = 4
+
+### absys/P15/raw/P15a1.behaviour.20261128T110425Z.json | programs/absys/absys/P15a1.abs | mode behaviour | complete True | notes None
+ S1 att1 posed=fresh/first-stage cab=False wall=0.084 cpu=None rss=None exit={'status': 0, 'signal': None} safety=False/none
+   comp main states ['finished'] | no derivation is still elaborating, none prints a suspended process, and no error was reported | err None
+    query q cap 1 ended cap nans 1 ans0 {'index': 1, 'verbatim': '  derivation #19 (hibernating)\n    procedures  merge\n    m = [1,2,3,4]\n'}
+    steps stage None restated None restart None to_end None budget_exh False rep None
+    alts bnd 6 atbud None peak None
+    susp bnd 0 peak None items {'susp_equations': 0, 'susp_applications': 0, 'susp_relations': 0, 'susp_negations': 0}
+   obs bindings {'m': '#19: m = [1,2,3,4]\n#45: m = [1,3,2,4]\n#50: m = [1,3,4,2]\n#53: m = [3,1,2,4]\n#58: m = [3,1,4,2]\n#32: m = [3,4,1,2]\n'}
+   raw 6 derivations:
+  derivation #19 (hibernating)
+    procedures  merge
+    m = [1,2,3,4]
+  derivation #45 (hibernating)
+    procedures  merge
+    m = [1,3,2,4]
+  derivation #50 (hibernating)
+    procedures  merge
+    m = [1,3,4,2]
+  derivation #53 (hibernating)
+    procedures  merge
+    m = [3,1,2,4]
+  derivation #58 (hibernating)
+    procedures  merge
+    m = [3,1,4,2]
+  derivation #32 (hibernating)
+    procedures  merge
+    m = [3,4,1,2]
+#19: m = [1,2,3,4]
+#45: m = [1,3,2,4]
+#50: m = [1,3,4,2]
+#53: m = [3,1,2,4]
+#58: m = [3,1,4,2]
+#32: m = [3,4,1,2]
+
+### absys/P15/raw/P15a2.behaviour.20261128T110434Z.json | programs/absys/absys/P15a2.abs | mode behaviour | complete True | notes None
+ S1 att1 posed=fresh/first-stage cab=False wall=0.142 cpu=None rss=None exit={'status': 0, 'signal': None} safety=False/none
+   comp main states ['finished'] | no derivation is still elaborating, none prints a suspended process, and no error was reported | err None
+    query q cap 20 ended exhausted nans 6 ans0 {'index': 1, 'verbatim': '  derivation #19 (hibernating)\n    procedures  merge\n    m = [1,2,3,4]\n'}
+    steps stage None restated None restart None to_end None budget_exh False rep None
+    alts bnd 6 atbud None peak None
+    susp bnd 0 peak None items {'susp_equations': 0, 'susp_applications': 0, 'susp_relations': 0, 'susp_negations': 0}
+   obs bindings {'m': '#19: m = [1,2,3,4]\n#45: m = [1,3,2,4]\n#50: m = [1,3,4,2]\n#53: m = [3,1,2,4]\n#58: m = [3,1,4,2]\n#32: m = [3,4,1,2]\n'}
+   raw 6 derivations:
+  derivation #19 (hibernating)
+    procedures  merge
+    m = [1,2,3,4]
+  derivation #45 (hibernating)
+    procedures  merge
+    m = [1,3,2,4]
+  derivation #50 (hibernating)
+    procedures  merge
+    m = [1,3,4,2]
+  derivation #53 (hibernating)
+    procedures  merge
+    m = [3,1,2,4]
+  derivation #58 (hibernating)
+    procedures  merge
+    m = [3,1,4,2]
+  derivation #32 (hibernating)
+    procedures  merge
+    m = [3,4,1,2]
+#19: m = [1,2,3,4]
+#45: m = [1,3,2,4]
+#50: m = [1,3,4,2]
+#53: m = [3,1,2,4]
+#58: m = [3,1,4,2]
+#32: m = [3,4,1,2]
+
+### absys/P15/raw/P15b.behaviour.20261128T110443Z.json | programs/absys/absys/P15b.ab1 | mode behaviour | complete True | notes None
+ S1 att1 posed=fresh/first-stage cab=False wall=60.031 cpu=None rss=None exit={'status': -9, 'signal': 'SIGKILL'} safety=True/rerun
+   comp main states ['timeout'] | the safety limit stopped the attempt | err None
+    query q cap 1 ended timeout nans 0 ans0 None
+    steps stage None restated None restart None to_end None budget_exh False rep None
+    alts bnd None atbud None peak None
+    susp bnd None peak None items None
+   obs bindings None
+   raw 
+ S1 att2 posed=fresh/safety-rerun cab=False wall=576.857 cpu=None rss=None exit={'status': 0, 'signal': None} safety=False/none
+   comp main states ['budget'] | the system's state reports 1 derivation(s) still elaborating when the budget ran out | err None
+    query q cap 1 ended budget nans 1 ans0 {'index': 1, 'verbatim': '  derivation #0 (still elaborating)\n    procedures  gt, pos, ne, zeros, merge, position\n    z = [0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0...[2000216]
+    steps stage None restated None restart None to_end None budget_exh True rep None
+    alts bnd 1 atbud 1 peak None
+    susp bnd 0 peak None items {'susp_equations': 0, 'susp_applications': 0, 'susp_relations': 0, 'susp_negations': 0}
+   obs bindings {'i': '#0: i does not occur\n', 'm': '#0: m does not occur\n', 'z': '#0: z = [0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;...[1000090]
+   raw 1 derivation (1 still elaborating when the budget ran out):
+  derivation #0 (still elaborating)
+    procedures  gt, pos, ne, zeros, merge, position
+    z = [0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0...[3000304]
+### absys/P15/raw/P15b2.behaviour.20261128T112227Z.json | programs/absys/absys/P15b2.ab1 | mode behaviour | complete True | notes None
+ S1 att1 posed=fresh/first-stage cab=False wall=60.052 cpu=None rss=None exit={'status': -9, 'signal': 'SIGKILL'} safety=True/rerun
+   comp main states ['timeout'] | the safety limit stopped the attempt | err None
+    query q cap 1 ended timeout nans 0 ans0 None
+    steps stage None restated None restart None to_end None budget_exh False rep None
+    alts bnd None atbud None peak None
+    susp bnd None peak None items None
+   obs bindings None
+   raw 
+ S1 att2 posed=fresh/safety-rerun cab=False wall=600.024 cpu=None rss=None exit={'status': -9, 'signal': 'SIGKILL'} safety=True/final-timeout
+   comp main states ['timeout'] | the safety limit stopped the attempt | err None
+    query q cap 1 ended timeout nans 1 ans0 {'index': 1, 'verbatim': '  derivation #0 (still elaborating)\n    procedures  gt, pos, ne, zeros, merge, position\n    z = [0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0...[2000216]
+    steps stage None restated None restart None to_end None budget_exh False rep None
+    alts bnd 1 atbud None peak None
+    susp bnd 0 peak None items {'susp_equations': 0, 'susp_applications': 0, 'susp_relations': 0, 'susp_negations': 0}
+   obs bindings {'i': '#0: i does not occur\n', 'm': '#0: m does not occur\n', 'z': ''}
+   raw 1 derivation (1 still elaborating when the budget ran out):
+  derivation #0 (still elaborating)
+    procedures  gt, pos, ne, zeros, merge, position
+    z = [0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0...[2000286]
+### absys/P15/raw/P15c.behaviour.20261128T114145Z.json | programs/absys/absys/P15c.ab1 | mode behaviour | complete True | notes None
+ S1 att1 posed=fresh/first-stage cab=False wall=0.18 cpu=None rss=None exit={'status': 0, 'signal': None} safety=False/none
+   comp main states ['finished'] | no derivation is still elaborating, none prints a suspended process, and no error was reported | err None
+    query q cap 1 ended cap nans 1 ans0 {'index': 1, 'verbatim': "  derivation #1 (hibernating)\n    procedures  grant\n    g = 'a'\n"}
+    steps stage None restated None restart None to_end None budget_exh False rep None
+    alts bnd 2 atbud None peak None
+    susp bnd 0 peak None items {'susp_equations': 0, 'susp_applications': 0, 'susp_relations': 0, 'susp_negations': 0}
+   obs bindings {'g': "#1: g = 'a'\n#2: g = 'b'\n"}
+   raw 2 derivations:
+  derivation #1 (hibernating)
+    procedures  grant
+    g = 'a'
+  derivation #2 (hibernating)
+    procedures  grant
+    g = 'b'
+#1: g = 'a'
+#2: g = 'b'
+
+### absys/P15/raw/P15d.behaviour.20261128T114154Z.json | programs/absys/absys/P15d.abs | mode behaviour | complete True | notes None
+ S1 att1 posed=fresh/first-stage cab=False wall=0.145 cpu=None rss=None exit={'status': None, 'signal': None} safety=False/none
+   comp main states ['finished'] | no derivation is still elaborating, none prints a suspended process, and no error was reported | err None
+    query q cap 20 ended exhausted nans 1 ans0 {'index': 1, 'verbatim': "  derivation #1 (hibernating)\n    procedures  app, request, release\n    holder = ['none','a'|ht1]\n    h0 = 'none'\n    ht0 = ['a'|ht1]\n    queue = [[],[]|qt1]\n    q0 = []\n    qt0 = [[]|qt1]\n    h1 = 'a'\n    ht1  uninstantiated\n    q1 = []\n    qt1  uninstantiated\n"}
+    steps stage None restated None restart None to_end None budget_exh False rep None
+    alts bnd 1 atbud None peak None
+    susp bnd 0 peak None items {'susp_equations': 0, 'susp_applications': 0, 'susp_relations': 0, 'susp_negations': 0}
+   obs bindings {'holder': "#1: holder = ['none','a'|ht1]\n", 'queue': '#1: queue = [[],[]|qt1]\n'}
+   raw 1 derivation:
+  derivation #1 (hibernating)
+    procedures  app, request, release
+    holder = ['none','a'|ht1]
+    h0 = 'none'
+    ht0 = ['a'|ht1]
+    queue = [[],[]|qt1]
+    q0 = []
+    qt0 = [[]|qt1]
+    h1 = 'a'
+    ht1  uninstantiated
+    q1 = []
+    qt1  uninstantiated
+#1: holder = ['none','a'|ht1]
+#1: queue = [[],[]|qt1]
+
+ S2 att1 posed=incremental/configuration cab=False wall=0.012 cpu=None rss=None exit={'status': None, 'signal': None} safety=False/none
+   comp main states ['finished'] | no derivation is still elaborating, none prints a suspended process, and no error was reported | err None
+    query q cap 20 ended exhausted nans 1 ans0 {'index': 1, 'verbatim': "  derivation #9 (hibernating)\n    procedures  app, request, release\n    holder = ['none','a','a'|ht2]\n    h0 = 'none'\n    ht0 = ['a','a'|ht2]\n    queue = [[],[],['b']|qt2]\n    q0 = []\n    qt0 = [[],['b']|qt2]\n    h1 = 'a'\n    ht1 = ['a'|ht2]\n    q1 = []\n    qt1 = [['b']|qt2]\n    h2 = 'a'\n    ht2  uninstantiated\n    q2 = ['b']\n    qt2  uninstantiated\n"}
+    steps stage None restated None restart None to_end None budget_exh False rep None
+    alts bnd 1 atbud None peak None
+    susp bnd 0 peak None items {'susp_equations': 0, 'susp_applications': 0, 'susp_relations': 0, 'susp_negations': 0}
+   obs bindings {'holder': "#9: holder = ['none','a','a'|ht2]\n", 'queue': "#9: queue = [[],[],['b']|qt2]\n"}
+   raw 1 derivation:
+  derivation #9 (hibernating)
+    procedures  app, request, release
+    holder = ['none','a','a'|ht2]
+    h0 = 'none'
+    ht0 = ['a','a'|ht2]
+    queue = [[],[],['b']|qt2]
+    q0 = []
+    qt0 = [[],['b']|qt2]
+    h1 = 'a'
+    ht1 = ['a'|ht2]
+    q1 = []
+    qt1 = [['b']|qt2]
+    h2 = 'a'
+    ht2  uninstantiated
+    q2 = ['b']
+    qt2  uninstantiated
+#9: holder = ['none','a','a'|ht2]
+#9: queue = [[],[],['b']|qt2]
+
+ S3 att1 posed=incremental/configuration cab=False wall=0.002 cpu=None rss=None exit={'status': 0, 'signal': None} safety=False/none
+   comp main states ['finished'] | no derivation is still elaborating, none prints a suspended process, and no error was reported | err None
+    query q cap 20 ended exhausted nans 1 ans0 {'index': 1, 'verbatim': "  derivation #12 (hibernating)\n    procedures  app, request, release\n    holder = ['none','a','a','b'|ht3]\n    h0 = 'none'\n    ht0 = ['a','a','b'|ht3]\n    queue = [[],[],['b'],[]|qt3]\n    q0 = []\n    qt0 = [[],['b'],[]|qt3]\n    h1 = 'a'\n    ht1 = ['a','b'|ht3]\n    q1 = []\n    qt1 = [['b'],[]|qt3]\n    h2 = 'a'\n    ht2 = ['b'|ht3]\n    q2 = ['b']\n    qt2 = [[]...[486]
+    steps stage None restated None restart None to_end None budget_exh False rep None
+    alts bnd 1 atbud None peak None
+    susp bnd 0 peak None items {'susp_equations': 0, 'susp_applications': 0, 'susp_relations': 0, 'susp_negations': 0}
+   obs bindings {'holder': "#12: holder = ['none','a','a','b'|ht3]\n", 'queue': "#12: queue = [[],[],['b'],[]|qt3]\n"}
+   raw 1 derivation:
+  derivation #12 (hibernating)
+    procedures  app, request, release
+    holder = ['none','a','a','b'|ht3]
+    h0 = 'none'
+    ht0 = ['a','a','b'|ht3]
+    queue = [[],[],['b'],[]|qt3]
+    q0 = []
+    qt0 = [[],['b'],[]|qt3]
+    h1 = 'a'
+    ht1 = ['a','b'|ht3]
+    q1 = []
+    qt1 = [['b'],[]|qt3]
+    h2 = 'a'
+    ht2 = ['b'|ht3]
+    q2 = ['b']
+    qt2 = [[]|qt3]
+    h3 = 'b'
+    ht3  uninstantiated
+    q3 = []
+    qt3  uninstantiated
+#12: holder = ['none','a','a','b'|ht3]
+#12: queue = [[],[],['b'],[]|qt3]
+

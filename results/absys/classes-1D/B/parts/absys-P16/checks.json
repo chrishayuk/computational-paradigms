@@ -1,0 +1,5301 @@
+{
+  "summary": {
+    "distinct_texts": 21,
+    "configuration_programs": 63,
+    "tokens_by_class": {
+      "P": 666357,
+      "C": 0,
+      "R": 0,
+      "S": 0,
+      "H": 0
+    },
+    "records_checked": 189,
+    "behaviour_stages": 153,
+    "measurement_stages_compared": 306,
+    "semantic": {
+      "complete": 153
+    },
+    "representation": {
+      "residual": 99,
+      "explicit": 54
+    },
+    "simplification": {
+      "reduced": 81,
+      "reducible": 9,
+      "inconsistency undetected": 9
+    },
+    "mode_classification_differences": 0,
+    "store_discrepancy_count": 126
+  },
+  "records_checked": [
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n100.ascending.behaviour.20261128T103023Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n100.ascending",
+      "program": "P16a.n100.ascending.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n100.ascending.cost.20261128T103024Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n100.ascending",
+      "program": "P16a.n100.ascending.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n100.ascending.storage.20261128T103025Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n100.ascending",
+      "program": "P16a.n100.ascending.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n100.descending.behaviour.20261128T103026Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n100.descending",
+      "program": "P16a.n100.descending.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n100.descending.cost.20261128T103028Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n100.descending",
+      "program": "P16a.n100.descending.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n100.descending.storage.20261128T103029Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n100.descending",
+      "program": "P16a.n100.descending.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n100.interleaved.behaviour.20261128T103031Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n100.interleaved",
+      "program": "P16a.n100.interleaved.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n100.interleaved.cost.20261128T103032Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n100.interleaved",
+      "program": "P16a.n100.interleaved.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n100.interleaved.storage.20261128T103033Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n100.interleaved",
+      "program": "P16a.n100.interleaved.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n1000.ascending.behaviour.20261128T103035Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n1000.ascending",
+      "program": "P16a.n1000.ascending.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n1000.ascending.cost.20261128T103038Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n1000.ascending",
+      "program": "P16a.n1000.ascending.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n1000.ascending.storage.20261128T103040Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n1000.ascending",
+      "program": "P16a.n1000.ascending.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n1000.descending.behaviour.20261128T103042Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n1000.descending",
+      "program": "P16a.n1000.descending.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n1000.descending.cost.20261128T103044Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n1000.descending",
+      "program": "P16a.n1000.descending.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n1000.descending.storage.20261128T103046Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n1000.descending",
+      "program": "P16a.n1000.descending.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n1000.interleaved.behaviour.20261128T103047Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n1000.interleaved",
+      "program": "P16a.n1000.interleaved.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n1000.interleaved.cost.20261128T103049Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n1000.interleaved",
+      "program": "P16a.n1000.interleaved.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n1000.interleaved.storage.20261128T103050Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n1000.interleaved",
+      "program": "P16a.n1000.interleaved.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n10000.ascending.behaviour.20261128T103052Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n10000.ascending",
+      "program": "P16a.n10000.ascending.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n10000.ascending.cost.20261128T103105Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n10000.ascending",
+      "program": "P16a.n10000.ascending.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n10000.ascending.storage.20261128T103115Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n10000.ascending",
+      "program": "P16a.n10000.ascending.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n10000.descending.behaviour.20261128T103125Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n10000.descending",
+      "program": "P16a.n10000.descending.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n10000.descending.cost.20261128T103139Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n10000.descending",
+      "program": "P16a.n10000.descending.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n10000.descending.storage.20261128T103149Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n10000.descending",
+      "program": "P16a.n10000.descending.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n10000.interleaved.behaviour.20261128T103159Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n10000.interleaved",
+      "program": "P16a.n10000.interleaved.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n10000.interleaved.cost.20261128T103211Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n10000.interleaved",
+      "program": "P16a.n10000.interleaved.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n10000.interleaved.storage.20261128T103220Z.json",
+      "configuration": "absys",
+      "instance": "P16a.n10000.interleaved",
+      "program": "P16a.n10000.interleaved.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16b.n100.behaviour.20261128T103227Z.json",
+      "configuration": "absys",
+      "instance": "P16b.n100",
+      "program": "P16b.n100.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16b.n100.cost.20261128T103228Z.json",
+      "configuration": "absys",
+      "instance": "P16b.n100",
+      "program": "P16b.n100.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16b.n100.storage.20261128T103229Z.json",
+      "configuration": "absys",
+      "instance": "P16b.n100",
+      "program": "P16b.n100.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16b.n1000.behaviour.20261128T103232Z.json",
+      "configuration": "absys",
+      "instance": "P16b.n1000",
+      "program": "P16b.n1000.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16b.n1000.cost.20261128T103237Z.json",
+      "configuration": "absys",
+      "instance": "P16b.n1000",
+      "program": "P16b.n1000.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16b.n1000.storage.20261128T103240Z.json",
+      "configuration": "absys",
+      "instance": "P16b.n1000",
+      "program": "P16b.n1000.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16b.n10000.behaviour.20261128T103243Z.json",
+      "configuration": "absys",
+      "instance": "P16b.n10000",
+      "program": "P16b.n10000.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16b.n10000.cost.20261128T103338Z.json",
+      "configuration": "absys",
+      "instance": "P16b.n10000",
+      "program": "P16b.n10000.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16b.n10000.storage.20261128T103353Z.json",
+      "configuration": "absys",
+      "instance": "P16b.n10000",
+      "program": "P16b.n10000.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16c.n100.behaviour.20261128T103407Z.json",
+      "configuration": "absys",
+      "instance": "P16c.n100",
+      "program": "P16c.n100.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16c.n100.cost.20261128T103408Z.json",
+      "configuration": "absys",
+      "instance": "P16c.n100",
+      "program": "P16c.n100.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16c.n100.storage.20261128T103409Z.json",
+      "configuration": "absys",
+      "instance": "P16c.n100",
+      "program": "P16c.n100.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16c.n1000.behaviour.20261128T103410Z.json",
+      "configuration": "absys",
+      "instance": "P16c.n1000",
+      "program": "P16c.n1000.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16c.n1000.cost.20261128T103411Z.json",
+      "configuration": "absys",
+      "instance": "P16c.n1000",
+      "program": "P16c.n1000.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16c.n1000.storage.20261128T103413Z.json",
+      "configuration": "absys",
+      "instance": "P16c.n1000",
+      "program": "P16c.n1000.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16c.n10000.behaviour.20261128T103414Z.json",
+      "configuration": "absys",
+      "instance": "P16c.n10000",
+      "program": "P16c.n10000.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16c.n10000.cost.20261128T103520Z.json",
+      "configuration": "absys",
+      "instance": "P16c.n10000",
+      "program": "P16c.n10000.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16c.n10000.storage.20261128T103602Z.json",
+      "configuration": "absys",
+      "instance": "P16c.n10000",
+      "program": "P16c.n10000.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d.n100.behaviour.20261128T103646Z.json",
+      "configuration": "absys",
+      "instance": "P16d.n100",
+      "program": "P16d.n100.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d.n100.cost.20261128T103647Z.json",
+      "configuration": "absys",
+      "instance": "P16d.n100",
+      "program": "P16d.n100.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d.n100.storage.20261128T103648Z.json",
+      "configuration": "absys",
+      "instance": "P16d.n100",
+      "program": "P16d.n100.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d.n1000.behaviour.20261128T103649Z.json",
+      "configuration": "absys",
+      "instance": "P16d.n1000",
+      "program": "P16d.n1000.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d.n1000.cost.20261128T103651Z.json",
+      "configuration": "absys",
+      "instance": "P16d.n1000",
+      "program": "P16d.n1000.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d.n1000.storage.20261128T103652Z.json",
+      "configuration": "absys",
+      "instance": "P16d.n1000",
+      "program": "P16d.n1000.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d.n10000.behaviour.20261128T103653Z.json",
+      "configuration": "absys",
+      "instance": "P16d.n10000",
+      "program": "P16d.n10000.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d.n10000.cost.20261128T103747Z.json",
+      "configuration": "absys",
+      "instance": "P16d.n10000",
+      "program": "P16d.n10000.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d.n10000.storage.20261128T103824Z.json",
+      "configuration": "absys",
+      "instance": "P16d.n10000",
+      "program": "P16d.n10000.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d2.n100.behaviour.20261128T103901Z.json",
+      "configuration": "absys",
+      "instance": "P16d2.n100",
+      "program": "P16d2.n100.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d2.n100.cost.20261128T103902Z.json",
+      "configuration": "absys",
+      "instance": "P16d2.n100",
+      "program": "P16d2.n100.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d2.n100.storage.20261128T103902Z.json",
+      "configuration": "absys",
+      "instance": "P16d2.n100",
+      "program": "P16d2.n100.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d2.n1000.behaviour.20261128T103903Z.json",
+      "configuration": "absys",
+      "instance": "P16d2.n1000",
+      "program": "P16d2.n1000.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d2.n1000.cost.20261128T103905Z.json",
+      "configuration": "absys",
+      "instance": "P16d2.n1000",
+      "program": "P16d2.n1000.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d2.n1000.storage.20261128T103906Z.json",
+      "configuration": "absys",
+      "instance": "P16d2.n1000",
+      "program": "P16d2.n1000.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d2.n10000.behaviour.20261128T103907Z.json",
+      "configuration": "absys",
+      "instance": "P16d2.n10000",
+      "program": "P16d2.n10000.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d2.n10000.cost.20261128T104005Z.json",
+      "configuration": "absys",
+      "instance": "P16d2.n10000",
+      "program": "P16d2.n10000.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d2.n10000.storage.20261128T104039Z.json",
+      "configuration": "absys",
+      "instance": "P16d2.n10000",
+      "program": "P16d2.n10000.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n100.ascending.behaviour.20261128T103023Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n100.ascending",
+      "program": "P16a.n100.ascending.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n100.ascending.cost.20261128T103024Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n100.ascending",
+      "program": "P16a.n100.ascending.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n100.ascending.storage.20261128T103025Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n100.ascending",
+      "program": "P16a.n100.ascending.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n100.descending.behaviour.20261128T103026Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n100.descending",
+      "program": "P16a.n100.descending.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n100.descending.cost.20261128T103027Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n100.descending",
+      "program": "P16a.n100.descending.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n100.descending.storage.20261128T103029Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n100.descending",
+      "program": "P16a.n100.descending.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n100.interleaved.behaviour.20261128T103030Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n100.interleaved",
+      "program": "P16a.n100.interleaved.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n100.interleaved.cost.20261128T103031Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n100.interleaved",
+      "program": "P16a.n100.interleaved.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n100.interleaved.storage.20261128T103033Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n100.interleaved",
+      "program": "P16a.n100.interleaved.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n1000.ascending.behaviour.20261128T103035Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n1000.ascending",
+      "program": "P16a.n1000.ascending.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n1000.ascending.cost.20261128T103037Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n1000.ascending",
+      "program": "P16a.n1000.ascending.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n1000.ascending.storage.20261128T103040Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n1000.ascending",
+      "program": "P16a.n1000.ascending.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n1000.descending.behaviour.20261128T103042Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n1000.descending",
+      "program": "P16a.n1000.descending.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n1000.descending.cost.20261128T103043Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n1000.descending",
+      "program": "P16a.n1000.descending.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n1000.descending.storage.20261128T103045Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n1000.descending",
+      "program": "P16a.n1000.descending.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n1000.interleaved.behaviour.20261128T103046Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n1000.interleaved",
+      "program": "P16a.n1000.interleaved.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n1000.interleaved.cost.20261128T103048Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n1000.interleaved",
+      "program": "P16a.n1000.interleaved.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n1000.interleaved.storage.20261128T103050Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n1000.interleaved",
+      "program": "P16a.n1000.interleaved.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n10000.ascending.behaviour.20261128T103051Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n10000.ascending",
+      "program": "P16a.n10000.ascending.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n10000.ascending.cost.20261128T103104Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n10000.ascending",
+      "program": "P16a.n10000.ascending.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n10000.ascending.storage.20261128T103114Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n10000.ascending",
+      "program": "P16a.n10000.ascending.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n10000.descending.behaviour.20261128T103124Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n10000.descending",
+      "program": "P16a.n10000.descending.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n10000.descending.cost.20261128T103136Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n10000.descending",
+      "program": "P16a.n10000.descending.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n10000.descending.storage.20261128T103146Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n10000.descending",
+      "program": "P16a.n10000.descending.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n10000.interleaved.behaviour.20261128T103155Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n10000.interleaved",
+      "program": "P16a.n10000.interleaved.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n10000.interleaved.cost.20261128T103207Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n10000.interleaved",
+      "program": "P16a.n10000.interleaved.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n10000.interleaved.storage.20261128T103214Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n10000.interleaved",
+      "program": "P16a.n10000.interleaved.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16b.n100.behaviour.20261128T103222Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n100",
+      "program": "P16b.n100.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16b.n100.cost.20261128T103223Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n100",
+      "program": "P16b.n100.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16b.n100.storage.20261128T103224Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n100",
+      "program": "P16b.n100.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16b.n1000.behaviour.20261128T103225Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n1000",
+      "program": "P16b.n1000.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16b.n1000.cost.20261128T103226Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n1000",
+      "program": "P16b.n1000.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16b.n1000.storage.20261128T103228Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n1000",
+      "program": "P16b.n1000.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16b.n10000.behaviour.20261128T103230Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n10000",
+      "program": "P16b.n10000.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16b.n10000.cost.20261128T103321Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n10000",
+      "program": "P16b.n10000.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16b.n10000.storage.20261128T103343Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n10000",
+      "program": "P16b.n10000.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16c.n100.behaviour.20261128T103357Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n100",
+      "program": "P16c.n100.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16c.n100.cost.20261128T103358Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n100",
+      "program": "P16c.n100.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16c.n100.storage.20261128T103359Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n100",
+      "program": "P16c.n100.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16c.n1000.behaviour.20261128T103400Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n1000",
+      "program": "P16c.n1000.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16c.n1000.cost.20261128T103401Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n1000",
+      "program": "P16c.n1000.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16c.n1000.storage.20261128T103403Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n1000",
+      "program": "P16c.n1000.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16c.n10000.behaviour.20261128T103404Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n10000",
+      "program": "P16c.n10000.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16c.n10000.cost.20261128T103512Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n10000",
+      "program": "P16c.n10000.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16c.n10000.storage.20261128T103553Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n10000",
+      "program": "P16c.n10000.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d.n100.behaviour.20261128T103633Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n100",
+      "program": "P16d.n100.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d.n100.cost.20261128T103634Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n100",
+      "program": "P16d.n100.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d.n100.storage.20261128T103635Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n100",
+      "program": "P16d.n100.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d.n1000.behaviour.20261128T103636Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n1000",
+      "program": "P16d.n1000.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d.n1000.cost.20261128T103637Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n1000",
+      "program": "P16d.n1000.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d.n1000.storage.20261128T103639Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n1000",
+      "program": "P16d.n1000.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d.n10000.behaviour.20261128T103640Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n10000",
+      "program": "P16d.n10000.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d.n10000.cost.20261128T103735Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n10000",
+      "program": "P16d.n10000.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d.n10000.storage.20261128T103810Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n10000",
+      "program": "P16d.n10000.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d2.n100.behaviour.20261128T103847Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16d2.n100",
+      "program": "P16d2.n100.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d2.n100.cost.20261128T103848Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16d2.n100",
+      "program": "P16d2.n100.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d2.n100.storage.20261128T103849Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16d2.n100",
+      "program": "P16d2.n100.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d2.n1000.behaviour.20261128T103849Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16d2.n1000",
+      "program": "P16d2.n1000.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d2.n1000.cost.20261128T103851Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16d2.n1000",
+      "program": "P16d2.n1000.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d2.n1000.storage.20261128T103852Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16d2.n1000",
+      "program": "P16d2.n1000.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d2.n10000.behaviour.20261128T103854Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16d2.n10000",
+      "program": "P16d2.n10000.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d2.n10000.cost.20261128T103952Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16d2.n10000",
+      "program": "P16d2.n10000.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d2.n10000.storage.20261128T104023Z.json",
+      "configuration": "absys-depth-first",
+      "instance": "P16d2.n10000",
+      "program": "P16d2.n10000.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n100.ascending.behaviour.20261128T103023Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n100.ascending",
+      "program": "P16a.n100.ascending.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n100.ascending.cost.20261128T103024Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n100.ascending",
+      "program": "P16a.n100.ascending.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n100.ascending.storage.20261128T103025Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n100.ascending",
+      "program": "P16a.n100.ascending.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n100.descending.behaviour.20261128T103026Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n100.descending",
+      "program": "P16a.n100.descending.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n100.descending.cost.20261128T103027Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n100.descending",
+      "program": "P16a.n100.descending.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n100.descending.storage.20261128T103029Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n100.descending",
+      "program": "P16a.n100.descending.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n100.interleaved.behaviour.20261128T103030Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n100.interleaved",
+      "program": "P16a.n100.interleaved.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n100.interleaved.cost.20261128T103031Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n100.interleaved",
+      "program": "P16a.n100.interleaved.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n100.interleaved.storage.20261128T103033Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n100.interleaved",
+      "program": "P16a.n100.interleaved.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n1000.ascending.behaviour.20261128T103035Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n1000.ascending",
+      "program": "P16a.n1000.ascending.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n1000.ascending.cost.20261128T103037Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n1000.ascending",
+      "program": "P16a.n1000.ascending.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n1000.ascending.storage.20261128T103040Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n1000.ascending",
+      "program": "P16a.n1000.ascending.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n1000.descending.behaviour.20261128T103042Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n1000.descending",
+      "program": "P16a.n1000.descending.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n1000.descending.cost.20261128T103043Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n1000.descending",
+      "program": "P16a.n1000.descending.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n1000.descending.storage.20261128T103045Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n1000.descending",
+      "program": "P16a.n1000.descending.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n1000.interleaved.behaviour.20261128T103047Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n1000.interleaved",
+      "program": "P16a.n1000.interleaved.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n1000.interleaved.cost.20261128T103048Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n1000.interleaved",
+      "program": "P16a.n1000.interleaved.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n1000.interleaved.storage.20261128T103050Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n1000.interleaved",
+      "program": "P16a.n1000.interleaved.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n10000.ascending.behaviour.20261128T103051Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n10000.ascending",
+      "program": "P16a.n10000.ascending.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n10000.ascending.cost.20261128T103104Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n10000.ascending",
+      "program": "P16a.n10000.ascending.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n10000.ascending.storage.20261128T103114Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n10000.ascending",
+      "program": "P16a.n10000.ascending.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n10000.descending.behaviour.20261128T103123Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n10000.descending",
+      "program": "P16a.n10000.descending.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n10000.descending.cost.20261128T103136Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n10000.descending",
+      "program": "P16a.n10000.descending.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n10000.descending.storage.20261128T103146Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n10000.descending",
+      "program": "P16a.n10000.descending.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n10000.interleaved.behaviour.20261128T103155Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n10000.interleaved",
+      "program": "P16a.n10000.interleaved.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n10000.interleaved.cost.20261128T103207Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n10000.interleaved",
+      "program": "P16a.n10000.interleaved.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n10000.interleaved.storage.20261128T103214Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n10000.interleaved",
+      "program": "P16a.n10000.interleaved.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16b.n100.behaviour.20261128T103221Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n100",
+      "program": "P16b.n100.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16b.n100.cost.20261128T103222Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n100",
+      "program": "P16b.n100.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16b.n100.storage.20261128T103224Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n100",
+      "program": "P16b.n100.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16b.n1000.behaviour.20261128T103225Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n1000",
+      "program": "P16b.n1000.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16b.n1000.cost.20261128T103226Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n1000",
+      "program": "P16b.n1000.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16b.n1000.storage.20261128T103228Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n1000",
+      "program": "P16b.n1000.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16b.n10000.behaviour.20261128T103229Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n10000",
+      "program": "P16b.n10000.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16b.n10000.cost.20261128T103329Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n10000",
+      "program": "P16b.n10000.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16b.n10000.storage.20261128T103347Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n10000",
+      "program": "P16b.n10000.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16c.n100.behaviour.20261128T103401Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n100",
+      "program": "P16c.n100.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16c.n100.cost.20261128T103402Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n100",
+      "program": "P16c.n100.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16c.n100.storage.20261128T103403Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n100",
+      "program": "P16c.n100.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16c.n1000.behaviour.20261128T103404Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n1000",
+      "program": "P16c.n1000.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16c.n1000.cost.20261128T103405Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n1000",
+      "program": "P16c.n1000.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16c.n1000.storage.20261128T103407Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n1000",
+      "program": "P16c.n1000.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16c.n10000.behaviour.20261128T103408Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n10000",
+      "program": "P16c.n10000.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16c.n10000.cost.20261128T103515Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n10000",
+      "program": "P16c.n10000.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16c.n10000.storage.20261128T103557Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n10000",
+      "program": "P16c.n10000.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d.n100.behaviour.20261128T103636Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n100",
+      "program": "P16d.n100.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d.n100.cost.20261128T103637Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n100",
+      "program": "P16d.n100.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d.n100.storage.20261128T103638Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n100",
+      "program": "P16d.n100.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d.n1000.behaviour.20261128T103639Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n1000",
+      "program": "P16d.n1000.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d.n1000.cost.20261128T103641Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n1000",
+      "program": "P16d.n1000.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d.n1000.storage.20261128T103642Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n1000",
+      "program": "P16d.n1000.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d.n10000.behaviour.20261128T103643Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n10000",
+      "program": "P16d.n10000.ab1",
+      "mode": "behaviour",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d.n10000.cost.20261128T103739Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n10000",
+      "program": "P16d.n10000.ab1",
+      "mode": "cost",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d.n10000.storage.20261128T103814Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n10000",
+      "program": "P16d.n10000.ab1",
+      "mode": "storage",
+      "stages": 3,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d2.n100.behaviour.20261128T103856Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16d2.n100",
+      "program": "P16d2.n100.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d2.n100.cost.20261128T103857Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16d2.n100",
+      "program": "P16d2.n100.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d2.n100.storage.20261128T103858Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16d2.n100",
+      "program": "P16d2.n100.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d2.n1000.behaviour.20261128T103859Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16d2.n1000",
+      "program": "P16d2.n1000.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d2.n1000.cost.20261128T103900Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16d2.n1000",
+      "program": "P16d2.n1000.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d2.n1000.storage.20261128T103902Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16d2.n1000",
+      "program": "P16d2.n1000.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d2.n10000.behaviour.20261128T103903Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16d2.n10000",
+      "program": "P16d2.n10000.ab1",
+      "mode": "behaviour",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d2.n10000.cost.20261128T104004Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16d2.n10000",
+      "program": "P16d2.n10000.ab1",
+      "mode": "cost",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d2.n10000.storage.20261128T104037Z.json",
+      "configuration": "absys-wake-back",
+      "instance": "P16d2.n10000",
+      "program": "P16d2.n10000.ab1",
+      "mode": "storage",
+      "stages": 2,
+      "build": "8a0eefd401cc2e82af9efe445a98763d830bc233"
+    }
+  ],
+  "store_discrepancies": [
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n100.ascending.cost.20261128T103024Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 99
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n100.ascending.storage.20261128T103025Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 99
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n100.descending.cost.20261128T103028Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 99
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n100.descending.storage.20261128T103029Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 99
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n100.interleaved.cost.20261128T103032Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 99
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n100.interleaved.storage.20261128T103033Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 99
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n1000.ascending.cost.20261128T103038Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 999
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n1000.ascending.storage.20261128T103040Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 999
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n1000.descending.cost.20261128T103044Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 999
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n1000.descending.storage.20261128T103046Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 999
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n1000.interleaved.cost.20261128T103049Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 999
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n1000.interleaved.storage.20261128T103050Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 999
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n10000.ascending.cost.20261128T103105Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 9999
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n10000.ascending.storage.20261128T103115Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 9999
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n10000.descending.cost.20261128T103139Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 9999
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n10000.descending.storage.20261128T103149Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 9999
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n10000.interleaved.cost.20261128T103211Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 9999
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16a.n10000.interleaved.storage.20261128T103220Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 9999
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16b.n100.cost.20261128T103228Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 104
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16b.n100.storage.20261128T103229Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 104
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16b.n1000.cost.20261128T103237Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 1004
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16b.n1000.storage.20261128T103240Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 1004
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16b.n10000.cost.20261128T103338Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 10004
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16b.n10000.storage.20261128T103353Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 10004
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16c.n100.cost.20261128T103408Z.json",
+      "stage": 2,
+      "printed_suspended": 99,
+      "store_suspended": 198
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16c.n100.cost.20261128T103408Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 198
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16c.n100.storage.20261128T103409Z.json",
+      "stage": 2,
+      "printed_suspended": 99,
+      "store_suspended": 198
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16c.n100.storage.20261128T103409Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 198
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16c.n1000.cost.20261128T103411Z.json",
+      "stage": 2,
+      "printed_suspended": 999,
+      "store_suspended": 1998
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16c.n1000.cost.20261128T103411Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 1998
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16c.n1000.storage.20261128T103413Z.json",
+      "stage": 2,
+      "printed_suspended": 999,
+      "store_suspended": 1998
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16c.n1000.storage.20261128T103413Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 1998
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16c.n10000.cost.20261128T103520Z.json",
+      "stage": 2,
+      "printed_suspended": 9999,
+      "store_suspended": 19998
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16c.n10000.cost.20261128T103520Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 19998
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16c.n10000.storage.20261128T103602Z.json",
+      "stage": 2,
+      "printed_suspended": 9999,
+      "store_suspended": 19998
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16c.n10000.storage.20261128T103602Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 19998
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d.n100.cost.20261128T103647Z.json",
+      "stage": 2,
+      "printed_suspended": 99,
+      "store_suspended": 198
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d.n100.storage.20261128T103648Z.json",
+      "stage": 2,
+      "printed_suspended": 99,
+      "store_suspended": 198
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d.n1000.cost.20261128T103651Z.json",
+      "stage": 2,
+      "printed_suspended": 999,
+      "store_suspended": 1998
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d.n1000.storage.20261128T103652Z.json",
+      "stage": 2,
+      "printed_suspended": 999,
+      "store_suspended": 1998
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d.n10000.cost.20261128T103747Z.json",
+      "stage": 2,
+      "printed_suspended": 9999,
+      "store_suspended": 19998
+    },
+    {
+      "record": "results/absys/absys/P16/raw/P16d.n10000.storage.20261128T103824Z.json",
+      "stage": 2,
+      "printed_suspended": 9999,
+      "store_suspended": 19998
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n100.ascending.cost.20261128T103024Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 99
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n100.ascending.storage.20261128T103025Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 99
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n100.descending.cost.20261128T103027Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 99
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n100.descending.storage.20261128T103029Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 99
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n100.interleaved.cost.20261128T103031Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 99
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n100.interleaved.storage.20261128T103033Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 99
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n1000.ascending.cost.20261128T103037Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 999
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n1000.ascending.storage.20261128T103040Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 999
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n1000.descending.cost.20261128T103043Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 999
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n1000.descending.storage.20261128T103045Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 999
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n1000.interleaved.cost.20261128T103048Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 999
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n1000.interleaved.storage.20261128T103050Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 999
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n10000.ascending.cost.20261128T103104Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 9999
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n10000.ascending.storage.20261128T103114Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 9999
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n10000.descending.cost.20261128T103136Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 9999
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n10000.descending.storage.20261128T103146Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 9999
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n10000.interleaved.cost.20261128T103207Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 9999
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16a.n10000.interleaved.storage.20261128T103214Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 9999
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16b.n100.cost.20261128T103223Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 104
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16b.n100.storage.20261128T103224Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 104
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16b.n1000.cost.20261128T103226Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 1004
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16b.n1000.storage.20261128T103228Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 1004
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16b.n10000.cost.20261128T103321Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 10004
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16b.n10000.storage.20261128T103343Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 10004
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16c.n100.cost.20261128T103358Z.json",
+      "stage": 2,
+      "printed_suspended": 99,
+      "store_suspended": 198
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16c.n100.cost.20261128T103358Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 198
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16c.n100.storage.20261128T103359Z.json",
+      "stage": 2,
+      "printed_suspended": 99,
+      "store_suspended": 198
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16c.n100.storage.20261128T103359Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 198
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16c.n1000.cost.20261128T103401Z.json",
+      "stage": 2,
+      "printed_suspended": 999,
+      "store_suspended": 1998
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16c.n1000.cost.20261128T103401Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 1998
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16c.n1000.storage.20261128T103403Z.json",
+      "stage": 2,
+      "printed_suspended": 999,
+      "store_suspended": 1998
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16c.n1000.storage.20261128T103403Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 1998
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16c.n10000.cost.20261128T103512Z.json",
+      "stage": 2,
+      "printed_suspended": 9999,
+      "store_suspended": 19998
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16c.n10000.cost.20261128T103512Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 19998
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16c.n10000.storage.20261128T103553Z.json",
+      "stage": 2,
+      "printed_suspended": 9999,
+      "store_suspended": 19998
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16c.n10000.storage.20261128T103553Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 19998
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d.n100.cost.20261128T103634Z.json",
+      "stage": 2,
+      "printed_suspended": 99,
+      "store_suspended": 198
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d.n100.storage.20261128T103635Z.json",
+      "stage": 2,
+      "printed_suspended": 99,
+      "store_suspended": 198
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d.n1000.cost.20261128T103637Z.json",
+      "stage": 2,
+      "printed_suspended": 999,
+      "store_suspended": 1998
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d.n1000.storage.20261128T103639Z.json",
+      "stage": 2,
+      "printed_suspended": 999,
+      "store_suspended": 1998
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d.n10000.cost.20261128T103735Z.json",
+      "stage": 2,
+      "printed_suspended": 9999,
+      "store_suspended": 19998
+    },
+    {
+      "record": "results/absys/absys-depth-first/P16/raw/P16d.n10000.storage.20261128T103810Z.json",
+      "stage": 2,
+      "printed_suspended": 9999,
+      "store_suspended": 19998
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n100.ascending.cost.20261128T103024Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 99
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n100.ascending.storage.20261128T103025Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 99
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n100.descending.cost.20261128T103027Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 99
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n100.descending.storage.20261128T103029Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 99
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n100.interleaved.cost.20261128T103031Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 99
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n100.interleaved.storage.20261128T103033Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 99
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n1000.ascending.cost.20261128T103037Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 999
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n1000.ascending.storage.20261128T103040Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 999
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n1000.descending.cost.20261128T103043Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 999
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n1000.descending.storage.20261128T103045Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 999
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n1000.interleaved.cost.20261128T103048Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 999
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n1000.interleaved.storage.20261128T103050Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 999
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n10000.ascending.cost.20261128T103104Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 9999
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n10000.ascending.storage.20261128T103114Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 9999
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n10000.descending.cost.20261128T103136Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 9999
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n10000.descending.storage.20261128T103146Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 9999
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n10000.interleaved.cost.20261128T103207Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 9999
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16a.n10000.interleaved.storage.20261128T103214Z.json",
+      "stage": 2,
+      "printed_suspended": 0,
+      "store_suspended": 9999
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16b.n100.cost.20261128T103222Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 104
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16b.n100.storage.20261128T103224Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 104
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16b.n1000.cost.20261128T103226Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 1004
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16b.n1000.storage.20261128T103228Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 1004
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16b.n10000.cost.20261128T103329Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 10004
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16b.n10000.storage.20261128T103347Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 10004
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16c.n100.cost.20261128T103402Z.json",
+      "stage": 2,
+      "printed_suspended": 99,
+      "store_suspended": 198
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16c.n100.cost.20261128T103402Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 198
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16c.n100.storage.20261128T103403Z.json",
+      "stage": 2,
+      "printed_suspended": 99,
+      "store_suspended": 198
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16c.n100.storage.20261128T103403Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 198
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16c.n1000.cost.20261128T103405Z.json",
+      "stage": 2,
+      "printed_suspended": 999,
+      "store_suspended": 1998
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16c.n1000.cost.20261128T103405Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 1998
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16c.n1000.storage.20261128T103407Z.json",
+      "stage": 2,
+      "printed_suspended": 999,
+      "store_suspended": 1998
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16c.n1000.storage.20261128T103407Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 1998
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16c.n10000.cost.20261128T103515Z.json",
+      "stage": 2,
+      "printed_suspended": 9999,
+      "store_suspended": 19998
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16c.n10000.cost.20261128T103515Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 19998
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16c.n10000.storage.20261128T103557Z.json",
+      "stage": 2,
+      "printed_suspended": 9999,
+      "store_suspended": 19998
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16c.n10000.storage.20261128T103557Z.json",
+      "stage": 3,
+      "printed_suspended": 0,
+      "store_suspended": 19998
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d.n100.cost.20261128T103637Z.json",
+      "stage": 2,
+      "printed_suspended": 99,
+      "store_suspended": 198
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d.n100.storage.20261128T103638Z.json",
+      "stage": 2,
+      "printed_suspended": 99,
+      "store_suspended": 198
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d.n1000.cost.20261128T103641Z.json",
+      "stage": 2,
+      "printed_suspended": 999,
+      "store_suspended": 1998
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d.n1000.storage.20261128T103642Z.json",
+      "stage": 2,
+      "printed_suspended": 999,
+      "store_suspended": 1998
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d.n10000.cost.20261128T103739Z.json",
+      "stage": 2,
+      "printed_suspended": 9999,
+      "store_suspended": 19998
+    },
+    {
+      "record": "results/absys/absys-wake-back/P16/raw/P16d.n10000.storage.20261128T103814Z.json",
+      "stage": 2,
+      "printed_suspended": 9999,
+      "store_suspended": 19998
+    }
+  ],
+  "cost_data": [
+    {
+      "configuration": "absys",
+      "instance": "P16a.n100.ascending",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        201
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n100.ascending",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n100.ascending",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        201
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n100.ascending",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n100.descending",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        201
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n100.descending",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n100.descending",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        201
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n100.descending",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n100.interleaved",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        201
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n100.interleaved",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n100.interleaved",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        201
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n100.interleaved",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n1000.ascending",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        2001
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n1000.ascending",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n1000.ascending",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        2001
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n1000.ascending",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n1000.descending",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        2001
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n1000.descending",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n1000.descending",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        2001
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n1000.descending",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n1000.interleaved",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        2001
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n1000.interleaved",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n1000.interleaved",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        2001
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n1000.interleaved",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n10000.ascending",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        20001
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n10000.ascending",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n10000.ascending",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        20001
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n10000.ascending",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n10000.descending",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        20001
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n10000.descending",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n10000.descending",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        20001
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n10000.descending",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n10000.interleaved",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        20001
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n10000.interleaved",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n10000.interleaved",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        20001
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16a.n10000.interleaved",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16b.n100",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        51,
+        51,
+        51,
+        51
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16b.n100",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        5
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16b.n100",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        214
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16b.n100",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        51,
+        51,
+        51,
+        51
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16b.n100",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        5
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16b.n100",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        214
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16b.n1000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        501,
+        501,
+        501,
+        501
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16b.n1000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        5
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16b.n1000",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        2014
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16b.n1000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        501,
+        501,
+        501,
+        501
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16b.n1000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        5
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16b.n1000",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        2014
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16b.n10000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        5001,
+        5001,
+        5001,
+        5001
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16b.n10000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        5
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16b.n10000",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        20014
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16b.n10000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        5001,
+        5001,
+        5001,
+        5001
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16b.n10000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        5
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16b.n10000",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        20014
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16c.n100",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        399
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16c.n100",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16c.n100",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16c.n100",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        399
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16c.n100",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16c.n100",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16c.n1000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        3999
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16c.n1000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16c.n1000",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16c.n1000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        3999
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16c.n1000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16c.n1000",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16c.n10000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        39999
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16c.n10000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16c.n10000",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16c.n10000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        39999
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16c.n10000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16c.n10000",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d.n100",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        399
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d.n100",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d.n100",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        1
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d.n100",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        399
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d.n100",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d.n100",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        1
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d.n1000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        3999
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d.n1000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d.n1000",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        1
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d.n1000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        3999
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d.n1000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d.n1000",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        1
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d.n10000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        39999
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d.n10000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d.n10000",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        1
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d.n10000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        39999
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d.n10000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d.n10000",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        1
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d2.n100",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        399
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d2.n100",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d2.n100",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        399
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d2.n100",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d2.n1000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        3999
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d2.n1000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d2.n1000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        3999
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d2.n1000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d2.n10000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        39999
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d2.n10000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d2.n10000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        39999
+      ]
+    },
+    {
+      "configuration": "absys",
+      "instance": "P16d2.n10000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n100.ascending",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        201
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n100.ascending",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n100.ascending",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        201
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n100.ascending",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n100.descending",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        201
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n100.descending",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n100.descending",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        201
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n100.descending",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n100.interleaved",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        201
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n100.interleaved",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n100.interleaved",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        201
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n100.interleaved",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n1000.ascending",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        2001
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n1000.ascending",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n1000.ascending",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        2001
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n1000.ascending",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n1000.descending",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        2001
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n1000.descending",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n1000.descending",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        2001
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n1000.descending",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n1000.interleaved",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        2001
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n1000.interleaved",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n1000.interleaved",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        2001
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n1000.interleaved",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n10000.ascending",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        20001
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n10000.ascending",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n10000.ascending",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        20001
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n10000.ascending",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n10000.descending",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        20001
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n10000.descending",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n10000.descending",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        20001
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n10000.descending",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n10000.interleaved",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        20001
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n10000.interleaved",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n10000.interleaved",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        20001
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16a.n10000.interleaved",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n100",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        51,
+        51,
+        51,
+        51
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n100",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        5
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n100",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        214
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n100",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        51,
+        51,
+        51,
+        51
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n100",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        5
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n100",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        214
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n1000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        501,
+        501,
+        501,
+        501
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n1000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        5
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n1000",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        2014
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n1000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        501,
+        501,
+        501,
+        501
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n1000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        5
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n1000",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        2014
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n10000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        5001,
+        5001,
+        5001,
+        5001
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n10000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        5
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n10000",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        20014
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n10000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        5001,
+        5001,
+        5001,
+        5001
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n10000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        5
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16b.n10000",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        20014
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n100",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        399
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n100",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n100",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n100",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        399
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n100",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n100",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n1000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        3999
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n1000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n1000",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n1000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        3999
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n1000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n1000",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n10000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        39999
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n10000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n10000",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n10000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        39999
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n10000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16c.n10000",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n100",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        399
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n100",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n100",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        1
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n100",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        399
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n100",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n100",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        1
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n1000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        3999
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n1000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n1000",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        1
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n1000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        3999
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n1000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n1000",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        1
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n10000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        39999
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n10000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n10000",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        1
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n10000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        39999
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n10000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d.n10000",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        1
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d2.n100",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        399
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d2.n100",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d2.n100",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        399
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d2.n100",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d2.n1000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        3999
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d2.n1000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d2.n1000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        3999
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d2.n1000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d2.n10000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        39999
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d2.n10000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d2.n10000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        39999
+      ]
+    },
+    {
+      "configuration": "absys-depth-first",
+      "instance": "P16d2.n10000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n100.ascending",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        201
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n100.ascending",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n100.ascending",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        201
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n100.ascending",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n100.descending",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        201
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n100.descending",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n100.descending",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        201
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n100.descending",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n100.interleaved",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        201
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n100.interleaved",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n100.interleaved",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        201
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n100.interleaved",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n1000.ascending",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        2001
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n1000.ascending",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n1000.ascending",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        2001
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n1000.ascending",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n1000.descending",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        2001
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n1000.descending",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n1000.descending",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        2001
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n1000.descending",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n1000.interleaved",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        2001
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n1000.interleaved",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n1000.interleaved",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        2001
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n1000.interleaved",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n10000.ascending",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        20001
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n10000.ascending",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n10000.ascending",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        20001
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n10000.ascending",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n10000.descending",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        20001
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n10000.descending",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n10000.descending",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        20001
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n10000.descending",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n10000.interleaved",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        20001
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n10000.interleaved",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n10000.interleaved",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        20001
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16a.n10000.interleaved",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n100",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        51,
+        51,
+        51,
+        51
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n100",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        5
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n100",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        214
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n100",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        51,
+        51,
+        51,
+        51
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n100",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        5
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n100",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        214
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n1000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        501,
+        501,
+        501,
+        501
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n1000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        5
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n1000",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        2014
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n1000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        501,
+        501,
+        501,
+        501
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n1000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        5
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n1000",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        2014
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n10000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        5001,
+        5001,
+        5001,
+        5001
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n10000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        5
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n10000",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        20014
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n10000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        5001,
+        5001,
+        5001,
+        5001
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n10000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        5
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16b.n10000",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        20014
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n100",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        399
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n100",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n100",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n100",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        399
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n100",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n100",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n1000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        3999
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n1000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n1000",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n1000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        3999
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n1000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n1000",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n10000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        39999
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n10000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n10000",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n10000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        39999
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n10000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16c.n10000",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n100",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        399
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n100",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n100",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        1
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n100",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        399
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n100",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        200
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n100",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        1
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n1000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        3999
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n1000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n1000",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        1
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n1000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        3999
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n1000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n1000",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        1
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n10000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        39999
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n10000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n10000",
+      "mode": "cost",
+      "stage": 3,
+      "steps": [
+        1
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n10000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        39999
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n10000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        20000
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d.n10000",
+      "mode": "storage",
+      "stage": 3,
+      "steps": [
+        1
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d2.n100",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        399
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d2.n100",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d2.n100",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        399
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d2.n100",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d2.n1000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        3999
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d2.n1000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d2.n1000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        3999
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d2.n1000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d2.n10000",
+      "mode": "cost",
+      "stage": 1,
+      "steps": [
+        39999
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d2.n10000",
+      "mode": "cost",
+      "stage": 2,
+      "steps": [
+        2
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d2.n10000",
+      "mode": "storage",
+      "stage": 1,
+      "steps": [
+        39999
+      ]
+    },
+    {
+      "configuration": "absys-wake-back",
+      "instance": "P16d2.n10000",
+      "mode": "storage",
+      "stage": 2,
+      "steps": [
+        2
+      ]
+    }
+  ]
+}

@@ -54,7 +54,7 @@ def texts(system):
     """path of every program -> the path it is classed under."""
     m = {}
     lines = []
-    for name in ("TEXTS.tsv", "TEXTS-1B.tsv", "TEXTS-1C.tsv"):   # the distinct texts of batches 1A, 1B and 1C
+    for name in ("TEXTS.tsv", "TEXTS-1B.tsv", "TEXTS-1C.tsv", "TEXTS-1D.tsv"):   # the distinct texts of batches 1A to 1D
         if os.path.exists(f"results/{system}/tokens/{name}"):
             lines += list(open(f"results/{system}/tokens/{name}"))[1:]
     for line in lines:
@@ -108,6 +108,17 @@ def stage_metrics(rec, stage):
             "safety": a.get("safety_limit", {}), "faults": d.get("harness_faults")}
 
 
+def p13_status(system, cfg):
+    """results/P13-STATUS.tsv (tools/p13-status.py): (instance, program within the
+    configuration, mode) -> (status, smaller n stopped, records)."""
+    out = {}
+    if os.path.exists("results/P13-STATUS.tsv"):
+        for l in open("results/P13-STATUS.tsv").read().splitlines()[1:]:
+            f = l.split("\t")
+            if f[0] == system and f[1] == cfg:
+                out[(f[2], f[3].split(f"programs/{system}/{cfg}/", 1)[-1], f[4])] = (f[5], f[6], f[7])
+    return out
+
 def main(system, problems, classes="classes"):
     head = git("rev-parse", "--short", "HEAD")
     tmap = texts(system)
@@ -152,6 +163,7 @@ def main(system, problems, classes="classes"):
               "(`stage`, `to_end`, `restated`, `restart_cost`; harnesses/README.md).\n")
             w("| instance | program | stage | A | B | agree | steps: stage | to end | restated | restart cost | alternatives | suspended |")
             w("|---|---|---|---|---|---|---|---|---|---|---|---|")
+            p13 = p13_status(system, cfg) if prob == "P13" else {}
             outc = {wch: collections.defaultdict(list) for wch in "AB"}
             for wch in "AB":
                 for e in cls[wch]["outcomes"]:
@@ -182,6 +194,8 @@ def main(system, problems, classes="classes"):
                 m = stage_metrics(cost.get((k[0], k[1])), k[2])
                 st = m.get("steps", {})
                 mv = lambda d, x: U if not d or d.get(x) is None else d.get(x)
+                if prob == "P13" and p13.get((k[0], k[1], "behaviour"), ("",))[0].startswith("executed outside protocol"):
+                    a, b = "*executed outside protocol (P13's rule)*: " + a, "*idem*: " + b
                 w(f"| {k[0]} | `{k[1]}` | {k[2]} | {a} | {b} | {ag} | {mv(st, 'stage')} | {mv(st, 'to_end')} | {mv(st, 'restated')} | "
                   f"{mv(st, 'restart_cost')} | {mv(m.get('alt'), 'at_boundary')} | {mv(m.get('sus'), 'at_boundary')} |")
                 for wch in "AB":
@@ -189,6 +203,28 @@ def main(system, problems, classes="classes"):
                         if e.get("observations") or e.get("residual_equivalence"):
                             obs.append((k, wch, e.get("observations"), e.get("residual_equivalence"), e.get("rule")))
             w("")
+
+            # ---- P13's rule
+            if p13:
+                w("## P13's rule: larger n not run after a run stopped by a limit\n")
+                w("From `results/P13-STATUS.tsv` (`tools/p13-status.py`; `problems/13-deterministic-scale.md`, Budget; "
+                  "`harnesses/QUESTIONS.md` Q10), per instance, program and mode. *Primary result*: run as the protocol says. "
+                  "*Not run*: skipped under the rule. *Executed outside protocol*: run although the rule says it is not "
+                  "(the batch's first driver did not apply the rule); the record is kept, with its provenance, and is "
+                  "excluded from the primary scaling analysis.\n")
+                cnt = collections.Counter(v[0] for v in p13.values())
+                w("| status | runs |\n|---|---|")
+                for st in ("primary result", "not run (rule)", "executed outside protocol", "harness fault", "harness fault (outside protocol)", "MISSING"):
+                    if cnt.get(st):
+                        w(f"| {st} | {cnt[st]} |")
+                w("")
+                for st, title in (("executed outside protocol", "Executed outside protocol"), ("not run (rule)", "Not run")):
+                    rows = sorted((k, v) for k, v in p13.items() if v[0] == st)
+                    if rows:
+                        w(f"**{title}** (instance, program, mode: the smaller n stopped by a limit; record)\n")
+                        for (inst, prog, mode), (_, prev, recs) in rows:
+                            w(f"- {inst}, `{prog}`, {mode}: after {prev}" + (f"; `{recs}`" if recs else ""))
+                        w("")
 
             # ---- storage
             w("## Store at the stage boundary and peak (storage run)\n")

@@ -1,0 +1,779 @@
+{
+ "absys/P16a.n100.ascending.ab1": [
+  {
+   "from": 0,
+   "to": 2,
+   "class": "P",
+   "construct": "constants-block entry xjk = 0: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 3,
+   "to": 15,
+   "class": "P",
+   "construct": "definition of succ: succ'=lambda a, b begin b = a + 1 end (P16 Vocabulary, b = a + 1)",
+   "rule": "rule 1, rule 3 (transcription); rule 8: Absys arithmetic is a relation usable in every direction (SPECIFICATION Arithmetic), so no direction is chosen"
+  },
+  {
+   "from": 16,
+   "to": 611,
+   "class": "P",
+   "construct": "stage 1: one conjunction begin ... end of 99 applications of succ, in the ascending order; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 612,
+   "to": 614,
+   "class": "P",
+   "construct": "stage 2: x_j = <k>, j = ceil(n/2) = 50: x50 = xjk",
+   "rule": "rule 1 (the stage's information)"
+  }
+ ],
+ "absys/P16a.n100.descending.ab1": [
+  {
+   "from": 0,
+   "to": 2,
+   "class": "P",
+   "construct": "constants-block entry xjk = 0: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 3,
+   "to": 15,
+   "class": "P",
+   "construct": "definition of succ: succ'=lambda a, b begin b = a + 1 end (P16 Vocabulary, b = a + 1)",
+   "rule": "rule 1, rule 3 (transcription); rule 8: Absys arithmetic is a relation usable in every direction (SPECIFICATION Arithmetic), so no direction is chosen"
+  },
+  {
+   "from": 16,
+   "to": 611,
+   "class": "P",
+   "construct": "stage 1: one conjunction begin ... end of 99 applications of succ, in the descending order; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 612,
+   "to": 614,
+   "class": "P",
+   "construct": "stage 2: x_j = <k>, j = ceil(n/2) = 50: x50 = xjk",
+   "rule": "rule 1 (the stage's information)"
+  }
+ ],
+ "absys/P16a.n100.interleaved.ab1": [
+  {
+   "from": 0,
+   "to": 2,
+   "class": "P",
+   "construct": "constants-block entry xjk = 0: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 3,
+   "to": 15,
+   "class": "P",
+   "construct": "definition of succ: succ'=lambda a, b begin b = a + 1 end (P16 Vocabulary, b = a + 1)",
+   "rule": "rule 1, rule 3 (transcription); rule 8: Absys arithmetic is a relation usable in every direction (SPECIFICATION Arithmetic), so no direction is chosen"
+  },
+  {
+   "from": 16,
+   "to": 611,
+   "class": "P",
+   "construct": "stage 1: one conjunction begin ... end of 99 applications of succ, in the interleaved order; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 612,
+   "to": 614,
+   "class": "P",
+   "construct": "stage 2: x_j = <k>, j = ceil(n/2) = 50: x50 = xjk",
+   "rule": "rule 1 (the stage's information)"
+  }
+ ],
+ "absys/P16a.n1000.ascending.ab1": [
+  {
+   "from": 0,
+   "to": 2,
+   "class": "P",
+   "construct": "constants-block entry xjk = 0: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 3,
+   "to": 15,
+   "class": "P",
+   "construct": "definition of succ: succ'=lambda a, b begin b = a + 1 end (P16 Vocabulary, b = a + 1)",
+   "rule": "rule 1, rule 3 (transcription); rule 8: Absys arithmetic is a relation usable in every direction (SPECIFICATION Arithmetic), so no direction is chosen"
+  },
+  {
+   "from": 16,
+   "to": 6011,
+   "class": "P",
+   "construct": "stage 1: one conjunction begin ... end of 999 applications of succ, in the ascending order; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 6012,
+   "to": 6014,
+   "class": "P",
+   "construct": "stage 2: x_j = <k>, j = ceil(n/2) = 500: x500 = xjk",
+   "rule": "rule 1 (the stage's information)"
+  }
+ ],
+ "absys/P16a.n1000.descending.ab1": [
+  {
+   "from": 0,
+   "to": 2,
+   "class": "P",
+   "construct": "constants-block entry xjk = 0: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 3,
+   "to": 15,
+   "class": "P",
+   "construct": "definition of succ: succ'=lambda a, b begin b = a + 1 end (P16 Vocabulary, b = a + 1)",
+   "rule": "rule 1, rule 3 (transcription); rule 8: Absys arithmetic is a relation usable in every direction (SPECIFICATION Arithmetic), so no direction is chosen"
+  },
+  {
+   "from": 16,
+   "to": 6011,
+   "class": "P",
+   "construct": "stage 1: one conjunction begin ... end of 999 applications of succ, in the descending order; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 6012,
+   "to": 6014,
+   "class": "P",
+   "construct": "stage 2: x_j = <k>, j = ceil(n/2) = 500: x500 = xjk",
+   "rule": "rule 1 (the stage's information)"
+  }
+ ],
+ "absys/P16a.n1000.interleaved.ab1": [
+  {
+   "from": 0,
+   "to": 2,
+   "class": "P",
+   "construct": "constants-block entry xjk = 0: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 3,
+   "to": 15,
+   "class": "P",
+   "construct": "definition of succ: succ'=lambda a, b begin b = a + 1 end (P16 Vocabulary, b = a + 1)",
+   "rule": "rule 1, rule 3 (transcription); rule 8: Absys arithmetic is a relation usable in every direction (SPECIFICATION Arithmetic), so no direction is chosen"
+  },
+  {
+   "from": 16,
+   "to": 6011,
+   "class": "P",
+   "construct": "stage 1: one conjunction begin ... end of 999 applications of succ, in the interleaved order; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 6012,
+   "to": 6014,
+   "class": "P",
+   "construct": "stage 2: x_j = <k>, j = ceil(n/2) = 500: x500 = xjk",
+   "rule": "rule 1 (the stage's information)"
+  }
+ ],
+ "absys/P16a.n10000.ascending.ab1": [
+  {
+   "from": 0,
+   "to": 2,
+   "class": "P",
+   "construct": "constants-block entry xjk = 0: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 3,
+   "to": 15,
+   "class": "P",
+   "construct": "definition of succ: succ'=lambda a, b begin b = a + 1 end (P16 Vocabulary, b = a + 1)",
+   "rule": "rule 1, rule 3 (transcription); rule 8: Absys arithmetic is a relation usable in every direction (SPECIFICATION Arithmetic), so no direction is chosen"
+  },
+  {
+   "from": 16,
+   "to": 60011,
+   "class": "P",
+   "construct": "stage 1: one conjunction begin ... end of 9999 applications of succ, in the ascending order; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 60012,
+   "to": 60014,
+   "class": "P",
+   "construct": "stage 2: x_j = <k>, j = ceil(n/2) = 5000: x5000 = xjk",
+   "rule": "rule 1 (the stage's information)"
+  }
+ ],
+ "absys/P16a.n10000.descending.ab1": [
+  {
+   "from": 0,
+   "to": 2,
+   "class": "P",
+   "construct": "constants-block entry xjk = 0: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 3,
+   "to": 15,
+   "class": "P",
+   "construct": "definition of succ: succ'=lambda a, b begin b = a + 1 end (P16 Vocabulary, b = a + 1)",
+   "rule": "rule 1, rule 3 (transcription); rule 8: Absys arithmetic is a relation usable in every direction (SPECIFICATION Arithmetic), so no direction is chosen"
+  },
+  {
+   "from": 16,
+   "to": 60011,
+   "class": "P",
+   "construct": "stage 1: one conjunction begin ... end of 9999 applications of succ, in the descending order; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 60012,
+   "to": 60014,
+   "class": "P",
+   "construct": "stage 2: x_j = <k>, j = ceil(n/2) = 5000: x5000 = xjk",
+   "rule": "rule 1 (the stage's information)"
+  }
+ ],
+ "absys/P16a.n10000.interleaved.ab1": [
+  {
+   "from": 0,
+   "to": 2,
+   "class": "P",
+   "construct": "constants-block entry xjk = 0: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 3,
+   "to": 15,
+   "class": "P",
+   "construct": "definition of succ: succ'=lambda a, b begin b = a + 1 end (P16 Vocabulary, b = a + 1)",
+   "rule": "rule 1, rule 3 (transcription); rule 8: Absys arithmetic is a relation usable in every direction (SPECIFICATION Arithmetic), so no direction is chosen"
+  },
+  {
+   "from": 16,
+   "to": 60011,
+   "class": "P",
+   "construct": "stage 1: one conjunction begin ... end of 9999 applications of succ, in the interleaved order; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 60012,
+   "to": 60014,
+   "class": "P",
+   "construct": "stage 2: x_j = <k>, j = ceil(n/2) = 5000: x5000 = xjk",
+   "rule": "rule 1 (the stage's information)"
+  }
+ ],
+ "absys/P16b.n100.ab1": [
+  {
+   "from": 0,
+   "to": 2,
+   "class": "P",
+   "construct": "constants-block entry bk = 0: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 3,
+   "to": 15,
+   "class": "P",
+   "construct": "definition of succ: succ'=lambda a, b begin b = a + 1 end (P16 Vocabulary, b = a + 1)",
+   "rule": "rule 1, rule 3 (transcription); rule 8: Absys arithmetic is a relation usable in every direction (SPECIFICATION Arithmetic), so no direction is chosen"
+  },
+  {
+   "from": 16,
+   "to": 167,
+   "class": "P",
+   "construct": "SPAWN C1: contributor 1's conjunction begin succ(x1, ...) ... end, 25 applications of succ, ascending; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 168,
+   "to": 319,
+   "class": "P",
+   "construct": "SPAWN C2: contributor 2's conjunction begin succ(x26, ...) ... end, 25 applications of succ, ascending; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 320,
+   "to": 471,
+   "class": "P",
+   "construct": "SPAWN C3: contributor 3's conjunction begin succ(x51, ...) ... end, 25 applications of succ, ascending; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 472,
+   "to": 623,
+   "class": "P",
+   "construct": "SPAWN C4: contributor 4's conjunction begin succ(x76, ...) ... end, 25 applications of succ, ascending; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 624,
+   "to": 634,
+   "class": "P",
+   "construct": "stage 2: total = x_1 + x_{m+1} + x_{2m+1} + x_{3m+1} + x_{4m+1}, compound (SPECIFICATION Arithmetic): total = x1 + x26 + x51 + x76 + x101",
+   "rule": "rule 1 (the stage's information)"
+  },
+  {
+   "from": 635,
+   "to": 637,
+   "class": "P",
+   "construct": "stage 3: x_1 = <k>: x1 = bk",
+   "rule": "rule 1 (the stage's information)"
+  }
+ ],
+ "absys/P16b.n1000.ab1": [
+  {
+   "from": 0,
+   "to": 2,
+   "class": "P",
+   "construct": "constants-block entry bk = 0: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 3,
+   "to": 15,
+   "class": "P",
+   "construct": "definition of succ: succ'=lambda a, b begin b = a + 1 end (P16 Vocabulary, b = a + 1)",
+   "rule": "rule 1, rule 3 (transcription); rule 8: Absys arithmetic is a relation usable in every direction (SPECIFICATION Arithmetic), so no direction is chosen"
+  },
+  {
+   "from": 16,
+   "to": 1517,
+   "class": "P",
+   "construct": "SPAWN C1: contributor 1's conjunction begin succ(x1, ...) ... end, 250 applications of succ, ascending; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 1518,
+   "to": 3019,
+   "class": "P",
+   "construct": "SPAWN C2: contributor 2's conjunction begin succ(x251, ...) ... end, 250 applications of succ, ascending; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 3020,
+   "to": 4521,
+   "class": "P",
+   "construct": "SPAWN C3: contributor 3's conjunction begin succ(x501, ...) ... end, 250 applications of succ, ascending; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 4522,
+   "to": 6023,
+   "class": "P",
+   "construct": "SPAWN C4: contributor 4's conjunction begin succ(x751, ...) ... end, 250 applications of succ, ascending; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 6024,
+   "to": 6034,
+   "class": "P",
+   "construct": "stage 2: total = x_1 + x_{m+1} + x_{2m+1} + x_{3m+1} + x_{4m+1}, compound (SPECIFICATION Arithmetic): total = x1 + x251 + x501 + x751 + x1001",
+   "rule": "rule 1 (the stage's information)"
+  },
+  {
+   "from": 6035,
+   "to": 6037,
+   "class": "P",
+   "construct": "stage 3: x_1 = <k>: x1 = bk",
+   "rule": "rule 1 (the stage's information)"
+  }
+ ],
+ "absys/P16b.n10000.ab1": [
+  {
+   "from": 0,
+   "to": 2,
+   "class": "P",
+   "construct": "constants-block entry bk = 0: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 3,
+   "to": 15,
+   "class": "P",
+   "construct": "definition of succ: succ'=lambda a, b begin b = a + 1 end (P16 Vocabulary, b = a + 1)",
+   "rule": "rule 1, rule 3 (transcription); rule 8: Absys arithmetic is a relation usable in every direction (SPECIFICATION Arithmetic), so no direction is chosen"
+  },
+  {
+   "from": 16,
+   "to": 15017,
+   "class": "P",
+   "construct": "SPAWN C1: contributor 1's conjunction begin succ(x1, ...) ... end, 2500 applications of succ, ascending; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 15018,
+   "to": 30019,
+   "class": "P",
+   "construct": "SPAWN C2: contributor 2's conjunction begin succ(x2501, ...) ... end, 2500 applications of succ, ascending; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 30020,
+   "to": 45021,
+   "class": "P",
+   "construct": "SPAWN C3: contributor 3's conjunction begin succ(x5001, ...) ... end, 2500 applications of succ, ascending; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 45022,
+   "to": 60023,
+   "class": "P",
+   "construct": "SPAWN C4: contributor 4's conjunction begin succ(x7501, ...) ... end, 2500 applications of succ, ascending; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 60024,
+   "to": 60034,
+   "class": "P",
+   "construct": "stage 2: total = x_1 + x_{m+1} + x_{2m+1} + x_{3m+1} + x_{4m+1}, compound (SPECIFICATION Arithmetic): total = x1 + x2501 + x5001 + x7501 + x10001",
+   "rule": "rule 1 (the stage's information)"
+  },
+  {
+   "from": 60035,
+   "to": 60037,
+   "class": "P",
+   "construct": "stage 3: x_1 = <k>: x1 = bk",
+   "rule": "rule 1 (the stage's information)"
+  }
+ ],
+ "absys/P16c.n100.ab1": [
+  {
+   "from": 0,
+   "to": 2,
+   "class": "P",
+   "construct": "constants-block entry ck2 = 0: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "class": "P",
+   "construct": "constants-block entry ck3 = 5: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 6,
+   "to": 18,
+   "class": "P",
+   "construct": "definition of succ: succ'=lambda a, b begin b = a + 1 end (P16 Vocabulary, b = a + 1)",
+   "rule": "rule 1, rule 3 (transcription); rule 8: Absys arithmetic is a relation usable in every direction (SPECIFICATION Arithmetic), so no direction is chosen"
+  },
+  {
+   "from": 19,
+   "to": 1208,
+   "class": "P",
+   "construct": "stage 1: one conjunction begin ... end of 198 applications of succ, in the ascending (x chain, then y chain) order; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 1209,
+   "to": 1211,
+   "class": "P",
+   "construct": "stage 2: x_1 = <k>: x1 = ck2",
+   "rule": "rule 1 (the stage's information)"
+  },
+  {
+   "from": 1212,
+   "to": 1214,
+   "class": "P",
+   "construct": "stage 3: y_1 = <k>: y1 = ck3",
+   "rule": "rule 1 (the stage's information)"
+  }
+ ],
+ "absys/P16c.n1000.ab1": [
+  {
+   "from": 0,
+   "to": 2,
+   "class": "P",
+   "construct": "constants-block entry ck2 = 0: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "class": "P",
+   "construct": "constants-block entry ck3 = 5: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 6,
+   "to": 18,
+   "class": "P",
+   "construct": "definition of succ: succ'=lambda a, b begin b = a + 1 end (P16 Vocabulary, b = a + 1)",
+   "rule": "rule 1, rule 3 (transcription); rule 8: Absys arithmetic is a relation usable in every direction (SPECIFICATION Arithmetic), so no direction is chosen"
+  },
+  {
+   "from": 19,
+   "to": 12008,
+   "class": "P",
+   "construct": "stage 1: one conjunction begin ... end of 1998 applications of succ, in the ascending (x chain, then y chain) order; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 12009,
+   "to": 12011,
+   "class": "P",
+   "construct": "stage 2: x_1 = <k>: x1 = ck2",
+   "rule": "rule 1 (the stage's information)"
+  },
+  {
+   "from": 12012,
+   "to": 12014,
+   "class": "P",
+   "construct": "stage 3: y_1 = <k>: y1 = ck3",
+   "rule": "rule 1 (the stage's information)"
+  }
+ ],
+ "absys/P16c.n10000.ab1": [
+  {
+   "from": 0,
+   "to": 2,
+   "class": "P",
+   "construct": "constants-block entry ck2 = 0: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "class": "P",
+   "construct": "constants-block entry ck3 = 5: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 6,
+   "to": 18,
+   "class": "P",
+   "construct": "definition of succ: succ'=lambda a, b begin b = a + 1 end (P16 Vocabulary, b = a + 1)",
+   "rule": "rule 1, rule 3 (transcription); rule 8: Absys arithmetic is a relation usable in every direction (SPECIFICATION Arithmetic), so no direction is chosen"
+  },
+  {
+   "from": 19,
+   "to": 120008,
+   "class": "P",
+   "construct": "stage 1: one conjunction begin ... end of 19998 applications of succ, in the ascending (x chain, then y chain) order; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 120009,
+   "to": 120011,
+   "class": "P",
+   "construct": "stage 2: x_1 = <k>: x1 = ck2",
+   "rule": "rule 1 (the stage's information)"
+  },
+  {
+   "from": 120012,
+   "to": 120014,
+   "class": "P",
+   "construct": "stage 3: y_1 = <k>: y1 = ck3",
+   "rule": "rule 1 (the stage's information)"
+  }
+ ],
+ "absys/P16d.n100.ab1": [
+  {
+   "from": 0,
+   "to": 2,
+   "class": "P",
+   "construct": "constants-block entry dk2 = 0: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "class": "P",
+   "construct": "constants-block entry dk3 = 0: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 6,
+   "to": 18,
+   "class": "P",
+   "construct": "definition of succ: succ'=lambda a, b begin b = a + 1 end (P16 Vocabulary, b = a + 1)",
+   "rule": "rule 1, rule 3 (transcription); rule 8: Absys arithmetic is a relation usable in every direction (SPECIFICATION Arithmetic), so no direction is chosen"
+  },
+  {
+   "from": 19,
+   "to": 1208,
+   "class": "P",
+   "construct": "stage 1: one conjunction begin ... end of 198 applications of succ, in the ascending (x chain, then y chain) order; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 1209,
+   "to": 1211,
+   "class": "P",
+   "construct": "stage 2: x_1 = <k>: x1 = dk2",
+   "rule": "rule 1 (the stage's information)"
+  },
+  {
+   "from": 1212,
+   "to": 1214,
+   "class": "P",
+   "construct": "stage 3: x_n = <k>: x100 = dk3",
+   "rule": "rule 1 (the stage's information)"
+  }
+ ],
+ "absys/P16d.n1000.ab1": [
+  {
+   "from": 0,
+   "to": 2,
+   "class": "P",
+   "construct": "constants-block entry dk2 = 0: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "class": "P",
+   "construct": "constants-block entry dk3 = 0: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 6,
+   "to": 18,
+   "class": "P",
+   "construct": "definition of succ: succ'=lambda a, b begin b = a + 1 end (P16 Vocabulary, b = a + 1)",
+   "rule": "rule 1, rule 3 (transcription); rule 8: Absys arithmetic is a relation usable in every direction (SPECIFICATION Arithmetic), so no direction is chosen"
+  },
+  {
+   "from": 19,
+   "to": 12008,
+   "class": "P",
+   "construct": "stage 1: one conjunction begin ... end of 1998 applications of succ, in the ascending (x chain, then y chain) order; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 12009,
+   "to": 12011,
+   "class": "P",
+   "construct": "stage 2: x_1 = <k>: x1 = dk2",
+   "rule": "rule 1 (the stage's information)"
+  },
+  {
+   "from": 12012,
+   "to": 12014,
+   "class": "P",
+   "construct": "stage 3: x_n = <k>: x1000 = dk3",
+   "rule": "rule 1 (the stage's information)"
+  }
+ ],
+ "absys/P16d.n10000.ab1": [
+  {
+   "from": 0,
+   "to": 2,
+   "class": "P",
+   "construct": "constants-block entry dk2 = 0: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "class": "P",
+   "construct": "constants-block entry dk3 = 0: the value of a later stage's information, which the harness substitutes into that stage (README 3.9)",
+   "rule": "rule 1: removing it changes the stage's information (the name would reach the system as a fresh unknown)"
+  },
+  {
+   "from": 6,
+   "to": 18,
+   "class": "P",
+   "construct": "definition of succ: succ'=lambda a, b begin b = a + 1 end (P16 Vocabulary, b = a + 1)",
+   "rule": "rule 1, rule 3 (transcription); rule 8: Absys arithmetic is a relation usable in every direction (SPECIFICATION Arithmetic), so no direction is chosen"
+  },
+  {
+   "from": 19,
+   "to": 120008,
+   "class": "P",
+   "construct": "stage 1: one conjunction begin ... end of 19998 applications of succ, in the ascending (x chain, then y chain) order; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 120009,
+   "to": 120011,
+   "class": "P",
+   "construct": "stage 2: x_1 = <k>: x1 = dk2",
+   "rule": "rule 1 (the stage's information)"
+  },
+  {
+   "from": 120012,
+   "to": 120014,
+   "class": "P",
+   "construct": "stage 3: x_n = <k>: x10000 = dk3",
+   "rule": "rule 1 (the stage's information)"
+  }
+ ],
+ "absys/P16d2.n100.ab1": [
+  {
+   "from": 0,
+   "to": 12,
+   "class": "P",
+   "construct": "definition of succ: succ'=lambda a, b begin b = a + 1 end (P16 Vocabulary, b = a + 1)",
+   "rule": "rule 1, rule 3 (transcription); rule 8: Absys arithmetic is a relation usable in every direction (SPECIFICATION Arithmetic), so no direction is chosen"
+  },
+  {
+   "from": 13,
+   "to": 1202,
+   "class": "P",
+   "construct": "stage 1: one conjunction begin ... end of 198 applications of succ, in the ascending (x chain, then y chain) order; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 1203,
+   "to": 1205,
+   "class": "P",
+   "construct": "stage 2 (the problem's stage 3): x_n = x_1: x100 = x1",
+   "rule": "rule 1 (the stage's information)"
+  }
+ ],
+ "absys/P16d2.n1000.ab1": [
+  {
+   "from": 0,
+   "to": 12,
+   "class": "P",
+   "construct": "definition of succ: succ'=lambda a, b begin b = a + 1 end (P16 Vocabulary, b = a + 1)",
+   "rule": "rule 1, rule 3 (transcription); rule 8: Absys arithmetic is a relation usable in every direction (SPECIFICATION Arithmetic), so no direction is chosen"
+  },
+  {
+   "from": 13,
+   "to": 12002,
+   "class": "P",
+   "construct": "stage 1: one conjunction begin ... end of 1998 applications of succ, in the ascending (x chain, then y chain) order; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 12003,
+   "to": 12005,
+   "class": "P",
+   "construct": "stage 2 (the problem's stage 3): x_n = x_1: x1000 = x1",
+   "rule": "rule 1 (the stage's information)"
+  }
+ ],
+ "absys/P16d2.n10000.ab1": [
+  {
+   "from": 0,
+   "to": 12,
+   "class": "P",
+   "construct": "definition of succ: succ'=lambda a, b begin b = a + 1 end (P16 Vocabulary, b = a + 1)",
+   "rule": "rule 1, rule 3 (transcription); rule 8: Absys arithmetic is a relation usable in every direction (SPECIFICATION Arithmetic), so no direction is chosen"
+  },
+  {
+   "from": 13,
+   "to": 120002,
+   "class": "P",
+   "construct": "stage 1: one conjunction begin ... end of 19998 applications of succ, in the ascending (x chain, then y chain) order; begin/end is the conjunction connective (rule 10), each application is stage-1 information as the problem states it",
+   "rule": "rule 1; rule 6 (relations the problem states, in its presentation order); rule 10 for begin/end"
+  },
+  {
+   "from": 120003,
+   "to": 120005,
+   "class": "P",
+   "construct": "stage 2 (the problem's stage 3): x_n = x_1: x10000 = x1",
+   "rule": "rule 1 (the stage's information)"
+  }
+ ]
+}

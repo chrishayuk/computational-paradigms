@@ -1,0 +1,32 @@
+constraints/P15a1.pl {'P': 142, 'H': 28}
+constraints/P15a2.pl {'P': 142, 'H': 28}
+constraints/P15b.pl {'P': 213, 'C': 9, 'H': 36}
+constraints/P15b2.pl {'P': 213, 'C': 9, 'H': 36}
+constraints/P15c-once.pl {'P': 55, 'H': 28, 'C': 4}
+constraints/P15c.pl {'P': 56, 'H': 28}
+constraints/P15d.pl {'P': 228, 'H': 53}
+constraints/P16a.pl {'P': 219, 'R': 47, 'H': 62}
+constraints/P16b.pl {'P': 252, 'H': 72}
+constraints/P16c.pl {'P': 115, 'R': 33, 'H': 66}
+constraints/P16d.pl {'P': 114, 'R': 33, 'H': 66}
+constraints/P16d2.pl {'P': 81, 'R': 33, 'H': 52}
+coroutines/P16a.pl {'P': 239, 'C': 20, 'H': 71, 'R': 47}
+coroutines/P16b.pl {'P': 361, 'C': 71, 'H': 81}
+coroutines/P16c.pl {'P': 135, 'C': 20, 'H': 75, 'R': 33}
+coroutines/P16d.pl {'P': 134, 'C': 20, 'H': 75, 'R': 33}
+coroutines/P16d2.pl {'P': 101, 'C': 20, 'H': 61, 'R': 33}
+plain/P15a1.pl {'P': 138, 'H': 28}
+plain/P15a2.pl {'P': 138, 'H': 28}
+plain/P15b.pl {'P': 206, 'H': 36}
+plain/P15b2.pl {'P': 206, 'H': 36}
+plain/P16a.pl {'P': 224, 'C': 6, 'H': 71, 'R': 47}
+plain/P16b.pl {'P': 327, 'C': 23, 'H': 81}
+plain/P16c.pl {'P': 120, 'C': 6, 'H': 75, 'R': 33}
+plain/P16d.pl {'P': 119, 'C': 6, 'H': 75, 'R': 33}
+plain/P16d2.pl {'P': 86, 'C': 6, 'H': 61, 'R': 33}
+tabling/P15a1.pl {'P': 138, 'C': 6, 'H': 28}
+tabling/P15a2.pl {'P': 138, 'C': 6, 'H': 28}
+tabling/P15b.pl {'P': 206, 'C': 14, 'H': 36}
+tabling/P15b2.pl {'P': 206, 'C': 14, 'H': 36}
+tabling/P15c-once.pl {'P': 55, 'C': 10, 'H': 28}
+tabling/P15c.pl {'P': 56, 'C': 6, 'H': 28}
