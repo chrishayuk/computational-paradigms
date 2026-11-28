@@ -26,7 +26,9 @@ OUT.
   and the logs: `results/SYSTEMDIR/batch-log.tsv` (to batch 1B),
   `results/SYSTEMDIR/logs/` (one log per job, from batch 1C) and
   `results/SYSTEMDIR/rerun-m2-log.tsv`;
-- the tokens, `results/SYSTEMDIR/tokens/`.
+- the tokens, `results/SYSTEMDIR/tokens/`;
+- for P13, `results/P13-STATUS.tsv` (the status of every run under P13's
+  rule, below).
 
 ## What you may not read
 
@@ -95,6 +97,15 @@ failed), whatever its other fields say.
 **Measurement reruns.** A record in `raw-rerun-m2/` reruns a cost or
 storage run, labelled in its notes, with a fixed measurement build. The
 original record beside it stands. Compare both with the behaviour run.
+
+**P13's rule** (`problems/13-deterministic-scale.md`, Budget;
+`harnesses/QUESTIONS.md` Q10): after a run stopped by a limit, the larger
+values of n of the same configuration, task, program and mode are not run.
+`results/P13-STATUS.tsv` gives every P13 run's status. A record whose
+status is *executed outside protocol* was run although the rule says it is
+not: classify it as any other, and set `"outside_protocol": true` on each
+of its entries. An n whose status is *not run (rule)* has no record: give
+it no entry.
 
 Apply `AMENDMENTS.md` 3: a stage never reached is *not reached*, with
 what stopped the run, not a failure of its own; a missing measurement is
