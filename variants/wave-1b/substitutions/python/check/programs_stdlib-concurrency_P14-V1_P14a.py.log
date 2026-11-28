@@ -1,0 +1,14 @@
+[0/6] [0s]
+[1/6] Fetching image [0s]
+[2/6] Unpacking image [0s]
+[3/6] Fetching kernel [0s]
+[4/6] Fetching init image [0s]
+[5/6] Unpacking init image [0s]
+[6/6] Starting container [0s]
+[6/6] Starting container [0s]
+check stdlib-concurrency /out/programs/stdlib-concurrency/P14-V1/P14a.py: no errors found
+note: posing: incremental
+note: constants block: lines 34-45; delivered with their stages: stage 1: MESSAGE; stage 2: MESSAGE; stage 3: MESSAGE; stage 4: MESSAGE; stage 5: MESSAGE
+note: line 31: imports queue (a mechanism of stdlib-concurrency)
+note: line 32: imports threading (a mechanism of stdlib-concurrency)
+(nothing was executed: the program was compiled and its syntax tree read)

@@ -1,0 +1,12 @@
+# CONSTANTS BEGIN
+# stage 1
+MESSAGE = ("read", "r1")
+# stage 2
+MESSAGE = "inc"
+# stage 3
+MESSAGE = "inc"
+# stage 4
+MESSAGE = "inc"
+# stage 5
+MESSAGE = ("read", "r2")
+# CONSTANTS END

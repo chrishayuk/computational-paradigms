@@ -1,0 +1,7 @@
+# CONSTANTS BEGIN
+# stage 1
+STUDENT_FACTS = ("brown", "smith")
+MATHS_FACTS = ("c101", "c301")
+TAKES_FACTS = (("brown", "c101"), ("smith", "c101"), ("smith", "c301"))
+QUERY_STUDENT = "smith"
+# CONSTANTS END

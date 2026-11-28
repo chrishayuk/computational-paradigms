@@ -1,0 +1,14 @@
+[0/6] [0s]
+[1/6] Fetching image [0s]
+[2/6] Unpacking image [0s]
+[3/6] Fetching kernel [0s]
+[4/6] Fetching init image [0s]
+[5/6] Unpacking init image [0s]
+[6/6] Starting container [0s]
+[6/6] Starting container [0s]
+check extended /out/programs/extended/P03d-1/P03d.py: no errors found
+note: posing: incremental
+note: constants block: lines 39-43; delivered with their stages: stage 1: SECOND, WHOLE
+note: line 36: imports S.search: an S mechanism of extended (S-mechanisms.md), counted once per mechanism
+note: line 37: imports S.suspend: an S mechanism of extended (S-mechanisms.md), counted once per mechanism
+(nothing was executed: the program was compiled and its syntax tree read)

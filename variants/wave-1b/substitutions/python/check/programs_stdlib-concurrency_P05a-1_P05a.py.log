@@ -1,0 +1,13 @@
+[0/6] [0s]
+[1/6] Fetching image [0s]
+[2/6] Unpacking image [0s]
+[3/6] Fetching kernel [0s]
+[4/6] Fetching init image [0s]
+[5/6] Unpacking init image [0s]
+[6/6] Starting container [0s]
+[6/6] Starting container [0s]
+check stdlib-concurrency /out/programs/stdlib-concurrency/P05a-1/P05a.py: no errors found
+note: posing: incremental
+note: constants block: lines 33-40; delivered with their stages: stage 1: PICK_FACTS; stage 2: GREATER_THAN; stage 3: DIFFERENT_FROM
+note: line 31: imports threading (a mechanism of stdlib-concurrency)
+(nothing was executed: the program was compiled and its syntax tree read)

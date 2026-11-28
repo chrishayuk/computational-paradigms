@@ -1,0 +1,672 @@
+===== P01a.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 3
+z_value(2).
+% CONSTANTS END
+===== P01b.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+conc_first([1, 2]).
+% stage 2
+s_value([3]).
+% CONSTANTS END
+===== P01c-occurs-check.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+prefix([1]).
+% CONSTANTS END
+===== P01c.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+prefix([1]).
+% CONSTANTS END
+===== P02a.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+r1_sum(16).
+% stage 3
+r3_addend(10).
+r3_sum(12).
+% CONSTANTS END
+===== P02b.R1R2R3.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+r1_sum(16).
+% stage 3
+r3_addend(10).
+r3_sum(12).
+% CONSTANTS END
+===== P02b.R1R3R2.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+r1_sum(16).
+% stage 2
+r3_addend(10).
+r3_sum(12).
+% CONSTANTS END
+===== P02b.R2R1R3.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 2
+r1_sum(16).
+% stage 3
+r3_addend(10).
+r3_sum(12).
+% CONSTANTS END
+===== P02b.R2R3R1.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 2
+r3_addend(10).
+r3_sum(12).
+% stage 3
+r1_sum(16).
+% CONSTANTS END
+===== P02b.R3R1R2.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+r3_addend(10).
+r3_sum(12).
+% stage 2
+r1_sum(16).
+% CONSTANTS END
+===== P02b.R3R2R1.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+r3_addend(10).
+r3_sum(12).
+% stage 3
+r1_sum(16).
+% CONSTANTS END
+===== P02c.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+r1_sum(16).
+r3_addend(10).
+r3_sum(12).
+% CONSTANTS END
+===== P03a.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+conc_first([1, 2]).
+conc_second([3]).
+% CONSTANTS END
+===== P03b.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+conc_whole([1, 2]).
+% CONSTANTS END
+===== P03c.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+conc_first([1]).
+conc_whole([1, 2, 3]).
+% CONSTANTS END
+===== P03d.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+conc_second([3]).
+conc_whole([1, 2, 3]).
+% CONSTANTS END
+===== P03e.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+rev_first([1, 2, 3]).
+% CONSTANTS END
+===== P03f.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+rev_second([1, 2, 3]).
+% CONSTANTS END
+===== P04a.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+alternative_value(1).
+% CONSTANTS END
+===== P04b.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+alternative_value(1).
+% CONSTANTS END
+===== P04c.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+alist_argument([a, a]).
+% CONSTANTS END
+===== P04d.pl
+-- plain,tabling,coroutines,constraints,session
+None
+===== P04e.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+alist_argument([a, a]).
+% CONSTANTS END
+===== P04f.pl
+-- plain,tabling,coroutines,constraints,session
+None
+===== P05a.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+pick(1).
+pick(2).
+pick(3).
+% stage 2
+greater_than(1).
+% stage 3
+not_equal_to(2).
+% CONSTANTS END
+===== P05b.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+greater_than(1).
+% stage 2
+pick(1).
+pick(2).
+pick(3).
+% CONSTANTS END
+===== P05c.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+pick(1).
+pick(2).
+pick(3).
+% stage 2
+first_value(4).
+% stage 3
+second_value(3).
+% CONSTANTS END
+===== P06a.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+negated_value(1).
+% stage 2
+value(2).
+% CONSTANTS END
+===== P06b.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+value(2).
+% stage 2
+negated_value(1).
+% CONSTANTS END
+===== P06c.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+negated_value(1).
+% stage 2
+value(1).
+% CONSTANTS END
+===== P06d.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+setdiff_first([1, 2, 3, 4]).
+setdiff_second([2, 4, 6]).
+% CONSTANTS END
+===== P06e1.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+student(brown).
+student(smith).
+maths(c101).
+maths(c301).
+takes(brown, c101).
+takes(smith, c101).
+takes(smith, c301).
+queried(brown).
+% CONSTANTS END
+===== P06e2.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+student(brown).
+student(smith).
+maths(c101).
+maths(c301).
+takes(brown, c101).
+takes(smith, c101).
+takes(smith, c301).
+queried(smith).
+% CONSTANTS END
+===== P06e3.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+student(brown).
+student(smith).
+maths(c101).
+maths(c301).
+takes(brown, c101).
+takes(smith, c101).
+takes(smith, c301).
+% CONSTANTS END
+===== P07a.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+sum_xyz(12).
+sum_yz(7).
+z_value(3).
+% CONSTANTS END
+===== P07b.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+sum_xy(10).
+difference_xy(4).
+% CONSTANTS END
+===== P07c.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+sum_xy(10).
+% CONSTANTS END
+===== P07d.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+u_value(2).
+v_value(14).
+% CONSTANTS END
+===== P07e.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+u_value(2).
+v_value(15).
+% CONSTANTS END
+===== P07f.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+first_sum(10).
+second_sum(11).
+% CONSTANTS END
+===== P07g.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+square(9).
+% CONSTANTS END
+===== P08a-unknown-fail.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 6
+b_prefix([42]).
+% CONSTANTS END
+===== P08a.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 6
+b_prefix([42]).
+% CONSTANTS END
+===== P08b-unknown-fail.pl
+-- plain,tabling,coroutines,constraints,session
+None
+===== P08b.pl
+-- plain,tabling,coroutines,constraints,session
+None
+===== P08c-unknown-fail.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 2
+rev_argument([1, 2]).
+% stage 3
+rev_case_1([], []).
+% CONSTANTS END
+===== P08c.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 2
+rev_argument([1, 2]).
+% stage 3
+rev_case_1([], []).
+% CONSTANTS END
+===== P09a.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+rev_first([1, 2, 3]).
+% CONSTANTS END
+===== P09b.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+a_first_value(1).
+a_second_value(2).
+b_value(3).
+% CONSTANTS END
+===== P09c.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+gen_start(1).
+% CONSTANTS END
+===== P09d.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+genu_start(1).
+% CONSTANTS END
+===== P09e.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+x_is_y_plus(1).
+y_is_x_minus(1).
+% CONSTANTS END
+===== P10a.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+b_becomes(1, 10).
+% stage 2
+b_becomes_b_plus(2, 5).
+% stage 3
+b_becomes(3, 7).
+% CONSTANTS END
+===== P10b.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+d_equals_times_b(1, 2).
+% stage 2
+b_becomes(2, 10).
+% stage 3
+b_becomes_b_plus(3, 5).
+% stage 4
+b_becomes(4, 7).
+% CONSTANTS END
+===== P10c.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+b_becomes(1, 10).
+% stage 2
+d_becomes_times_b(2, 2).
+% stage 3
+b_becomes_b_plus(3, 5).
+% stage 4
+b_becomes(4, 7).
+% CONSTANTS END
+===== P10d.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+pick(1).
+pick(2).
+pick(3).
+% stage 2
+greater_than(1).
+% CONSTANTS END
+===== P11a.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+pick(1).
+pick(2).
+pick(3).
+at_least(2).
+% CONSTANTS END
+===== P11b.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+pick(1).
+pick(2).
+pick(3).
+at_least(2).
+% CONSTANTS END
+===== P11c.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+pick(1).
+pick(2).
+pick(3).
+% stage 2
+not_equal_to(1).
+% CONSTANTS END
+===== P11d.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+pick(1).
+pick(2).
+pick(3).
+% stage 3
+not_equal_to(1).
+% CONSTANTS END
+===== P12a.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+accept_fact(8, [r]).
+accept_fact(8, [l, l, l, l, l, l, l, l]).
+accept_fact(12, [r]).
+accept_fact(12, [l, l, l, l, l, l, l, l, l, l, l, l]).
+accept_fact(16, [r]).
+accept_fact(16, [l, l, l, l, l, l, l, l, l, l, l, l, l, l, l, l]).
+% CONSTANTS END
+===== P12b.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+accept_fact(8, [r]).
+accept_fact(12, [r]).
+accept_fact(16, [r]).
+% CONSTANTS END
+===== P12c.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+accept_fact(8, [r, r, r, r, r, r, r, r]).
+accept_fact(12, [r, r, r, r, r, r, r, r, r, r, r, r]).
+accept_fact(16, [r, r, r, r, r, r, r, r, r, r, r, r, r, r, r, r]).
+% CONSTANTS END
+===== P12d.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+accept_fact(8, [l, l, l, l, l, l, l, l]).
+accept_fact(12, [l, l, l, l, l, l, l, l, l, l, l, l]).
+accept_fact(16, [l, l, l, l, l, l, l, l, l, l, l, l, l, l, l, l]).
+% CONSTANTS END
+===== P13a.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+range_start(1).
+% CONSTANTS END
+===== P13b.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+range_start(1).
+% CONSTANTS END
+===== P13c.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+range_start(1).
+% CONSTANTS END
+===== P13d.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+range_start(1).
+% CONSTANTS END
+===== P13e.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+range_start(1).
+% CONSTANTS END
+===== P13f.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+range_start(1).
+% CONSTANTS END
+===== P14a-engine.pl
+-- session
+% CONSTANTS BEGIN
+% stage 1
+message(1, inc).
+% stage 2
+message(2, inc).
+% stage 4
+message(4, inc).
+% CONSTANTS END
+===== P14a.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+message(1, inc).
+% stage 2
+message(2, inc).
+% stage 4
+message(4, inc).
+% CONSTANTS END
+===== P14b.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+message(1, inc).
+message(2, inc).
+message(4, inc).
+% CONSTANTS END
+===== P14c-engine.pl
+-- session
+% CONSTANTS BEGIN
+% stage 1
+message(1, inc).
+% stage 2
+message(2, inc).
+% stage 4
+message(4, inc).
+% stage 6
+message(6, inc).
+% CONSTANTS END
+===== P14c.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+message(1, inc).
+% stage 2
+message(2, inc).
+% stage 4
+message(4, inc).
+% stage 6
+message(6, inc).
+% CONSTANTS END
+===== P15a1.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+merge_first([1, 2]).
+merge_second([3, 4]).
+% CONSTANTS END
+===== P15a2.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+merge_first([1, 2]).
+merge_second([3, 4]).
+% CONSTANTS END
+===== P15b.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+merge_second([9]).
+position_of(9).
+% CONSTANTS END
+===== P15b2.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+merge_first([9]).
+position_of(9).
+% CONSTANTS END
+===== P15c-once.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+first_request(a).
+second_request(b).
+% CONSTANTS END
+===== P15c.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+first_request(a).
+second_request(b).
+% CONSTANTS END
+===== P15d.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 1
+requests(1, a).
+% stage 2
+requests(2, b).
+% stage 3
+releases(3, a).
+% CONSTANTS END
+===== P16a.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 2
+xj_value(0).
+% CONSTANTS END
+===== P16b.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 3
+x1_value(0).
+% CONSTANTS END
+===== P16c.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 2
+x1_value(0).
+% stage 3
+y1_value(5).
+% CONSTANTS END
+===== P16d.pl
+-- plain,tabling,coroutines,constraints,session
+% CONSTANTS BEGIN
+% stage 2
+x1_value(0).
+% stage 3
+xn_value(0).
+% CONSTANTS END
+===== P16d2.pl
+-- plain,tabling,coroutines,constraints,session
+None

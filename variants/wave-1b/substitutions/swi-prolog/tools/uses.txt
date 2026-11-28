@@ -1,0 +1,407 @@
+===== P01a.pl
+-- plain,tabling,coroutines,constraints,session
+stage(3, [_, _, Z], Cs) :- memberchk(z_value(K), Cs), Z = K.
+===== P01b.pl
+-- plain,tabling,coroutines,constraints,session
+stage(1, [S, T], Cs) :- memberchk(conc_first(P), Cs), conc(P, S, T).
+stage(2, [S, _], Cs) :- memberchk(s_value(Q), Cs), S = Q.
+===== P01c-occurs-check.pl
+-- plain,tabling,coroutines,constraints,session
+stage(1, [X], Cs) :- memberchk(prefix(P), Cs), conc(P, X, X).
+===== P01c.pl
+-- plain,tabling,coroutines,constraints,session
+stage(1, [X], Cs) :- memberchk(prefix(P), Cs), conc(P, X, X).
+===== P02a.pl
+-- plain,tabling,coroutines
+r1([U, V, _], Cs) :- memberchk(r1_sum(K), Cs), sum(U, V, K).
+r3([U, _, _], Cs) :- memberchk(r3_addend(K1), Cs), memberchk(r3_sum(K2), Cs), sum(U, K1, K2).
+-- constraints,session
+r1([U, V, _], Cs) :- memberchk(r1_sum(K), Cs), U + V #= K.
+r3([U, _, _], Cs) :- memberchk(r3_addend(K1), Cs), memberchk(r3_sum(K2), Cs), U + K1 #= K2.
+===== P02b.R1R2R3.pl
+-- plain,tabling,coroutines
+r1([U, V, _], Cs) :- memberchk(r1_sum(K), Cs), sum(U, V, K).
+r3([U, _, _], Cs) :- memberchk(r3_addend(K1), Cs), memberchk(r3_sum(K2), Cs), sum(U, K1, K2).
+-- constraints,session
+r1([U, V, _], Cs) :- memberchk(r1_sum(K), Cs), U + V #= K.
+r3([U, _, _], Cs) :- memberchk(r3_addend(K1), Cs), memberchk(r3_sum(K2), Cs), U + K1 #= K2.
+===== P02b.R1R3R2.pl
+-- plain,tabling,coroutines
+r1([U, V, _], Cs) :- memberchk(r1_sum(K), Cs), sum(U, V, K).
+r3([U, _, _], Cs) :- memberchk(r3_addend(K1), Cs), memberchk(r3_sum(K2), Cs), sum(U, K1, K2).
+-- constraints,session
+r1([U, V, _], Cs) :- memberchk(r1_sum(K), Cs), U + V #= K.
+r3([U, _, _], Cs) :- memberchk(r3_addend(K1), Cs), memberchk(r3_sum(K2), Cs), U + K1 #= K2.
+===== P02b.R2R1R3.pl
+-- plain,tabling,coroutines
+r1([U, V, _], Cs) :- memberchk(r1_sum(K), Cs), sum(U, V, K).
+r3([U, _, _], Cs) :- memberchk(r3_addend(K1), Cs), memberchk(r3_sum(K2), Cs), sum(U, K1, K2).
+-- constraints,session
+r1([U, V, _], Cs) :- memberchk(r1_sum(K), Cs), U + V #= K.
+r3([U, _, _], Cs) :- memberchk(r3_addend(K1), Cs), memberchk(r3_sum(K2), Cs), U + K1 #= K2.
+===== P02b.R2R3R1.pl
+-- plain,tabling,coroutines
+r1([U, V, _], Cs) :- memberchk(r1_sum(K), Cs), sum(U, V, K).
+r3([U, _, _], Cs) :- memberchk(r3_addend(K1), Cs), memberchk(r3_sum(K2), Cs), sum(U, K1, K2).
+-- constraints,session
+r1([U, V, _], Cs) :- memberchk(r1_sum(K), Cs), U + V #= K.
+r3([U, _, _], Cs) :- memberchk(r3_addend(K1), Cs), memberchk(r3_sum(K2), Cs), U + K1 #= K2.
+===== P02b.R3R1R2.pl
+-- plain,tabling,coroutines
+r1([U, V, _], Cs) :- memberchk(r1_sum(K), Cs), sum(U, V, K).
+r3([U, _, _], Cs) :- memberchk(r3_addend(K1), Cs), memberchk(r3_sum(K2), Cs), sum(U, K1, K2).
+-- constraints,session
+r1([U, V, _], Cs) :- memberchk(r1_sum(K), Cs), U + V #= K.
+r3([U, _, _], Cs) :- memberchk(r3_addend(K1), Cs), memberchk(r3_sum(K2), Cs), U + K1 #= K2.
+===== P02b.R3R2R1.pl
+-- plain,tabling,coroutines
+r1([U, V, _], Cs) :- memberchk(r1_sum(K), Cs), sum(U, V, K).
+r3([U, _, _], Cs) :- memberchk(r3_addend(K1), Cs), memberchk(r3_sum(K2), Cs), sum(U, K1, K2).
+-- constraints,session
+r1([U, V, _], Cs) :- memberchk(r1_sum(K), Cs), U + V #= K.
+r3([U, _, _], Cs) :- memberchk(r3_addend(K1), Cs), memberchk(r3_sum(K2), Cs), U + K1 #= K2.
+===== P02c.pl
+-- plain,tabling,coroutines
+r1([U, V, _], Cs) :- memberchk(r1_sum(K), Cs), sum(U, V, K).
+r3([U, _, _], Cs) :- memberchk(r3_addend(K1), Cs), memberchk(r3_sum(K2), Cs), sum(U, K1, K2).
+-- constraints,session
+r1([U, V, _], Cs) :- memberchk(r1_sum(K), Cs), U + V #= K.
+r3([U, _, _], Cs) :- memberchk(r3_addend(K1), Cs), memberchk(r3_sum(K2), Cs), U + K1 #= K2.
+===== P03a.pl
+-- plain,tabling,coroutines,constraints,session
+stage(1, [C], Cs) :- memberchk(conc_first(P), Cs), memberchk(conc_second(Q), Cs), conc(P, Q, C).
+===== P03b.pl
+-- plain,tabling,coroutines,constraints,session
+stage(1, [A, B], Cs) :- memberchk(conc_whole(R), Cs), conc(A, B, R).
+===== P03c.pl
+-- plain,tabling,coroutines,constraints,session
+stage(1, [B], Cs) :- memberchk(conc_first(P), Cs), memberchk(conc_whole(R), Cs), conc(P, B, R).
+===== P03d.pl
+-- plain,tabling,coroutines,constraints,session
+stage(1, [A], Cs) :- memberchk(conc_second(Q), Cs), memberchk(conc_whole(R), Cs), conc(A, Q, R).
+===== P03e.pl
+-- plain,tabling,coroutines,constraints,session
+stage(1, [B], Cs) :- memberchk(rev_first(P), Cs), rev(P, B).
+===== P03f.pl
+-- plain,tabling,coroutines,constraints,session
+stage(1, [A], Cs) :- memberchk(rev_second(Q), Cs), rev(A, Q).
+===== P04a.pl
+-- plain,tabling,coroutines,constraints,session
+stage(1, [X], Cs) :- memberchk(alternative_value(K), Cs), ( loop(X) ; X = K ).
+===== P04b.pl
+-- plain,tabling,coroutines,constraints,session
+stage(1, [X], Cs) :- memberchk(alternative_value(K), Cs), ( X = K ; loop(X) ).
+===== P04c.pl
+-- plain,tabling,coroutines,constraints,session
+stage(1, [], Cs) :- memberchk(alist_argument(S), Cs), alist(S).
+===== P04e.pl
+-- plain,tabling,coroutines,constraints,session
+stage(1, [], Cs) :- memberchk(alist_argument(S), Cs), alist(S).
+===== P05a.pl
+-- plain,tabling
+stage(1, [X], Cs) :- member(pick(X), Cs).
+stage(2, [X], Cs) :- memberchk(greater_than(K), Cs), X > K.
+stage(3, [X], Cs) :- memberchk(not_equal_to(K), Cs), X \= K.
+-- coroutines
+stage(1, [X], Cs) :- member(pick(X), Cs).
+stage(2, [X], Cs) :- memberchk(greater_than(K), Cs), freeze(X, X > K).
+stage(3, [X], Cs) :- memberchk(not_equal_to(K), Cs), dif(X, K).
+-- constraints,session
+stage(1, [X], Cs) :- member(pick(X), Cs).
+stage(2, [X], Cs) :- memberchk(greater_than(K), Cs), X #> K.
+stage(3, [X], Cs) :- memberchk(not_equal_to(K), Cs), dif(X, K).
+===== P05b.pl
+-- plain,tabling
+stage(1, [X], Cs) :- memberchk(greater_than(K), Cs), X > K.
+stage(2, [X], Cs) :- member(pick(X), Cs).
+-- coroutines
+stage(1, [X], Cs) :- memberchk(greater_than(K), Cs), freeze(X, X > K).
+stage(2, [X], Cs) :- member(pick(X), Cs).
+-- constraints,session
+stage(1, [X], Cs) :- memberchk(greater_than(K), Cs), X #> K.
+stage(2, [X], Cs) :- member(pick(X), Cs).
+===== P05c.pl
+-- plain,tabling,coroutines,constraints,session
+stage(1, [X], Cs) :- member(pick(X), Cs).
+stage(2, [X], Cs) :- memberchk(first_value(K), Cs), X = K.
+stage(3, [X], Cs) :- memberchk(second_value(K), Cs), X = K.
+===== P06a.pl
+-- plain,tabling
+stage(1, [X], Cs) :- memberchk(negated_value(K), Cs), \+ X = K.
+stage(2, [X], Cs) :- memberchk(value(K), Cs), X = K.
+-- coroutines,constraints,session
+stage(1, [X], Cs) :- memberchk(negated_value(K), Cs), dif(X, K).
+stage(2, [X], Cs) :- memberchk(value(K), Cs), X = K.
+===== P06b.pl
+-- plain,tabling
+stage(1, [X], Cs) :- memberchk(value(K), Cs), X = K.
+stage(2, [X], Cs) :- memberchk(negated_value(K), Cs), \+ X = K.
+-- coroutines,constraints,session
+stage(1, [X], Cs) :- memberchk(value(K), Cs), X = K.
+stage(2, [X], Cs) :- memberchk(negated_value(K), Cs), dif(X, K).
+===== P06c.pl
+-- plain,tabling
+stage(1, [X], Cs) :- memberchk(negated_value(K), Cs), \+ X = K.
+stage(2, [X], Cs) :- memberchk(value(K), Cs), X = K.
+-- coroutines,constraints,session
+stage(1, [X], Cs) :- memberchk(negated_value(K), Cs), dif(X, K).
+stage(2, [X], Cs) :- memberchk(value(K), Cs), X = K.
+===== P06d.pl
+-- plain,tabling,coroutines,constraints,session
+    memberchk(setdiff_first(S1), Cs),
+    memberchk(setdiff_second(S2), Cs),
+===== P06e1.pl
+-- plain,tabling,coroutines,constraints,session
+nonmajor(P) :- student(P), maths(K), \+ takes(P, K).
+    memberchk(queried(P), Cs),
+===== P06e2.pl
+-- plain,tabling,coroutines,constraints,session
+nonmajor(P) :- student(P), maths(K), \+ takes(P, K).
+    memberchk(queried(P), Cs),
+===== P06e3.pl
+-- plain,tabling,coroutines,constraints,session
+nonmajor(P) :- student(P), maths(K), \+ takes(P, K).
+===== P07a.pl
+-- plain,tabling,coroutines
+relation('1', [X, Y, Z], Cs) :- memberchk(sum_xyz(K), Cs), sum(X, Y, T), sum(T, Z, K).
+relation('2', [_, Y, Z], Cs) :- memberchk(sum_yz(K), Cs), sum(Y, Z, K).
+relation('3', [_, _, Z], Cs) :- memberchk(z_value(K), Cs), Z = K.
+-- constraints,session
+relation('1', [X, Y, Z], Cs) :- memberchk(sum_xyz(K), Cs), X + Y + Z #= K.
+relation('2', [_, Y, Z], Cs) :- memberchk(sum_yz(K), Cs), Y + Z #= K.
+relation('3', [_, _, Z], Cs) :- memberchk(z_value(K), Cs), Z = K.
+===== P07b.pl
+-- plain,tabling,coroutines
+    memberchk(sum_xy(K1), Cs), sum(X, Y, K1),
+    memberchk(difference_xy(K2), Cs), diff(X, Y, K2).
+-- constraints,session
+    memberchk(sum_xy(K1), Cs), X + Y #= K1,
+    memberchk(difference_xy(K2), Cs), X - Y #= K2.
+===== P07c.pl
+-- plain,tabling,coroutines
+stage(1, [X, Y], Cs) :- memberchk(sum_xy(K), Cs), sum(X, Y, K).
+-- constraints,session
+stage(1, [X, Y], Cs) :- memberchk(sum_xy(K), Cs), X + Y #= K.
+===== P07d.pl
+-- plain,tabling,coroutines,constraints,session
+    memberchk(u_value(K1), Cs), U = K1,
+    memberchk(v_value(K2), Cs), V = K2.
+===== P07e.pl
+-- plain,tabling,coroutines,constraints,session
+    memberchk(u_value(K1), Cs), U = K1,
+    memberchk(v_value(K2), Cs), V = K2.
+===== P07f.pl
+-- plain,tabling,coroutines
+    memberchk(first_sum(K1), Cs), sum(X, Y, K1),
+    memberchk(second_sum(K2), Cs), sum(X, Y, K2).
+-- constraints,session
+    memberchk(first_sum(K1), Cs), X + Y #= K1,
+    memberchk(second_sum(K2), Cs), X + Y #= K2.
+===== P07g.pl
+-- plain,tabling,coroutines
+stage(1, [X], Cs) :- memberchk(square(K), Cs), product(X, X, K).
+-- constraints,session
+stage(1, [X], Cs) :- memberchk(square(K), Cs), X * X #= K.
+===== P08a-unknown-fail.pl
+-- plain,tabling,coroutines,constraints,session
+stage(6, [_, B, C, _, _, _], Cs) :- memberchk(b_prefix(P), Cs), conc(P, C, B).
+===== P08a.pl
+-- plain,tabling,coroutines,constraints,session
+stage(6, [_, B, C, _, _, _], Cs) :- memberchk(b_prefix(P), Cs), conc(P, C, B).
+===== P08c-unknown-fail.pl
+-- plain,tabling,coroutines,constraints,session
+stage(2, [B], Cs) :- memberchk(rev_argument(P), Cs), rev(P, B).
+stage(3, _, Cs) :- memberchk(rev_case_1(S, T), Cs), assertz(rev(S, T)).
+===== P08c.pl
+-- plain,tabling,coroutines,constraints,session
+stage(2, [B], Cs) :- memberchk(rev_argument(P), Cs), rev(P, B).
+stage(3, _, Cs) :- memberchk(rev_case_1(S, T), Cs), assertz(rev(S, T)).
+===== P09a.pl
+-- plain,tabling,coroutines,constraints,session
+spawned(1, 'B', [B], Cs) :- memberchk(rev_first(P), Cs), rev(P, B).
+===== P09b.pl
+-- plain,tabling,coroutines,constraints,session
+    memberchk(a_first_value(K1), Cs), X = K1,
+    memberchk(a_second_value(K2), Cs), X = K2.
+spawned(1, 'B', [Y], Cs) :- memberchk(b_value(K), Cs), Y = K.
+===== P09c.pl
+-- plain,tabling
+stage(1, [S, Total], Cs) :- memberchk(gen_start(K), Cs), gen(K, S), sum3(S, Total).
+-- coroutines,constraints,session
+    memberchk(gen_start(K), Cs), freeze(S, gen(K, S)), sum3(S, Total).
+===== P09d.pl
+-- plain,tabling
+stage(1, [S, Total], Cs) :- memberchk(genu_start(K), Cs), genu(K, S), sum3(S, Total).
+-- coroutines,constraints,session
+    memberchk(genu_start(K), Cs), freeze(S, genu(K, S)), sum3(S, Total).
+===== P09e.pl
+-- plain,tabling,coroutines
+    memberchk(x_is_y_plus(K1), Cs), sum(Y, K1, X),
+    memberchk(y_is_x_minus(K2), Cs), diff(X, K2, Y).
+-- constraints,session
+    memberchk(x_is_y_plus(K1), Cs), X #= Y + K1,
+    memberchk(y_is_x_minus(K2), Cs), Y #= X - K2.
+===== P10a.pl
+-- plain,tabling,coroutines,constraints,session
+    memberchk(b_becomes(1, V), Cs), retractall(b(_)), assertz(b(V)).
+    memberchk(b_becomes_b_plus(2, K), Cs), b(B0), V is B0 + K,
+    memberchk(b_becomes(3, V), Cs), retractall(b(_)), assertz(b(V)).
+===== P10b.pl
+-- plain,tabling
+    memberchk(d_equals_times_b(1, K), Cs), assertz((d_of(B, D) :- D is K * B)).
+    memberchk(b_becomes(2, V), Cs), retractall(b(_)), assertz(b(V)).
+    memberchk(b_becomes_b_plus(3, K), Cs), b(B0), V is B0 + K,
+    memberchk(b_becomes(4, V), Cs), retractall(b(_)), assertz(b(V)).
+-- coroutines
+    memberchk(d_equals_times_b(1, K), Cs), assertz((d_of(B, D) :- freeze(B, D is K * B))).
+    memberchk(b_becomes(2, V), Cs), retractall(b(_)), assertz(b(V)).
+    memberchk(b_becomes_b_plus(3, K), Cs), b(B0), V is B0 + K,
+    memberchk(b_becomes(4, V), Cs), retractall(b(_)), assertz(b(V)).
+-- constraints,session
+    memberchk(d_equals_times_b(1, K), Cs), assertz((d_of(B, D) :- D #= K * B)).
+    memberchk(b_becomes(2, V), Cs), retractall(b(_)), assertz(b(V)).
+    memberchk(b_becomes_b_plus(3, K), Cs), b(B0), V is B0 + K,
+    memberchk(b_becomes(4, V), Cs), retractall(b(_)), assertz(b(V)).
+===== P10c.pl
+-- plain,tabling,coroutines,constraints,session
+    memberchk(b_becomes(1, V), Cs), retractall(b(_)), assertz(b(V)).
+    memberchk(d_becomes_times_b(2, K), Cs), b(B0), V is K * B0,
+    memberchk(b_becomes_b_plus(3, K), Cs), b(B0), V is B0 + K,
+    memberchk(b_becomes(4, V), Cs), retractall(b(_)), assertz(b(V)).
+===== P10d.pl
+-- plain,tabling
+stage(1, _, Cs) :- forall(member(pick(V), Cs), assertz(pick(V))).
+stage(2, _, Cs) :- memberchk(greater_than(K), Cs), assertz(held(Y, Y > K)).
+stage(3, _, Cs) :- memberchk(greater_than(K), Cs), retract(held(_, _ > K)).
+query(_, [X]) :- pick(X), forall(held(X, R), call(R)).
+-- coroutines
+stage(1, _, Cs) :- forall(member(pick(V), Cs), assertz(pick(V))).
+stage(2, _, Cs) :- memberchk(greater_than(K), Cs), assertz(held(Y, freeze(Y, Y > K))).
+stage(3, _, Cs) :- memberchk(greater_than(K), Cs), retract(held(_, freeze(_, _ > K))).
+query(_, [X]) :- pick(X), forall(held(X, R), call(R)).
+-- constraints,session
+stage(1, _, Cs) :- forall(member(pick(V), Cs), assertz(pick(V))).
+stage(2, _, Cs) :- memberchk(greater_than(K), Cs), assertz(held(Y, Y #> K)).
+stage(3, _, Cs) :- memberchk(greater_than(K), Cs), retract(held(_, _ #> K)).
+query(_, [X]) :- pick(X), forall(held(X, R), call(R)).
+===== P11a.pl
+-- plain,tabling
+    member(pick(X), Cs), memberchk(at_least(K), Cs), X >= K, emit(X).
+-- coroutines
+    member(pick(X), Cs), memberchk(at_least(K), Cs), freeze(X, X >= K), emit(X).
+-- constraints,session
+    member(pick(X), Cs), memberchk(at_least(K), Cs), X #>= K, emit(X).
+===== P11b.pl
+-- plain,tabling
+    member(pick(X), Cs), emit(X), memberchk(at_least(K), Cs), X >= K.
+-- coroutines
+    member(pick(X), Cs), emit(X), memberchk(at_least(K), Cs), freeze(X, X >= K).
+-- constraints,session
+    member(pick(X), Cs), emit(X), memberchk(at_least(K), Cs), X #>= K.
+===== P11c.pl
+-- plain,tabling
+stage(1, [X], Cs) :- member(pick(X), Cs), emit(X).
+stage(2, [X], Cs) :- memberchk(not_equal_to(K), Cs), X \= K.
+-- coroutines,constraints,session
+stage(1, [X], Cs) :- member(pick(X), Cs), emit(X).
+stage(2, [X], Cs) :- memberchk(not_equal_to(K), Cs), dif(X, K).
+===== P11d.pl
+-- plain,tabling
+stage(1, [X], Cs) :- member(pick(X), Cs), emit(X).
+stage(3, [X], Cs) :- memberchk(not_equal_to(K), Cs), X \= K.
+-- coroutines,constraints,session
+stage(1, [X], Cs) :- member(pick(X), Cs), emit(X).
+stage(3, [X], Cs) :- memberchk(not_equal_to(K), Cs), dif(X, K).
+===== P12a.pl
+-- plain,tabling,coroutines,constraints,session
+    h_param(n, N), choice(N, S), h_candidate, member(accept_fact(N, S), Cs).
+===== P12b.pl
+-- plain,tabling,coroutines,constraints,session
+    h_param(n, N), choice(N, S), h_candidate, member(accept_fact(N, S), Cs).
+===== P12c.pl
+-- plain,tabling,coroutines,constraints,session
+    h_param(n, N), choice(N, S), h_candidate, member(accept_fact(N, S), Cs).
+===== P12d.pl
+-- plain,tabling,coroutines,constraints,session
+    h_param(n, N), choice(N, S), h_candidate, member(accept_fact(N, S), Cs).
+===== P13a.pl
+-- plain,tabling,coroutines,constraints,session
+stage(1, [S], Cs) :- memberchk(range_start(K), Cs), h_param(n, N), range(K, N, S).
+===== P13b.pl
+-- plain,tabling,coroutines,constraints,session
+    memberchk(range_start(M), Cs), h_param(n, N), range(M, N, S), sum(S, K).
+===== P13c.pl
+-- plain,tabling,coroutines,constraints,session
+    memberchk(range_start(K), Cs), h_param(n, N), range(K, N, S), rev(S, R).
+===== P13d.pl
+-- plain,tabling,coroutines,constraints,session
+    memberchk(range_start(K), Cs), h_param(n, N), range(K, N, S), revacc(S, R).
+===== P13e.pl
+-- plain,tabling,coroutines,constraints,session
+    memberchk(range_start(M), Cs), h_param(n, N), numlist(M, N, S), sum_list(S, K).
+===== P13f.pl
+-- plain,tabling,coroutines,constraints,session
+    memberchk(range_start(M), Cs), h_param(n, N), numlist(M, N, S), reverse(S, R).
+===== P14a-engine.pl
+-- session
+stage(1, _, Cs) :- start_counter, memberchk(message(1, M), Cs), receive(M).
+stage(2, _, Cs) :- memberchk(message(2, M), Cs), receive(M).
+stage(4, _, Cs) :- memberchk(message(4, M), Cs), receive(M).
+===== P14a.pl
+-- plain,tabling,coroutines,constraints,session
+stage(1, _, Cs) :- memberchk(message(1, M), Cs), receive(M).
+stage(2, _, Cs) :- memberchk(message(2, M), Cs), receive(M).
+stage(4, _, Cs) :- memberchk(message(4, M), Cs), receive(M).
+===== P14b.pl
+-- plain,tabling,coroutines,constraints,session
+    memberchk(message(1, M1), Cs), memberchk(message(2, M2), Cs),
+    memberchk(message(4, M4), Cs),
+===== P14c-engine.pl
+-- session
+stage(1, _, Cs) :- start_counter, memberchk(message(1, M), Cs), receive(M).
+stage(2, _, Cs) :- memberchk(message(2, M), Cs), receive(M).
+stage(4, _, Cs) :- memberchk(message(4, M), Cs), receive(M).
+stage(6, _, Cs) :- memberchk(message(6, M), Cs), receive(M).
+===== P14c.pl
+-- plain,tabling,coroutines,constraints,session
+stage(1, _, Cs) :- memberchk(message(1, M), Cs), receive(M).
+stage(2, _, Cs) :- memberchk(message(2, M), Cs), receive(M).
+stage(4, _, Cs) :- memberchk(message(4, M), Cs), receive(M).
+stage(6, _, Cs) :- memberchk(message(6, M), Cs), receive(M).
+===== P15a1.pl
+-- plain,tabling,coroutines,constraints,session
+    memberchk(merge_first(A), Cs), memberchk(merge_second(B), Cs), merge(A, B, M).
+===== P15a2.pl
+-- plain,tabling,coroutines,constraints,session
+    memberchk(merge_first(A), Cs), memberchk(merge_second(B), Cs), merge(A, B, M).
+===== P15b.pl
+-- plain,tabling,coroutines,constraints,session
+    memberchk(merge_second(B), Cs), memberchk(position_of(E), Cs),
+===== P15b2.pl
+-- plain,tabling,coroutines,constraints,session
+    memberchk(merge_first(A), Cs), memberchk(position_of(E), Cs),
+===== P15c-once.pl
+-- plain,tabling,coroutines,constraints,session
+    memberchk(first_request(P), Cs), memberchk(second_request(Q), Cs),
+===== P15c.pl
+-- plain,tabling,coroutines,constraints,session
+    memberchk(first_request(P), Cs), memberchk(second_request(Q), Cs), grant(P, Q, G).
+===== P15d.pl
+-- plain,tabling,coroutines,constraints,session
+stage(1, _, Cs) :- memberchk(requests(1, P), Cs), request(P).
+stage(2, _, Cs) :- memberchk(requests(2, P), Cs), request(P).
+stage(3, _, Cs) :- memberchk(releases(3, P), Cs), release(P).
+===== P16a.pl
+-- plain,tabling,coroutines,constraints,session
+    memberchk(xj_value(K), Cs), h_param(n, N), J is (N + 1) // 2,
+===== P16b.pl
+-- plain,tabling,coroutines,constraints,session
+stage(3, [Xs, _], Cs) :- memberchk(x1_value(K), Cs), Xs = [X1|_], X1 = K.
+===== P16c.pl
+-- plain,tabling,coroutines,constraints,session
+stage(2, [Xs, _], Cs) :- memberchk(x1_value(K), Cs), Xs = [X1|_], X1 = K.
+stage(3, [_, Ys], Cs) :- memberchk(y1_value(K), Cs), Ys = [Y1|_], Y1 = K.
+===== P16d.pl
+-- plain,tabling,coroutines,constraints,session
+stage(2, [Xs, _], Cs) :- memberchk(x1_value(K), Cs), Xs = [X1|_], X1 = K.
+stage(3, [Xs, _], Cs) :- memberchk(xn_value(K), Cs), last(Xs, Xn), Xn = K.

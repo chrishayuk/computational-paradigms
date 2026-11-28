@@ -1,0 +1,8 @@
+# CONSTANTS BEGIN
+# stage 1
+ACCEPT_FACTS = {
+    8: (("r", "r", "r", "r", "r", "r", "r", "l"),),
+    12: (("r", "r", "r", "r", "r", "r", "r", "r", "r", "r", "r", "l"),),
+    16: (("r", "r", "r", "r", "r", "r", "r", "r", "r", "r", "r", "r", "r", "r", "r", "l"),),
+}
+# CONSTANTS END

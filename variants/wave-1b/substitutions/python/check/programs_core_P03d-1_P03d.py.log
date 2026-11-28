@@ -1,0 +1,14 @@
+[0/6] [0s]
+[1/6] Fetching image [0s]
+[2/6] Unpacking image [0s]
+[3/6] Fetching kernel [0s]
+[4/6] Fetching init image [0s]
+[5/6] Unpacking init image [0s]
+[6/6] Starting container [0s]
+[6/6] Starting container [1s]
+[6/6] Starting container [2s]
+[6/6] Starting container [2s]
+check core /out/programs/core/P03d-1/P03d.py: no errors found
+note: posing: incremental
+note: constants block: lines 23-27; delivered with their stages: stage 1: SECOND, WHOLE
+(nothing was executed: the program was compiled and its syntax tree read)

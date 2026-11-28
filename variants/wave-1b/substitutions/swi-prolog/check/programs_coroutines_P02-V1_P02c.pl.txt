@@ -1,0 +1,17 @@
+[0/6] [0s]
+[1/6] Fetching image [0s]
+[2/6] Unpacking image [0s]
+[3/6] Fetching kernel [0s]
+[4/6] Fetching init image [0s]
+[5/6] Unpacking init image [0s]
+[6/6] Starting container [0s]
+[6/6] Starting container [1s]
+[6/6] Starting container [1s]
+check: /out/programs/coroutines/P02-V1/P02c.pl, configuration coroutines (SWI-Prolog 11.0.1). Nothing of the program is executed.
+  contract: unknowns/2 defined (the computations' unknowns)
+  contract: stage/3 defined (each stage's information, with its constants)
+  contract: query/2 defined (the query after each stage)
+  contract: spawned/4 not defined (the goal of a spawned computation (P09 only))
+  constants: one block, lines 31-36, stages [1] (recorded as constants: block; each stage's entries reach the program only as the last argument of stage/3 from that stage on)
+  provenance: a PROVENANCE comment is present
+check: no errors
