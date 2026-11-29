@@ -77,6 +77,17 @@ world; P08c's case 1 `0 0`), are kept as the original's.
    not take it, since it extends the program's stated encoding, and for P04b it
    gives a file byte-identical to the original's, so the run could not be told
    from the original's (`x = 1`, the integer).
+   **Both readings are kept for P15c-1 and P15d-2** (the coordinator's addition,
+   made after the first pass). Their `cannot substitute` lines stay as they were.
+   Under the alternative reading, the encoding of atoms as integer codes is
+   extended to ᴄ = 3, with A = 1 and B = 2 as the program has them. The files are
+   at `programs/<conf>/P15c-1-C3/P15c.constants` (`1: 2 3`, grant(ʙ, ᴄ, g)) and
+   `programs/<conf>/P15d-2-C3/P15d.constants` (`1: 1 3`, `2: 1 2`, `3: 1 1`: ᴄ, ʙ
+   and then ᴀ request). Each has its own manifest line, with the variant id
+   unchanged and the status `substituted (alternative reading: C coded 3)`. The
+   program would print ᴄ as `3`, and its observe text still says
+   "A is 1, B is 2". P04b-2 has no alternative file: giving ᴀ its code 1 there
+   would reproduce the original's file.
 2. **b − e.** P10's programs hold "b becomes b + e"; b − 9 is the same relation as
    b + (−9), so e = −9. A reader who counts the operator as part of the stage's
    form would call these two cannot substitute.
@@ -141,6 +152,7 @@ and were not read.
 - Programs: 291 in the manifest (97 per configuration × 3); 261 with at least one
   substitution, 39 with a `cannot substitute`. Not in the manifest, having no
   variant: P04d, P04f, P06e3, P08b (12 programs).
-- Constants files written: 543.
-- Manifest lines: 840, of which **579 `substituted`** and **261 `cannot
-  substitute`**.
+- Constants files written: 549 (543, plus 6 for the alternative reading).
+- Manifest lines: 846, of which **579 `substituted`**, **261 `cannot
+  substitute`** and **6 `substituted (alternative reading: C coded 3)`**
+  (P15c-1 and P15d-2, three configurations each).

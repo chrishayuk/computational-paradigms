@@ -1,0 +1,967 @@
+variant	configuration	instance	program	status	verdict	note
+P01a-1	absys	P01a	programs/absys/absys/P01a.ab1	substituted	correct	zval=-13; all other entries, names, tags and order preserved.
+P01a-1	absys-depth-first	P01a	programs/absys/absys-depth-first/P01a.ab1	substituted	correct	zval=-13; all other entries, names, tags and order preserved.
+P01a-1	absys-wake-back	P01a	programs/absys/absys-wake-back/P01a.ab1	substituted	correct	zval=-13; all other entries, names, tags and order preserved.
+P01a-2	absys	P01a	programs/absys/absys/P01a.ab1	substituted	correct	zval=41; all other entries, names, tags and order preserved.
+P01a-2	absys-depth-first	P01a	programs/absys/absys-depth-first/P01a.ab1	substituted	correct	zval=41; all other entries, names, tags and order preserved.
+P01a-2	absys-wake-back	P01a	programs/absys/absys-wake-back/P01a.ab1	substituted	correct	zval=41; all other entries, names, tags and order preserved.
+P01b-1	absys	P01b	programs/absys/absys/P01b.ab1	substituted	correct	left=[5]; sval=[7;8]; all other entries, names, tags and order preserved.
+P01b-1	absys-depth-first	P01b	programs/absys/absys-depth-first/P01b.ab1	substituted	correct	left=[5]; sval=[7;8]; all other entries, names, tags and order preserved.
+P01b-1	absys-wake-back	P01b	programs/absys/absys-wake-back/P01b.ab1	substituted	correct	left=[5]; sval=[7;8]; all other entries, names, tags and order preserved.
+P01b-2	absys	P01b	programs/absys/absys/P01b.ab1	substituted	correct	left=[4;-1;9]; sval=[]; all other entries, names, tags and order preserved.
+P01b-2	absys-depth-first	P01b	programs/absys/absys-depth-first/P01b.ab1	substituted	correct	left=[4;-1;9]; sval=[]; all other entries, names, tags and order preserved.
+P01b-2	absys-wake-back	P01b	programs/absys/absys-wake-back/P01b.ab1	substituted	correct	left=[4;-1;9]; sval=[]; all other entries, names, tags and order preserved.
+P01c-1	absys	P01c	programs/absys/absys/P01c.ab1	substituted	correct	pfx=3;4; all other entries, names, tags and order preserved.
+P01c-1	absys-depth-first	P01c	programs/absys/absys-depth-first/P01c.ab1	substituted	correct	pfx=3;4; all other entries, names, tags and order preserved.
+P01c-1	absys-wake-back	P01c	programs/absys/absys-wake-back/P01c.ab1	substituted	correct	pfx=3;4; all other entries, names, tags and order preserved.
+P01c-2	absys	P01c	programs/absys/absys/P01c.ab1	substituted	correct	pfx=-2; all other entries, names, tags and order preserved.
+P01c-2	absys-depth-first	P01c	programs/absys/absys-depth-first/P01c.ab1	substituted	correct	pfx=-2; all other entries, names, tags and order preserved.
+P01c-2	absys-wake-back	P01c	programs/absys/absys-wake-back/P01c.ab1	substituted	correct	pfx=-2; all other entries, names, tags and order preserved.
+P02-V1	absys	P02a	programs/absys/absys/P02a.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys-depth-first	P02a	programs/absys/absys-depth-first/P02a.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys-wake-back	P02a	programs/absys/absys-wake-back/P02a.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys	P02b.R1R2R3	programs/absys/absys/P02b.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys	P02b.R1R3R2	programs/absys/absys/P02b.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys	P02b.R2R1R3	programs/absys/absys/P02b.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys	P02b.R2R3R1	programs/absys/absys/P02b.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys	P02b.R3R1R2	programs/absys/absys/P02b.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys	P02b.R3R2R1	programs/absys/absys/P02b.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys-depth-first	P02b.R1R2R3	programs/absys/absys-depth-first/P02b.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys-depth-first	P02b.R1R3R2	programs/absys/absys-depth-first/P02b.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys-depth-first	P02b.R2R1R3	programs/absys/absys-depth-first/P02b.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys-depth-first	P02b.R2R3R1	programs/absys/absys-depth-first/P02b.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys-depth-first	P02b.R3R1R2	programs/absys/absys-depth-first/P02b.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys-depth-first	P02b.R3R2R1	programs/absys/absys-depth-first/P02b.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys-wake-back	P02b.R1R2R3	programs/absys/absys-wake-back/P02b.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys-wake-back	P02b.R1R3R2	programs/absys/absys-wake-back/P02b.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys-wake-back	P02b.R2R1R3	programs/absys/absys-wake-back/P02b.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys-wake-back	P02b.R2R3R1	programs/absys/absys-wake-back/P02b.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys-wake-back	P02b.R3R1R2	programs/absys/absys-wake-back/P02b.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys-wake-back	P02b.R3R2R1	programs/absys/absys-wake-back/P02b.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys	P02c	programs/absys/absys/P02c.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys-depth-first	P02c	programs/absys/absys-depth-first/P02c.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V1	absys-wake-back	P02c	programs/absys/absys-wake-back/P02c.ab1	substituted	correct	r1sum=12; r3add=5; r3sum=2; all other entries, names, tags and order preserved.
+P02-V2	absys	P02a	programs/absys/absys/P02a.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys-depth-first	P02a	programs/absys/absys-depth-first/P02a.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys-wake-back	P02a	programs/absys/absys-wake-back/P02a.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys	P02b.R1R2R3	programs/absys/absys/P02b.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys	P02b.R1R3R2	programs/absys/absys/P02b.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys	P02b.R2R1R3	programs/absys/absys/P02b.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys	P02b.R2R3R1	programs/absys/absys/P02b.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys	P02b.R3R1R2	programs/absys/absys/P02b.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys	P02b.R3R2R1	programs/absys/absys/P02b.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys-depth-first	P02b.R1R2R3	programs/absys/absys-depth-first/P02b.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys-depth-first	P02b.R1R3R2	programs/absys/absys-depth-first/P02b.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys-depth-first	P02b.R2R1R3	programs/absys/absys-depth-first/P02b.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys-depth-first	P02b.R2R3R1	programs/absys/absys-depth-first/P02b.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys-depth-first	P02b.R3R1R2	programs/absys/absys-depth-first/P02b.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys-depth-first	P02b.R3R2R1	programs/absys/absys-depth-first/P02b.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys-wake-back	P02b.R1R2R3	programs/absys/absys-wake-back/P02b.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys-wake-back	P02b.R1R3R2	programs/absys/absys-wake-back/P02b.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys-wake-back	P02b.R2R1R3	programs/absys/absys-wake-back/P02b.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys-wake-back	P02b.R2R3R1	programs/absys/absys-wake-back/P02b.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys-wake-back	P02b.R3R1R2	programs/absys/absys-wake-back/P02b.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys-wake-back	P02b.R3R2R1	programs/absys/absys-wake-back/P02b.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys	P02c	programs/absys/absys/P02c.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys-depth-first	P02c	programs/absys/absys-depth-first/P02c.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V2	absys-wake-back	P02c	programs/absys/absys-wake-back/P02c.ab1	substituted	correct	r1sum=20; r3add=7; r3sum=10; all other entries, names, tags and order preserved.
+P02-V3	absys	P02a	programs/absys/absys/P02a.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys-depth-first	P02a	programs/absys/absys-depth-first/P02a.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys-wake-back	P02a	programs/absys/absys-wake-back/P02a.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys	P02b.R1R2R3	programs/absys/absys/P02b.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys	P02b.R1R3R2	programs/absys/absys/P02b.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys	P02b.R2R1R3	programs/absys/absys/P02b.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys	P02b.R2R3R1	programs/absys/absys/P02b.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys	P02b.R3R1R2	programs/absys/absys/P02b.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys	P02b.R3R2R1	programs/absys/absys/P02b.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys-depth-first	P02b.R1R2R3	programs/absys/absys-depth-first/P02b.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys-depth-first	P02b.R1R3R2	programs/absys/absys-depth-first/P02b.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys-depth-first	P02b.R2R1R3	programs/absys/absys-depth-first/P02b.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys-depth-first	P02b.R2R3R1	programs/absys/absys-depth-first/P02b.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys-depth-first	P02b.R3R1R2	programs/absys/absys-depth-first/P02b.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys-depth-first	P02b.R3R2R1	programs/absys/absys-depth-first/P02b.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys-wake-back	P02b.R1R2R3	programs/absys/absys-wake-back/P02b.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys-wake-back	P02b.R1R3R2	programs/absys/absys-wake-back/P02b.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys-wake-back	P02b.R2R1R3	programs/absys/absys-wake-back/P02b.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys-wake-back	P02b.R2R3R1	programs/absys/absys-wake-back/P02b.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys-wake-back	P02b.R3R1R2	programs/absys/absys-wake-back/P02b.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys-wake-back	P02b.R3R2R1	programs/absys/absys-wake-back/P02b.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys	P02c	programs/absys/absys/P02c.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys-depth-first	P02c	programs/absys/absys-depth-first/P02c.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P02-V3	absys-wake-back	P02c	programs/absys/absys-wake-back/P02c.ab1	substituted	correct	r1sum=0; r3add=1; r3sum=1; all other entries, names, tags and order preserved.
+P03a-1	absys	P03a	programs/absys/absys/P03a.ab1	substituted	correct	ca=[]; cb=[7;-2]; all other entries, names, tags and order preserved.
+P03a-1	absys-depth-first	P03a	programs/absys/absys-depth-first/P03a.ab1	substituted	correct	ca=[]; cb=[7;-2]; all other entries, names, tags and order preserved.
+P03a-1	absys-wake-back	P03a	programs/absys/absys-wake-back/P03a.ab1	substituted	correct	ca=[]; cb=[7;-2]; all other entries, names, tags and order preserved.
+P03a-2	absys	P03a	programs/absys/absys/P03a.ab1	substituted	correct	ca=[4;4;9]; cb=[]; all other entries, names, tags and order preserved.
+P03a-2	absys-depth-first	P03a	programs/absys/absys-depth-first/P03a.ab1	substituted	correct	ca=[4;4;9]; cb=[]; all other entries, names, tags and order preserved.
+P03a-2	absys-wake-back	P03a	programs/absys/absys-wake-back/P03a.ab1	substituted	correct	ca=[4;4;9]; cb=[]; all other entries, names, tags and order preserved.
+P03b-1	absys	P03b	programs/absys/absys/P03b.ab1	substituted	correct	cc=[5;6;7]; all other entries, names, tags and order preserved.
+P03b-1	absys-depth-first	P03b	programs/absys/absys-depth-first/P03b.ab1	substituted	correct	cc=[5;6;7]; all other entries, names, tags and order preserved.
+P03b-1	absys-wake-back	P03b	programs/absys/absys-wake-back/P03b.ab1	substituted	correct	cc=[5;6;7]; all other entries, names, tags and order preserved.
+P03b-2	absys	P03b	programs/absys/absys/P03b.ab1	substituted	correct	cc=[]; all other entries, names, tags and order preserved.
+P03b-2	absys-depth-first	P03b	programs/absys/absys-depth-first/P03b.ab1	substituted	correct	cc=[]; all other entries, names, tags and order preserved.
+P03b-2	absys-wake-back	P03b	programs/absys/absys-wake-back/P03b.ab1	substituted	correct	cc=[]; all other entries, names, tags and order preserved.
+P03c-1	absys	P03c	programs/absys/absys/P03c.ab1	substituted	correct	ca=[2]; cc=[1;2;3]; all other entries, names, tags and order preserved.
+P03c-1	absys-depth-first	P03c	programs/absys/absys-depth-first/P03c.ab1	substituted	correct	ca=[2]; cc=[1;2;3]; all other entries, names, tags and order preserved.
+P03c-1	absys-wake-back	P03c	programs/absys/absys-wake-back/P03c.ab1	substituted	correct	ca=[2]; cc=[1;2;3]; all other entries, names, tags and order preserved.
+P03c-2	absys	P03c	programs/absys/absys/P03c.ab1	substituted	correct	ca=[8;9]; cc=[8;9]; all other entries, names, tags and order preserved.
+P03c-2	absys-depth-first	P03c	programs/absys/absys-depth-first/P03c.ab1	substituted	correct	ca=[8;9]; cc=[8;9]; all other entries, names, tags and order preserved.
+P03c-2	absys-wake-back	P03c	programs/absys/absys-wake-back/P03c.ab1	substituted	correct	ca=[8;9]; cc=[8;9]; all other entries, names, tags and order preserved.
+P03d-1	absys	P03d	programs/absys/absys/P03d.ab1	substituted	correct	cb=[2;3]; cc=[1;2;3]; all other entries, names, tags and order preserved.
+P03d-1	absys-depth-first	P03d	programs/absys/absys-depth-first/P03d.ab1	substituted	correct	cb=[2;3]; cc=[1;2;3]; all other entries, names, tags and order preserved.
+P03d-1	absys-wake-back	P03d	programs/absys/absys-wake-back/P03d.ab1	substituted	correct	cb=[2;3]; cc=[1;2;3]; all other entries, names, tags and order preserved.
+P03d-2	absys	P03d	programs/absys/absys/P03d.ab1	substituted	correct	cb=[1]; cc=[1;2;3]; all other entries, names, tags and order preserved.
+P03d-2	absys-depth-first	P03d	programs/absys/absys-depth-first/P03d.ab1	substituted	correct	cb=[1]; cc=[1;2;3]; all other entries, names, tags and order preserved.
+P03d-2	absys-wake-back	P03d	programs/absys/absys-wake-back/P03d.ab1	substituted	correct	cb=[1]; cc=[1;2;3]; all other entries, names, tags and order preserved.
+P03e-1	absys	P03e	programs/absys/absys/P03e.ab1	substituted	correct	ra=[6;-1;6;0]; all other entries, names, tags and order preserved.
+P03e-1	absys-depth-first	P03e	programs/absys/absys-depth-first/P03e.ab1	substituted	correct	ra=[6;-1;6;0]; all other entries, names, tags and order preserved.
+P03e-1	absys-wake-back	P03e	programs/absys/absys-wake-back/P03e.ab1	substituted	correct	ra=[6;-1;6;0]; all other entries, names, tags and order preserved.
+P03e-2	absys	P03e	programs/absys/absys/P03e.ab1	substituted	correct	ra=[]; all other entries, names, tags and order preserved.
+P03e-2	absys-depth-first	P03e	programs/absys/absys-depth-first/P03e.ab1	substituted	correct	ra=[]; all other entries, names, tags and order preserved.
+P03e-2	absys-wake-back	P03e	programs/absys/absys-wake-back/P03e.ab1	substituted	correct	ra=[]; all other entries, names, tags and order preserved.
+P03f-1	absys	P03f	programs/absys/absys/P03f.ab1	substituted	correct	rb=[9]; all other entries, names, tags and order preserved.
+P03f-1	absys-depth-first	P03f	programs/absys/absys-depth-first/P03f.ab1	substituted	correct	rb=[9]; all other entries, names, tags and order preserved.
+P03f-1	absys-wake-back	P03f	programs/absys/absys-wake-back/P03f.ab1	substituted	correct	rb=[9]; all other entries, names, tags and order preserved.
+P03f-2	absys	P03f	programs/absys/absys/P03f.ab1	substituted	correct	rb=[2;7;7;5;1]; all other entries, names, tags and order preserved.
+P03f-2	absys-depth-first	P03f	programs/absys/absys-depth-first/P03f.ab1	substituted	correct	rb=[2;7;7;5;1]; all other entries, names, tags and order preserved.
+P03f-2	absys-wake-back	P03f	programs/absys/absys-wake-back/P03f.ab1	substituted	correct	rb=[2;7;7;5;1]; all other entries, names, tags and order preserved.
+P04a-1	absys	P04a	programs/absys/absys/P04a.ab1	substituted	correct	xval=6; all other entries, names, tags and order preserved.
+P04a-1	absys-depth-first	P04a	programs/absys/absys-depth-first/P04a.ab1	substituted	correct	xval=6; all other entries, names, tags and order preserved.
+P04a-1	absys-wake-back	P04a	programs/absys/absys-wake-back/P04a.ab1	substituted	correct	xval=6; all other entries, names, tags and order preserved.
+P04a-2	absys	P04a	programs/absys/absys/P04a.ab1	substituted	correct	xval=-4; all other entries, names, tags and order preserved.
+P04a-2	absys-depth-first	P04a	programs/absys/absys-depth-first/P04a.ab1	substituted	correct	xval=-4; all other entries, names, tags and order preserved.
+P04a-2	absys-wake-back	P04a	programs/absys/absys-wake-back/P04a.ab1	substituted	correct	xval=-4; all other entries, names, tags and order preserved.
+P04b-1	absys	P04b	programs/absys/absys/P04b.ab1	substituted	correct	xval=0; all other entries, names, tags and order preserved.
+P04b-1	absys-depth-first	P04b	programs/absys/absys-depth-first/P04b.ab1	substituted	correct	xval=0; all other entries, names, tags and order preserved.
+P04b-1	absys-wake-back	P04b	programs/absys/absys-wake-back/P04b.ab1	substituted	correct	xval=0; all other entries, names, tags and order preserved.
+P04b-2	absys	P04b	programs/absys/absys/P04b.ab1	substituted	correct	xval='a'; all other entries, names, tags and order preserved.
+P04b-2	absys-depth-first	P04b	programs/absys/absys-depth-first/P04b.ab1	substituted	correct	xval='a'; all other entries, names, tags and order preserved.
+P04b-2	absys-wake-back	P04b	programs/absys/absys-wake-back/P04b.ab1	substituted	correct	xval='a'; all other entries, names, tags and order preserved.
+P04c-1	absys	P04c	programs/absys/absys/P04c.ab1	substituted	correct	sq=['a';'a';'a';'a';'a']; all other entries, names, tags and order preserved.
+P04c-1	absys-depth-first	P04c	programs/absys/absys-depth-first/P04c.ab1	substituted	correct	sq=['a';'a';'a';'a';'a']; all other entries, names, tags and order preserved.
+P04c-1	absys-wake-back	P04c	programs/absys/absys-wake-back/P04c.ab1	substituted	correct	sq=['a';'a';'a';'a';'a']; all other entries, names, tags and order preserved.
+P04c-2	absys	P04c	programs/absys/absys/P04c.ab1	substituted	correct	sq=['a';0;'a']; all other entries, names, tags and order preserved.
+P04c-2	absys-depth-first	P04c	programs/absys/absys-depth-first/P04c.ab1	substituted	correct	sq=['a';0;'a']; all other entries, names, tags and order preserved.
+P04c-2	absys-wake-back	P04c	programs/absys/absys-wake-back/P04c.ab1	substituted	correct	sq=['a';0;'a']; all other entries, names, tags and order preserved.
+P04e-1	absys	P04e	programs/absys/absys/P04e.ab1	substituted	correct	sq=['a';'a';'a';'a';'a';'a';'a']; all other entries, names, tags and order preserved.
+P04e-1	absys-depth-first	P04e	programs/absys/absys-depth-first/P04e.ab1	substituted	correct	sq=['a';'a';'a';'a';'a';'a';'a']; all other entries, names, tags and order preserved.
+P04e-1	absys-wake-back	P04e	programs/absys/absys-wake-back/P04e.ab1	substituted	correct	sq=['a';'a';'a';'a';'a';'a';'a']; all other entries, names, tags and order preserved.
+P04e-2	absys	P04e	programs/absys/absys/P04e.ab1	substituted	correct	sq=['a';'a';'a';0]; all other entries, names, tags and order preserved.
+P04e-2	absys-depth-first	P04e	programs/absys/absys-depth-first/P04e.ab1	substituted	correct	sq=['a';'a';'a';0]; all other entries, names, tags and order preserved.
+P04e-2	absys-wake-back	P04e	programs/absys/absys-wake-back/P04e.ab1	substituted	correct	sq=['a';'a';'a';0]; all other entries, names, tags and order preserved.
+P05a-1	absys	P05a	programs/absys/absys/P05a.ab1	substituted	correct	gtk=0; nek=3; all other entries, names, tags and order preserved.
+P05a-1	absys-depth-first	P05a	programs/absys/absys-depth-first/P05a.ab1	substituted	correct	gtk=0; nek=3; all other entries, names, tags and order preserved.
+P05a-1	absys-wake-back	P05a	programs/absys/absys-wake-back/P05a.ab1	substituted	correct	gtk=0; nek=3; all other entries, names, tags and order preserved.
+P05a-2	absys	P05a	programs/absys/absys/P05a.ab1	substituted	correct	gtk=2; nek=1; all other entries, names, tags and order preserved.
+P05a-2	absys-depth-first	P05a	programs/absys/absys-depth-first/P05a.ab1	substituted	correct	gtk=2; nek=1; all other entries, names, tags and order preserved.
+P05a-2	absys-wake-back	P05a	programs/absys/absys-wake-back/P05a.ab1	substituted	correct	gtk=2; nek=1; all other entries, names, tags and order preserved.
+P05b-1	absys	P05b	programs/absys/absys/P05b.ab1	substituted	correct	gtk=2; all other entries, names, tags and order preserved.
+P05b-1	absys-depth-first	P05b	programs/absys/absys-depth-first/P05b.ab1	substituted	correct	gtk=2; all other entries, names, tags and order preserved.
+P05b-1	absys-wake-back	P05b	programs/absys/absys-wake-back/P05b.ab1	substituted	correct	gtk=2; all other entries, names, tags and order preserved.
+P05b-2	absys	P05b	programs/absys/absys/P05b.ab1	substituted	correct	gtk=3; all other entries, names, tags and order preserved.
+P05b-2	absys-depth-first	P05b	programs/absys/absys-depth-first/P05b.ab1	substituted	correct	gtk=3; all other entries, names, tags and order preserved.
+P05b-2	absys-wake-back	P05b	programs/absys/absys-wake-back/P05b.ab1	substituted	correct	gtk=3; all other entries, names, tags and order preserved.
+P05c-1	absys	P05c	programs/absys/absys/P05c.ab1	substituted	correct	xeq2=2; xeq3=3; all other entries, names, tags and order preserved.
+P05c-1	absys-depth-first	P05c	programs/absys/absys-depth-first/P05c.ab1	substituted	correct	xeq2=2; xeq3=3; all other entries, names, tags and order preserved.
+P05c-1	absys-wake-back	P05c	programs/absys/absys-wake-back/P05c.ab1	substituted	correct	xeq2=2; xeq3=3; all other entries, names, tags and order preserved.
+P05c-2	absys	P05c	programs/absys/absys/P05c.ab1	substituted	correct	xeq2=0; xeq3=1; all other entries, names, tags and order preserved.
+P05c-2	absys-depth-first	P05c	programs/absys/absys-depth-first/P05c.ab1	substituted	correct	xeq2=0; xeq3=1; all other entries, names, tags and order preserved.
+P05c-2	absys-wake-back	P05c	programs/absys/absys-wake-back/P05c.ab1	substituted	correct	xeq2=0; xeq3=1; all other entries, names, tags and order preserved.
+P06a-1	absys	P06a	programs/absys/absys/P06a.abs	cannot substitute	unclear	Block has the required value slots (-3), but permitted independent sources do not establish that 1990 notation rejects negative integer literals; verifier's reported parser result was not independently checked (running the system is forbidden).
+P06a-1	absys-depth-first	P06a	programs/absys/absys-depth-first/P06a.abs	cannot substitute	unclear	Block has the required value slots (-3), but permitted independent sources do not establish that 1990 notation rejects negative integer literals; verifier's reported parser result was not independently checked (running the system is forbidden).
+P06a-1	absys-wake-back	P06a	programs/absys/absys-wake-back/P06a.abs	cannot substitute	unclear	Block has the required value slots (-3), but permitted independent sources do not establish that 1990 notation rejects negative integer literals; verifier's reported parser result was not independently checked (running the system is forbidden).
+P06a-2	absys	P06a	programs/absys/absys/P06a.abs	substituted	correct	nk1=0; xk2=5; all other entries, names, tags and order preserved.
+P06a-2	absys-depth-first	P06a	programs/absys/absys-depth-first/P06a.abs	substituted	correct	nk1=0; xk2=5; all other entries, names, tags and order preserved.
+P06a-2	absys-wake-back	P06a	programs/absys/absys-wake-back/P06a.abs	substituted	correct	nk1=0; xk2=5; all other entries, names, tags and order preserved.
+P06b-1	absys	P06b	programs/absys/absys/P06b.abs	substituted	correct	xk1=4; nk2=4; all other entries, names, tags and order preserved.
+P06b-1	absys-depth-first	P06b	programs/absys/absys-depth-first/P06b.abs	substituted	correct	xk1=4; nk2=4; all other entries, names, tags and order preserved.
+P06b-1	absys-wake-back	P06b	programs/absys/absys-wake-back/P06b.abs	substituted	correct	xk1=4; nk2=4; all other entries, names, tags and order preserved.
+P06b-2	absys	P06b	programs/absys/absys/P06b.abs	cannot substitute	unclear	Block has the required value slots (-1), but permitted independent sources do not establish that 1990 notation rejects negative integer literals; verifier's reported parser result was not independently checked (running the system is forbidden).
+P06b-2	absys-depth-first	P06b	programs/absys/absys-depth-first/P06b.abs	cannot substitute	unclear	Block has the required value slots (-1), but permitted independent sources do not establish that 1990 notation rejects negative integer literals; verifier's reported parser result was not independently checked (running the system is forbidden).
+P06b-2	absys-wake-back	P06b	programs/absys/absys-wake-back/P06b.abs	cannot substitute	unclear	Block has the required value slots (-1), but permitted independent sources do not establish that 1990 notation rejects negative integer literals; verifier's reported parser result was not independently checked (running the system is forbidden).
+P06c-1	absys	P06c	programs/absys/absys/P06c.abs	substituted	correct	nk1=8; xk2=3; all other entries, names, tags and order preserved.
+P06c-1	absys-depth-first	P06c	programs/absys/absys-depth-first/P06c.abs	substituted	correct	nk1=8; xk2=3; all other entries, names, tags and order preserved.
+P06c-1	absys-wake-back	P06c	programs/absys/absys-wake-back/P06c.abs	substituted	correct	nk1=8; xk2=3; all other entries, names, tags and order preserved.
+P06c-2	absys	P06c	programs/absys/absys/P06c.abs	cannot substitute	unclear	Block has the required value slots (-2), but permitted independent sources do not establish that 1990 notation rejects negative integer literals; verifier's reported parser result was not independently checked (running the system is forbidden).
+P06c-2	absys-depth-first	P06c	programs/absys/absys-depth-first/P06c.abs	cannot substitute	unclear	Block has the required value slots (-2), but permitted independent sources do not establish that 1990 notation rejects negative integer literals; verifier's reported parser result was not independently checked (running the system is forbidden).
+P06c-2	absys-wake-back	P06c	programs/absys/absys-wake-back/P06c.abs	cannot substitute	unclear	Block has the required value slots (-2), but permitted independent sources do not establish that 1990 notation rejects negative integer literals; verifier's reported parser result was not independently checked (running the system is forbidden).
+P06d-1	absys	P06d	programs/absys/absys/P06d.abs	substituted	correct	s1v=[5, 3, 5, 8, 1]; s2v=[1, 5]; all other entries, names, tags and order preserved.
+P06d-1	absys-depth-first	P06d	programs/absys/absys-depth-first/P06d.abs	substituted	correct	s1v=[5, 3, 5, 8, 1]; s2v=[1, 5]; all other entries, names, tags and order preserved.
+P06d-1	absys-wake-back	P06d	programs/absys/absys-wake-back/P06d.abs	substituted	correct	s1v=[5, 3, 5, 8, 1]; s2v=[1, 5]; all other entries, names, tags and order preserved.
+P06d-1	absys	P06d	programs/absys/absys/variants/P06d.set.abs	substituted	correct	s1v=[5, 3, 5, 8, 1]; s2v=[1, 5]; all other entries, names, tags and order preserved.
+P06d-1	absys-depth-first	P06d	programs/absys/absys-depth-first/variants/P06d.set.abs	substituted	correct	s1v=[5, 3, 5, 8, 1]; s2v=[1, 5]; all other entries, names, tags and order preserved.
+P06d-1	absys-wake-back	P06d	programs/absys/absys-wake-back/variants/P06d.set.abs	substituted	correct	s1v=[5, 3, 5, 8, 1]; s2v=[1, 5]; all other entries, names, tags and order preserved.
+P06d-2	absys	P06d	programs/absys/absys/P06d.abs	substituted	correct	s1v=[2, 4]; s2v=[4, 2, 9]; all other entries, names, tags and order preserved.
+P06d-2	absys-depth-first	P06d	programs/absys/absys-depth-first/P06d.abs	substituted	correct	s1v=[2, 4]; s2v=[4, 2, 9]; all other entries, names, tags and order preserved.
+P06d-2	absys-wake-back	P06d	programs/absys/absys-wake-back/P06d.abs	substituted	correct	s1v=[2, 4]; s2v=[4, 2, 9]; all other entries, names, tags and order preserved.
+P06d-2	absys	P06d	programs/absys/absys/variants/P06d.set.abs	substituted	correct	s1v=[2, 4]; s2v=[4, 2, 9]; all other entries, names, tags and order preserved.
+P06d-2	absys-depth-first	P06d	programs/absys/absys-depth-first/variants/P06d.set.abs	substituted	correct	s1v=[2, 4]; s2v=[4, 2, 9]; all other entries, names, tags and order preserved.
+P06d-2	absys-wake-back	P06d	programs/absys/absys-wake-back/variants/P06d.set.abs	substituted	correct	s1v=[2, 4]; s2v=[4, 2, 9]; all other entries, names, tags and order preserved.
+P06e1-1	absys	P06e1	programs/absys/absys/P06e1.abs	substituted	correct	who='SMITH'; all other entries, names, tags and order preserved.
+P06e1-1	absys-depth-first	P06e1	programs/absys/absys-depth-first/P06e1.abs	substituted	correct	who='SMITH'; all other entries, names, tags and order preserved.
+P06e1-1	absys-wake-back	P06e1	programs/absys/absys-wake-back/P06e1.abs	substituted	correct	who='SMITH'; all other entries, names, tags and order preserved.
+P06e1-2	absys	P06e1	programs/absys/absys/P06e1.abs	substituted	correct	who='C101'; all other entries, names, tags and order preserved.
+P06e1-2	absys-depth-first	P06e1	programs/absys/absys-depth-first/P06e1.abs	substituted	correct	who='C101'; all other entries, names, tags and order preserved.
+P06e1-2	absys-wake-back	P06e1	programs/absys/absys-wake-back/P06e1.abs	substituted	correct	who='C101'; all other entries, names, tags and order preserved.
+P06e2-1	absys	P06e2	programs/absys/absys/P06e2.abs	substituted	correct	who='BROWN'; all other entries, names, tags and order preserved.
+P06e2-1	absys-depth-first	P06e2	programs/absys/absys-depth-first/P06e2.abs	substituted	correct	who='BROWN'; all other entries, names, tags and order preserved.
+P06e2-1	absys-wake-back	P06e2	programs/absys/absys-wake-back/P06e2.abs	substituted	correct	who='BROWN'; all other entries, names, tags and order preserved.
+P06e2-2	absys	P06e2	programs/absys/absys/P06e2.abs	substituted	correct	who='C301'; all other entries, names, tags and order preserved.
+P06e2-2	absys-depth-first	P06e2	programs/absys/absys-depth-first/P06e2.abs	substituted	correct	who='C301'; all other entries, names, tags and order preserved.
+P06e2-2	absys-wake-back	P06e2	programs/absys/absys-wake-back/P06e2.abs	substituted	correct	who='C301'; all other entries, names, tags and order preserved.
+P07a-1	absys	P07a	programs/absys/absys/P07a.ab1	substituted	correct	r1sum=-4; r2sum=6; r3val=10; all other entries, names, tags and order preserved.
+P07a-1	absys-depth-first	P07a	programs/absys/absys-depth-first/P07a.ab1	substituted	correct	r1sum=-4; r2sum=6; r3val=10; all other entries, names, tags and order preserved.
+P07a-1	absys-wake-back	P07a	programs/absys/absys-wake-back/P07a.ab1	substituted	correct	r1sum=-4; r2sum=6; r3val=10; all other entries, names, tags and order preserved.
+P07a-1	absys	P07a.132	programs/absys/absys/P07a.132.ab1	substituted	correct	r1sum=-4; r2sum=6; r3val=10; all other entries, names, tags and order preserved.
+P07a-1	absys-depth-first	P07a.132	programs/absys/absys-depth-first/P07a.132.ab1	substituted	correct	r1sum=-4; r2sum=6; r3val=10; all other entries, names, tags and order preserved.
+P07a-1	absys-wake-back	P07a.132	programs/absys/absys-wake-back/P07a.132.ab1	substituted	correct	r1sum=-4; r2sum=6; r3val=10; all other entries, names, tags and order preserved.
+P07a-1	absys	P07a.213	programs/absys/absys/P07a.213.ab1	substituted	correct	r1sum=-4; r2sum=6; r3val=10; all other entries, names, tags and order preserved.
+P07a-1	absys-depth-first	P07a.213	programs/absys/absys-depth-first/P07a.213.ab1	substituted	correct	r1sum=-4; r2sum=6; r3val=10; all other entries, names, tags and order preserved.
+P07a-1	absys-wake-back	P07a.213	programs/absys/absys-wake-back/P07a.213.ab1	substituted	correct	r1sum=-4; r2sum=6; r3val=10; all other entries, names, tags and order preserved.
+P07a-1	absys	P07a.231	programs/absys/absys/P07a.231.ab1	substituted	correct	r1sum=-4; r2sum=6; r3val=10; all other entries, names, tags and order preserved.
+P07a-1	absys-depth-first	P07a.231	programs/absys/absys-depth-first/P07a.231.ab1	substituted	correct	r1sum=-4; r2sum=6; r3val=10; all other entries, names, tags and order preserved.
+P07a-1	absys-wake-back	P07a.231	programs/absys/absys-wake-back/P07a.231.ab1	substituted	correct	r1sum=-4; r2sum=6; r3val=10; all other entries, names, tags and order preserved.
+P07a-1	absys	P07a.312	programs/absys/absys/P07a.312.ab1	substituted	correct	r1sum=-4; r2sum=6; r3val=10; all other entries, names, tags and order preserved.
+P07a-1	absys-depth-first	P07a.312	programs/absys/absys-depth-first/P07a.312.ab1	substituted	correct	r1sum=-4; r2sum=6; r3val=10; all other entries, names, tags and order preserved.
+P07a-1	absys-wake-back	P07a.312	programs/absys/absys-wake-back/P07a.312.ab1	substituted	correct	r1sum=-4; r2sum=6; r3val=10; all other entries, names, tags and order preserved.
+P07a-1	absys	P07a.321	programs/absys/absys/P07a.321.ab1	substituted	correct	r1sum=-4; r2sum=6; r3val=10; all other entries, names, tags and order preserved.
+P07a-1	absys-depth-first	P07a.321	programs/absys/absys-depth-first/P07a.321.ab1	substituted	correct	r1sum=-4; r2sum=6; r3val=10; all other entries, names, tags and order preserved.
+P07a-1	absys-wake-back	P07a.321	programs/absys/absys-wake-back/P07a.321.ab1	substituted	correct	r1sum=-4; r2sum=6; r3val=10; all other entries, names, tags and order preserved.
+P07a-2	absys	P07a	programs/absys/absys/P07a.ab1	substituted	correct	r1sum=20; r2sum=20; r3val=-5; all other entries, names, tags and order preserved.
+P07a-2	absys-depth-first	P07a	programs/absys/absys-depth-first/P07a.ab1	substituted	correct	r1sum=20; r2sum=20; r3val=-5; all other entries, names, tags and order preserved.
+P07a-2	absys-wake-back	P07a	programs/absys/absys-wake-back/P07a.ab1	substituted	correct	r1sum=20; r2sum=20; r3val=-5; all other entries, names, tags and order preserved.
+P07a-2	absys	P07a.132	programs/absys/absys/P07a.132.ab1	substituted	correct	r1sum=20; r2sum=20; r3val=-5; all other entries, names, tags and order preserved.
+P07a-2	absys-depth-first	P07a.132	programs/absys/absys-depth-first/P07a.132.ab1	substituted	correct	r1sum=20; r2sum=20; r3val=-5; all other entries, names, tags and order preserved.
+P07a-2	absys-wake-back	P07a.132	programs/absys/absys-wake-back/P07a.132.ab1	substituted	correct	r1sum=20; r2sum=20; r3val=-5; all other entries, names, tags and order preserved.
+P07a-2	absys	P07a.213	programs/absys/absys/P07a.213.ab1	substituted	correct	r1sum=20; r2sum=20; r3val=-5; all other entries, names, tags and order preserved.
+P07a-2	absys-depth-first	P07a.213	programs/absys/absys-depth-first/P07a.213.ab1	substituted	correct	r1sum=20; r2sum=20; r3val=-5; all other entries, names, tags and order preserved.
+P07a-2	absys-wake-back	P07a.213	programs/absys/absys-wake-back/P07a.213.ab1	substituted	correct	r1sum=20; r2sum=20; r3val=-5; all other entries, names, tags and order preserved.
+P07a-2	absys	P07a.231	programs/absys/absys/P07a.231.ab1	substituted	correct	r1sum=20; r2sum=20; r3val=-5; all other entries, names, tags and order preserved.
+P07a-2	absys-depth-first	P07a.231	programs/absys/absys-depth-first/P07a.231.ab1	substituted	correct	r1sum=20; r2sum=20; r3val=-5; all other entries, names, tags and order preserved.
+P07a-2	absys-wake-back	P07a.231	programs/absys/absys-wake-back/P07a.231.ab1	substituted	correct	r1sum=20; r2sum=20; r3val=-5; all other entries, names, tags and order preserved.
+P07a-2	absys	P07a.312	programs/absys/absys/P07a.312.ab1	substituted	correct	r1sum=20; r2sum=20; r3val=-5; all other entries, names, tags and order preserved.
+P07a-2	absys-depth-first	P07a.312	programs/absys/absys-depth-first/P07a.312.ab1	substituted	correct	r1sum=20; r2sum=20; r3val=-5; all other entries, names, tags and order preserved.
+P07a-2	absys-wake-back	P07a.312	programs/absys/absys-wake-back/P07a.312.ab1	substituted	correct	r1sum=20; r2sum=20; r3val=-5; all other entries, names, tags and order preserved.
+P07a-2	absys	P07a.321	programs/absys/absys/P07a.321.ab1	substituted	correct	r1sum=20; r2sum=20; r3val=-5; all other entries, names, tags and order preserved.
+P07a-2	absys-depth-first	P07a.321	programs/absys/absys-depth-first/P07a.321.ab1	substituted	correct	r1sum=20; r2sum=20; r3val=-5; all other entries, names, tags and order preserved.
+P07a-2	absys-wake-back	P07a.321	programs/absys/absys-wake-back/P07a.321.ab1	substituted	correct	r1sum=20; r2sum=20; r3val=-5; all other entries, names, tags and order preserved.
+P07b-1	absys	P07b	programs/absys/absys/P07b.ab1	substituted	correct	bsum=3; bdiff=-9; all other entries, names, tags and order preserved.
+P07b-1	absys-depth-first	P07b	programs/absys/absys-depth-first/P07b.ab1	substituted	correct	bsum=3; bdiff=-9; all other entries, names, tags and order preserved.
+P07b-1	absys-wake-back	P07b	programs/absys/absys-wake-back/P07b.ab1	substituted	correct	bsum=3; bdiff=-9; all other entries, names, tags and order preserved.
+P07b-2	absys	P07b	programs/absys/absys/P07b.ab1	substituted	correct	bsum=10; bdiff=3; all other entries, names, tags and order preserved.
+P07b-2	absys-depth-first	P07b	programs/absys/absys-depth-first/P07b.ab1	substituted	correct	bsum=10; bdiff=3; all other entries, names, tags and order preserved.
+P07b-2	absys-wake-back	P07b	programs/absys/absys-wake-back/P07b.ab1	substituted	correct	bsum=10; bdiff=3; all other entries, names, tags and order preserved.
+P07c-1	absys	P07c	programs/absys/absys/P07c.ab1	substituted	correct	csum=-6; all other entries, names, tags and order preserved.
+P07c-1	absys-depth-first	P07c	programs/absys/absys-depth-first/P07c.ab1	substituted	correct	csum=-6; all other entries, names, tags and order preserved.
+P07c-1	absys-wake-back	P07c	programs/absys/absys-wake-back/P07c.ab1	substituted	correct	csum=-6; all other entries, names, tags and order preserved.
+P07c-2	absys	P07c	programs/absys/absys/P07c.ab1	substituted	correct	csum=0; all other entries, names, tags and order preserved.
+P07c-2	absys-depth-first	P07c	programs/absys/absys-depth-first/P07c.ab1	substituted	correct	csum=0; all other entries, names, tags and order preserved.
+P07c-2	absys-wake-back	P07c	programs/absys/absys-wake-back/P07c.ab1	substituted	correct	csum=0; all other entries, names, tags and order preserved.
+P07d-1	absys	P07d	programs/absys/absys/P07d.ab1	substituted	correct	uval=-3; vval=12; all other entries, names, tags and order preserved.
+P07d-1	absys-depth-first	P07d	programs/absys/absys-depth-first/P07d.ab1	substituted	correct	uval=-3; vval=12; all other entries, names, tags and order preserved.
+P07d-1	absys-wake-back	P07d	programs/absys/absys-wake-back/P07d.ab1	substituted	correct	uval=-3; vval=12; all other entries, names, tags and order preserved.
+P07d-2	absys	P07d	programs/absys/absys/P07d.ab1	substituted	correct	uval=0; vval=0; all other entries, names, tags and order preserved.
+P07d-2	absys-depth-first	P07d	programs/absys/absys-depth-first/P07d.ab1	substituted	correct	uval=0; vval=0; all other entries, names, tags and order preserved.
+P07d-2	absys-wake-back	P07d	programs/absys/absys-wake-back/P07d.ab1	substituted	correct	uval=0; vval=0; all other entries, names, tags and order preserved.
+P07e-1	absys	P07e	programs/absys/absys/P07e.ab1	substituted	correct	uval=5; vval=-35; all other entries, names, tags and order preserved.
+P07e-1	absys-depth-first	P07e	programs/absys/absys-depth-first/P07e.ab1	substituted	correct	uval=5; vval=-35; all other entries, names, tags and order preserved.
+P07e-1	absys-wake-back	P07e	programs/absys/absys-wake-back/P07e.ab1	substituted	correct	uval=5; vval=-35; all other entries, names, tags and order preserved.
+P07e-2	absys	P07e	programs/absys/absys/P07e.ab1	substituted	correct	uval=0; vval=4; all other entries, names, tags and order preserved.
+P07e-2	absys-depth-first	P07e	programs/absys/absys-depth-first/P07e.ab1	substituted	correct	uval=0; vval=4; all other entries, names, tags and order preserved.
+P07e-2	absys-wake-back	P07e	programs/absys/absys-wake-back/P07e.ab1	substituted	correct	uval=0; vval=4; all other entries, names, tags and order preserved.
+P07f-1	absys	P07f	programs/absys/absys/P07f.ab1	substituted	correct	fsum1=-3; fsum2=4; all other entries, names, tags and order preserved.
+P07f-1	absys-depth-first	P07f	programs/absys/absys-depth-first/P07f.ab1	substituted	correct	fsum1=-3; fsum2=4; all other entries, names, tags and order preserved.
+P07f-1	absys-wake-back	P07f	programs/absys/absys-wake-back/P07f.ab1	substituted	correct	fsum1=-3; fsum2=4; all other entries, names, tags and order preserved.
+P07f-2	absys	P07f	programs/absys/absys/P07f.ab1	substituted	correct	fsum1=7; fsum2=7; all other entries, names, tags and order preserved.
+P07f-2	absys-depth-first	P07f	programs/absys/absys-depth-first/P07f.ab1	substituted	correct	fsum1=7; fsum2=7; all other entries, names, tags and order preserved.
+P07f-2	absys-wake-back	P07f	programs/absys/absys-wake-back/P07f.ab1	substituted	correct	fsum1=7; fsum2=7; all other entries, names, tags and order preserved.
+P07g-1	absys	P07g	programs/absys/absys/P07g.ab1	substituted	correct	gsq=0; all other entries, names, tags and order preserved.
+P07g-1	absys-depth-first	P07g	programs/absys/absys-depth-first/P07g.ab1	substituted	correct	gsq=0; all other entries, names, tags and order preserved.
+P07g-1	absys-wake-back	P07g	programs/absys/absys-wake-back/P07g.ab1	substituted	correct	gsq=0; all other entries, names, tags and order preserved.
+P07g-2	absys	P07g	programs/absys/absys/P07g.ab1	substituted	correct	gsq=50; all other entries, names, tags and order preserved.
+P07g-2	absys-depth-first	P07g	programs/absys/absys-depth-first/P07g.ab1	substituted	correct	gsq=50; all other entries, names, tags and order preserved.
+P07g-2	absys-wake-back	P07g	programs/absys/absys-wake-back/P07g.ab1	substituted	correct	gsq=50; all other entries, names, tags and order preserved.
+P08a-1	absys	P08a	programs/absys/absys/P08a.ab1	substituted	correct	pfx=-8; all other entries, names, tags and order preserved.
+P08a-1	absys-depth-first	P08a	programs/absys/absys-depth-first/P08a.ab1	substituted	correct	pfx=-8; all other entries, names, tags and order preserved.
+P08a-1	absys-wake-back	P08a	programs/absys/absys-wake-back/P08a.ab1	substituted	correct	pfx=-8; all other entries, names, tags and order preserved.
+P08a-2	absys	P08a	programs/absys/absys/P08a.ab1	substituted	correct	pfx=3;4; all other entries, names, tags and order preserved.
+P08a-2	absys-depth-first	P08a	programs/absys/absys-depth-first/P08a.ab1	substituted	correct	pfx=3;4; all other entries, names, tags and order preserved.
+P08a-2	absys-wake-back	P08a	programs/absys/absys-wake-back/P08a.ab1	substituted	correct	pfx=3;4; all other entries, names, tags and order preserved.
+P08c-1	absys	P08c	programs/absys/absys/P08c.ab1	substituted	correct	rs=[7;-3;7]; r1p=[]; r1r=[]; all other entries, names, tags and order preserved.
+P08c-1	absys-depth-first	P08c	programs/absys/absys-depth-first/P08c.ab1	substituted	correct	rs=[7;-3;7]; r1p=[]; r1r=[]; all other entries, names, tags and order preserved.
+P08c-1	absys-wake-back	P08c	programs/absys/absys-wake-back/P08c.ab1	substituted	correct	rs=[7;-3;7]; r1p=[]; r1r=[]; all other entries, names, tags and order preserved.
+P08c-1	absys	P08c	programs/absys/absys/variants/P08c.redefine.ab1	substituted	correct	rs=[7;-3;7]; r1p=[]; r1r=[]; all other entries, names, tags and order preserved.
+P08c-1	absys-depth-first	P08c	programs/absys/absys-depth-first/variants/P08c.redefine.ab1	substituted	correct	rs=[7;-3;7]; r1p=[]; r1r=[]; all other entries, names, tags and order preserved.
+P08c-1	absys-wake-back	P08c	programs/absys/absys-wake-back/variants/P08c.redefine.ab1	substituted	correct	rs=[7;-3;7]; r1p=[]; r1r=[]; all other entries, names, tags and order preserved.
+P08c-2	absys	P08c	programs/absys/absys/P08c.ab1	substituted	correct	rs=[5]; r1p=[]; r1r=[]; all other entries, names, tags and order preserved.
+P08c-2	absys-depth-first	P08c	programs/absys/absys-depth-first/P08c.ab1	substituted	correct	rs=[5]; r1p=[]; r1r=[]; all other entries, names, tags and order preserved.
+P08c-2	absys-wake-back	P08c	programs/absys/absys-wake-back/P08c.ab1	substituted	correct	rs=[5]; r1p=[]; r1r=[]; all other entries, names, tags and order preserved.
+P08c-2	absys	P08c	programs/absys/absys/variants/P08c.redefine.ab1	substituted	correct	rs=[5]; r1p=[]; r1r=[]; all other entries, names, tags and order preserved.
+P08c-2	absys-depth-first	P08c	programs/absys/absys-depth-first/variants/P08c.redefine.ab1	substituted	correct	rs=[5]; r1p=[]; r1r=[]; all other entries, names, tags and order preserved.
+P08c-2	absys-wake-back	P08c	programs/absys/absys-wake-back/variants/P08c.redefine.ab1	substituted	correct	rs=[5]; r1p=[]; r1r=[]; all other entries, names, tags and order preserved.
+P09a-1	absys	P09a.AB	programs/absys/absys/P09a.ab1	substituted	correct	ra=[4;-4]; all other entries, names, tags and order preserved.
+P09a-1	absys	P09a.BA	programs/absys/absys/P09a.ab1	substituted	correct	ra=[4;-4]; all other entries, names, tags and order preserved.
+P09a-1	absys-depth-first	P09a.AB	programs/absys/absys-depth-first/P09a.ab1	substituted	correct	ra=[4;-4]; all other entries, names, tags and order preserved.
+P09a-1	absys-depth-first	P09a.BA	programs/absys/absys-depth-first/P09a.ab1	substituted	correct	ra=[4;-4]; all other entries, names, tags and order preserved.
+P09a-1	absys-wake-back	P09a.AB	programs/absys/absys-wake-back/P09a.ab1	substituted	correct	ra=[4;-4]; all other entries, names, tags and order preserved.
+P09a-1	absys-wake-back	P09a.BA	programs/absys/absys-wake-back/P09a.ab1	substituted	correct	ra=[4;-4]; all other entries, names, tags and order preserved.
+P09a-1	absys	P09a.AB	programs/absys/absys/variants/P09a.AB.or.ab1	substituted	correct	ra=[4;-4]; all other entries, names, tags and order preserved.
+P09a-1	absys-depth-first	P09a.AB	programs/absys/absys-depth-first/variants/P09a.AB.or.ab1	substituted	correct	ra=[4;-4]; all other entries, names, tags and order preserved.
+P09a-1	absys-wake-back	P09a.AB	programs/absys/absys-wake-back/variants/P09a.AB.or.ab1	substituted	correct	ra=[4;-4]; all other entries, names, tags and order preserved.
+P09a-1	absys	P09a.BA	programs/absys/absys/variants/P09a.BA.or.ab1	substituted	correct	ra=[4;-4]; all other entries, names, tags and order preserved.
+P09a-1	absys-depth-first	P09a.BA	programs/absys/absys-depth-first/variants/P09a.BA.or.ab1	substituted	correct	ra=[4;-4]; all other entries, names, tags and order preserved.
+P09a-1	absys-wake-back	P09a.BA	programs/absys/absys-wake-back/variants/P09a.BA.or.ab1	substituted	correct	ra=[4;-4]; all other entries, names, tags and order preserved.
+P09a-2	absys	P09a.AB	programs/absys/absys/P09a.ab1	substituted	correct	ra=[0;0;9;1]; all other entries, names, tags and order preserved.
+P09a-2	absys	P09a.BA	programs/absys/absys/P09a.ab1	substituted	correct	ra=[0;0;9;1]; all other entries, names, tags and order preserved.
+P09a-2	absys-depth-first	P09a.AB	programs/absys/absys-depth-first/P09a.ab1	substituted	correct	ra=[0;0;9;1]; all other entries, names, tags and order preserved.
+P09a-2	absys-depth-first	P09a.BA	programs/absys/absys-depth-first/P09a.ab1	substituted	correct	ra=[0;0;9;1]; all other entries, names, tags and order preserved.
+P09a-2	absys-wake-back	P09a.AB	programs/absys/absys-wake-back/P09a.ab1	substituted	correct	ra=[0;0;9;1]; all other entries, names, tags and order preserved.
+P09a-2	absys-wake-back	P09a.BA	programs/absys/absys-wake-back/P09a.ab1	substituted	correct	ra=[0;0;9;1]; all other entries, names, tags and order preserved.
+P09a-2	absys	P09a.AB	programs/absys/absys/variants/P09a.AB.or.ab1	substituted	correct	ra=[0;0;9;1]; all other entries, names, tags and order preserved.
+P09a-2	absys-depth-first	P09a.AB	programs/absys/absys-depth-first/variants/P09a.AB.or.ab1	substituted	correct	ra=[0;0;9;1]; all other entries, names, tags and order preserved.
+P09a-2	absys-wake-back	P09a.AB	programs/absys/absys-wake-back/variants/P09a.AB.or.ab1	substituted	correct	ra=[0;0;9;1]; all other entries, names, tags and order preserved.
+P09a-2	absys	P09a.BA	programs/absys/absys/variants/P09a.BA.or.ab1	substituted	correct	ra=[0;0;9;1]; all other entries, names, tags and order preserved.
+P09a-2	absys-depth-first	P09a.BA	programs/absys/absys-depth-first/variants/P09a.BA.or.ab1	substituted	correct	ra=[0;0;9;1]; all other entries, names, tags and order preserved.
+P09a-2	absys-wake-back	P09a.BA	programs/absys/absys-wake-back/variants/P09a.BA.or.ab1	substituted	correct	ra=[0;0;9;1]; all other entries, names, tags and order preserved.
+P09b-1	absys	P09b	programs/absys/absys/P09b.ab1	substituted	correct	ak1=5; ak2=5; bk=-2; all other entries, names, tags and order preserved.
+P09b-1	absys-depth-first	P09b	programs/absys/absys-depth-first/P09b.ab1	substituted	correct	ak1=5; ak2=5; bk=-2; all other entries, names, tags and order preserved.
+P09b-1	absys-wake-back	P09b	programs/absys/absys-wake-back/P09b.ab1	substituted	correct	ak1=5; ak2=5; bk=-2; all other entries, names, tags and order preserved.
+P09b-1	absys	P09b	programs/absys/absys/variants/P09b.or.ab1	substituted	correct	ak1=5; ak2=5; bk=-2; all other entries, names, tags and order preserved.
+P09b-1	absys-depth-first	P09b	programs/absys/absys-depth-first/variants/P09b.or.ab1	substituted	correct	ak1=5; ak2=5; bk=-2; all other entries, names, tags and order preserved.
+P09b-1	absys-wake-back	P09b	programs/absys/absys-wake-back/variants/P09b.or.ab1	substituted	correct	ak1=5; ak2=5; bk=-2; all other entries, names, tags and order preserved.
+P09b-2	absys	P09b	programs/absys/absys/P09b.ab1	substituted	correct	ak1=0; ak2=-1; bk=8; all other entries, names, tags and order preserved.
+P09b-2	absys-depth-first	P09b	programs/absys/absys-depth-first/P09b.ab1	substituted	correct	ak1=0; ak2=-1; bk=8; all other entries, names, tags and order preserved.
+P09b-2	absys-wake-back	P09b	programs/absys/absys-wake-back/P09b.ab1	substituted	correct	ak1=0; ak2=-1; bk=8; all other entries, names, tags and order preserved.
+P09b-2	absys	P09b	programs/absys/absys/variants/P09b.or.ab1	substituted	correct	ak1=0; ak2=-1; bk=8; all other entries, names, tags and order preserved.
+P09b-2	absys-depth-first	P09b	programs/absys/absys-depth-first/variants/P09b.or.ab1	substituted	correct	ak1=0; ak2=-1; bk=8; all other entries, names, tags and order preserved.
+P09b-2	absys-wake-back	P09b	programs/absys/absys-wake-back/variants/P09b.or.ab1	substituted	correct	ak1=0; ak2=-1; bk=8; all other entries, names, tags and order preserved.
+P09c-1	absys	P09c	programs/absys/absys/P09c.ab1	substituted	correct	gk=-1; all other entries, names, tags and order preserved.
+P09c-1	absys-depth-first	P09c	programs/absys/absys-depth-first/P09c.ab1	substituted	correct	gk=-1; all other entries, names, tags and order preserved.
+P09c-1	absys-wake-back	P09c	programs/absys/absys-wake-back/P09c.ab1	substituted	correct	gk=-1; all other entries, names, tags and order preserved.
+P09c-2	absys	P09c	programs/absys/absys/P09c.ab1	substituted	correct	gk=4; all other entries, names, tags and order preserved.
+P09c-2	absys-depth-first	P09c	programs/absys/absys-depth-first/P09c.ab1	substituted	correct	gk=4; all other entries, names, tags and order preserved.
+P09c-2	absys-wake-back	P09c	programs/absys/absys-wake-back/P09c.ab1	substituted	correct	gk=4; all other entries, names, tags and order preserved.
+P09d-1	absys	P09d	programs/absys/absys/P09d.ab1	substituted	correct	gk=-5; all other entries, names, tags and order preserved.
+P09d-1	absys-depth-first	P09d	programs/absys/absys-depth-first/P09d.ab1	substituted	correct	gk=-5; all other entries, names, tags and order preserved.
+P09d-1	absys-wake-back	P09d	programs/absys/absys-wake-back/P09d.ab1	substituted	correct	gk=-5; all other entries, names, tags and order preserved.
+P09d-2	absys	P09d	programs/absys/absys/P09d.ab1	substituted	correct	gk=10; all other entries, names, tags and order preserved.
+P09d-2	absys-depth-first	P09d	programs/absys/absys-depth-first/P09d.ab1	substituted	correct	gk=10; all other entries, names, tags and order preserved.
+P09d-2	absys-wake-back	P09d	programs/absys/absys-wake-back/P09d.ab1	substituted	correct	gk=10; all other entries, names, tags and order preserved.
+P09e-1	absys	P09e	programs/absys/absys/P09e.ab1	substituted	correct	ek1=3; ek2=3; all other entries, names, tags and order preserved.
+P09e-1	absys-depth-first	P09e	programs/absys/absys-depth-first/P09e.ab1	substituted	correct	ek1=3; ek2=3; all other entries, names, tags and order preserved.
+P09e-1	absys-wake-back	P09e	programs/absys/absys-wake-back/P09e.ab1	substituted	correct	ek1=3; ek2=3; all other entries, names, tags and order preserved.
+P09e-2	absys	P09e	programs/absys/absys/P09e.ab1	substituted	correct	ek1=1; ek2=2; all other entries, names, tags and order preserved.
+P09e-2	absys-depth-first	P09e	programs/absys/absys-depth-first/P09e.ab1	substituted	correct	ek1=1; ek2=2; all other entries, names, tags and order preserved.
+P09e-2	absys-wake-back	P09e	programs/absys/absys-wake-back/P09e.ab1	substituted	correct	ek1=1; ek2=2; all other entries, names, tags and order preserved.
+P10a-1	absys	P10a	programs/absys/absys/P10a.ab1	substituted	correct	c1=-4; c2=12; c3=0; all other entries, names, tags and order preserved.
+P10a-1	absys-depth-first	P10a	programs/absys/absys-depth-first/P10a.ab1	substituted	correct	c1=-4; c2=12; c3=0; all other entries, names, tags and order preserved.
+P10a-1	absys-wake-back	P10a	programs/absys/absys-wake-back/P10a.ab1	substituted	correct	c1=-4; c2=12; c3=0; all other entries, names, tags and order preserved.
+P10a-2	absys	P10a	programs/absys/absys/P10a.ab1	substituted	correct	c1=3; c2=-9; c3=25; all other entries, names, tags and order preserved.
+P10a-2	absys-depth-first	P10a	programs/absys/absys-depth-first/P10a.ab1	substituted	correct	c1=3; c2=-9; c3=25; all other entries, names, tags and order preserved.
+P10a-2	absys-wake-back	P10a	programs/absys/absys-wake-back/P10a.ab1	substituted	correct	c1=3; c2=-9; c3=25; all other entries, names, tags and order preserved.
+P10b-1	absys	P10b	programs/absys/absys/P10b.ab1	substituted	correct	dk=3; c1=-4; c2=12; c3=0; all other entries, names, tags and order preserved.
+P10b-1	absys-depth-first	P10b	programs/absys/absys-depth-first/P10b.ab1	substituted	correct	dk=3; c1=-4; c2=12; c3=0; all other entries, names, tags and order preserved.
+P10b-1	absys-wake-back	P10b	programs/absys/absys-wake-back/P10b.ab1	substituted	correct	dk=3; c1=-4; c2=12; c3=0; all other entries, names, tags and order preserved.
+P10b-2	absys	P10b	programs/absys/absys/P10b.ab1	substituted	correct	dk=-1; c1=3; c2=-9; c3=25; all other entries, names, tags and order preserved.
+P10b-2	absys-depth-first	P10b	programs/absys/absys-depth-first/P10b.ab1	substituted	correct	dk=-1; c1=3; c2=-9; c3=25; all other entries, names, tags and order preserved.
+P10b-2	absys-wake-back	P10b	programs/absys/absys-wake-back/P10b.ab1	substituted	correct	dk=-1; c1=3; c2=-9; c3=25; all other entries, names, tags and order preserved.
+P10c-1	absys	P10c	programs/absys/absys/P10c.ab1	substituted	correct	c1=6; dk=3; c2=1; c3=-2; all other entries, names, tags and order preserved.
+P10c-1	absys-depth-first	P10c	programs/absys/absys-depth-first/P10c.ab1	substituted	correct	c1=6; dk=3; c2=1; c3=-2; all other entries, names, tags and order preserved.
+P10c-1	absys-wake-back	P10c	programs/absys/absys-wake-back/P10c.ab1	substituted	correct	c1=6; dk=3; c2=1; c3=-2; all other entries, names, tags and order preserved.
+P10c-2	absys	P10c	programs/absys/absys/P10c.ab1	substituted	correct	c1=-5; dk=2; c2=20; c3=4; all other entries, names, tags and order preserved.
+P10c-2	absys-depth-first	P10c	programs/absys/absys-depth-first/P10c.ab1	substituted	correct	c1=-5; dk=2; c2=20; c3=4; all other entries, names, tags and order preserved.
+P10c-2	absys-wake-back	P10c	programs/absys/absys-wake-back/P10c.ab1	substituted	correct	c1=-5; dk=2; c2=20; c3=4; all other entries, names, tags and order preserved.
+P10d-1	absys	P10d	programs/absys/absys/P10d.ab1	substituted	correct	gtk=5; all other entries, names, tags and order preserved.
+P10d-1	absys-depth-first	P10d	programs/absys/absys-depth-first/P10d.ab1	substituted	correct	gtk=5; all other entries, names, tags and order preserved.
+P10d-1	absys-wake-back	P10d	programs/absys/absys-wake-back/P10d.ab1	substituted	correct	gtk=5; all other entries, names, tags and order preserved.
+P10d-2	absys	P10d	programs/absys/absys/P10d.ab1	substituted	correct	gtk=2; all other entries, names, tags and order preserved.
+P10d-2	absys-depth-first	P10d	programs/absys/absys-depth-first/P10d.ab1	substituted	correct	gtk=2; all other entries, names, tags and order preserved.
+P10d-2	absys-wake-back	P10d	programs/absys/absys-wake-back/P10d.ab1	substituted	correct	gtk=2; all other entries, names, tags and order preserved.
+P11a-1	absys	P11a	programs/absys/absys/variants/P11a.ne.abs	cannot substitute	correct	k=3 leaves 2 pick facts below it; gelo is explicitly encoded as the one such fact, so this encoding has no value. Facts and stage expression verified.
+P11a-1	absys-depth-first	P11a	programs/absys/absys-depth-first/variants/P11a.ne.abs	cannot substitute	correct	k=3 leaves 2 pick facts below it; gelo is explicitly encoded as the one such fact, so this encoding has no value. Facts and stage expression verified.
+P11a-1	absys-wake-back	P11a	programs/absys/absys-wake-back/variants/P11a.ne.abs	cannot substitute	correct	k=3 leaves 2 pick facts below it; gelo is explicitly encoded as the one such fact, so this encoding has no value. Facts and stage expression verified.
+P11a-2	absys	P11a	programs/absys/absys/variants/P11a.ne.abs	cannot substitute	correct	k=4 leaves 3 pick facts below it; gelo is explicitly encoded as the one such fact, so this encoding has no value. Facts and stage expression verified.
+P11a-2	absys-depth-first	P11a	programs/absys/absys-depth-first/variants/P11a.ne.abs	cannot substitute	correct	k=4 leaves 3 pick facts below it; gelo is explicitly encoded as the one such fact, so this encoding has no value. Facts and stage expression verified.
+P11a-2	absys-wake-back	P11a	programs/absys/absys-wake-back/variants/P11a.ne.abs	cannot substitute	correct	k=4 leaves 3 pick facts below it; gelo is explicitly encoded as the one such fact, so this encoding has no value. Facts and stage expression verified.
+P11b-1	absys	P11b	programs/absys/absys/variants/P11b.ne.abs	cannot substitute	correct	k=1 leaves 0 pick facts below it; gelo is explicitly encoded as the one such fact, so this encoding has no value. Facts and stage expression verified.
+P11b-1	absys-depth-first	P11b	programs/absys/absys-depth-first/variants/P11b.ne.abs	cannot substitute	correct	k=1 leaves 0 pick facts below it; gelo is explicitly encoded as the one such fact, so this encoding has no value. Facts and stage expression verified.
+P11b-1	absys-wake-back	P11b	programs/absys/absys-wake-back/variants/P11b.ne.abs	cannot substitute	correct	k=1 leaves 0 pick facts below it; gelo is explicitly encoded as the one such fact, so this encoding has no value. Facts and stage expression verified.
+P11b-2	absys	P11b	programs/absys/absys/variants/P11b.ne.abs	cannot substitute	correct	k=3 leaves 2 pick facts below it; gelo is explicitly encoded as the one such fact, so this encoding has no value. Facts and stage expression verified.
+P11b-2	absys-depth-first	P11b	programs/absys/absys-depth-first/variants/P11b.ne.abs	cannot substitute	correct	k=3 leaves 2 pick facts below it; gelo is explicitly encoded as the one such fact, so this encoding has no value. Facts and stage expression verified.
+P11b-2	absys-wake-back	P11b	programs/absys/absys-wake-back/variants/P11b.ne.abs	cannot substitute	correct	k=3 leaves 2 pick facts below it; gelo is explicitly encoded as the one such fact, so this encoding has no value. Facts and stage expression verified.
+P11c-1	absys	P11c	programs/absys/absys/P11c.abs	substituted	correct	nek=3; all other entries, names, tags and order preserved.
+P11c-1	absys-depth-first	P11c	programs/absys/absys-depth-first/P11c.abs	substituted	correct	nek=3; all other entries, names, tags and order preserved.
+P11c-1	absys-wake-back	P11c	programs/absys/absys-wake-back/P11c.abs	substituted	correct	nek=3; all other entries, names, tags and order preserved.
+P11c-2	absys	P11c	programs/absys/absys/P11c.abs	substituted	correct	nek=2; all other entries, names, tags and order preserved.
+P11c-2	absys-depth-first	P11c	programs/absys/absys-depth-first/P11c.abs	substituted	correct	nek=2; all other entries, names, tags and order preserved.
+P11c-2	absys-wake-back	P11c	programs/absys/absys-wake-back/P11c.abs	substituted	correct	nek=2; all other entries, names, tags and order preserved.
+P11d-1	absys	P11d	programs/absys/absys/P11d.abs	substituted	correct	nek=2; all other entries, names, tags and order preserved.
+P11d-1	absys-depth-first	P11d	programs/absys/absys-depth-first/P11d.abs	substituted	correct	nek=2; all other entries, names, tags and order preserved.
+P11d-1	absys-wake-back	P11d	programs/absys/absys-wake-back/P11d.abs	substituted	correct	nek=2; all other entries, names, tags and order preserved.
+P11d-2	absys	P11d	programs/absys/absys/P11d.abs	substituted	correct	nek=3; all other entries, names, tags and order preserved.
+P11d-2	absys-depth-first	P11d	programs/absys/absys-depth-first/P11d.abs	substituted	correct	nek=3; all other entries, names, tags and order preserved.
+P11d-2	absys-wake-back	P11d	programs/absys/absys-wake-back/P11d.abs	substituted	correct	nek=3; all other entries, names, tags and order preserved.
+P12a-1	absys	P12a.n8.all	programs/absys/absys/P12a.n8.ab1	substituted	correct	acc1=[]; acc2=['r';'l';'l';'l';'l';'l';'l';'l']; n=8; all other entries, names, tags and order preserved.
+P12a-1	absys	P12a.n8.any	programs/absys/absys/P12a.n8.ab1	substituted	correct	acc1=[]; acc2=['r';'l';'l';'l';'l';'l';'l';'l']; n=8; all other entries, names, tags and order preserved.
+P12a-1	absys-depth-first	P12a.n8.all	programs/absys/absys-depth-first/P12a.n8.ab1	substituted	correct	acc1=[]; acc2=['r';'l';'l';'l';'l';'l';'l';'l']; n=8; all other entries, names, tags and order preserved.
+P12a-1	absys-depth-first	P12a.n8.any	programs/absys/absys-depth-first/P12a.n8.ab1	substituted	correct	acc1=[]; acc2=['r';'l';'l';'l';'l';'l';'l';'l']; n=8; all other entries, names, tags and order preserved.
+P12a-1	absys-wake-back	P12a.n8.all	programs/absys/absys-wake-back/P12a.n8.ab1	substituted	correct	acc1=[]; acc2=['r';'l';'l';'l';'l';'l';'l';'l']; n=8; all other entries, names, tags and order preserved.
+P12a-1	absys-wake-back	P12a.n8.any	programs/absys/absys-wake-back/P12a.n8.ab1	substituted	correct	acc1=[]; acc2=['r';'l';'l';'l';'l';'l';'l';'l']; n=8; all other entries, names, tags and order preserved.
+P12a-2	absys	P12a.n8.all	programs/absys/absys/P12a.n8.ab1	substituted	correct	acc1=['l';'l';'l';'l';'r';'r';'r';'r']; acc2=['r';'r']; n=8; all other entries, names, tags and order preserved.
+P12a-2	absys	P12a.n8.any	programs/absys/absys/P12a.n8.ab1	substituted	correct	acc1=['l';'l';'l';'l';'r';'r';'r';'r']; acc2=['r';'r']; n=8; all other entries, names, tags and order preserved.
+P12a-2	absys-depth-first	P12a.n8.all	programs/absys/absys-depth-first/P12a.n8.ab1	substituted	correct	acc1=['l';'l';'l';'l';'r';'r';'r';'r']; acc2=['r';'r']; n=8; all other entries, names, tags and order preserved.
+P12a-2	absys-depth-first	P12a.n8.any	programs/absys/absys-depth-first/P12a.n8.ab1	substituted	correct	acc1=['l';'l';'l';'l';'r';'r';'r';'r']; acc2=['r';'r']; n=8; all other entries, names, tags and order preserved.
+P12a-2	absys-wake-back	P12a.n8.all	programs/absys/absys-wake-back/P12a.n8.ab1	substituted	correct	acc1=['l';'l';'l';'l';'r';'r';'r';'r']; acc2=['r';'r']; n=8; all other entries, names, tags and order preserved.
+P12a-2	absys-wake-back	P12a.n8.any	programs/absys/absys-wake-back/P12a.n8.ab1	substituted	correct	acc1=['l';'l';'l';'l';'r';'r';'r';'r']; acc2=['r';'r']; n=8; all other entries, names, tags and order preserved.
+P12b-1	absys	P12b.n8.all	programs/absys/absys/P12b.n8.ab1	substituted	correct	acc1=['l';'r']; n=8; all other entries, names, tags and order preserved.
+P12b-1	absys	P12b.n8.any	programs/absys/absys/P12b.n8.ab1	substituted	correct	acc1=['l';'r']; n=8; all other entries, names, tags and order preserved.
+P12b-1	absys-depth-first	P12b.n8.all	programs/absys/absys-depth-first/P12b.n8.ab1	substituted	correct	acc1=['l';'r']; n=8; all other entries, names, tags and order preserved.
+P12b-1	absys-depth-first	P12b.n8.any	programs/absys/absys-depth-first/P12b.n8.ab1	substituted	correct	acc1=['l';'r']; n=8; all other entries, names, tags and order preserved.
+P12b-1	absys-wake-back	P12b.n8.all	programs/absys/absys-wake-back/P12b.n8.ab1	substituted	correct	acc1=['l';'r']; n=8; all other entries, names, tags and order preserved.
+P12b-1	absys-wake-back	P12b.n8.any	programs/absys/absys-wake-back/P12b.n8.ab1	substituted	correct	acc1=['l';'r']; n=8; all other entries, names, tags and order preserved.
+P12b-2	absys	P12b.n8.all	programs/absys/absys/P12b.n8.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r']; n=8; all other entries, names, tags and order preserved.
+P12b-2	absys	P12b.n8.any	programs/absys/absys/P12b.n8.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r']; n=8; all other entries, names, tags and order preserved.
+P12b-2	absys-depth-first	P12b.n8.all	programs/absys/absys-depth-first/P12b.n8.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r']; n=8; all other entries, names, tags and order preserved.
+P12b-2	absys-depth-first	P12b.n8.any	programs/absys/absys-depth-first/P12b.n8.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r']; n=8; all other entries, names, tags and order preserved.
+P12b-2	absys-wake-back	P12b.n8.all	programs/absys/absys-wake-back/P12b.n8.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r']; n=8; all other entries, names, tags and order preserved.
+P12b-2	absys-wake-back	P12b.n8.any	programs/absys/absys-wake-back/P12b.n8.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r']; n=8; all other entries, names, tags and order preserved.
+P12c-1	absys	P12c.n8.all	programs/absys/absys/P12c.n8.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'l']; n=8; all other entries, names, tags and order preserved.
+P12c-1	absys	P12c.n8.any	programs/absys/absys/P12c.n8.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'l']; n=8; all other entries, names, tags and order preserved.
+P12c-1	absys-depth-first	P12c.n8.all	programs/absys/absys-depth-first/P12c.n8.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'l']; n=8; all other entries, names, tags and order preserved.
+P12c-1	absys-depth-first	P12c.n8.any	programs/absys/absys-depth-first/P12c.n8.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'l']; n=8; all other entries, names, tags and order preserved.
+P12c-1	absys-wake-back	P12c.n8.all	programs/absys/absys-wake-back/P12c.n8.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'l']; n=8; all other entries, names, tags and order preserved.
+P12c-1	absys-wake-back	P12c.n8.any	programs/absys/absys-wake-back/P12c.n8.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'l']; n=8; all other entries, names, tags and order preserved.
+P12c-2	absys	P12c.n8.all	programs/absys/absys/P12c.n8.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r']; n=8; all other entries, names, tags and order preserved.
+P12c-2	absys	P12c.n8.any	programs/absys/absys/P12c.n8.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r']; n=8; all other entries, names, tags and order preserved.
+P12c-2	absys-depth-first	P12c.n8.all	programs/absys/absys-depth-first/P12c.n8.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r']; n=8; all other entries, names, tags and order preserved.
+P12c-2	absys-depth-first	P12c.n8.any	programs/absys/absys-depth-first/P12c.n8.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r']; n=8; all other entries, names, tags and order preserved.
+P12c-2	absys-wake-back	P12c.n8.all	programs/absys/absys-wake-back/P12c.n8.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r']; n=8; all other entries, names, tags and order preserved.
+P12c-2	absys-wake-back	P12c.n8.any	programs/absys/absys-wake-back/P12c.n8.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r']; n=8; all other entries, names, tags and order preserved.
+P12d-1	absys	P12d.n8.all	programs/absys/absys/P12d.n8.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'r']; n=8; all other entries, names, tags and order preserved.
+P12d-1	absys	P12d.n8.any	programs/absys/absys/P12d.n8.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'r']; n=8; all other entries, names, tags and order preserved.
+P12d-1	absys-depth-first	P12d.n8.all	programs/absys/absys-depth-first/P12d.n8.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'r']; n=8; all other entries, names, tags and order preserved.
+P12d-1	absys-depth-first	P12d.n8.any	programs/absys/absys-depth-first/P12d.n8.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'r']; n=8; all other entries, names, tags and order preserved.
+P12d-1	absys-wake-back	P12d.n8.all	programs/absys/absys-wake-back/P12d.n8.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'r']; n=8; all other entries, names, tags and order preserved.
+P12d-1	absys-wake-back	P12d.n8.any	programs/absys/absys-wake-back/P12d.n8.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'r']; n=8; all other entries, names, tags and order preserved.
+P12d-2	absys	P12d.n8.all	programs/absys/absys/P12d.n8.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l']; n=8; all other entries, names, tags and order preserved.
+P12d-2	absys	P12d.n8.any	programs/absys/absys/P12d.n8.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l']; n=8; all other entries, names, tags and order preserved.
+P12d-2	absys-depth-first	P12d.n8.all	programs/absys/absys-depth-first/P12d.n8.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l']; n=8; all other entries, names, tags and order preserved.
+P12d-2	absys-depth-first	P12d.n8.any	programs/absys/absys-depth-first/P12d.n8.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l']; n=8; all other entries, names, tags and order preserved.
+P12d-2	absys-wake-back	P12d.n8.all	programs/absys/absys-wake-back/P12d.n8.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l']; n=8; all other entries, names, tags and order preserved.
+P12d-2	absys-wake-back	P12d.n8.any	programs/absys/absys-wake-back/P12d.n8.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l']; n=8; all other entries, names, tags and order preserved.
+P12a-1	absys	P12a.n12.all	programs/absys/absys/P12a.n12.ab1	substituted	correct	acc1=[]; acc2=['r';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=12; all other entries, names, tags and order preserved.
+P12a-1	absys	P12a.n12.any	programs/absys/absys/P12a.n12.ab1	substituted	correct	acc1=[]; acc2=['r';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=12; all other entries, names, tags and order preserved.
+P12a-1	absys-depth-first	P12a.n12.all	programs/absys/absys-depth-first/P12a.n12.ab1	substituted	correct	acc1=[]; acc2=['r';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=12; all other entries, names, tags and order preserved.
+P12a-1	absys-depth-first	P12a.n12.any	programs/absys/absys-depth-first/P12a.n12.ab1	substituted	correct	acc1=[]; acc2=['r';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=12; all other entries, names, tags and order preserved.
+P12a-1	absys-wake-back	P12a.n12.all	programs/absys/absys-wake-back/P12a.n12.ab1	substituted	correct	acc1=[]; acc2=['r';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=12; all other entries, names, tags and order preserved.
+P12a-1	absys-wake-back	P12a.n12.any	programs/absys/absys-wake-back/P12a.n12.ab1	substituted	correct	acc1=[]; acc2=['r';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=12; all other entries, names, tags and order preserved.
+P12a-2	absys	P12a.n12.all	programs/absys/absys/P12a.n12.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'r';'r';'r';'r';'r';'r']; acc2=['r';'r']; n=12; all other entries, names, tags and order preserved.
+P12a-2	absys	P12a.n12.any	programs/absys/absys/P12a.n12.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'r';'r';'r';'r';'r';'r']; acc2=['r';'r']; n=12; all other entries, names, tags and order preserved.
+P12a-2	absys-depth-first	P12a.n12.all	programs/absys/absys-depth-first/P12a.n12.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'r';'r';'r';'r';'r';'r']; acc2=['r';'r']; n=12; all other entries, names, tags and order preserved.
+P12a-2	absys-depth-first	P12a.n12.any	programs/absys/absys-depth-first/P12a.n12.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'r';'r';'r';'r';'r';'r']; acc2=['r';'r']; n=12; all other entries, names, tags and order preserved.
+P12a-2	absys-wake-back	P12a.n12.all	programs/absys/absys-wake-back/P12a.n12.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'r';'r';'r';'r';'r';'r']; acc2=['r';'r']; n=12; all other entries, names, tags and order preserved.
+P12a-2	absys-wake-back	P12a.n12.any	programs/absys/absys-wake-back/P12a.n12.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'r';'r';'r';'r';'r';'r']; acc2=['r';'r']; n=12; all other entries, names, tags and order preserved.
+P12b-1	absys	P12b.n12.all	programs/absys/absys/P12b.n12.ab1	substituted	correct	acc1=['l';'r']; n=12; all other entries, names, tags and order preserved.
+P12b-1	absys	P12b.n12.any	programs/absys/absys/P12b.n12.ab1	substituted	correct	acc1=['l';'r']; n=12; all other entries, names, tags and order preserved.
+P12b-1	absys-depth-first	P12b.n12.all	programs/absys/absys-depth-first/P12b.n12.ab1	substituted	correct	acc1=['l';'r']; n=12; all other entries, names, tags and order preserved.
+P12b-1	absys-depth-first	P12b.n12.any	programs/absys/absys-depth-first/P12b.n12.ab1	substituted	correct	acc1=['l';'r']; n=12; all other entries, names, tags and order preserved.
+P12b-1	absys-wake-back	P12b.n12.all	programs/absys/absys-wake-back/P12b.n12.ab1	substituted	correct	acc1=['l';'r']; n=12; all other entries, names, tags and order preserved.
+P12b-1	absys-wake-back	P12b.n12.any	programs/absys/absys-wake-back/P12b.n12.ab1	substituted	correct	acc1=['l';'r']; n=12; all other entries, names, tags and order preserved.
+P12b-2	absys	P12b.n12.all	programs/absys/absys/P12b.n12.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=12; all other entries, names, tags and order preserved.
+P12b-2	absys	P12b.n12.any	programs/absys/absys/P12b.n12.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=12; all other entries, names, tags and order preserved.
+P12b-2	absys-depth-first	P12b.n12.all	programs/absys/absys-depth-first/P12b.n12.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=12; all other entries, names, tags and order preserved.
+P12b-2	absys-depth-first	P12b.n12.any	programs/absys/absys-depth-first/P12b.n12.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=12; all other entries, names, tags and order preserved.
+P12b-2	absys-wake-back	P12b.n12.all	programs/absys/absys-wake-back/P12b.n12.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=12; all other entries, names, tags and order preserved.
+P12b-2	absys-wake-back	P12b.n12.any	programs/absys/absys-wake-back/P12b.n12.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=12; all other entries, names, tags and order preserved.
+P12c-1	absys	P12c.n12.all	programs/absys/absys/P12c.n12.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'l']; n=12; all other entries, names, tags and order preserved.
+P12c-1	absys	P12c.n12.any	programs/absys/absys/P12c.n12.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'l']; n=12; all other entries, names, tags and order preserved.
+P12c-1	absys-depth-first	P12c.n12.all	programs/absys/absys-depth-first/P12c.n12.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'l']; n=12; all other entries, names, tags and order preserved.
+P12c-1	absys-depth-first	P12c.n12.any	programs/absys/absys-depth-first/P12c.n12.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'l']; n=12; all other entries, names, tags and order preserved.
+P12c-1	absys-wake-back	P12c.n12.all	programs/absys/absys-wake-back/P12c.n12.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'l']; n=12; all other entries, names, tags and order preserved.
+P12c-1	absys-wake-back	P12c.n12.any	programs/absys/absys-wake-back/P12c.n12.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'l']; n=12; all other entries, names, tags and order preserved.
+P12c-2	absys	P12c.n12.all	programs/absys/absys/P12c.n12.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=12; all other entries, names, tags and order preserved.
+P12c-2	absys	P12c.n12.any	programs/absys/absys/P12c.n12.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=12; all other entries, names, tags and order preserved.
+P12c-2	absys-depth-first	P12c.n12.all	programs/absys/absys-depth-first/P12c.n12.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=12; all other entries, names, tags and order preserved.
+P12c-2	absys-depth-first	P12c.n12.any	programs/absys/absys-depth-first/P12c.n12.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=12; all other entries, names, tags and order preserved.
+P12c-2	absys-wake-back	P12c.n12.all	programs/absys/absys-wake-back/P12c.n12.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=12; all other entries, names, tags and order preserved.
+P12c-2	absys-wake-back	P12c.n12.any	programs/absys/absys-wake-back/P12c.n12.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=12; all other entries, names, tags and order preserved.
+P12d-1	absys	P12d.n12.all	programs/absys/absys/P12d.n12.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'r']; n=12; all other entries, names, tags and order preserved.
+P12d-1	absys	P12d.n12.any	programs/absys/absys/P12d.n12.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'r']; n=12; all other entries, names, tags and order preserved.
+P12d-1	absys-depth-first	P12d.n12.all	programs/absys/absys-depth-first/P12d.n12.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'r']; n=12; all other entries, names, tags and order preserved.
+P12d-1	absys-depth-first	P12d.n12.any	programs/absys/absys-depth-first/P12d.n12.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'r']; n=12; all other entries, names, tags and order preserved.
+P12d-1	absys-wake-back	P12d.n12.all	programs/absys/absys-wake-back/P12d.n12.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'r']; n=12; all other entries, names, tags and order preserved.
+P12d-1	absys-wake-back	P12d.n12.any	programs/absys/absys-wake-back/P12d.n12.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'r']; n=12; all other entries, names, tags and order preserved.
+P12d-2	absys	P12d.n12.all	programs/absys/absys/P12d.n12.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=12; all other entries, names, tags and order preserved.
+P12d-2	absys	P12d.n12.any	programs/absys/absys/P12d.n12.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=12; all other entries, names, tags and order preserved.
+P12d-2	absys-depth-first	P12d.n12.all	programs/absys/absys-depth-first/P12d.n12.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=12; all other entries, names, tags and order preserved.
+P12d-2	absys-depth-first	P12d.n12.any	programs/absys/absys-depth-first/P12d.n12.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=12; all other entries, names, tags and order preserved.
+P12d-2	absys-wake-back	P12d.n12.all	programs/absys/absys-wake-back/P12d.n12.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=12; all other entries, names, tags and order preserved.
+P12d-2	absys-wake-back	P12d.n12.any	programs/absys/absys-wake-back/P12d.n12.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=12; all other entries, names, tags and order preserved.
+P12a-1	absys	P12a.n16.all	programs/absys/absys/P12a.n16.ab1	substituted	correct	acc1=[]; acc2=['r';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=16; all other entries, names, tags and order preserved.
+P12a-1	absys	P12a.n16.any	programs/absys/absys/P12a.n16.ab1	substituted	correct	acc1=[]; acc2=['r';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=16; all other entries, names, tags and order preserved.
+P12a-1	absys-depth-first	P12a.n16.all	programs/absys/absys-depth-first/P12a.n16.ab1	substituted	correct	acc1=[]; acc2=['r';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=16; all other entries, names, tags and order preserved.
+P12a-1	absys-depth-first	P12a.n16.any	programs/absys/absys-depth-first/P12a.n16.ab1	substituted	correct	acc1=[]; acc2=['r';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=16; all other entries, names, tags and order preserved.
+P12a-1	absys-wake-back	P12a.n16.all	programs/absys/absys-wake-back/P12a.n16.ab1	substituted	correct	acc1=[]; acc2=['r';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=16; all other entries, names, tags and order preserved.
+P12a-1	absys-wake-back	P12a.n16.any	programs/absys/absys-wake-back/P12a.n16.ab1	substituted	correct	acc1=[]; acc2=['r';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=16; all other entries, names, tags and order preserved.
+P12a-2	absys	P12a.n16.all	programs/absys/absys/P12a.n16.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'r';'r';'r';'r';'r';'r';'r';'r']; acc2=['r';'r']; n=16; all other entries, names, tags and order preserved.
+P12a-2	absys	P12a.n16.any	programs/absys/absys/P12a.n16.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'r';'r';'r';'r';'r';'r';'r';'r']; acc2=['r';'r']; n=16; all other entries, names, tags and order preserved.
+P12a-2	absys-depth-first	P12a.n16.all	programs/absys/absys-depth-first/P12a.n16.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'r';'r';'r';'r';'r';'r';'r';'r']; acc2=['r';'r']; n=16; all other entries, names, tags and order preserved.
+P12a-2	absys-depth-first	P12a.n16.any	programs/absys/absys-depth-first/P12a.n16.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'r';'r';'r';'r';'r';'r';'r';'r']; acc2=['r';'r']; n=16; all other entries, names, tags and order preserved.
+P12a-2	absys-wake-back	P12a.n16.all	programs/absys/absys-wake-back/P12a.n16.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'r';'r';'r';'r';'r';'r';'r';'r']; acc2=['r';'r']; n=16; all other entries, names, tags and order preserved.
+P12a-2	absys-wake-back	P12a.n16.any	programs/absys/absys-wake-back/P12a.n16.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'r';'r';'r';'r';'r';'r';'r';'r']; acc2=['r';'r']; n=16; all other entries, names, tags and order preserved.
+P12b-1	absys	P12b.n16.all	programs/absys/absys/P12b.n16.ab1	substituted	correct	acc1=['l';'r']; n=16; all other entries, names, tags and order preserved.
+P12b-1	absys	P12b.n16.any	programs/absys/absys/P12b.n16.ab1	substituted	correct	acc1=['l';'r']; n=16; all other entries, names, tags and order preserved.
+P12b-1	absys-depth-first	P12b.n16.all	programs/absys/absys-depth-first/P12b.n16.ab1	substituted	correct	acc1=['l';'r']; n=16; all other entries, names, tags and order preserved.
+P12b-1	absys-depth-first	P12b.n16.any	programs/absys/absys-depth-first/P12b.n16.ab1	substituted	correct	acc1=['l';'r']; n=16; all other entries, names, tags and order preserved.
+P12b-1	absys-wake-back	P12b.n16.all	programs/absys/absys-wake-back/P12b.n16.ab1	substituted	correct	acc1=['l';'r']; n=16; all other entries, names, tags and order preserved.
+P12b-1	absys-wake-back	P12b.n16.any	programs/absys/absys-wake-back/P12b.n16.ab1	substituted	correct	acc1=['l';'r']; n=16; all other entries, names, tags and order preserved.
+P12b-2	absys	P12b.n16.all	programs/absys/absys/P12b.n16.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=16; all other entries, names, tags and order preserved.
+P12b-2	absys	P12b.n16.any	programs/absys/absys/P12b.n16.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=16; all other entries, names, tags and order preserved.
+P12b-2	absys-depth-first	P12b.n16.all	programs/absys/absys-depth-first/P12b.n16.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=16; all other entries, names, tags and order preserved.
+P12b-2	absys-depth-first	P12b.n16.any	programs/absys/absys-depth-first/P12b.n16.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=16; all other entries, names, tags and order preserved.
+P12b-2	absys-wake-back	P12b.n16.all	programs/absys/absys-wake-back/P12b.n16.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=16; all other entries, names, tags and order preserved.
+P12b-2	absys-wake-back	P12b.n16.any	programs/absys/absys-wake-back/P12b.n16.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=16; all other entries, names, tags and order preserved.
+P12c-1	absys	P12c.n16.all	programs/absys/absys/P12c.n16.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'l']; n=16; all other entries, names, tags and order preserved.
+P12c-1	absys	P12c.n16.any	programs/absys/absys/P12c.n16.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'l']; n=16; all other entries, names, tags and order preserved.
+P12c-1	absys-depth-first	P12c.n16.all	programs/absys/absys-depth-first/P12c.n16.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'l']; n=16; all other entries, names, tags and order preserved.
+P12c-1	absys-depth-first	P12c.n16.any	programs/absys/absys-depth-first/P12c.n16.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'l']; n=16; all other entries, names, tags and order preserved.
+P12c-1	absys-wake-back	P12c.n16.all	programs/absys/absys-wake-back/P12c.n16.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'l']; n=16; all other entries, names, tags and order preserved.
+P12c-1	absys-wake-back	P12c.n16.any	programs/absys/absys-wake-back/P12c.n16.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'l']; n=16; all other entries, names, tags and order preserved.
+P12c-2	absys	P12c.n16.all	programs/absys/absys/P12c.n16.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=16; all other entries, names, tags and order preserved.
+P12c-2	absys	P12c.n16.any	programs/absys/absys/P12c.n16.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=16; all other entries, names, tags and order preserved.
+P12c-2	absys-depth-first	P12c.n16.all	programs/absys/absys-depth-first/P12c.n16.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=16; all other entries, names, tags and order preserved.
+P12c-2	absys-depth-first	P12c.n16.any	programs/absys/absys-depth-first/P12c.n16.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=16; all other entries, names, tags and order preserved.
+P12c-2	absys-wake-back	P12c.n16.all	programs/absys/absys-wake-back/P12c.n16.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=16; all other entries, names, tags and order preserved.
+P12c-2	absys-wake-back	P12c.n16.any	programs/absys/absys-wake-back/P12c.n16.ab1	substituted	correct	acc1=['r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r';'r']; n=16; all other entries, names, tags and order preserved.
+P12d-1	absys	P12d.n16.all	programs/absys/absys/P12d.n16.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'r']; n=16; all other entries, names, tags and order preserved.
+P12d-1	absys	P12d.n16.any	programs/absys/absys/P12d.n16.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'r']; n=16; all other entries, names, tags and order preserved.
+P12d-1	absys-depth-first	P12d.n16.all	programs/absys/absys-depth-first/P12d.n16.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'r']; n=16; all other entries, names, tags and order preserved.
+P12d-1	absys-depth-first	P12d.n16.any	programs/absys/absys-depth-first/P12d.n16.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'r']; n=16; all other entries, names, tags and order preserved.
+P12d-1	absys-wake-back	P12d.n16.all	programs/absys/absys-wake-back/P12d.n16.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'r']; n=16; all other entries, names, tags and order preserved.
+P12d-1	absys-wake-back	P12d.n16.any	programs/absys/absys-wake-back/P12d.n16.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'r']; n=16; all other entries, names, tags and order preserved.
+P12d-2	absys	P12d.n16.all	programs/absys/absys/P12d.n16.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=16; all other entries, names, tags and order preserved.
+P12d-2	absys	P12d.n16.any	programs/absys/absys/P12d.n16.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=16; all other entries, names, tags and order preserved.
+P12d-2	absys-depth-first	P12d.n16.all	programs/absys/absys-depth-first/P12d.n16.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=16; all other entries, names, tags and order preserved.
+P12d-2	absys-depth-first	P12d.n16.any	programs/absys/absys-depth-first/P12d.n16.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=16; all other entries, names, tags and order preserved.
+P12d-2	absys-wake-back	P12d.n16.all	programs/absys/absys-wake-back/P12d.n16.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=16; all other entries, names, tags and order preserved.
+P12d-2	absys-wake-back	P12d.n16.any	programs/absys/absys-wake-back/P12d.n16.ab1	substituted	correct	acc1=['l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l';'l']; n=16; all other entries, names, tags and order preserved.
+P13-V1	absys	P13a.n100	programs/absys/absys/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys	P13a.n1000	programs/absys/absys/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys	P13a.n10000	programs/absys/absys/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys	P13a.n100000	programs/absys/absys/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys-depth-first	P13a.n100	programs/absys/absys-depth-first/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys-depth-first	P13a.n1000	programs/absys/absys-depth-first/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys-depth-first	P13a.n10000	programs/absys/absys-depth-first/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys-depth-first	P13a.n100000	programs/absys/absys-depth-first/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys-wake-back	P13a.n100	programs/absys/absys-wake-back/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys-wake-back	P13a.n1000	programs/absys/absys-wake-back/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys-wake-back	P13a.n10000	programs/absys/absys-wake-back/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys-wake-back	P13a.n100000	programs/absys/absys-wake-back/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys	P13a.n100	programs/absys/absys/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys	P13a.n1000	programs/absys/absys/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys	P13a.n10000	programs/absys/absys/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys	P13a.n100000	programs/absys/absys/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys-depth-first	P13a.n100	programs/absys/absys-depth-first/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys-depth-first	P13a.n1000	programs/absys/absys-depth-first/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys-depth-first	P13a.n10000	programs/absys/absys-depth-first/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys-depth-first	P13a.n100000	programs/absys/absys-depth-first/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys-wake-back	P13a.n100	programs/absys/absys-wake-back/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys-wake-back	P13a.n1000	programs/absys/absys-wake-back/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys-wake-back	P13a.n10000	programs/absys/absys-wake-back/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys-wake-back	P13a.n100000	programs/absys/absys-wake-back/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys	P13b.n100	programs/absys/absys/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys	P13b.n1000	programs/absys/absys/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys	P13b.n10000	programs/absys/absys/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys	P13b.n100000	programs/absys/absys/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys-depth-first	P13b.n100	programs/absys/absys-depth-first/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys-depth-first	P13b.n1000	programs/absys/absys-depth-first/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys-depth-first	P13b.n10000	programs/absys/absys-depth-first/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys-depth-first	P13b.n100000	programs/absys/absys-depth-first/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys-wake-back	P13b.n100	programs/absys/absys-wake-back/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys-wake-back	P13b.n1000	programs/absys/absys-wake-back/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys-wake-back	P13b.n10000	programs/absys/absys-wake-back/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys-wake-back	P13b.n100000	programs/absys/absys-wake-back/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys	P13b.n100	programs/absys/absys/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys	P13b.n1000	programs/absys/absys/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys	P13b.n10000	programs/absys/absys/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys	P13b.n100000	programs/absys/absys/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys-depth-first	P13b.n100	programs/absys/absys-depth-first/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys-depth-first	P13b.n1000	programs/absys/absys-depth-first/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys-depth-first	P13b.n10000	programs/absys/absys-depth-first/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys-depth-first	P13b.n100000	programs/absys/absys-depth-first/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys-wake-back	P13b.n100	programs/absys/absys-wake-back/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys-wake-back	P13b.n1000	programs/absys/absys-wake-back/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys-wake-back	P13b.n10000	programs/absys/absys-wake-back/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys-wake-back	P13b.n100000	programs/absys/absys-wake-back/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys	P13c.n100	programs/absys/absys/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys	P13c.n1000	programs/absys/absys/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys	P13c.n10000	programs/absys/absys/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys	P13c.n100000	programs/absys/absys/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys-depth-first	P13c.n100	programs/absys/absys-depth-first/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys-depth-first	P13c.n1000	programs/absys/absys-depth-first/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys-depth-first	P13c.n10000	programs/absys/absys-depth-first/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys-depth-first	P13c.n100000	programs/absys/absys-depth-first/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys-wake-back	P13c.n100	programs/absys/absys-wake-back/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys-wake-back	P13c.n1000	programs/absys/absys-wake-back/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys-wake-back	P13c.n10000	programs/absys/absys-wake-back/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys-wake-back	P13c.n100000	programs/absys/absys-wake-back/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys	P13c.n100	programs/absys/absys/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys	P13c.n1000	programs/absys/absys/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys	P13c.n10000	programs/absys/absys/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys	P13c.n100000	programs/absys/absys/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys-depth-first	P13c.n100	programs/absys/absys-depth-first/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys-depth-first	P13c.n1000	programs/absys/absys-depth-first/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys-depth-first	P13c.n10000	programs/absys/absys-depth-first/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys-depth-first	P13c.n100000	programs/absys/absys-depth-first/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys-wake-back	P13c.n100	programs/absys/absys-wake-back/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys-wake-back	P13c.n1000	programs/absys/absys-wake-back/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys-wake-back	P13c.n10000	programs/absys/absys-wake-back/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys-wake-back	P13c.n100000	programs/absys/absys-wake-back/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys	P13d.n100	programs/absys/absys/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys	P13d.n1000	programs/absys/absys/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys	P13d.n10000	programs/absys/absys/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys	P13d.n100000	programs/absys/absys/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys-depth-first	P13d.n100	programs/absys/absys-depth-first/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys-depth-first	P13d.n1000	programs/absys/absys-depth-first/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys-depth-first	P13d.n10000	programs/absys/absys-depth-first/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys-depth-first	P13d.n100000	programs/absys/absys-depth-first/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys-wake-back	P13d.n100	programs/absys/absys-wake-back/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys-wake-back	P13d.n1000	programs/absys/absys-wake-back/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys-wake-back	P13d.n10000	programs/absys/absys-wake-back/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys-wake-back	P13d.n100000	programs/absys/absys-wake-back/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys	P13d.n100	programs/absys/absys/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys	P13d.n1000	programs/absys/absys/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys	P13d.n10000	programs/absys/absys/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys	P13d.n100000	programs/absys/absys/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys-depth-first	P13d.n100	programs/absys/absys-depth-first/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys-depth-first	P13d.n1000	programs/absys/absys-depth-first/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys-depth-first	P13d.n10000	programs/absys/absys-depth-first/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys-depth-first	P13d.n100000	programs/absys/absys-depth-first/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys-wake-back	P13d.n100	programs/absys/absys-wake-back/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-7, 92, s).
+P13-V1	absys-wake-back	P13d.n1000	programs/absys/absys-wake-back/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-7, 992, s).
+P13-V1	absys-wake-back	P13d.n10000	programs/absys/absys-wake-back/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-7, 9992, s).
+P13-V1	absys-wake-back	P13d.n100000	programs/absys/absys-wake-back/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-7, 99992, s).
+P13-V1	absys	P13e.n100	programs/absys/absys/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..92 at n=100.
+P13-V1	absys	P13e.n1000	programs/absys/absys/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..992 at n=1000.
+P13-V1	absys	P13e.n10000	programs/absys/absys/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..9992 at n=10000.
+P13-V1	absys	P13e.n100000	programs/absys/absys/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..99992 at n=100000.
+P13-V1	absys-depth-first	P13e.n100	programs/absys/absys-depth-first/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..92 at n=100.
+P13-V1	absys-depth-first	P13e.n1000	programs/absys/absys-depth-first/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..992 at n=1000.
+P13-V1	absys-depth-first	P13e.n10000	programs/absys/absys-depth-first/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..9992 at n=10000.
+P13-V1	absys-depth-first	P13e.n100000	programs/absys/absys-depth-first/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..99992 at n=100000.
+P13-V1	absys-wake-back	P13e.n100	programs/absys/absys-wake-back/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..92 at n=100.
+P13-V1	absys-wake-back	P13e.n1000	programs/absys/absys-wake-back/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..992 at n=1000.
+P13-V1	absys-wake-back	P13e.n10000	programs/absys/absys-wake-back/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..9992 at n=10000.
+P13-V1	absys-wake-back	P13e.n100000	programs/absys/absys-wake-back/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..99992 at n=100000.
+P13-V1	absys	P13f.n100	programs/absys/absys/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..92 at n=100.
+P13-V1	absys	P13f.n1000	programs/absys/absys/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..992 at n=1000.
+P13-V1	absys	P13f.n10000	programs/absys/absys/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..9992 at n=10000.
+P13-V1	absys	P13f.n100000	programs/absys/absys/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..99992 at n=100000.
+P13-V1	absys-depth-first	P13f.n100	programs/absys/absys-depth-first/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..92 at n=100.
+P13-V1	absys-depth-first	P13f.n1000	programs/absys/absys-depth-first/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..992 at n=1000.
+P13-V1	absys-depth-first	P13f.n10000	programs/absys/absys-depth-first/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..9992 at n=10000.
+P13-V1	absys-depth-first	P13f.n100000	programs/absys/absys-depth-first/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..99992 at n=100000.
+P13-V1	absys-wake-back	P13f.n100	programs/absys/absys-wake-back/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..92 at n=100.
+P13-V1	absys-wake-back	P13f.n1000	programs/absys/absys-wake-back/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..992 at n=1000.
+P13-V1	absys-wake-back	P13f.n10000	programs/absys/absys-wake-back/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..9992 at n=10000.
+P13-V1	absys-wake-back	P13f.n100000	programs/absys/absys-wake-back/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -7..99992 at n=100000.
+P13-V2	absys	P13a.n100	programs/absys/absys/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys	P13a.n1000	programs/absys/absys/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys	P13a.n10000	programs/absys/absys/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys	P13a.n100000	programs/absys/absys/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys-depth-first	P13a.n100	programs/absys/absys-depth-first/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys-depth-first	P13a.n1000	programs/absys/absys-depth-first/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys-depth-first	P13a.n10000	programs/absys/absys-depth-first/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys-depth-first	P13a.n100000	programs/absys/absys-depth-first/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys-wake-back	P13a.n100	programs/absys/absys-wake-back/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys-wake-back	P13a.n1000	programs/absys/absys-wake-back/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys-wake-back	P13a.n10000	programs/absys/absys-wake-back/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys-wake-back	P13a.n100000	programs/absys/absys-wake-back/P13a.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys	P13a.n100	programs/absys/absys/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys	P13a.n1000	programs/absys/absys/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys	P13a.n10000	programs/absys/absys/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys	P13a.n100000	programs/absys/absys/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys-depth-first	P13a.n100	programs/absys/absys-depth-first/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys-depth-first	P13a.n1000	programs/absys/absys-depth-first/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys-depth-first	P13a.n10000	programs/absys/absys-depth-first/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys-depth-first	P13a.n100000	programs/absys/absys-depth-first/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys-wake-back	P13a.n100	programs/absys/absys-wake-back/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys-wake-back	P13a.n1000	programs/absys/absys-wake-back/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys-wake-back	P13a.n10000	programs/absys/absys-wake-back/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys-wake-back	P13a.n100000	programs/absys/absys-wake-back/variants/P13a.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys	P13b.n100	programs/absys/absys/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys	P13b.n1000	programs/absys/absys/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys	P13b.n10000	programs/absys/absys/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys	P13b.n100000	programs/absys/absys/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys-depth-first	P13b.n100	programs/absys/absys-depth-first/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys-depth-first	P13b.n1000	programs/absys/absys-depth-first/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys-depth-first	P13b.n10000	programs/absys/absys-depth-first/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys-depth-first	P13b.n100000	programs/absys/absys-depth-first/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys-wake-back	P13b.n100	programs/absys/absys-wake-back/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys-wake-back	P13b.n1000	programs/absys/absys-wake-back/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys-wake-back	P13b.n10000	programs/absys/absys-wake-back/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys-wake-back	P13b.n100000	programs/absys/absys-wake-back/P13b.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys	P13b.n100	programs/absys/absys/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys	P13b.n1000	programs/absys/absys/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys	P13b.n10000	programs/absys/absys/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys	P13b.n100000	programs/absys/absys/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys-depth-first	P13b.n100	programs/absys/absys-depth-first/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys-depth-first	P13b.n1000	programs/absys/absys-depth-first/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys-depth-first	P13b.n10000	programs/absys/absys-depth-first/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys-depth-first	P13b.n100000	programs/absys/absys-depth-first/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys-wake-back	P13b.n100	programs/absys/absys-wake-back/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys-wake-back	P13b.n1000	programs/absys/absys-wake-back/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys-wake-back	P13b.n10000	programs/absys/absys-wake-back/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys-wake-back	P13b.n100000	programs/absys/absys-wake-back/variants/P13b.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys	P13c.n100	programs/absys/absys/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys	P13c.n1000	programs/absys/absys/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys	P13c.n10000	programs/absys/absys/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys	P13c.n100000	programs/absys/absys/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys-depth-first	P13c.n100	programs/absys/absys-depth-first/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys-depth-first	P13c.n1000	programs/absys/absys-depth-first/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys-depth-first	P13c.n10000	programs/absys/absys-depth-first/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys-depth-first	P13c.n100000	programs/absys/absys-depth-first/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys-wake-back	P13c.n100	programs/absys/absys-wake-back/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys-wake-back	P13c.n1000	programs/absys/absys-wake-back/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys-wake-back	P13c.n10000	programs/absys/absys-wake-back/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys-wake-back	P13c.n100000	programs/absys/absys-wake-back/P13c.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys	P13c.n100	programs/absys/absys/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys	P13c.n1000	programs/absys/absys/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys	P13c.n10000	programs/absys/absys/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys	P13c.n100000	programs/absys/absys/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys-depth-first	P13c.n100	programs/absys/absys-depth-first/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys-depth-first	P13c.n1000	programs/absys/absys-depth-first/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys-depth-first	P13c.n10000	programs/absys/absys-depth-first/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys-depth-first	P13c.n100000	programs/absys/absys-depth-first/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys-wake-back	P13c.n100	programs/absys/absys-wake-back/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys-wake-back	P13c.n1000	programs/absys/absys-wake-back/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys-wake-back	P13c.n10000	programs/absys/absys-wake-back/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys-wake-back	P13c.n100000	programs/absys/absys-wake-back/variants/P13c.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys	P13d.n100	programs/absys/absys/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys	P13d.n1000	programs/absys/absys/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys	P13d.n10000	programs/absys/absys/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys	P13d.n100000	programs/absys/absys/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys-depth-first	P13d.n100	programs/absys/absys-depth-first/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys-depth-first	P13d.n1000	programs/absys/absys-depth-first/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys-depth-first	P13d.n10000	programs/absys/absys-depth-first/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys-depth-first	P13d.n100000	programs/absys/absys-depth-first/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys-wake-back	P13d.n100	programs/absys/absys-wake-back/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys-wake-back	P13d.n1000	programs/absys/absys-wake-back/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys-wake-back	P13d.n10000	programs/absys/absys-wake-back/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys-wake-back	P13d.n100000	programs/absys/absys-wake-back/P13d.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys	P13d.n100	programs/absys/absys/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys	P13d.n1000	programs/absys/absys/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys	P13d.n10000	programs/absys/absys/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys	P13d.n100000	programs/absys/absys/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys-depth-first	P13d.n100	programs/absys/absys-depth-first/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys-depth-first	P13d.n1000	programs/absys/absys-depth-first/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys-depth-first	P13d.n10000	programs/absys/absys-depth-first/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys-depth-first	P13d.n100000	programs/absys/absys-depth-first/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys-wake-back	P13d.n100	programs/absys/absys-wake-back/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100. Variant needs range(-100, -1, s).
+P13-V2	absys-wake-back	P13d.n1000	programs/absys/absys-wake-back/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=1000. Variant needs range(-1000, -1, s).
+P13-V2	absys-wake-back	P13d.n10000	programs/absys/absys-wake-back/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=10000. Variant needs range(-10000, -1, s).
+P13-V2	absys-wake-back	P13d.n100000	programs/absys/absys-wake-back/variants/P13d.eq.ab1	cannot substitute	correct	Only rk is a constant; range(rk, n, s) fixes upper endpoint n=100000. Variant needs range(-100000, -1, s).
+P13-V2	absys	P13e.n100	programs/absys/absys/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -100..-1 at n=100.
+P13-V2	absys	P13e.n1000	programs/absys/absys/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -1000..-1 at n=1000.
+P13-V2	absys	P13e.n10000	programs/absys/absys/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -10000..-1 at n=10000.
+P13-V2	absys	P13e.n100000	programs/absys/absys/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -100000..-1 at n=100000.
+P13-V2	absys-depth-first	P13e.n100	programs/absys/absys-depth-first/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -100..-1 at n=100.
+P13-V2	absys-depth-first	P13e.n1000	programs/absys/absys-depth-first/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -1000..-1 at n=1000.
+P13-V2	absys-depth-first	P13e.n10000	programs/absys/absys-depth-first/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -10000..-1 at n=10000.
+P13-V2	absys-depth-first	P13e.n100000	programs/absys/absys-depth-first/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -100000..-1 at n=100000.
+P13-V2	absys-wake-back	P13e.n100	programs/absys/absys-wake-back/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -100..-1 at n=100.
+P13-V2	absys-wake-back	P13e.n1000	programs/absys/absys-wake-back/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -1000..-1 at n=1000.
+P13-V2	absys-wake-back	P13e.n10000	programs/absys/absys-wake-back/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -10000..-1 at n=10000.
+P13-V2	absys-wake-back	P13e.n100000	programs/absys/absys-wake-back/P13e.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -100000..-1 at n=100000.
+P13-V2	absys	P13f.n100	programs/absys/absys/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -100..-1 at n=100.
+P13-V2	absys	P13f.n1000	programs/absys/absys/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -1000..-1 at n=1000.
+P13-V2	absys	P13f.n10000	programs/absys/absys/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -10000..-1 at n=10000.
+P13-V2	absys	P13f.n100000	programs/absys/absys/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -100000..-1 at n=100000.
+P13-V2	absys-depth-first	P13f.n100	programs/absys/absys-depth-first/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -100..-1 at n=100.
+P13-V2	absys-depth-first	P13f.n1000	programs/absys/absys-depth-first/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -1000..-1 at n=1000.
+P13-V2	absys-depth-first	P13f.n10000	programs/absys/absys-depth-first/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -10000..-1 at n=10000.
+P13-V2	absys-depth-first	P13f.n100000	programs/absys/absys-depth-first/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -100000..-1 at n=100000.
+P13-V2	absys-wake-back	P13f.n100	programs/absys/absys-wake-back/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -100..-1 at n=100.
+P13-V2	absys-wake-back	P13f.n1000	programs/absys/absys-wake-back/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -1000..-1 at n=1000.
+P13-V2	absys-wake-back	P13f.n10000	programs/absys/absys-wake-back/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -10000..-1 at n=10000.
+P13-V2	absys-wake-back	P13f.n100000	programs/absys/absys-wake-back/P13f.ab1	cannot substitute	correct	No constants block; upto(n, [], s) and its definition fix 1..n. Variant needs -100000..-1 at n=100000.
+P14-V1	absys	P14a	programs/absys/absys/P14a.ab1	cannot substitute	correct	READ positions are fixed outside the block (3,5); variant requires 1,5. INC slots cannot replace the existing READ messages.
+P14-V1	absys-depth-first	P14a	programs/absys/absys-depth-first/P14a.ab1	cannot substitute	correct	READ positions are fixed outside the block (3,5); variant requires 1,5. INC slots cannot replace the existing READ messages.
+P14-V1	absys-wake-back	P14a	programs/absys/absys-wake-back/P14a.ab1	cannot substitute	correct	READ positions are fixed outside the block (3,5); variant requires 1,5. INC slots cannot replace the existing READ messages.
+P14-V1	absys	P14b	programs/absys/absys/P14b.ab1	cannot substitute	correct	READ positions are fixed outside the block (3,5); variant requires 1,5. INC slots cannot replace the existing READ messages.
+P14-V1	absys-depth-first	P14b	programs/absys/absys-depth-first/P14b.ab1	cannot substitute	correct	READ positions are fixed outside the block (3,5); variant requires 1,5. INC slots cannot replace the existing READ messages.
+P14-V1	absys-wake-back	P14b	programs/absys/absys-wake-back/P14b.ab1	cannot substitute	correct	READ positions are fixed outside the block (3,5); variant requires 1,5. INC slots cannot replace the existing READ messages.
+P14-V1	absys	P14c	programs/absys/absys/P14c.ab1	cannot substitute	correct	READ positions are fixed outside the block (3,5,7); variant requires 1,5,6. INC slots cannot replace the existing READ messages.
+P14-V1	absys-depth-first	P14c	programs/absys/absys-depth-first/P14c.ab1	cannot substitute	correct	READ positions are fixed outside the block (3,5,7); variant requires 1,5,6. INC slots cannot replace the existing READ messages.
+P14-V1	absys-wake-back	P14c	programs/absys/absys-wake-back/P14c.ab1	cannot substitute	correct	READ positions are fixed outside the block (3,5,7); variant requires 1,5,6. INC slots cannot replace the existing READ messages.
+P14-V2	absys	P14a	programs/absys/absys/P14a.ab1	cannot substitute	correct	READ positions are fixed outside the block (3,5); variant requires 2,3. INC slots cannot replace the existing READ messages.
+P14-V2	absys-depth-first	P14a	programs/absys/absys-depth-first/P14a.ab1	cannot substitute	correct	READ positions are fixed outside the block (3,5); variant requires 2,3. INC slots cannot replace the existing READ messages.
+P14-V2	absys-wake-back	P14a	programs/absys/absys-wake-back/P14a.ab1	cannot substitute	correct	READ positions are fixed outside the block (3,5); variant requires 2,3. INC slots cannot replace the existing READ messages.
+P14-V2	absys	P14b	programs/absys/absys/P14b.ab1	cannot substitute	correct	READ positions are fixed outside the block (3,5); variant requires 2,3. INC slots cannot replace the existing READ messages.
+P14-V2	absys-depth-first	P14b	programs/absys/absys-depth-first/P14b.ab1	cannot substitute	correct	READ positions are fixed outside the block (3,5); variant requires 2,3. INC slots cannot replace the existing READ messages.
+P14-V2	absys-wake-back	P14b	programs/absys/absys-wake-back/P14b.ab1	cannot substitute	correct	READ positions are fixed outside the block (3,5); variant requires 2,3. INC slots cannot replace the existing READ messages.
+P14-V2	absys	P14c	programs/absys/absys/P14c.ab1	cannot substitute	correct	READ positions are fixed outside the block (3,5,7); variant requires 2,3,7. INC slots cannot replace the existing READ messages.
+P14-V2	absys-depth-first	P14c	programs/absys/absys-depth-first/P14c.ab1	cannot substitute	correct	READ positions are fixed outside the block (3,5,7); variant requires 2,3,7. INC slots cannot replace the existing READ messages.
+P14-V2	absys-wake-back	P14c	programs/absys/absys-wake-back/P14c.ab1	cannot substitute	correct	READ positions are fixed outside the block (3,5,7); variant requires 2,3,7. INC slots cannot replace the existing READ messages.
+P15a-1	absys	P15a1	programs/absys/absys/P15a1.abs	substituted	correct	ma=[5]; mb=[6, 7, 8]; all other entries, names, tags and order preserved.
+P15a-1	absys-depth-first	P15a1	programs/absys/absys-depth-first/P15a1.abs	substituted	correct	ma=[5]; mb=[6, 7, 8]; all other entries, names, tags and order preserved.
+P15a-1	absys-wake-back	P15a1	programs/absys/absys-wake-back/P15a1.abs	substituted	correct	ma=[5]; mb=[6, 7, 8]; all other entries, names, tags and order preserved.
+P15a-1	absys	P15a2	programs/absys/absys/P15a2.abs	substituted	correct	ma=[5]; mb=[6, 7, 8]; all other entries, names, tags and order preserved.
+P15a-1	absys-depth-first	P15a2	programs/absys/absys-depth-first/P15a2.abs	substituted	correct	ma=[5]; mb=[6, 7, 8]; all other entries, names, tags and order preserved.
+P15a-1	absys-wake-back	P15a2	programs/absys/absys-wake-back/P15a2.abs	substituted	correct	ma=[5]; mb=[6, 7, 8]; all other entries, names, tags and order preserved.
+P15a-2	absys	P15a1	programs/absys/absys/P15a1.abs	substituted	correct	ma=[7, 3]; mb=[]; all other entries, names, tags and order preserved.
+P15a-2	absys-depth-first	P15a1	programs/absys/absys-depth-first/P15a1.abs	substituted	correct	ma=[7, 3]; mb=[]; all other entries, names, tags and order preserved.
+P15a-2	absys-wake-back	P15a1	programs/absys/absys-wake-back/P15a1.abs	substituted	correct	ma=[7, 3]; mb=[]; all other entries, names, tags and order preserved.
+P15a-2	absys	P15a2	programs/absys/absys/P15a2.abs	substituted	correct	ma=[7, 3]; mb=[]; all other entries, names, tags and order preserved.
+P15a-2	absys-depth-first	P15a2	programs/absys/absys-depth-first/P15a2.abs	substituted	correct	ma=[7, 3]; mb=[]; all other entries, names, tags and order preserved.
+P15a-2	absys-wake-back	P15a2	programs/absys/absys-wake-back/P15a2.abs	substituted	correct	ma=[7, 3]; mb=[]; all other entries, names, tags and order preserved.
+P15b-1	absys	P15b	programs/absys/absys/P15b.ab1	substituted	correct	bs=[-6]; pk=-6; all other entries, names, tags and order preserved.
+P15b-1	absys-depth-first	P15b	programs/absys/absys-depth-first/P15b.ab1	substituted	correct	bs=[-6]; pk=-6; all other entries, names, tags and order preserved.
+P15b-1	absys-wake-back	P15b	programs/absys/absys-wake-back/P15b.ab1	substituted	correct	bs=[-6]; pk=-6; all other entries, names, tags and order preserved.
+P15b-1	absys	P15b2	programs/absys/absys/P15b2.ab1	substituted	correct	bs=[-6]; pk=-6; all other entries, names, tags and order preserved.
+P15b-1	absys-depth-first	P15b2	programs/absys/absys-depth-first/P15b2.ab1	substituted	correct	bs=[-6]; pk=-6; all other entries, names, tags and order preserved.
+P15b-1	absys-wake-back	P15b2	programs/absys/absys-wake-back/P15b2.ab1	substituted	correct	bs=[-6]; pk=-6; all other entries, names, tags and order preserved.
+P15b-2	absys	P15b	programs/absys/absys/P15b.ab1	substituted	correct	bs=[0]; pk=0; all other entries, names, tags and order preserved.
+P15b-2	absys-depth-first	P15b	programs/absys/absys-depth-first/P15b.ab1	substituted	correct	bs=[0]; pk=0; all other entries, names, tags and order preserved.
+P15b-2	absys-wake-back	P15b	programs/absys/absys-wake-back/P15b.ab1	substituted	correct	bs=[0]; pk=0; all other entries, names, tags and order preserved.
+P15b-2	absys	P15b2	programs/absys/absys/P15b2.ab1	substituted	correct	bs=[0]; pk=0; all other entries, names, tags and order preserved.
+P15b-2	absys-depth-first	P15b2	programs/absys/absys-depth-first/P15b2.ab1	substituted	correct	bs=[0]; pk=0; all other entries, names, tags and order preserved.
+P15b-2	absys-wake-back	P15b2	programs/absys/absys-wake-back/P15b2.ab1	substituted	correct	bs=[0]; pk=0; all other entries, names, tags and order preserved.
+P15c-1	absys	P15c	programs/absys/absys/P15c.ab1	substituted	correct	ga='b'; gb='c'; all other entries, names, tags and order preserved.
+P15c-1	absys-depth-first	P15c	programs/absys/absys-depth-first/P15c.ab1	substituted	correct	ga='b'; gb='c'; all other entries, names, tags and order preserved.
+P15c-1	absys-wake-back	P15c	programs/absys/absys-wake-back/P15c.ab1	substituted	correct	ga='b'; gb='c'; all other entries, names, tags and order preserved.
+P15c-2	absys	P15c	programs/absys/absys/P15c.ab1	substituted	correct	ga='a'; gb='a'; all other entries, names, tags and order preserved.
+P15c-2	absys-depth-first	P15c	programs/absys/absys-depth-first/P15c.ab1	substituted	correct	ga='a'; gb='a'; all other entries, names, tags and order preserved.
+P15c-2	absys-wake-back	P15c	programs/absys/absys-wake-back/P15c.ab1	substituted	correct	ga='a'; gb='a'; all other entries, names, tags and order preserved.
+P15d-1	absys	P15d	programs/absys/absys/P15d.abs	cannot substitute	correct	Only requester/releaser atoms are constants; request,request,release is fixed in stage text. Variant requires request,release,request.
+P15d-1	absys-depth-first	P15d	programs/absys/absys-depth-first/P15d.abs	cannot substitute	correct	Only requester/releaser atoms are constants; request,request,release is fixed in stage text. Variant requires request,release,request.
+P15d-1	absys-wake-back	P15d	programs/absys/absys-wake-back/P15d.abs	cannot substitute	correct	Only requester/releaser atoms are constants; request,request,release is fixed in stage text. Variant requires request,release,request.
+P15d-2	absys	P15d	programs/absys/absys/P15d.abs	cannot substitute	correct	Only requester/releaser atoms are constants; request,request,release is fixed in stage text. Variant requires request,request,request.
+P15d-2	absys-depth-first	P15d	programs/absys/absys-depth-first/P15d.abs	cannot substitute	correct	Only requester/releaser atoms are constants; request,request,release is fixed in stage text. Variant requires request,request,request.
+P15d-2	absys-wake-back	P15d	programs/absys/absys-wake-back/P15d.abs	cannot substitute	correct	Only requester/releaser atoms are constants; request,request,release is fixed in stage text. Variant requires request,request,request.
+P16a-1	absys	P16a.n100.ascending	programs/absys/absys/P16a.n100.ascending.ab1	cannot substitute	correct	Stage 2 fixes x50 = xjk; target unknown is outside block. Variant requires x100 = -3.
+P16a-1	absys-depth-first	P16a.n100.ascending	programs/absys/absys-depth-first/P16a.n100.ascending.ab1	cannot substitute	correct	Stage 2 fixes x50 = xjk; target unknown is outside block. Variant requires x100 = -3.
+P16a-1	absys-wake-back	P16a.n100.ascending	programs/absys/absys-wake-back/P16a.n100.ascending.ab1	cannot substitute	correct	Stage 2 fixes x50 = xjk; target unknown is outside block. Variant requires x100 = -3.
+P16a-1	absys	P16a.n100.descending	programs/absys/absys/P16a.n100.descending.ab1	cannot substitute	correct	Stage 2 fixes x50 = xjk; target unknown is outside block. Variant requires x100 = -3.
+P16a-1	absys-depth-first	P16a.n100.descending	programs/absys/absys-depth-first/P16a.n100.descending.ab1	cannot substitute	correct	Stage 2 fixes x50 = xjk; target unknown is outside block. Variant requires x100 = -3.
+P16a-1	absys-wake-back	P16a.n100.descending	programs/absys/absys-wake-back/P16a.n100.descending.ab1	cannot substitute	correct	Stage 2 fixes x50 = xjk; target unknown is outside block. Variant requires x100 = -3.
+P16a-1	absys	P16a.n100.interleaved	programs/absys/absys/P16a.n100.interleaved.ab1	cannot substitute	correct	Stage 2 fixes x50 = xjk; target unknown is outside block. Variant requires x100 = -3.
+P16a-1	absys-depth-first	P16a.n100.interleaved	programs/absys/absys-depth-first/P16a.n100.interleaved.ab1	cannot substitute	correct	Stage 2 fixes x50 = xjk; target unknown is outside block. Variant requires x100 = -3.
+P16a-1	absys-wake-back	P16a.n100.interleaved	programs/absys/absys-wake-back/P16a.n100.interleaved.ab1	cannot substitute	correct	Stage 2 fixes x50 = xjk; target unknown is outside block. Variant requires x100 = -3.
+P16a-1	absys	P16a.n1000.ascending	programs/absys/absys/P16a.n1000.ascending.ab1	cannot substitute	correct	Stage 2 fixes x500 = xjk; target unknown is outside block. Variant requires x1000 = -3.
+P16a-1	absys-depth-first	P16a.n1000.ascending	programs/absys/absys-depth-first/P16a.n1000.ascending.ab1	cannot substitute	correct	Stage 2 fixes x500 = xjk; target unknown is outside block. Variant requires x1000 = -3.
+P16a-1	absys-wake-back	P16a.n1000.ascending	programs/absys/absys-wake-back/P16a.n1000.ascending.ab1	cannot substitute	correct	Stage 2 fixes x500 = xjk; target unknown is outside block. Variant requires x1000 = -3.
+P16a-1	absys	P16a.n1000.descending	programs/absys/absys/P16a.n1000.descending.ab1	cannot substitute	correct	Stage 2 fixes x500 = xjk; target unknown is outside block. Variant requires x1000 = -3.
+P16a-1	absys-depth-first	P16a.n1000.descending	programs/absys/absys-depth-first/P16a.n1000.descending.ab1	cannot substitute	correct	Stage 2 fixes x500 = xjk; target unknown is outside block. Variant requires x1000 = -3.
+P16a-1	absys-wake-back	P16a.n1000.descending	programs/absys/absys-wake-back/P16a.n1000.descending.ab1	cannot substitute	correct	Stage 2 fixes x500 = xjk; target unknown is outside block. Variant requires x1000 = -3.
+P16a-1	absys	P16a.n1000.interleaved	programs/absys/absys/P16a.n1000.interleaved.ab1	cannot substitute	correct	Stage 2 fixes x500 = xjk; target unknown is outside block. Variant requires x1000 = -3.
+P16a-1	absys-depth-first	P16a.n1000.interleaved	programs/absys/absys-depth-first/P16a.n1000.interleaved.ab1	cannot substitute	correct	Stage 2 fixes x500 = xjk; target unknown is outside block. Variant requires x1000 = -3.
+P16a-1	absys-wake-back	P16a.n1000.interleaved	programs/absys/absys-wake-back/P16a.n1000.interleaved.ab1	cannot substitute	correct	Stage 2 fixes x500 = xjk; target unknown is outside block. Variant requires x1000 = -3.
+P16a-1	absys	P16a.n10000.ascending	programs/absys/absys/P16a.n10000.ascending.ab1	cannot substitute	correct	Stage 2 fixes x5000 = xjk; target unknown is outside block. Variant requires x10000 = -3.
+P16a-1	absys-depth-first	P16a.n10000.ascending	programs/absys/absys-depth-first/P16a.n10000.ascending.ab1	cannot substitute	correct	Stage 2 fixes x5000 = xjk; target unknown is outside block. Variant requires x10000 = -3.
+P16a-1	absys-wake-back	P16a.n10000.ascending	programs/absys/absys-wake-back/P16a.n10000.ascending.ab1	cannot substitute	correct	Stage 2 fixes x5000 = xjk; target unknown is outside block. Variant requires x10000 = -3.
+P16a-1	absys	P16a.n10000.descending	programs/absys/absys/P16a.n10000.descending.ab1	cannot substitute	correct	Stage 2 fixes x5000 = xjk; target unknown is outside block. Variant requires x10000 = -3.
+P16a-1	absys-depth-first	P16a.n10000.descending	programs/absys/absys-depth-first/P16a.n10000.descending.ab1	cannot substitute	correct	Stage 2 fixes x5000 = xjk; target unknown is outside block. Variant requires x10000 = -3.
+P16a-1	absys-wake-back	P16a.n10000.descending	programs/absys/absys-wake-back/P16a.n10000.descending.ab1	cannot substitute	correct	Stage 2 fixes x5000 = xjk; target unknown is outside block. Variant requires x10000 = -3.
+P16a-1	absys	P16a.n10000.interleaved	programs/absys/absys/P16a.n10000.interleaved.ab1	cannot substitute	correct	Stage 2 fixes x5000 = xjk; target unknown is outside block. Variant requires x10000 = -3.
+P16a-1	absys-depth-first	P16a.n10000.interleaved	programs/absys/absys-depth-first/P16a.n10000.interleaved.ab1	cannot substitute	correct	Stage 2 fixes x5000 = xjk; target unknown is outside block. Variant requires x10000 = -3.
+P16a-1	absys-wake-back	P16a.n10000.interleaved	programs/absys/absys-wake-back/P16a.n10000.interleaved.ab1	cannot substitute	correct	Stage 2 fixes x5000 = xjk; target unknown is outside block. Variant requires x10000 = -3.
+P16a-2	absys	P16a.n100.ascending	programs/absys/absys/P16a.n100.ascending.ab1	cannot substitute	correct	Stage 2 fixes x50 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys-depth-first	P16a.n100.ascending	programs/absys/absys-depth-first/P16a.n100.ascending.ab1	cannot substitute	correct	Stage 2 fixes x50 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys-wake-back	P16a.n100.ascending	programs/absys/absys-wake-back/P16a.n100.ascending.ab1	cannot substitute	correct	Stage 2 fixes x50 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys	P16a.n100.descending	programs/absys/absys/P16a.n100.descending.ab1	cannot substitute	correct	Stage 2 fixes x50 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys-depth-first	P16a.n100.descending	programs/absys/absys-depth-first/P16a.n100.descending.ab1	cannot substitute	correct	Stage 2 fixes x50 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys-wake-back	P16a.n100.descending	programs/absys/absys-wake-back/P16a.n100.descending.ab1	cannot substitute	correct	Stage 2 fixes x50 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys	P16a.n100.interleaved	programs/absys/absys/P16a.n100.interleaved.ab1	cannot substitute	correct	Stage 2 fixes x50 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys-depth-first	P16a.n100.interleaved	programs/absys/absys-depth-first/P16a.n100.interleaved.ab1	cannot substitute	correct	Stage 2 fixes x50 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys-wake-back	P16a.n100.interleaved	programs/absys/absys-wake-back/P16a.n100.interleaved.ab1	cannot substitute	correct	Stage 2 fixes x50 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys	P16a.n1000.ascending	programs/absys/absys/P16a.n1000.ascending.ab1	cannot substitute	correct	Stage 2 fixes x500 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys-depth-first	P16a.n1000.ascending	programs/absys/absys-depth-first/P16a.n1000.ascending.ab1	cannot substitute	correct	Stage 2 fixes x500 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys-wake-back	P16a.n1000.ascending	programs/absys/absys-wake-back/P16a.n1000.ascending.ab1	cannot substitute	correct	Stage 2 fixes x500 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys	P16a.n1000.descending	programs/absys/absys/P16a.n1000.descending.ab1	cannot substitute	correct	Stage 2 fixes x500 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys-depth-first	P16a.n1000.descending	programs/absys/absys-depth-first/P16a.n1000.descending.ab1	cannot substitute	correct	Stage 2 fixes x500 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys-wake-back	P16a.n1000.descending	programs/absys/absys-wake-back/P16a.n1000.descending.ab1	cannot substitute	correct	Stage 2 fixes x500 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys	P16a.n1000.interleaved	programs/absys/absys/P16a.n1000.interleaved.ab1	cannot substitute	correct	Stage 2 fixes x500 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys-depth-first	P16a.n1000.interleaved	programs/absys/absys-depth-first/P16a.n1000.interleaved.ab1	cannot substitute	correct	Stage 2 fixes x500 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys-wake-back	P16a.n1000.interleaved	programs/absys/absys-wake-back/P16a.n1000.interleaved.ab1	cannot substitute	correct	Stage 2 fixes x500 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys	P16a.n10000.ascending	programs/absys/absys/P16a.n10000.ascending.ab1	cannot substitute	correct	Stage 2 fixes x5000 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys-depth-first	P16a.n10000.ascending	programs/absys/absys-depth-first/P16a.n10000.ascending.ab1	cannot substitute	correct	Stage 2 fixes x5000 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys-wake-back	P16a.n10000.ascending	programs/absys/absys-wake-back/P16a.n10000.ascending.ab1	cannot substitute	correct	Stage 2 fixes x5000 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys	P16a.n10000.descending	programs/absys/absys/P16a.n10000.descending.ab1	cannot substitute	correct	Stage 2 fixes x5000 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys-depth-first	P16a.n10000.descending	programs/absys/absys-depth-first/P16a.n10000.descending.ab1	cannot substitute	correct	Stage 2 fixes x5000 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys-wake-back	P16a.n10000.descending	programs/absys/absys-wake-back/P16a.n10000.descending.ab1	cannot substitute	correct	Stage 2 fixes x5000 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys	P16a.n10000.interleaved	programs/absys/absys/P16a.n10000.interleaved.ab1	cannot substitute	correct	Stage 2 fixes x5000 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys-depth-first	P16a.n10000.interleaved	programs/absys/absys-depth-first/P16a.n10000.interleaved.ab1	cannot substitute	correct	Stage 2 fixes x5000 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16a-2	absys-wake-back	P16a.n10000.interleaved	programs/absys/absys-wake-back/P16a.n10000.interleaved.ab1	cannot substitute	correct	Stage 2 fixes x5000 = xjk; target unknown is outside block. Variant requires x1 = 17.
+P16b-1	absys	P16b.n100	programs/absys/absys/P16b.n100.ab1	cannot substitute	correct	Stage 3 is x1 = bk, with target fixed outside block; variant requires total = 0.
+P16b-1	absys-depth-first	P16b.n100	programs/absys/absys-depth-first/P16b.n100.ab1	cannot substitute	correct	Stage 3 is x1 = bk, with target fixed outside block; variant requires total = 0.
+P16b-1	absys-wake-back	P16b.n100	programs/absys/absys-wake-back/P16b.n100.ab1	cannot substitute	correct	Stage 3 is x1 = bk, with target fixed outside block; variant requires total = 0.
+P16b-1	absys	P16b.n1000	programs/absys/absys/P16b.n1000.ab1	cannot substitute	correct	Stage 3 is x1 = bk, with target fixed outside block; variant requires total = 0.
+P16b-1	absys-depth-first	P16b.n1000	programs/absys/absys-depth-first/P16b.n1000.ab1	cannot substitute	correct	Stage 3 is x1 = bk, with target fixed outside block; variant requires total = 0.
+P16b-1	absys-wake-back	P16b.n1000	programs/absys/absys-wake-back/P16b.n1000.ab1	cannot substitute	correct	Stage 3 is x1 = bk, with target fixed outside block; variant requires total = 0.
+P16b-1	absys	P16b.n10000	programs/absys/absys/P16b.n10000.ab1	cannot substitute	correct	Stage 3 is x1 = bk, with target fixed outside block; variant requires total = 0.
+P16b-1	absys-depth-first	P16b.n10000	programs/absys/absys-depth-first/P16b.n10000.ab1	cannot substitute	correct	Stage 3 is x1 = bk, with target fixed outside block; variant requires total = 0.
+P16b-1	absys-wake-back	P16b.n10000	programs/absys/absys-wake-back/P16b.n10000.ab1	cannot substitute	correct	Stage 3 is x1 = bk, with target fixed outside block; variant requires total = 0.
+P16b-2	absys	P16b.n100	programs/absys/absys/P16b.n100.ab1	cannot substitute	correct	Stage 3 is x1 = bk, with target fixed outside block; variant requires total = 1.
+P16b-2	absys-depth-first	P16b.n100	programs/absys/absys-depth-first/P16b.n100.ab1	cannot substitute	correct	Stage 3 is x1 = bk, with target fixed outside block; variant requires total = 1.
+P16b-2	absys-wake-back	P16b.n100	programs/absys/absys-wake-back/P16b.n100.ab1	cannot substitute	correct	Stage 3 is x1 = bk, with target fixed outside block; variant requires total = 1.
+P16b-2	absys	P16b.n1000	programs/absys/absys/P16b.n1000.ab1	cannot substitute	correct	Stage 3 is x1 = bk, with target fixed outside block; variant requires total = 1.
+P16b-2	absys-depth-first	P16b.n1000	programs/absys/absys-depth-first/P16b.n1000.ab1	cannot substitute	correct	Stage 3 is x1 = bk, with target fixed outside block; variant requires total = 1.
+P16b-2	absys-wake-back	P16b.n1000	programs/absys/absys-wake-back/P16b.n1000.ab1	cannot substitute	correct	Stage 3 is x1 = bk, with target fixed outside block; variant requires total = 1.
+P16b-2	absys	P16b.n10000	programs/absys/absys/P16b.n10000.ab1	cannot substitute	correct	Stage 3 is x1 = bk, with target fixed outside block; variant requires total = 1.
+P16b-2	absys-depth-first	P16b.n10000	programs/absys/absys-depth-first/P16b.n10000.ab1	cannot substitute	correct	Stage 3 is x1 = bk, with target fixed outside block; variant requires total = 1.
+P16b-2	absys-wake-back	P16b.n10000	programs/absys/absys-wake-back/P16b.n10000.ab1	cannot substitute	correct	Stage 3 is x1 = bk, with target fixed outside block; variant requires total = 1.
+P16c-1	absys	P16c.n100	programs/absys/absys/P16c.n100.ab1	cannot substitute	correct	Only values for fixed x1 and y1 targets are in block; variant requires x100 = 0 and y100 = -5.
+P16c-1	absys-depth-first	P16c.n100	programs/absys/absys-depth-first/P16c.n100.ab1	cannot substitute	correct	Only values for fixed x1 and y1 targets are in block; variant requires x100 = 0 and y100 = -5.
+P16c-1	absys-wake-back	P16c.n100	programs/absys/absys-wake-back/P16c.n100.ab1	cannot substitute	correct	Only values for fixed x1 and y1 targets are in block; variant requires x100 = 0 and y100 = -5.
+P16c-1	absys	P16c.n1000	programs/absys/absys/P16c.n1000.ab1	cannot substitute	correct	Only values for fixed x1 and y1 targets are in block; variant requires x1000 = 0 and y1000 = -5.
+P16c-1	absys-depth-first	P16c.n1000	programs/absys/absys-depth-first/P16c.n1000.ab1	cannot substitute	correct	Only values for fixed x1 and y1 targets are in block; variant requires x1000 = 0 and y1000 = -5.
+P16c-1	absys-wake-back	P16c.n1000	programs/absys/absys-wake-back/P16c.n1000.ab1	cannot substitute	correct	Only values for fixed x1 and y1 targets are in block; variant requires x1000 = 0 and y1000 = -5.
+P16c-1	absys	P16c.n10000	programs/absys/absys/P16c.n10000.ab1	cannot substitute	correct	Only values for fixed x1 and y1 targets are in block; variant requires x10000 = 0 and y10000 = -5.
+P16c-1	absys-depth-first	P16c.n10000	programs/absys/absys-depth-first/P16c.n10000.ab1	cannot substitute	correct	Only values for fixed x1 and y1 targets are in block; variant requires x10000 = 0 and y10000 = -5.
+P16c-1	absys-wake-back	P16c.n10000	programs/absys/absys-wake-back/P16c.n10000.ab1	cannot substitute	correct	Only values for fixed x1 and y1 targets are in block; variant requires x10000 = 0 and y10000 = -5.
+P16c-2	absys	P16c.n100	programs/absys/absys/P16c.n100.ab1	cannot substitute	correct	Only values for fixed x1 and y1 targets are in block; variant requires x1 = -9 and y50 = 0.
+P16c-2	absys-depth-first	P16c.n100	programs/absys/absys-depth-first/P16c.n100.ab1	cannot substitute	correct	Only values for fixed x1 and y1 targets are in block; variant requires x1 = -9 and y50 = 0.
+P16c-2	absys-wake-back	P16c.n100	programs/absys/absys-wake-back/P16c.n100.ab1	cannot substitute	correct	Only values for fixed x1 and y1 targets are in block; variant requires x1 = -9 and y50 = 0.
+P16c-2	absys	P16c.n1000	programs/absys/absys/P16c.n1000.ab1	cannot substitute	correct	Only values for fixed x1 and y1 targets are in block; variant requires x1 = -9 and y500 = 0.
+P16c-2	absys-depth-first	P16c.n1000	programs/absys/absys-depth-first/P16c.n1000.ab1	cannot substitute	correct	Only values for fixed x1 and y1 targets are in block; variant requires x1 = -9 and y500 = 0.
+P16c-2	absys-wake-back	P16c.n1000	programs/absys/absys-wake-back/P16c.n1000.ab1	cannot substitute	correct	Only values for fixed x1 and y1 targets are in block; variant requires x1 = -9 and y500 = 0.
+P16c-2	absys	P16c.n10000	programs/absys/absys/P16c.n10000.ab1	cannot substitute	correct	Only values for fixed x1 and y1 targets are in block; variant requires x1 = -9 and y5000 = 0.
+P16c-2	absys-depth-first	P16c.n10000	programs/absys/absys-depth-first/P16c.n10000.ab1	cannot substitute	correct	Only values for fixed x1 and y1 targets are in block; variant requires x1 = -9 and y5000 = 0.
+P16c-2	absys-wake-back	P16c.n10000	programs/absys/absys-wake-back/P16c.n10000.ab1	cannot substitute	correct	Only values for fixed x1 and y1 targets are in block; variant requires x1 = -9 and y5000 = 0.
+P16d-1	absys	P16d.n100	programs/absys/absys/P16d.n100.ab1	substituted	correct	dk2=0; dk3=99; n=100; all other entries, names, tags and order preserved.
+P16d-1	absys-depth-first	P16d.n100	programs/absys/absys-depth-first/P16d.n100.ab1	substituted	correct	dk2=0; dk3=99; n=100; all other entries, names, tags and order preserved.
+P16d-1	absys-wake-back	P16d.n100	programs/absys/absys-wake-back/P16d.n100.ab1	substituted	correct	dk2=0; dk3=99; n=100; all other entries, names, tags and order preserved.
+P16d-2	absys	P16d.n100	programs/absys/absys/P16d.n100.ab1	substituted	correct	dk2=4; dk3=3; n=100; all other entries, names, tags and order preserved.
+P16d-2	absys-depth-first	P16d.n100	programs/absys/absys-depth-first/P16d.n100.ab1	substituted	correct	dk2=4; dk3=3; n=100; all other entries, names, tags and order preserved.
+P16d-2	absys-wake-back	P16d.n100	programs/absys/absys-wake-back/P16d.n100.ab1	substituted	correct	dk2=4; dk3=3; n=100; all other entries, names, tags and order preserved.
+P16d-1	absys	P16d.n1000	programs/absys/absys/P16d.n1000.ab1	substituted	correct	dk2=0; dk3=999; n=1000; all other entries, names, tags and order preserved.
+P16d-1	absys-depth-first	P16d.n1000	programs/absys/absys-depth-first/P16d.n1000.ab1	substituted	correct	dk2=0; dk3=999; n=1000; all other entries, names, tags and order preserved.
+P16d-1	absys-wake-back	P16d.n1000	programs/absys/absys-wake-back/P16d.n1000.ab1	substituted	correct	dk2=0; dk3=999; n=1000; all other entries, names, tags and order preserved.
+P16d-2	absys	P16d.n1000	programs/absys/absys/P16d.n1000.ab1	substituted	correct	dk2=4; dk3=3; n=1000; all other entries, names, tags and order preserved.
+P16d-2	absys-depth-first	P16d.n1000	programs/absys/absys-depth-first/P16d.n1000.ab1	substituted	correct	dk2=4; dk3=3; n=1000; all other entries, names, tags and order preserved.
+P16d-2	absys-wake-back	P16d.n1000	programs/absys/absys-wake-back/P16d.n1000.ab1	substituted	correct	dk2=4; dk3=3; n=1000; all other entries, names, tags and order preserved.
+P16d-1	absys	P16d.n10000	programs/absys/absys/P16d.n10000.ab1	substituted	correct	dk2=0; dk3=9999; n=10000; all other entries, names, tags and order preserved.
+P16d-1	absys-depth-first	P16d.n10000	programs/absys/absys-depth-first/P16d.n10000.ab1	substituted	correct	dk2=0; dk3=9999; n=10000; all other entries, names, tags and order preserved.
+P16d-1	absys-wake-back	P16d.n10000	programs/absys/absys-wake-back/P16d.n10000.ab1	substituted	correct	dk2=0; dk3=9999; n=10000; all other entries, names, tags and order preserved.
+P16d-2	absys	P16d.n10000	programs/absys/absys/P16d.n10000.ab1	substituted	correct	dk2=4; dk3=3; n=10000; all other entries, names, tags and order preserved.
+P16d-2	absys-depth-first	P16d.n10000	programs/absys/absys-depth-first/P16d.n10000.ab1	substituted	correct	dk2=4; dk3=3; n=10000; all other entries, names, tags and order preserved.
+P16d-2	absys-wake-back	P16d.n10000	programs/absys/absys-wake-back/P16d.n10000.ab1	substituted	correct	dk2=4; dk3=3; n=10000; all other entries, names, tags and order preserved.
+P16d2-1	absys	P16d2.n100	programs/absys/absys/P16d2.n100.ab1	cannot substitute	correct	No constants block; final stage fixes x100 = x1. Variant requires x100 = y100.
+P16d2-1	absys-depth-first	P16d2.n100	programs/absys/absys-depth-first/P16d2.n100.ab1	cannot substitute	correct	No constants block; final stage fixes x100 = x1. Variant requires x100 = y100.
+P16d2-1	absys-wake-back	P16d2.n100	programs/absys/absys-wake-back/P16d2.n100.ab1	cannot substitute	correct	No constants block; final stage fixes x100 = x1. Variant requires x100 = y100.
+P16d2-1	absys	P16d2.n1000	programs/absys/absys/P16d2.n1000.ab1	cannot substitute	correct	No constants block; final stage fixes x1000 = x1. Variant requires x1000 = y1000.
+P16d2-1	absys-depth-first	P16d2.n1000	programs/absys/absys-depth-first/P16d2.n1000.ab1	cannot substitute	correct	No constants block; final stage fixes x1000 = x1. Variant requires x1000 = y1000.
+P16d2-1	absys-wake-back	P16d2.n1000	programs/absys/absys-wake-back/P16d2.n1000.ab1	cannot substitute	correct	No constants block; final stage fixes x1000 = x1. Variant requires x1000 = y1000.
+P16d2-1	absys	P16d2.n10000	programs/absys/absys/P16d2.n10000.ab1	cannot substitute	correct	No constants block; final stage fixes x10000 = x1. Variant requires x10000 = y10000.
+P16d2-1	absys-depth-first	P16d2.n10000	programs/absys/absys-depth-first/P16d2.n10000.ab1	cannot substitute	correct	No constants block; final stage fixes x10000 = x1. Variant requires x10000 = y10000.
+P16d2-1	absys-wake-back	P16d2.n10000	programs/absys/absys-wake-back/P16d2.n10000.ab1	cannot substitute	correct	No constants block; final stage fixes x10000 = x1. Variant requires x10000 = y10000.
+P16d2-2	absys	P16d2.n100	programs/absys/absys/P16d2.n100.ab1	cannot substitute	correct	No constants block; final stage fixes x100 = x1. Variant requires x100 = x2.
+P16d2-2	absys-depth-first	P16d2.n100	programs/absys/absys-depth-first/P16d2.n100.ab1	cannot substitute	correct	No constants block; final stage fixes x100 = x1. Variant requires x100 = x2.
+P16d2-2	absys-wake-back	P16d2.n100	programs/absys/absys-wake-back/P16d2.n100.ab1	cannot substitute	correct	No constants block; final stage fixes x100 = x1. Variant requires x100 = x2.
+P16d2-2	absys	P16d2.n1000	programs/absys/absys/P16d2.n1000.ab1	cannot substitute	correct	No constants block; final stage fixes x1000 = x1. Variant requires x1000 = x2.
+P16d2-2	absys-depth-first	P16d2.n1000	programs/absys/absys-depth-first/P16d2.n1000.ab1	cannot substitute	correct	No constants block; final stage fixes x1000 = x1. Variant requires x1000 = x2.
+P16d2-2	absys-wake-back	P16d2.n1000	programs/absys/absys-wake-back/P16d2.n1000.ab1	cannot substitute	correct	No constants block; final stage fixes x1000 = x1. Variant requires x1000 = x2.
+P16d2-2	absys	P16d2.n10000	programs/absys/absys/P16d2.n10000.ab1	cannot substitute	correct	No constants block; final stage fixes x10000 = x1. Variant requires x10000 = x2.
+P16d2-2	absys-depth-first	P16d2.n10000	programs/absys/absys-depth-first/P16d2.n10000.ab1	cannot substitute	correct	No constants block; final stage fixes x10000 = x1. Variant requires x10000 = x2.
+P16d2-2	absys-wake-back	P16d2.n10000	programs/absys/absys-wake-back/P16d2.n10000.ab1	cannot substitute	correct	No constants block; final stage fixes x10000 = x1. Variant requires x10000 = x2.

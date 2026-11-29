@@ -154,8 +154,9 @@ unknown a fact is about, the end of a range, or a value that depends on n
   `Y_FIRST`.
 - **P16c-2** (x₁ = −9, y_j = 0 with j = n/2): stage 2 fits, stage 3 does
   not (y₁ in the program); a variant is not substituted in part.
-- **P16d-1** (x₁ = 0, xₙ = n − 1): xₙ's value depends on n (99, 999,
-  9 999); one `X_LAST` serves every n.
+- **P16d-1**: first recorded here as cannot substitute (xₙ = n − 1 depends
+  on n, and one `X_LAST` serves every n). **Corrected, see below: now
+  substituted per instance.**
 - **P16d2-1** (xₙ = yₙ) and **P16d2-2** (xₙ = x₂): the programs have no
   constants block (stages.json gives P16d2 none: "x_n = x_1"); the
   variants change the relation, which is program text.
@@ -199,15 +200,32 @@ would meet the same limit. I report them; I did not repair them.
   permission system and did not run; I used `jq` instead. No program, or
   fragment of one, was executed.
 
+## Correction after an independent check: P16d-1 (29 November 2026)
+
+At the coordinator's instruction, after an independent check found that
+one substitution per instance is possible with no change to the code,
+P16d-1 is now substituted **per instance**. For each configuration and each
+of P16d's instances (n = 100, 1000, 10000) a separate copy was written at
+`programs/<configuration>/P16d-1/<instance id>/P16d.py`, with `X_FIRST = 0`
+and `X_LAST = n − 1` (99, 999, 9999), constants only, by
+`tools/p16d1_per_instance.sh` (the same checks as `tools/splice.sh`: the same
+block shape, everything outside the block byte-identical, the same line
+count). `harnesses/python/check` found no errors in all 9. The manifest's 9
+P16d-1 lines now read `substituted`, with these paths. This departs from
+the brief's "one substitution per program" for this one variant only.
+The same per-instance approach was not applied to any other variant.
+
 ## Counts
 
-- **Variants:** 121 in the set. 108 substituted, for every sub-problem they
-  serve. 13 cannot be substituted: P13-V1, P13-V2, P15d-1, P15d-2, P16a-1,
-  P16a-2, P16b-1, P16b-2, P16c-1, P16c-2, P16d-1, P16d2-1, P16d2-2.
+- **Variants:** 121 in the set. 109 substituted, for every sub-problem they
+  serve (P16d-1 per instance). 12 cannot be substituted: P13-V1, P13-V2,
+  P15d-1, P15d-2, P16a-1, P16a-2, P16b-1, P16b-2, P16c-1, P16c-2, P16d2-1,
+  P16d2-2.
 - **Programs:** 225 in the repository (75 per configuration), of which 213
   belong to a sub-problem with variants (all but P04d, P04f, P06e3, P08b).
-  366 substituted files were written (122 per configuration, one per
-  variant and sub-problem); `harnesses/python/check` found no errors in
-  any of them (366 of 366).
-- **Manifest:** 840 lines plus the header: **573 `substituted`** (191 per
-  configuration) and **267 `cannot substitute`** (89 per configuration).
+  375 substituted files were written: 366 one per variant and sub-problem
+  (122 per configuration), and 9 for P16d-1, one per instance (3 per
+  configuration). `harnesses/python/check` found no errors in any of them
+  (375 of 375).
+- **Manifest:** 840 lines plus the header: **582 `substituted`** (194 per
+  configuration) and **258 `cannot substitute`** (86 per configuration).

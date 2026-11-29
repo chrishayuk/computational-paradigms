@@ -30,7 +30,7 @@ rows = [dict(zip(head, l.split("\t"))) for l in lines[1:] if l.strip()]
 bad = 0; seen = set(); counts = {}
 for r in rows:
     counts[r["status"]] = counts.get(r["status"], 0) + 1
-    if r["status"] != "substituted":
+    if not r["status"].startswith("substituted"):
         continue
     key = (r["program"], r["substituted"])
     if key in seen:

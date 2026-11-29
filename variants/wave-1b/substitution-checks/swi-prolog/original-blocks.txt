@@ -1,0 +1,567 @@
+
+### P01a.pl (constraints, coroutines, plain, session, tabling)
+% stage 3
+z_value(2).
+
+
+### P01b.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+conc_first([1, 2]).
+% stage 2
+s_value([3]).
+
+
+### P01c-occurs-check.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+prefix([1]).
+
+
+### P01c.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+prefix([1]).
+
+
+### P02a.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+r1_sum(16).
+% stage 3
+r3_addend(10).
+r3_sum(12).
+
+
+### P02b.R1R2R3.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+r1_sum(16).
+% stage 3
+r3_addend(10).
+r3_sum(12).
+
+
+### P02b.R1R3R2.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+r1_sum(16).
+% stage 2
+r3_addend(10).
+r3_sum(12).
+
+
+### P02b.R2R1R3.pl (constraints, coroutines, plain, session, tabling)
+% stage 2
+r1_sum(16).
+% stage 3
+r3_addend(10).
+r3_sum(12).
+
+
+### P02b.R2R3R1.pl (constraints, coroutines, plain, session, tabling)
+% stage 2
+r3_addend(10).
+r3_sum(12).
+% stage 3
+r1_sum(16).
+
+
+### P02b.R3R1R2.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+r3_addend(10).
+r3_sum(12).
+% stage 2
+r1_sum(16).
+
+
+### P02b.R3R2R1.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+r3_addend(10).
+r3_sum(12).
+% stage 3
+r1_sum(16).
+
+
+### P02c.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+r1_sum(16).
+r3_addend(10).
+r3_sum(12).
+
+
+### P03a.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+conc_first([1, 2]).
+conc_second([3]).
+
+
+### P03b.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+conc_whole([1, 2]).
+
+
+### P03c.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+conc_first([1]).
+conc_whole([1, 2, 3]).
+
+
+### P03d.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+conc_second([3]).
+conc_whole([1, 2, 3]).
+
+
+### P03e.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+rev_first([1, 2, 3]).
+
+
+### P03f.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+rev_second([1, 2, 3]).
+
+
+### P04a.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+alternative_value(1).
+
+
+### P04b.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+alternative_value(1).
+
+
+### P04c.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+alist_argument([a, a]).
+
+
+### P04e.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+alist_argument([a, a]).
+
+
+### P05a.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+pick(1).
+pick(2).
+pick(3).
+% stage 2
+greater_than(1).
+% stage 3
+not_equal_to(2).
+
+
+### P05b.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+greater_than(1).
+% stage 2
+pick(1).
+pick(2).
+pick(3).
+
+
+### P05c.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+pick(1).
+pick(2).
+pick(3).
+% stage 2
+first_value(4).
+% stage 3
+second_value(3).
+
+
+### P06a.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+negated_value(1).
+% stage 2
+value(2).
+
+
+### P06b.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+value(2).
+% stage 2
+negated_value(1).
+
+
+### P06c.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+negated_value(1).
+% stage 2
+value(1).
+
+
+### P06d.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+setdiff_first([1, 2, 3, 4]).
+setdiff_second([2, 4, 6]).
+
+
+### P06e1.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+student(brown).
+student(smith).
+maths(c101).
+maths(c301).
+takes(brown, c101).
+takes(smith, c101).
+takes(smith, c301).
+queried(brown).
+
+
+### P06e2.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+student(brown).
+student(smith).
+maths(c101).
+maths(c301).
+takes(brown, c101).
+takes(smith, c101).
+takes(smith, c301).
+queried(smith).
+
+
+### P07a.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+sum_xyz(12).
+sum_yz(7).
+z_value(3).
+
+
+### P07b.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+sum_xy(10).
+difference_xy(4).
+
+
+### P07c.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+sum_xy(10).
+
+
+### P07d.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+u_value(2).
+v_value(14).
+
+
+### P07e.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+u_value(2).
+v_value(15).
+
+
+### P07f.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+first_sum(10).
+second_sum(11).
+
+
+### P07g.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+square(9).
+
+
+### P08a-unknown-fail.pl (constraints, coroutines, plain, session, tabling)
+% stage 6
+b_prefix([42]).
+
+
+### P08a.pl (constraints, coroutines, plain, session, tabling)
+% stage 6
+b_prefix([42]).
+
+
+### P08c-unknown-fail.pl (constraints, coroutines, plain, session, tabling)
+% stage 2
+rev_argument([1, 2]).
+% stage 3
+rev_case_1([], []).
+
+
+### P08c.pl (constraints, coroutines, plain, session, tabling)
+% stage 2
+rev_argument([1, 2]).
+% stage 3
+rev_case_1([], []).
+
+
+### P09a.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+rev_first([1, 2, 3]).
+
+
+### P09b.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+a_first_value(1).
+a_second_value(2).
+b_value(3).
+
+
+### P09c.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+gen_start(1).
+
+
+### P09d.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+genu_start(1).
+
+
+### P09e.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+x_is_y_plus(1).
+y_is_x_minus(1).
+
+
+### P10a.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+b_becomes(1, 10).
+% stage 2
+b_becomes_b_plus(2, 5).
+% stage 3
+b_becomes(3, 7).
+
+
+### P10b.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+d_equals_times_b(1, 2).
+% stage 2
+b_becomes(2, 10).
+% stage 3
+b_becomes_b_plus(3, 5).
+% stage 4
+b_becomes(4, 7).
+
+
+### P10c.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+b_becomes(1, 10).
+% stage 2
+d_becomes_times_b(2, 2).
+% stage 3
+b_becomes_b_plus(3, 5).
+% stage 4
+b_becomes(4, 7).
+
+
+### P10d.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+pick(1).
+pick(2).
+pick(3).
+% stage 2
+greater_than(1).
+
+
+### P11a.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+pick(1).
+pick(2).
+pick(3).
+at_least(2).
+
+
+### P11b.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+pick(1).
+pick(2).
+pick(3).
+at_least(2).
+
+
+### P11c.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+pick(1).
+pick(2).
+pick(3).
+% stage 2
+not_equal_to(1).
+
+
+### P11d.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+pick(1).
+pick(2).
+pick(3).
+% stage 3
+not_equal_to(1).
+
+
+### P12a.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+accept_fact(8, [r]).
+accept_fact(8, [l, l, l, l, l, l, l, l]).
+accept_fact(12, [r]).
+accept_fact(12, [l, l, l, l, l, l, l, l, l, l, l, l]).
+accept_fact(16, [r]).
+accept_fact(16, [l, l, l, l, l, l, l, l, l, l, l, l, l, l, l, l]).
+
+
+### P12b.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+accept_fact(8, [r]).
+accept_fact(12, [r]).
+accept_fact(16, [r]).
+
+
+### P12c.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+accept_fact(8, [r, r, r, r, r, r, r, r]).
+accept_fact(12, [r, r, r, r, r, r, r, r, r, r, r, r]).
+accept_fact(16, [r, r, r, r, r, r, r, r, r, r, r, r, r, r, r, r]).
+
+
+### P12d.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+accept_fact(8, [l, l, l, l, l, l, l, l]).
+accept_fact(12, [l, l, l, l, l, l, l, l, l, l, l, l]).
+accept_fact(16, [l, l, l, l, l, l, l, l, l, l, l, l, l, l, l, l]).
+
+
+### P13a.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+range_start(1).
+
+
+### P13b.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+range_start(1).
+
+
+### P13c.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+range_start(1).
+
+
+### P13d.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+range_start(1).
+
+
+### P13e.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+range_start(1).
+
+
+### P13f.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+range_start(1).
+
+
+### P14a.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+message(1, inc).
+% stage 2
+message(2, inc).
+% stage 4
+message(4, inc).
+
+
+### P14b.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+message(1, inc).
+message(2, inc).
+message(4, inc).
+
+
+### P14c.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+message(1, inc).
+% stage 2
+message(2, inc).
+% stage 4
+message(4, inc).
+% stage 6
+message(6, inc).
+
+
+### P15a1.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+merge_first([1, 2]).
+merge_second([3, 4]).
+
+
+### P15a2.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+merge_first([1, 2]).
+merge_second([3, 4]).
+
+
+### P15b.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+merge_second([9]).
+position_of(9).
+
+
+### P15b2.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+merge_first([9]).
+position_of(9).
+
+
+### P15c-once.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+first_request(a).
+second_request(b).
+
+
+### P15c.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+first_request(a).
+second_request(b).
+
+
+### P15d.pl (constraints, coroutines, plain, session, tabling)
+% stage 1
+requests(1, a).
+% stage 2
+requests(2, b).
+% stage 3
+releases(3, a).
+
+
+### P16a.pl (constraints, coroutines, plain, session, tabling)
+% stage 2
+xj_value(0).
+
+
+### P16b.pl (constraints, coroutines, plain, session, tabling)
+% stage 3
+x1_value(0).
+
+
+### P16c.pl (constraints, coroutines, plain, session, tabling)
+% stage 2
+x1_value(0).
+% stage 3
+y1_value(5).
+
+
+### P16d.pl (constraints, coroutines, plain, session, tabling)
+% stage 2
+x1_value(0).
+% stage 3
+xn_value(0).
+
+
+### P16d2.pl (constraints, coroutines, plain, session, tabling)
+(none)
+
+### P14a-engine.pl (session)
+% stage 1
+message(1, inc).
+% stage 2
+message(2, inc).
+% stage 4
+message(4, inc).
+
+
+### P14c-engine.pl (session)
+% stage 1
+message(1, inc).
+% stage 2
+message(2, inc).
+% stage 4
+message(4, inc).
+% stage 6
+message(6, inc).
+

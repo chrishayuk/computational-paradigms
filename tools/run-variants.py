@@ -5,7 +5,7 @@
 
 Reads variants/wave-1b/substitutions/SYSTEM/manifest.tsv (written by the verifier,
 committed before any variant is run) and, for every line with status
-`substituted`, runs the harness in behaviour mode with its variant setting:
+`substituted` (or `substituted (alternative reading: ...)`, into a folder `<variant>-alt`), runs the harness in behaviour mode with its variant setting:
 
   Absys       the substituted program; ABSYS_HARNESS_PURPOSE=variant, ABSYS_HARNESS_VARIANT
   SWI-Prolog  the substituted program; CP_PURPOSE=variant, CP_VARIANT
@@ -67,11 +67,12 @@ def main():
         if skip is not None and key in skip:
             continue
         stamp = time.strftime('%FT%TZ', time.gmtime())
-        if r["status"] != "substituted":
+        if not r["status"].startswith("substituted"):
             log.write(f"{stamp}\t{cfg}\t{var}\t{inst_id}\t{prog}\tbehaviour\tcannot substitute: {r.get('note', '')}\n"); log.flush()
             continue
         sub = f"{base}/{r['substituted']}"
-        out = f"results/{system}/{cfg}/{prob}/raw-variants/{var}/"
+        alt = r["status"] != "substituted"            # an alternative reading, kept beside the verifier's own
+        out = f"results/{system}/{cfg}/{prob}/raw-variants/{var}{'-alt' if alt else ''}/"
         os.makedirs(out, exist_ok=True)
         env = dict(os.environ, **{pvar: "variant", vvar: var})
         run_prog = prog if system == "algol-60" else sub

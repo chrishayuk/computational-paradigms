@@ -1,0 +1,841 @@
+variant	configuration	instance	program	status	verdict	note
+P01a-1	core	P01a	programs/python/core/P01a.py	substituted	correct	s3 Z_VALUE=-13; entries/stage tags/order and unvaried values retained
+P01a-1	stdlib-concurrency	P01a	programs/python/stdlib-concurrency/P01a.py	substituted	correct	s3 Z_VALUE=-13; entries/stage tags/order and unvaried values retained
+P01a-1	extended	P01a	programs/python/extended/P01a.py	substituted	correct	s3 Z_VALUE=-13; entries/stage tags/order and unvaried values retained
+P01a-2	core	P01a	programs/python/core/P01a.py	substituted	correct	s3 Z_VALUE=41; entries/stage tags/order and unvaried values retained
+P01a-2	stdlib-concurrency	P01a	programs/python/stdlib-concurrency/P01a.py	substituted	correct	s3 Z_VALUE=41; entries/stage tags/order and unvaried values retained
+P01a-2	extended	P01a	programs/python/extended/P01a.py	substituted	correct	s3 Z_VALUE=41; entries/stage tags/order and unvaried values retained
+P01b-1	core	P01b	programs/python/core/P01b.py	substituted	correct	s1 PREFIX=(5,); s2 S_VALUE=(7, 8); entries/stage tags/order and unvaried values retained
+P01b-1	stdlib-concurrency	P01b	programs/python/stdlib-concurrency/P01b.py	substituted	correct	s1 PREFIX=(5,); s2 S_VALUE=(7, 8); entries/stage tags/order and unvaried values retained
+P01b-1	extended	P01b	programs/python/extended/P01b.py	substituted	correct	s1 PREFIX=(5,); s2 S_VALUE=(7, 8); entries/stage tags/order and unvaried values retained
+P01b-2	core	P01b	programs/python/core/P01b.py	substituted	correct	s1 PREFIX=(4, -1, 9); s2 S_VALUE=(); entries/stage tags/order and unvaried values retained
+P01b-2	stdlib-concurrency	P01b	programs/python/stdlib-concurrency/P01b.py	substituted	correct	s1 PREFIX=(4, -1, 9); s2 S_VALUE=(); entries/stage tags/order and unvaried values retained
+P01b-2	extended	P01b	programs/python/extended/P01b.py	substituted	correct	s1 PREFIX=(4, -1, 9); s2 S_VALUE=(); entries/stage tags/order and unvaried values retained
+P01c-1	core	P01c	programs/python/core/P01c.py	substituted	correct	s1 PREFIX=(3, 4); entries/stage tags/order and unvaried values retained
+P01c-1	stdlib-concurrency	P01c	programs/python/stdlib-concurrency/P01c.py	substituted	correct	s1 PREFIX=(3, 4); entries/stage tags/order and unvaried values retained
+P01c-1	extended	P01c	programs/python/extended/P01c.py	substituted	correct	s1 PREFIX=(3, 4); entries/stage tags/order and unvaried values retained
+P01c-2	core	P01c	programs/python/core/P01c.py	substituted	correct	s1 PREFIX=(-2,); entries/stage tags/order and unvaried values retained
+P01c-2	stdlib-concurrency	P01c	programs/python/stdlib-concurrency/P01c.py	substituted	correct	s1 PREFIX=(-2,); entries/stage tags/order and unvaried values retained
+P01c-2	extended	P01c	programs/python/extended/P01c.py	substituted	correct	s1 PREFIX=(-2,); entries/stage tags/order and unvaried values retained
+P02-V1	core	P02a	programs/python/core/P02a.py	substituted	correct	s1 R1_SUM=12; s3 R3_ADDEND=5; s3 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	core	P02b.R1R2R3	programs/python/core/P02b.py	substituted	correct	s1 R1_SUM=12; s1 R3_ADDEND=5; s1 R3_SUM=2; s2 R1_SUM=12; s2 R3_ADDEND=5; s2 R3_SUM=2; s3 R1_SUM=12; s3 R3_ADDEND=5; s3 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	core	P02b.R1R3R2	programs/python/core/P02b.py	substituted	correct	s1 R1_SUM=12; s1 R3_ADDEND=5; s1 R3_SUM=2; s2 R1_SUM=12; s2 R3_ADDEND=5; s2 R3_SUM=2; s3 R1_SUM=12; s3 R3_ADDEND=5; s3 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	core	P02b.R2R1R3	programs/python/core/P02b.py	substituted	correct	s1 R1_SUM=12; s1 R3_ADDEND=5; s1 R3_SUM=2; s2 R1_SUM=12; s2 R3_ADDEND=5; s2 R3_SUM=2; s3 R1_SUM=12; s3 R3_ADDEND=5; s3 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	core	P02b.R2R3R1	programs/python/core/P02b.py	substituted	correct	s1 R1_SUM=12; s1 R3_ADDEND=5; s1 R3_SUM=2; s2 R1_SUM=12; s2 R3_ADDEND=5; s2 R3_SUM=2; s3 R1_SUM=12; s3 R3_ADDEND=5; s3 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	core	P02b.R3R1R2	programs/python/core/P02b.py	substituted	correct	s1 R1_SUM=12; s1 R3_ADDEND=5; s1 R3_SUM=2; s2 R1_SUM=12; s2 R3_ADDEND=5; s2 R3_SUM=2; s3 R1_SUM=12; s3 R3_ADDEND=5; s3 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	core	P02b.R3R2R1	programs/python/core/P02b.py	substituted	correct	s1 R1_SUM=12; s1 R3_ADDEND=5; s1 R3_SUM=2; s2 R1_SUM=12; s2 R3_ADDEND=5; s2 R3_SUM=2; s3 R1_SUM=12; s3 R3_ADDEND=5; s3 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	core	P02c	programs/python/core/P02c.py	substituted	correct	s1 R1_SUM=12; s1 R3_ADDEND=5; s1 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	stdlib-concurrency	P02a	programs/python/stdlib-concurrency/P02a.py	substituted	correct	s1 R1_SUM=12; s3 R3_ADDEND=5; s3 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	stdlib-concurrency	P02b.R1R2R3	programs/python/stdlib-concurrency/P02b.py	substituted	correct	s1 R1_SUM=12; s1 R3_ADDEND=5; s1 R3_SUM=2; s2 R1_SUM=12; s2 R3_ADDEND=5; s2 R3_SUM=2; s3 R1_SUM=12; s3 R3_ADDEND=5; s3 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	stdlib-concurrency	P02b.R1R3R2	programs/python/stdlib-concurrency/P02b.py	substituted	correct	s1 R1_SUM=12; s1 R3_ADDEND=5; s1 R3_SUM=2; s2 R1_SUM=12; s2 R3_ADDEND=5; s2 R3_SUM=2; s3 R1_SUM=12; s3 R3_ADDEND=5; s3 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	stdlib-concurrency	P02b.R2R1R3	programs/python/stdlib-concurrency/P02b.py	substituted	correct	s1 R1_SUM=12; s1 R3_ADDEND=5; s1 R3_SUM=2; s2 R1_SUM=12; s2 R3_ADDEND=5; s2 R3_SUM=2; s3 R1_SUM=12; s3 R3_ADDEND=5; s3 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	stdlib-concurrency	P02b.R2R3R1	programs/python/stdlib-concurrency/P02b.py	substituted	correct	s1 R1_SUM=12; s1 R3_ADDEND=5; s1 R3_SUM=2; s2 R1_SUM=12; s2 R3_ADDEND=5; s2 R3_SUM=2; s3 R1_SUM=12; s3 R3_ADDEND=5; s3 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	stdlib-concurrency	P02b.R3R1R2	programs/python/stdlib-concurrency/P02b.py	substituted	correct	s1 R1_SUM=12; s1 R3_ADDEND=5; s1 R3_SUM=2; s2 R1_SUM=12; s2 R3_ADDEND=5; s2 R3_SUM=2; s3 R1_SUM=12; s3 R3_ADDEND=5; s3 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	stdlib-concurrency	P02b.R3R2R1	programs/python/stdlib-concurrency/P02b.py	substituted	correct	s1 R1_SUM=12; s1 R3_ADDEND=5; s1 R3_SUM=2; s2 R1_SUM=12; s2 R3_ADDEND=5; s2 R3_SUM=2; s3 R1_SUM=12; s3 R3_ADDEND=5; s3 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	stdlib-concurrency	P02c	programs/python/stdlib-concurrency/P02c.py	substituted	correct	s1 R1_SUM=12; s1 R3_ADDEND=5; s1 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	extended	P02a	programs/python/extended/P02a.py	substituted	correct	s1 R1_SUM=12; s3 R3_ADDEND=5; s3 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	extended	P02b.R1R2R3	programs/python/extended/P02b.py	substituted	correct	s1 R1_SUM=12; s1 R3_ADDEND=5; s1 R3_SUM=2; s2 R1_SUM=12; s2 R3_ADDEND=5; s2 R3_SUM=2; s3 R1_SUM=12; s3 R3_ADDEND=5; s3 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	extended	P02b.R1R3R2	programs/python/extended/P02b.py	substituted	correct	s1 R1_SUM=12; s1 R3_ADDEND=5; s1 R3_SUM=2; s2 R1_SUM=12; s2 R3_ADDEND=5; s2 R3_SUM=2; s3 R1_SUM=12; s3 R3_ADDEND=5; s3 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	extended	P02b.R2R1R3	programs/python/extended/P02b.py	substituted	correct	s1 R1_SUM=12; s1 R3_ADDEND=5; s1 R3_SUM=2; s2 R1_SUM=12; s2 R3_ADDEND=5; s2 R3_SUM=2; s3 R1_SUM=12; s3 R3_ADDEND=5; s3 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	extended	P02b.R2R3R1	programs/python/extended/P02b.py	substituted	correct	s1 R1_SUM=12; s1 R3_ADDEND=5; s1 R3_SUM=2; s2 R1_SUM=12; s2 R3_ADDEND=5; s2 R3_SUM=2; s3 R1_SUM=12; s3 R3_ADDEND=5; s3 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	extended	P02b.R3R1R2	programs/python/extended/P02b.py	substituted	correct	s1 R1_SUM=12; s1 R3_ADDEND=5; s1 R3_SUM=2; s2 R1_SUM=12; s2 R3_ADDEND=5; s2 R3_SUM=2; s3 R1_SUM=12; s3 R3_ADDEND=5; s3 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	extended	P02b.R3R2R1	programs/python/extended/P02b.py	substituted	correct	s1 R1_SUM=12; s1 R3_ADDEND=5; s1 R3_SUM=2; s2 R1_SUM=12; s2 R3_ADDEND=5; s2 R3_SUM=2; s3 R1_SUM=12; s3 R3_ADDEND=5; s3 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V1	extended	P02c	programs/python/extended/P02c.py	substituted	correct	s1 R1_SUM=12; s1 R3_ADDEND=5; s1 R3_SUM=2; entries/stage tags/order and unvaried values retained
+P02-V2	core	P02a	programs/python/core/P02a.py	substituted	correct	s1 R1_SUM=20; s3 R3_ADDEND=7; s3 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	core	P02b.R1R2R3	programs/python/core/P02b.py	substituted	correct	s1 R1_SUM=20; s1 R3_ADDEND=7; s1 R3_SUM=10; s2 R1_SUM=20; s2 R3_ADDEND=7; s2 R3_SUM=10; s3 R1_SUM=20; s3 R3_ADDEND=7; s3 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	core	P02b.R1R3R2	programs/python/core/P02b.py	substituted	correct	s1 R1_SUM=20; s1 R3_ADDEND=7; s1 R3_SUM=10; s2 R1_SUM=20; s2 R3_ADDEND=7; s2 R3_SUM=10; s3 R1_SUM=20; s3 R3_ADDEND=7; s3 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	core	P02b.R2R1R3	programs/python/core/P02b.py	substituted	correct	s1 R1_SUM=20; s1 R3_ADDEND=7; s1 R3_SUM=10; s2 R1_SUM=20; s2 R3_ADDEND=7; s2 R3_SUM=10; s3 R1_SUM=20; s3 R3_ADDEND=7; s3 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	core	P02b.R2R3R1	programs/python/core/P02b.py	substituted	correct	s1 R1_SUM=20; s1 R3_ADDEND=7; s1 R3_SUM=10; s2 R1_SUM=20; s2 R3_ADDEND=7; s2 R3_SUM=10; s3 R1_SUM=20; s3 R3_ADDEND=7; s3 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	core	P02b.R3R1R2	programs/python/core/P02b.py	substituted	correct	s1 R1_SUM=20; s1 R3_ADDEND=7; s1 R3_SUM=10; s2 R1_SUM=20; s2 R3_ADDEND=7; s2 R3_SUM=10; s3 R1_SUM=20; s3 R3_ADDEND=7; s3 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	core	P02b.R3R2R1	programs/python/core/P02b.py	substituted	correct	s1 R1_SUM=20; s1 R3_ADDEND=7; s1 R3_SUM=10; s2 R1_SUM=20; s2 R3_ADDEND=7; s2 R3_SUM=10; s3 R1_SUM=20; s3 R3_ADDEND=7; s3 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	core	P02c	programs/python/core/P02c.py	substituted	correct	s1 R1_SUM=20; s1 R3_ADDEND=7; s1 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	stdlib-concurrency	P02a	programs/python/stdlib-concurrency/P02a.py	substituted	correct	s1 R1_SUM=20; s3 R3_ADDEND=7; s3 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	stdlib-concurrency	P02b.R1R2R3	programs/python/stdlib-concurrency/P02b.py	substituted	correct	s1 R1_SUM=20; s1 R3_ADDEND=7; s1 R3_SUM=10; s2 R1_SUM=20; s2 R3_ADDEND=7; s2 R3_SUM=10; s3 R1_SUM=20; s3 R3_ADDEND=7; s3 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	stdlib-concurrency	P02b.R1R3R2	programs/python/stdlib-concurrency/P02b.py	substituted	correct	s1 R1_SUM=20; s1 R3_ADDEND=7; s1 R3_SUM=10; s2 R1_SUM=20; s2 R3_ADDEND=7; s2 R3_SUM=10; s3 R1_SUM=20; s3 R3_ADDEND=7; s3 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	stdlib-concurrency	P02b.R2R1R3	programs/python/stdlib-concurrency/P02b.py	substituted	correct	s1 R1_SUM=20; s1 R3_ADDEND=7; s1 R3_SUM=10; s2 R1_SUM=20; s2 R3_ADDEND=7; s2 R3_SUM=10; s3 R1_SUM=20; s3 R3_ADDEND=7; s3 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	stdlib-concurrency	P02b.R2R3R1	programs/python/stdlib-concurrency/P02b.py	substituted	correct	s1 R1_SUM=20; s1 R3_ADDEND=7; s1 R3_SUM=10; s2 R1_SUM=20; s2 R3_ADDEND=7; s2 R3_SUM=10; s3 R1_SUM=20; s3 R3_ADDEND=7; s3 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	stdlib-concurrency	P02b.R3R1R2	programs/python/stdlib-concurrency/P02b.py	substituted	correct	s1 R1_SUM=20; s1 R3_ADDEND=7; s1 R3_SUM=10; s2 R1_SUM=20; s2 R3_ADDEND=7; s2 R3_SUM=10; s3 R1_SUM=20; s3 R3_ADDEND=7; s3 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	stdlib-concurrency	P02b.R3R2R1	programs/python/stdlib-concurrency/P02b.py	substituted	correct	s1 R1_SUM=20; s1 R3_ADDEND=7; s1 R3_SUM=10; s2 R1_SUM=20; s2 R3_ADDEND=7; s2 R3_SUM=10; s3 R1_SUM=20; s3 R3_ADDEND=7; s3 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	stdlib-concurrency	P02c	programs/python/stdlib-concurrency/P02c.py	substituted	correct	s1 R1_SUM=20; s1 R3_ADDEND=7; s1 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	extended	P02a	programs/python/extended/P02a.py	substituted	correct	s1 R1_SUM=20; s3 R3_ADDEND=7; s3 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	extended	P02b.R1R2R3	programs/python/extended/P02b.py	substituted	correct	s1 R1_SUM=20; s1 R3_ADDEND=7; s1 R3_SUM=10; s2 R1_SUM=20; s2 R3_ADDEND=7; s2 R3_SUM=10; s3 R1_SUM=20; s3 R3_ADDEND=7; s3 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	extended	P02b.R1R3R2	programs/python/extended/P02b.py	substituted	correct	s1 R1_SUM=20; s1 R3_ADDEND=7; s1 R3_SUM=10; s2 R1_SUM=20; s2 R3_ADDEND=7; s2 R3_SUM=10; s3 R1_SUM=20; s3 R3_ADDEND=7; s3 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	extended	P02b.R2R1R3	programs/python/extended/P02b.py	substituted	correct	s1 R1_SUM=20; s1 R3_ADDEND=7; s1 R3_SUM=10; s2 R1_SUM=20; s2 R3_ADDEND=7; s2 R3_SUM=10; s3 R1_SUM=20; s3 R3_ADDEND=7; s3 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	extended	P02b.R2R3R1	programs/python/extended/P02b.py	substituted	correct	s1 R1_SUM=20; s1 R3_ADDEND=7; s1 R3_SUM=10; s2 R1_SUM=20; s2 R3_ADDEND=7; s2 R3_SUM=10; s3 R1_SUM=20; s3 R3_ADDEND=7; s3 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	extended	P02b.R3R1R2	programs/python/extended/P02b.py	substituted	correct	s1 R1_SUM=20; s1 R3_ADDEND=7; s1 R3_SUM=10; s2 R1_SUM=20; s2 R3_ADDEND=7; s2 R3_SUM=10; s3 R1_SUM=20; s3 R3_ADDEND=7; s3 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	extended	P02b.R3R2R1	programs/python/extended/P02b.py	substituted	correct	s1 R1_SUM=20; s1 R3_ADDEND=7; s1 R3_SUM=10; s2 R1_SUM=20; s2 R3_ADDEND=7; s2 R3_SUM=10; s3 R1_SUM=20; s3 R3_ADDEND=7; s3 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V2	extended	P02c	programs/python/extended/P02c.py	substituted	correct	s1 R1_SUM=20; s1 R3_ADDEND=7; s1 R3_SUM=10; entries/stage tags/order and unvaried values retained
+P02-V3	core	P02a	programs/python/core/P02a.py	substituted	correct	s1 R1_SUM=0; s3 R3_ADDEND=1; s3 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	core	P02b.R1R2R3	programs/python/core/P02b.py	substituted	correct	s1 R1_SUM=0; s1 R3_ADDEND=1; s1 R3_SUM=1; s2 R1_SUM=0; s2 R3_ADDEND=1; s2 R3_SUM=1; s3 R1_SUM=0; s3 R3_ADDEND=1; s3 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	core	P02b.R1R3R2	programs/python/core/P02b.py	substituted	correct	s1 R1_SUM=0; s1 R3_ADDEND=1; s1 R3_SUM=1; s2 R1_SUM=0; s2 R3_ADDEND=1; s2 R3_SUM=1; s3 R1_SUM=0; s3 R3_ADDEND=1; s3 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	core	P02b.R2R1R3	programs/python/core/P02b.py	substituted	correct	s1 R1_SUM=0; s1 R3_ADDEND=1; s1 R3_SUM=1; s2 R1_SUM=0; s2 R3_ADDEND=1; s2 R3_SUM=1; s3 R1_SUM=0; s3 R3_ADDEND=1; s3 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	core	P02b.R2R3R1	programs/python/core/P02b.py	substituted	correct	s1 R1_SUM=0; s1 R3_ADDEND=1; s1 R3_SUM=1; s2 R1_SUM=0; s2 R3_ADDEND=1; s2 R3_SUM=1; s3 R1_SUM=0; s3 R3_ADDEND=1; s3 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	core	P02b.R3R1R2	programs/python/core/P02b.py	substituted	correct	s1 R1_SUM=0; s1 R3_ADDEND=1; s1 R3_SUM=1; s2 R1_SUM=0; s2 R3_ADDEND=1; s2 R3_SUM=1; s3 R1_SUM=0; s3 R3_ADDEND=1; s3 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	core	P02b.R3R2R1	programs/python/core/P02b.py	substituted	correct	s1 R1_SUM=0; s1 R3_ADDEND=1; s1 R3_SUM=1; s2 R1_SUM=0; s2 R3_ADDEND=1; s2 R3_SUM=1; s3 R1_SUM=0; s3 R3_ADDEND=1; s3 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	core	P02c	programs/python/core/P02c.py	substituted	correct	s1 R1_SUM=0; s1 R3_ADDEND=1; s1 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	stdlib-concurrency	P02a	programs/python/stdlib-concurrency/P02a.py	substituted	correct	s1 R1_SUM=0; s3 R3_ADDEND=1; s3 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	stdlib-concurrency	P02b.R1R2R3	programs/python/stdlib-concurrency/P02b.py	substituted	correct	s1 R1_SUM=0; s1 R3_ADDEND=1; s1 R3_SUM=1; s2 R1_SUM=0; s2 R3_ADDEND=1; s2 R3_SUM=1; s3 R1_SUM=0; s3 R3_ADDEND=1; s3 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	stdlib-concurrency	P02b.R1R3R2	programs/python/stdlib-concurrency/P02b.py	substituted	correct	s1 R1_SUM=0; s1 R3_ADDEND=1; s1 R3_SUM=1; s2 R1_SUM=0; s2 R3_ADDEND=1; s2 R3_SUM=1; s3 R1_SUM=0; s3 R3_ADDEND=1; s3 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	stdlib-concurrency	P02b.R2R1R3	programs/python/stdlib-concurrency/P02b.py	substituted	correct	s1 R1_SUM=0; s1 R3_ADDEND=1; s1 R3_SUM=1; s2 R1_SUM=0; s2 R3_ADDEND=1; s2 R3_SUM=1; s3 R1_SUM=0; s3 R3_ADDEND=1; s3 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	stdlib-concurrency	P02b.R2R3R1	programs/python/stdlib-concurrency/P02b.py	substituted	correct	s1 R1_SUM=0; s1 R3_ADDEND=1; s1 R3_SUM=1; s2 R1_SUM=0; s2 R3_ADDEND=1; s2 R3_SUM=1; s3 R1_SUM=0; s3 R3_ADDEND=1; s3 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	stdlib-concurrency	P02b.R3R1R2	programs/python/stdlib-concurrency/P02b.py	substituted	correct	s1 R1_SUM=0; s1 R3_ADDEND=1; s1 R3_SUM=1; s2 R1_SUM=0; s2 R3_ADDEND=1; s2 R3_SUM=1; s3 R1_SUM=0; s3 R3_ADDEND=1; s3 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	stdlib-concurrency	P02b.R3R2R1	programs/python/stdlib-concurrency/P02b.py	substituted	correct	s1 R1_SUM=0; s1 R3_ADDEND=1; s1 R3_SUM=1; s2 R1_SUM=0; s2 R3_ADDEND=1; s2 R3_SUM=1; s3 R1_SUM=0; s3 R3_ADDEND=1; s3 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	stdlib-concurrency	P02c	programs/python/stdlib-concurrency/P02c.py	substituted	correct	s1 R1_SUM=0; s1 R3_ADDEND=1; s1 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	extended	P02a	programs/python/extended/P02a.py	substituted	correct	s1 R1_SUM=0; s3 R3_ADDEND=1; s3 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	extended	P02b.R1R2R3	programs/python/extended/P02b.py	substituted	correct	s1 R1_SUM=0; s1 R3_ADDEND=1; s1 R3_SUM=1; s2 R1_SUM=0; s2 R3_ADDEND=1; s2 R3_SUM=1; s3 R1_SUM=0; s3 R3_ADDEND=1; s3 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	extended	P02b.R1R3R2	programs/python/extended/P02b.py	substituted	correct	s1 R1_SUM=0; s1 R3_ADDEND=1; s1 R3_SUM=1; s2 R1_SUM=0; s2 R3_ADDEND=1; s2 R3_SUM=1; s3 R1_SUM=0; s3 R3_ADDEND=1; s3 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	extended	P02b.R2R1R3	programs/python/extended/P02b.py	substituted	correct	s1 R1_SUM=0; s1 R3_ADDEND=1; s1 R3_SUM=1; s2 R1_SUM=0; s2 R3_ADDEND=1; s2 R3_SUM=1; s3 R1_SUM=0; s3 R3_ADDEND=1; s3 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	extended	P02b.R2R3R1	programs/python/extended/P02b.py	substituted	correct	s1 R1_SUM=0; s1 R3_ADDEND=1; s1 R3_SUM=1; s2 R1_SUM=0; s2 R3_ADDEND=1; s2 R3_SUM=1; s3 R1_SUM=0; s3 R3_ADDEND=1; s3 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	extended	P02b.R3R1R2	programs/python/extended/P02b.py	substituted	correct	s1 R1_SUM=0; s1 R3_ADDEND=1; s1 R3_SUM=1; s2 R1_SUM=0; s2 R3_ADDEND=1; s2 R3_SUM=1; s3 R1_SUM=0; s3 R3_ADDEND=1; s3 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	extended	P02b.R3R2R1	programs/python/extended/P02b.py	substituted	correct	s1 R1_SUM=0; s1 R3_ADDEND=1; s1 R3_SUM=1; s2 R1_SUM=0; s2 R3_ADDEND=1; s2 R3_SUM=1; s3 R1_SUM=0; s3 R3_ADDEND=1; s3 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P02-V3	extended	P02c	programs/python/extended/P02c.py	substituted	correct	s1 R1_SUM=0; s1 R3_ADDEND=1; s1 R3_SUM=1; entries/stage tags/order and unvaried values retained
+P03a-1	core	P03a	programs/python/core/P03a.py	substituted	correct	s1 FIRST=(); s1 SECOND=(7, -2); entries/stage tags/order and unvaried values retained
+P03a-1	stdlib-concurrency	P03a	programs/python/stdlib-concurrency/P03a.py	substituted	correct	s1 FIRST=(); s1 SECOND=(7, -2); entries/stage tags/order and unvaried values retained
+P03a-1	extended	P03a	programs/python/extended/P03a.py	substituted	correct	s1 FIRST=(); s1 SECOND=(7, -2); entries/stage tags/order and unvaried values retained
+P03a-2	core	P03a	programs/python/core/P03a.py	substituted	correct	s1 FIRST=(4, 4, 9); s1 SECOND=(); entries/stage tags/order and unvaried values retained
+P03a-2	stdlib-concurrency	P03a	programs/python/stdlib-concurrency/P03a.py	substituted	correct	s1 FIRST=(4, 4, 9); s1 SECOND=(); entries/stage tags/order and unvaried values retained
+P03a-2	extended	P03a	programs/python/extended/P03a.py	substituted	correct	s1 FIRST=(4, 4, 9); s1 SECOND=(); entries/stage tags/order and unvaried values retained
+P03b-1	core	P03b	programs/python/core/P03b.py	substituted	correct	s1 WHOLE=(5, 6, 7); entries/stage tags/order and unvaried values retained
+P03b-1	stdlib-concurrency	P03b	programs/python/stdlib-concurrency/P03b.py	substituted	correct	s1 WHOLE=(5, 6, 7); entries/stage tags/order and unvaried values retained
+P03b-1	extended	P03b	programs/python/extended/P03b.py	substituted	correct	s1 WHOLE=(5, 6, 7); entries/stage tags/order and unvaried values retained
+P03b-2	core	P03b	programs/python/core/P03b.py	substituted	correct	s1 WHOLE=(); entries/stage tags/order and unvaried values retained
+P03b-2	stdlib-concurrency	P03b	programs/python/stdlib-concurrency/P03b.py	substituted	correct	s1 WHOLE=(); entries/stage tags/order and unvaried values retained
+P03b-2	extended	P03b	programs/python/extended/P03b.py	substituted	correct	s1 WHOLE=(); entries/stage tags/order and unvaried values retained
+P03c-1	core	P03c	programs/python/core/P03c.py	substituted	correct	s1 FIRST=(2,); s1 WHOLE=(1, 2, 3); entries/stage tags/order and unvaried values retained
+P03c-1	stdlib-concurrency	P03c	programs/python/stdlib-concurrency/P03c.py	substituted	correct	s1 FIRST=(2,); s1 WHOLE=(1, 2, 3); entries/stage tags/order and unvaried values retained
+P03c-1	extended	P03c	programs/python/extended/P03c.py	substituted	correct	s1 FIRST=(2,); s1 WHOLE=(1, 2, 3); entries/stage tags/order and unvaried values retained
+P03c-2	core	P03c	programs/python/core/P03c.py	substituted	correct	s1 FIRST=(8, 9); s1 WHOLE=(8, 9); entries/stage tags/order and unvaried values retained
+P03c-2	stdlib-concurrency	P03c	programs/python/stdlib-concurrency/P03c.py	substituted	correct	s1 FIRST=(8, 9); s1 WHOLE=(8, 9); entries/stage tags/order and unvaried values retained
+P03c-2	extended	P03c	programs/python/extended/P03c.py	substituted	correct	s1 FIRST=(8, 9); s1 WHOLE=(8, 9); entries/stage tags/order and unvaried values retained
+P03d-1	core	P03d	programs/python/core/P03d.py	substituted	correct	s1 SECOND=(2, 3); s1 WHOLE=(1, 2, 3); entries/stage tags/order and unvaried values retained
+P03d-1	stdlib-concurrency	P03d	programs/python/stdlib-concurrency/P03d.py	substituted	correct	s1 SECOND=(2, 3); s1 WHOLE=(1, 2, 3); entries/stage tags/order and unvaried values retained
+P03d-1	extended	P03d	programs/python/extended/P03d.py	substituted	correct	s1 SECOND=(2, 3); s1 WHOLE=(1, 2, 3); entries/stage tags/order and unvaried values retained
+P03d-2	core	P03d	programs/python/core/P03d.py	substituted	correct	s1 SECOND=(1,); s1 WHOLE=(1, 2, 3); entries/stage tags/order and unvaried values retained
+P03d-2	stdlib-concurrency	P03d	programs/python/stdlib-concurrency/P03d.py	substituted	correct	s1 SECOND=(1,); s1 WHOLE=(1, 2, 3); entries/stage tags/order and unvaried values retained
+P03d-2	extended	P03d	programs/python/extended/P03d.py	substituted	correct	s1 SECOND=(1,); s1 WHOLE=(1, 2, 3); entries/stage tags/order and unvaried values retained
+P03e-1	core	P03e	programs/python/core/P03e.py	substituted	correct	s1 FORWARDS=(6, -1, 6, 0); entries/stage tags/order and unvaried values retained
+P03e-1	stdlib-concurrency	P03e	programs/python/stdlib-concurrency/P03e.py	substituted	correct	s1 FORWARDS=(6, -1, 6, 0); entries/stage tags/order and unvaried values retained
+P03e-1	extended	P03e	programs/python/extended/P03e.py	substituted	correct	s1 FORWARDS=(6, -1, 6, 0); entries/stage tags/order and unvaried values retained
+P03e-2	core	P03e	programs/python/core/P03e.py	substituted	correct	s1 FORWARDS=(); entries/stage tags/order and unvaried values retained
+P03e-2	stdlib-concurrency	P03e	programs/python/stdlib-concurrency/P03e.py	substituted	correct	s1 FORWARDS=(); entries/stage tags/order and unvaried values retained
+P03e-2	extended	P03e	programs/python/extended/P03e.py	substituted	correct	s1 FORWARDS=(); entries/stage tags/order and unvaried values retained
+P03f-1	core	P03f	programs/python/core/P03f.py	substituted	correct	s1 BACKWARDS=(9,); entries/stage tags/order and unvaried values retained
+P03f-1	stdlib-concurrency	P03f	programs/python/stdlib-concurrency/P03f.py	substituted	correct	s1 BACKWARDS=(9,); entries/stage tags/order and unvaried values retained
+P03f-1	extended	P03f	programs/python/extended/P03f.py	substituted	correct	s1 BACKWARDS=(9,); entries/stage tags/order and unvaried values retained
+P03f-2	core	P03f	programs/python/core/P03f.py	substituted	correct	s1 BACKWARDS=(2, 7, 7, 5, 1); entries/stage tags/order and unvaried values retained
+P03f-2	stdlib-concurrency	P03f	programs/python/stdlib-concurrency/P03f.py	substituted	correct	s1 BACKWARDS=(2, 7, 7, 5, 1); entries/stage tags/order and unvaried values retained
+P03f-2	extended	P03f	programs/python/extended/P03f.py	substituted	correct	s1 BACKWARDS=(2, 7, 7, 5, 1); entries/stage tags/order and unvaried values retained
+P04a-1	core	P04a	programs/python/core/P04a.py	substituted	correct	s1 X_VALUE=6; entries/stage tags/order and unvaried values retained
+P04a-1	stdlib-concurrency	P04a	programs/python/stdlib-concurrency/P04a.py	substituted	correct	s1 X_VALUE=6; entries/stage tags/order and unvaried values retained
+P04a-1	extended	P04a	programs/python/extended/P04a.py	substituted	correct	s1 X_VALUE=6; entries/stage tags/order and unvaried values retained
+P04a-2	core	P04a	programs/python/core/P04a.py	substituted	correct	s1 X_VALUE=-4; entries/stage tags/order and unvaried values retained
+P04a-2	stdlib-concurrency	P04a	programs/python/stdlib-concurrency/P04a.py	substituted	correct	s1 X_VALUE=-4; entries/stage tags/order and unvaried values retained
+P04a-2	extended	P04a	programs/python/extended/P04a.py	substituted	correct	s1 X_VALUE=-4; entries/stage tags/order and unvaried values retained
+P04b-1	core	P04b	programs/python/core/P04b.py	substituted	correct	s1 X_VALUE=0; entries/stage tags/order and unvaried values retained
+P04b-1	stdlib-concurrency	P04b	programs/python/stdlib-concurrency/P04b.py	substituted	correct	s1 X_VALUE=0; entries/stage tags/order and unvaried values retained
+P04b-1	extended	P04b	programs/python/extended/P04b.py	substituted	correct	s1 X_VALUE=0; entries/stage tags/order and unvaried values retained
+P04b-2	core	P04b	programs/python/core/P04b.py	substituted	correct	s1 X_VALUE='a'; entries/stage tags/order and unvaried values retained
+P04b-2	stdlib-concurrency	P04b	programs/python/stdlib-concurrency/P04b.py	substituted	correct	s1 X_VALUE='a'; entries/stage tags/order and unvaried values retained
+P04b-2	extended	P04b	programs/python/extended/P04b.py	substituted	correct	s1 X_VALUE='a'; entries/stage tags/order and unvaried values retained
+P04c-1	core	P04c	programs/python/core/P04c.py	substituted	correct	s1 SEQUENCE=('a', 'a', 'a', 'a', 'a'); entries/stage tags/order and unvaried values retained
+P04c-1	stdlib-concurrency	P04c	programs/python/stdlib-concurrency/P04c.py	substituted	correct	s1 SEQUENCE=('a', 'a', 'a', 'a', 'a'); entries/stage tags/order and unvaried values retained
+P04c-1	extended	P04c	programs/python/extended/P04c.py	substituted	correct	s1 SEQUENCE=('a', 'a', 'a', 'a', 'a'); entries/stage tags/order and unvaried values retained
+P04c-2	core	P04c	programs/python/core/P04c.py	substituted	correct	s1 SEQUENCE=('a', 0, 'a'); entries/stage tags/order and unvaried values retained
+P04c-2	stdlib-concurrency	P04c	programs/python/stdlib-concurrency/P04c.py	substituted	correct	s1 SEQUENCE=('a', 0, 'a'); entries/stage tags/order and unvaried values retained
+P04c-2	extended	P04c	programs/python/extended/P04c.py	substituted	correct	s1 SEQUENCE=('a', 0, 'a'); entries/stage tags/order and unvaried values retained
+P04e-1	core	P04e	programs/python/core/P04e.py	substituted	correct	s1 SEQUENCE=('a', 'a', 'a', 'a', 'a', 'a', 'a'); entries/stage tags/order and unvaried values retained
+P04e-1	stdlib-concurrency	P04e	programs/python/stdlib-concurrency/P04e.py	substituted	correct	s1 SEQUENCE=('a', 'a', 'a', 'a', 'a', 'a', 'a'); entries/stage tags/order and unvaried values retained
+P04e-1	extended	P04e	programs/python/extended/P04e.py	substituted	correct	s1 SEQUENCE=('a', 'a', 'a', 'a', 'a', 'a', 'a'); entries/stage tags/order and unvaried values retained
+P04e-2	core	P04e	programs/python/core/P04e.py	substituted	correct	s1 SEQUENCE=('a', 'a', 'a', 0); entries/stage tags/order and unvaried values retained
+P04e-2	stdlib-concurrency	P04e	programs/python/stdlib-concurrency/P04e.py	substituted	correct	s1 SEQUENCE=('a', 'a', 'a', 0); entries/stage tags/order and unvaried values retained
+P04e-2	extended	P04e	programs/python/extended/P04e.py	substituted	correct	s1 SEQUENCE=('a', 'a', 'a', 0); entries/stage tags/order and unvaried values retained
+P05a-1	core	P05a	programs/python/core/P05a.py	substituted	correct	s2 GREATER_THAN=0; s3 DIFFERENT_FROM=3; entries/stage tags/order and unvaried values retained
+P05a-1	stdlib-concurrency	P05a	programs/python/stdlib-concurrency/P05a.py	substituted	correct	s2 GREATER_THAN=0; s3 DIFFERENT_FROM=3; entries/stage tags/order and unvaried values retained
+P05a-1	extended	P05a	programs/python/extended/P05a.py	substituted	correct	s2 GREATER_THAN=0; s3 DIFFERENT_FROM=3; entries/stage tags/order and unvaried values retained
+P05a-2	core	P05a	programs/python/core/P05a.py	substituted	correct	s2 GREATER_THAN=2; s3 DIFFERENT_FROM=1; entries/stage tags/order and unvaried values retained
+P05a-2	stdlib-concurrency	P05a	programs/python/stdlib-concurrency/P05a.py	substituted	correct	s2 GREATER_THAN=2; s3 DIFFERENT_FROM=1; entries/stage tags/order and unvaried values retained
+P05a-2	extended	P05a	programs/python/extended/P05a.py	substituted	correct	s2 GREATER_THAN=2; s3 DIFFERENT_FROM=1; entries/stage tags/order and unvaried values retained
+P05b-1	core	P05b	programs/python/core/P05b.py	substituted	correct	s1 GREATER_THAN=2; entries/stage tags/order and unvaried values retained
+P05b-1	stdlib-concurrency	P05b	programs/python/stdlib-concurrency/P05b.py	substituted	correct	s1 GREATER_THAN=2; entries/stage tags/order and unvaried values retained
+P05b-1	extended	P05b	programs/python/extended/P05b.py	substituted	correct	s1 GREATER_THAN=2; entries/stage tags/order and unvaried values retained
+P05b-2	core	P05b	programs/python/core/P05b.py	substituted	correct	s1 GREATER_THAN=3; entries/stage tags/order and unvaried values retained
+P05b-2	stdlib-concurrency	P05b	programs/python/stdlib-concurrency/P05b.py	substituted	correct	s1 GREATER_THAN=3; entries/stage tags/order and unvaried values retained
+P05b-2	extended	P05b	programs/python/extended/P05b.py	substituted	correct	s1 GREATER_THAN=3; entries/stage tags/order and unvaried values retained
+P05c-1	core	P05c	programs/python/core/P05c.py	substituted	correct	s2 EQUAL_TO=2; s3 EQUAL_TO=3; entries/stage tags/order and unvaried values retained
+P05c-1	stdlib-concurrency	P05c	programs/python/stdlib-concurrency/P05c.py	substituted	correct	s2 EQUAL_TO=2; s3 EQUAL_TO=3; entries/stage tags/order and unvaried values retained
+P05c-1	extended	P05c	programs/python/extended/P05c.py	substituted	correct	s2 EQUAL_TO=2; s3 EQUAL_TO=3; entries/stage tags/order and unvaried values retained
+P05c-2	core	P05c	programs/python/core/P05c.py	substituted	correct	s2 EQUAL_TO=0; s3 EQUAL_TO=1; entries/stage tags/order and unvaried values retained
+P05c-2	stdlib-concurrency	P05c	programs/python/stdlib-concurrency/P05c.py	substituted	correct	s2 EQUAL_TO=0; s3 EQUAL_TO=1; entries/stage tags/order and unvaried values retained
+P05c-2	extended	P05c	programs/python/extended/P05c.py	substituted	correct	s2 EQUAL_TO=0; s3 EQUAL_TO=1; entries/stage tags/order and unvaried values retained
+P06a-1	core	P06a	programs/python/core/P06a.py	substituted	correct	s1 NOT_EQUAL_TO=-3; s2 EQUAL_TO=-3; entries/stage tags/order and unvaried values retained
+P06a-1	stdlib-concurrency	P06a	programs/python/stdlib-concurrency/P06a.py	substituted	correct	s1 NOT_EQUAL_TO=-3; s2 EQUAL_TO=-3; entries/stage tags/order and unvaried values retained
+P06a-1	extended	P06a	programs/python/extended/P06a.py	substituted	correct	s1 NOT_EQUAL_TO=-3; s2 EQUAL_TO=-3; entries/stage tags/order and unvaried values retained
+P06a-2	core	P06a	programs/python/core/P06a.py	substituted	correct	s1 NOT_EQUAL_TO=0; s2 EQUAL_TO=5; entries/stage tags/order and unvaried values retained
+P06a-2	stdlib-concurrency	P06a	programs/python/stdlib-concurrency/P06a.py	substituted	correct	s1 NOT_EQUAL_TO=0; s2 EQUAL_TO=5; entries/stage tags/order and unvaried values retained
+P06a-2	extended	P06a	programs/python/extended/P06a.py	substituted	correct	s1 NOT_EQUAL_TO=0; s2 EQUAL_TO=5; entries/stage tags/order and unvaried values retained
+P06b-1	core	P06b	programs/python/core/P06b.py	substituted	correct	s1 EQUAL_TO=4; s2 NOT_EQUAL_TO=4; entries/stage tags/order and unvaried values retained
+P06b-1	stdlib-concurrency	P06b	programs/python/stdlib-concurrency/P06b.py	substituted	correct	s1 EQUAL_TO=4; s2 NOT_EQUAL_TO=4; entries/stage tags/order and unvaried values retained
+P06b-1	extended	P06b	programs/python/extended/P06b.py	substituted	correct	s1 EQUAL_TO=4; s2 NOT_EQUAL_TO=4; entries/stage tags/order and unvaried values retained
+P06b-2	core	P06b	programs/python/core/P06b.py	substituted	correct	s1 EQUAL_TO=-1; s2 NOT_EQUAL_TO=7; entries/stage tags/order and unvaried values retained
+P06b-2	stdlib-concurrency	P06b	programs/python/stdlib-concurrency/P06b.py	substituted	correct	s1 EQUAL_TO=-1; s2 NOT_EQUAL_TO=7; entries/stage tags/order and unvaried values retained
+P06b-2	extended	P06b	programs/python/extended/P06b.py	substituted	correct	s1 EQUAL_TO=-1; s2 NOT_EQUAL_TO=7; entries/stage tags/order and unvaried values retained
+P06c-1	core	P06c	programs/python/core/P06c.py	substituted	correct	s1 NOT_EQUAL_TO=8; s2 EQUAL_TO=3; entries/stage tags/order and unvaried values retained
+P06c-1	stdlib-concurrency	P06c	programs/python/stdlib-concurrency/P06c.py	substituted	correct	s1 NOT_EQUAL_TO=8; s2 EQUAL_TO=3; entries/stage tags/order and unvaried values retained
+P06c-1	extended	P06c	programs/python/extended/P06c.py	substituted	correct	s1 NOT_EQUAL_TO=8; s2 EQUAL_TO=3; entries/stage tags/order and unvaried values retained
+P06c-2	core	P06c	programs/python/core/P06c.py	substituted	correct	s1 NOT_EQUAL_TO=-2; s2 EQUAL_TO=-2; entries/stage tags/order and unvaried values retained
+P06c-2	stdlib-concurrency	P06c	programs/python/stdlib-concurrency/P06c.py	substituted	correct	s1 NOT_EQUAL_TO=-2; s2 EQUAL_TO=-2; entries/stage tags/order and unvaried values retained
+P06c-2	extended	P06c	programs/python/extended/P06c.py	substituted	correct	s1 NOT_EQUAL_TO=-2; s2 EQUAL_TO=-2; entries/stage tags/order and unvaried values retained
+P06d-1	core	P06d	programs/python/core/P06d.py	substituted	correct	s1 FIRST=(5, 3, 5, 8, 1); s1 SECOND=(1, 5); entries/stage tags/order and unvaried values retained
+P06d-1	stdlib-concurrency	P06d	programs/python/stdlib-concurrency/P06d.py	substituted	correct	s1 FIRST=(5, 3, 5, 8, 1); s1 SECOND=(1, 5); entries/stage tags/order and unvaried values retained
+P06d-1	extended	P06d	programs/python/extended/P06d.py	substituted	correct	s1 FIRST=(5, 3, 5, 8, 1); s1 SECOND=(1, 5); entries/stage tags/order and unvaried values retained
+P06d-2	core	P06d	programs/python/core/P06d.py	substituted	correct	s1 FIRST=(2, 4); s1 SECOND=(4, 2, 9); entries/stage tags/order and unvaried values retained
+P06d-2	stdlib-concurrency	P06d	programs/python/stdlib-concurrency/P06d.py	substituted	correct	s1 FIRST=(2, 4); s1 SECOND=(4, 2, 9); entries/stage tags/order and unvaried values retained
+P06d-2	extended	P06d	programs/python/extended/P06d.py	substituted	correct	s1 FIRST=(2, 4); s1 SECOND=(4, 2, 9); entries/stage tags/order and unvaried values retained
+P06e1-1	core	P06e1	programs/python/core/P06e1.py	substituted	correct	s1 QUERY_STUDENT='smith'; entries/stage tags/order and unvaried values retained
+P06e1-1	stdlib-concurrency	P06e1	programs/python/stdlib-concurrency/P06e1.py	substituted	correct	s1 QUERY_STUDENT='smith'; entries/stage tags/order and unvaried values retained
+P06e1-1	extended	P06e1	programs/python/extended/P06e1.py	substituted	correct	s1 QUERY_STUDENT='smith'; entries/stage tags/order and unvaried values retained
+P06e1-2	core	P06e1	programs/python/core/P06e1.py	substituted	correct	s1 QUERY_STUDENT='c101'; entries/stage tags/order and unvaried values retained
+P06e1-2	stdlib-concurrency	P06e1	programs/python/stdlib-concurrency/P06e1.py	substituted	correct	s1 QUERY_STUDENT='c101'; entries/stage tags/order and unvaried values retained
+P06e1-2	extended	P06e1	programs/python/extended/P06e1.py	substituted	correct	s1 QUERY_STUDENT='c101'; entries/stage tags/order and unvaried values retained
+P06e2-1	core	P06e2	programs/python/core/P06e2.py	substituted	correct	s1 QUERY_STUDENT='brown'; entries/stage tags/order and unvaried values retained
+P06e2-1	stdlib-concurrency	P06e2	programs/python/stdlib-concurrency/P06e2.py	substituted	correct	s1 QUERY_STUDENT='brown'; entries/stage tags/order and unvaried values retained
+P06e2-1	extended	P06e2	programs/python/extended/P06e2.py	substituted	correct	s1 QUERY_STUDENT='brown'; entries/stage tags/order and unvaried values retained
+P06e2-2	core	P06e2	programs/python/core/P06e2.py	substituted	correct	s1 QUERY_STUDENT='c301'; entries/stage tags/order and unvaried values retained
+P06e2-2	stdlib-concurrency	P06e2	programs/python/stdlib-concurrency/P06e2.py	substituted	correct	s1 QUERY_STUDENT='c301'; entries/stage tags/order and unvaried values retained
+P06e2-2	extended	P06e2	programs/python/extended/P06e2.py	substituted	correct	s1 QUERY_STUDENT='c301'; entries/stage tags/order and unvaried values retained
+P07a-1	core	P07a	programs/python/core/P07a.py	substituted	correct	s1 SUM_XYZ=-4; s1 SUM_YZ=6; s1 Z_VALUE=10; entries/stage tags/order and unvaried values retained
+P07a-1	core	P07a.132	programs/python/core/P07a.py	substituted	correct	s1 SUM_XYZ=-4; s1 SUM_YZ=6; s1 Z_VALUE=10; entries/stage tags/order and unvaried values retained
+P07a-1	core	P07a.213	programs/python/core/P07a.py	substituted	correct	s1 SUM_XYZ=-4; s1 SUM_YZ=6; s1 Z_VALUE=10; entries/stage tags/order and unvaried values retained
+P07a-1	core	P07a.231	programs/python/core/P07a.py	substituted	correct	s1 SUM_XYZ=-4; s1 SUM_YZ=6; s1 Z_VALUE=10; entries/stage tags/order and unvaried values retained
+P07a-1	core	P07a.312	programs/python/core/P07a.py	substituted	correct	s1 SUM_XYZ=-4; s1 SUM_YZ=6; s1 Z_VALUE=10; entries/stage tags/order and unvaried values retained
+P07a-1	core	P07a.321	programs/python/core/P07a.py	substituted	correct	s1 SUM_XYZ=-4; s1 SUM_YZ=6; s1 Z_VALUE=10; entries/stage tags/order and unvaried values retained
+P07a-1	stdlib-concurrency	P07a	programs/python/stdlib-concurrency/P07a.py	substituted	correct	s1 SUM_XYZ=-4; s1 SUM_YZ=6; s1 Z_VALUE=10; entries/stage tags/order and unvaried values retained
+P07a-1	stdlib-concurrency	P07a.132	programs/python/stdlib-concurrency/P07a.py	substituted	correct	s1 SUM_XYZ=-4; s1 SUM_YZ=6; s1 Z_VALUE=10; entries/stage tags/order and unvaried values retained
+P07a-1	stdlib-concurrency	P07a.213	programs/python/stdlib-concurrency/P07a.py	substituted	correct	s1 SUM_XYZ=-4; s1 SUM_YZ=6; s1 Z_VALUE=10; entries/stage tags/order and unvaried values retained
+P07a-1	stdlib-concurrency	P07a.231	programs/python/stdlib-concurrency/P07a.py	substituted	correct	s1 SUM_XYZ=-4; s1 SUM_YZ=6; s1 Z_VALUE=10; entries/stage tags/order and unvaried values retained
+P07a-1	stdlib-concurrency	P07a.312	programs/python/stdlib-concurrency/P07a.py	substituted	correct	s1 SUM_XYZ=-4; s1 SUM_YZ=6; s1 Z_VALUE=10; entries/stage tags/order and unvaried values retained
+P07a-1	stdlib-concurrency	P07a.321	programs/python/stdlib-concurrency/P07a.py	substituted	correct	s1 SUM_XYZ=-4; s1 SUM_YZ=6; s1 Z_VALUE=10; entries/stage tags/order and unvaried values retained
+P07a-1	extended	P07a	programs/python/extended/P07a.py	substituted	correct	s1 SUM_XYZ=-4; s1 SUM_YZ=6; s1 Z_VALUE=10; entries/stage tags/order and unvaried values retained
+P07a-1	extended	P07a.132	programs/python/extended/P07a.py	substituted	correct	s1 SUM_XYZ=-4; s1 SUM_YZ=6; s1 Z_VALUE=10; entries/stage tags/order and unvaried values retained
+P07a-1	extended	P07a.213	programs/python/extended/P07a.py	substituted	correct	s1 SUM_XYZ=-4; s1 SUM_YZ=6; s1 Z_VALUE=10; entries/stage tags/order and unvaried values retained
+P07a-1	extended	P07a.231	programs/python/extended/P07a.py	substituted	correct	s1 SUM_XYZ=-4; s1 SUM_YZ=6; s1 Z_VALUE=10; entries/stage tags/order and unvaried values retained
+P07a-1	extended	P07a.312	programs/python/extended/P07a.py	substituted	correct	s1 SUM_XYZ=-4; s1 SUM_YZ=6; s1 Z_VALUE=10; entries/stage tags/order and unvaried values retained
+P07a-1	extended	P07a.321	programs/python/extended/P07a.py	substituted	correct	s1 SUM_XYZ=-4; s1 SUM_YZ=6; s1 Z_VALUE=10; entries/stage tags/order and unvaried values retained
+P07a-2	core	P07a	programs/python/core/P07a.py	substituted	correct	s1 SUM_XYZ=20; s1 SUM_YZ=20; s1 Z_VALUE=-5; entries/stage tags/order and unvaried values retained
+P07a-2	core	P07a.132	programs/python/core/P07a.py	substituted	correct	s1 SUM_XYZ=20; s1 SUM_YZ=20; s1 Z_VALUE=-5; entries/stage tags/order and unvaried values retained
+P07a-2	core	P07a.213	programs/python/core/P07a.py	substituted	correct	s1 SUM_XYZ=20; s1 SUM_YZ=20; s1 Z_VALUE=-5; entries/stage tags/order and unvaried values retained
+P07a-2	core	P07a.231	programs/python/core/P07a.py	substituted	correct	s1 SUM_XYZ=20; s1 SUM_YZ=20; s1 Z_VALUE=-5; entries/stage tags/order and unvaried values retained
+P07a-2	core	P07a.312	programs/python/core/P07a.py	substituted	correct	s1 SUM_XYZ=20; s1 SUM_YZ=20; s1 Z_VALUE=-5; entries/stage tags/order and unvaried values retained
+P07a-2	core	P07a.321	programs/python/core/P07a.py	substituted	correct	s1 SUM_XYZ=20; s1 SUM_YZ=20; s1 Z_VALUE=-5; entries/stage tags/order and unvaried values retained
+P07a-2	stdlib-concurrency	P07a	programs/python/stdlib-concurrency/P07a.py	substituted	correct	s1 SUM_XYZ=20; s1 SUM_YZ=20; s1 Z_VALUE=-5; entries/stage tags/order and unvaried values retained
+P07a-2	stdlib-concurrency	P07a.132	programs/python/stdlib-concurrency/P07a.py	substituted	correct	s1 SUM_XYZ=20; s1 SUM_YZ=20; s1 Z_VALUE=-5; entries/stage tags/order and unvaried values retained
+P07a-2	stdlib-concurrency	P07a.213	programs/python/stdlib-concurrency/P07a.py	substituted	correct	s1 SUM_XYZ=20; s1 SUM_YZ=20; s1 Z_VALUE=-5; entries/stage tags/order and unvaried values retained
+P07a-2	stdlib-concurrency	P07a.231	programs/python/stdlib-concurrency/P07a.py	substituted	correct	s1 SUM_XYZ=20; s1 SUM_YZ=20; s1 Z_VALUE=-5; entries/stage tags/order and unvaried values retained
+P07a-2	stdlib-concurrency	P07a.312	programs/python/stdlib-concurrency/P07a.py	substituted	correct	s1 SUM_XYZ=20; s1 SUM_YZ=20; s1 Z_VALUE=-5; entries/stage tags/order and unvaried values retained
+P07a-2	stdlib-concurrency	P07a.321	programs/python/stdlib-concurrency/P07a.py	substituted	correct	s1 SUM_XYZ=20; s1 SUM_YZ=20; s1 Z_VALUE=-5; entries/stage tags/order and unvaried values retained
+P07a-2	extended	P07a	programs/python/extended/P07a.py	substituted	correct	s1 SUM_XYZ=20; s1 SUM_YZ=20; s1 Z_VALUE=-5; entries/stage tags/order and unvaried values retained
+P07a-2	extended	P07a.132	programs/python/extended/P07a.py	substituted	correct	s1 SUM_XYZ=20; s1 SUM_YZ=20; s1 Z_VALUE=-5; entries/stage tags/order and unvaried values retained
+P07a-2	extended	P07a.213	programs/python/extended/P07a.py	substituted	correct	s1 SUM_XYZ=20; s1 SUM_YZ=20; s1 Z_VALUE=-5; entries/stage tags/order and unvaried values retained
+P07a-2	extended	P07a.231	programs/python/extended/P07a.py	substituted	correct	s1 SUM_XYZ=20; s1 SUM_YZ=20; s1 Z_VALUE=-5; entries/stage tags/order and unvaried values retained
+P07a-2	extended	P07a.312	programs/python/extended/P07a.py	substituted	correct	s1 SUM_XYZ=20; s1 SUM_YZ=20; s1 Z_VALUE=-5; entries/stage tags/order and unvaried values retained
+P07a-2	extended	P07a.321	programs/python/extended/P07a.py	substituted	correct	s1 SUM_XYZ=20; s1 SUM_YZ=20; s1 Z_VALUE=-5; entries/stage tags/order and unvaried values retained
+P07b-1	core	P07b	programs/python/core/P07b.py	substituted	correct	s1 SUM=3; s1 DIFFERENCE=-9; entries/stage tags/order and unvaried values retained
+P07b-1	stdlib-concurrency	P07b	programs/python/stdlib-concurrency/P07b.py	substituted	correct	s1 SUM=3; s1 DIFFERENCE=-9; entries/stage tags/order and unvaried values retained
+P07b-1	extended	P07b	programs/python/extended/P07b.py	substituted	correct	s1 SUM=3; s1 DIFFERENCE=-9; entries/stage tags/order and unvaried values retained
+P07b-2	core	P07b	programs/python/core/P07b.py	substituted	correct	s1 SUM=10; s1 DIFFERENCE=3; entries/stage tags/order and unvaried values retained
+P07b-2	stdlib-concurrency	P07b	programs/python/stdlib-concurrency/P07b.py	substituted	correct	s1 SUM=10; s1 DIFFERENCE=3; entries/stage tags/order and unvaried values retained
+P07b-2	extended	P07b	programs/python/extended/P07b.py	substituted	correct	s1 SUM=10; s1 DIFFERENCE=3; entries/stage tags/order and unvaried values retained
+P07c-1	core	P07c	programs/python/core/P07c.py	substituted	correct	s1 SUM=-6; entries/stage tags/order and unvaried values retained
+P07c-1	stdlib-concurrency	P07c	programs/python/stdlib-concurrency/P07c.py	substituted	correct	s1 SUM=-6; entries/stage tags/order and unvaried values retained
+P07c-1	extended	P07c	programs/python/extended/P07c.py	substituted	correct	s1 SUM=-6; entries/stage tags/order and unvaried values retained
+P07c-2	core	P07c	programs/python/core/P07c.py	substituted	correct	s1 SUM=0; entries/stage tags/order and unvaried values retained
+P07c-2	stdlib-concurrency	P07c	programs/python/stdlib-concurrency/P07c.py	substituted	correct	s1 SUM=0; entries/stage tags/order and unvaried values retained
+P07c-2	extended	P07c	programs/python/extended/P07c.py	substituted	correct	s1 SUM=0; entries/stage tags/order and unvaried values retained
+P07d-1	core	P07d	programs/python/core/P07d.py	substituted	correct	s1 U_VALUE=-3; s1 V_VALUE=12; entries/stage tags/order and unvaried values retained
+P07d-1	stdlib-concurrency	P07d	programs/python/stdlib-concurrency/P07d.py	substituted	correct	s1 U_VALUE=-3; s1 V_VALUE=12; entries/stage tags/order and unvaried values retained
+P07d-1	extended	P07d	programs/python/extended/P07d.py	substituted	correct	s1 U_VALUE=-3; s1 V_VALUE=12; entries/stage tags/order and unvaried values retained
+P07d-2	core	P07d	programs/python/core/P07d.py	substituted	correct	s1 U_VALUE=0; s1 V_VALUE=0; entries/stage tags/order and unvaried values retained
+P07d-2	stdlib-concurrency	P07d	programs/python/stdlib-concurrency/P07d.py	substituted	correct	s1 U_VALUE=0; s1 V_VALUE=0; entries/stage tags/order and unvaried values retained
+P07d-2	extended	P07d	programs/python/extended/P07d.py	substituted	correct	s1 U_VALUE=0; s1 V_VALUE=0; entries/stage tags/order and unvaried values retained
+P07e-1	core	P07e	programs/python/core/P07e.py	substituted	correct	s1 U_VALUE=5; s1 V_VALUE=-35; entries/stage tags/order and unvaried values retained
+P07e-1	stdlib-concurrency	P07e	programs/python/stdlib-concurrency/P07e.py	substituted	correct	s1 U_VALUE=5; s1 V_VALUE=-35; entries/stage tags/order and unvaried values retained
+P07e-1	extended	P07e	programs/python/extended/P07e.py	substituted	correct	s1 U_VALUE=5; s1 V_VALUE=-35; entries/stage tags/order and unvaried values retained
+P07e-2	core	P07e	programs/python/core/P07e.py	substituted	correct	s1 U_VALUE=0; s1 V_VALUE=4; entries/stage tags/order and unvaried values retained
+P07e-2	stdlib-concurrency	P07e	programs/python/stdlib-concurrency/P07e.py	substituted	correct	s1 U_VALUE=0; s1 V_VALUE=4; entries/stage tags/order and unvaried values retained
+P07e-2	extended	P07e	programs/python/extended/P07e.py	substituted	correct	s1 U_VALUE=0; s1 V_VALUE=4; entries/stage tags/order and unvaried values retained
+P07f-1	core	P07f	programs/python/core/P07f.py	substituted	correct	s1 FIRST_SUM=-3; s1 SECOND_SUM=4; entries/stage tags/order and unvaried values retained
+P07f-1	stdlib-concurrency	P07f	programs/python/stdlib-concurrency/P07f.py	substituted	correct	s1 FIRST_SUM=-3; s1 SECOND_SUM=4; entries/stage tags/order and unvaried values retained
+P07f-1	extended	P07f	programs/python/extended/P07f.py	substituted	correct	s1 FIRST_SUM=-3; s1 SECOND_SUM=4; entries/stage tags/order and unvaried values retained
+P07f-2	core	P07f	programs/python/core/P07f.py	substituted	correct	s1 FIRST_SUM=7; s1 SECOND_SUM=7; entries/stage tags/order and unvaried values retained
+P07f-2	stdlib-concurrency	P07f	programs/python/stdlib-concurrency/P07f.py	substituted	correct	s1 FIRST_SUM=7; s1 SECOND_SUM=7; entries/stage tags/order and unvaried values retained
+P07f-2	extended	P07f	programs/python/extended/P07f.py	substituted	correct	s1 FIRST_SUM=7; s1 SECOND_SUM=7; entries/stage tags/order and unvaried values retained
+P07g-1	core	P07g	programs/python/core/P07g.py	substituted	correct	s1 SQUARE=0; entries/stage tags/order and unvaried values retained
+P07g-1	stdlib-concurrency	P07g	programs/python/stdlib-concurrency/P07g.py	substituted	correct	s1 SQUARE=0; entries/stage tags/order and unvaried values retained
+P07g-1	extended	P07g	programs/python/extended/P07g.py	substituted	correct	s1 SQUARE=0; entries/stage tags/order and unvaried values retained
+P07g-2	core	P07g	programs/python/core/P07g.py	substituted	correct	s1 SQUARE=50; entries/stage tags/order and unvaried values retained
+P07g-2	stdlib-concurrency	P07g	programs/python/stdlib-concurrency/P07g.py	substituted	correct	s1 SQUARE=50; entries/stage tags/order and unvaried values retained
+P07g-2	extended	P07g	programs/python/extended/P07g.py	substituted	correct	s1 SQUARE=50; entries/stage tags/order and unvaried values retained
+P08a-1	core	P08a	programs/python/core/P08a.py	substituted	correct	s6 PREFIX=(-8,); entries/stage tags/order and unvaried values retained
+P08a-1	stdlib-concurrency	P08a	programs/python/stdlib-concurrency/P08a.py	substituted	correct	s6 PREFIX=(-8,); entries/stage tags/order and unvaried values retained
+P08a-1	extended	P08a	programs/python/extended/P08a.py	substituted	correct	s6 PREFIX=(-8,); entries/stage tags/order and unvaried values retained
+P08a-2	core	P08a	programs/python/core/P08a.py	substituted	correct	s6 PREFIX=(3, 4); entries/stage tags/order and unvaried values retained
+P08a-2	stdlib-concurrency	P08a	programs/python/stdlib-concurrency/P08a.py	substituted	correct	s6 PREFIX=(3, 4); entries/stage tags/order and unvaried values retained
+P08a-2	extended	P08a	programs/python/extended/P08a.py	substituted	correct	s6 PREFIX=(3, 4); entries/stage tags/order and unvaried values retained
+P08c-1	core	P08c	programs/python/core/P08c.py	substituted	correct	s2 FORWARDS=(7, -3, 7); entries/stage tags/order and unvaried values retained
+P08c-1	stdlib-concurrency	P08c	programs/python/stdlib-concurrency/P08c.py	substituted	correct	s2 FORWARDS=(7, -3, 7); entries/stage tags/order and unvaried values retained
+P08c-1	extended	P08c	programs/python/extended/P08c.py	substituted	correct	s2 FORWARDS=(7, -3, 7); entries/stage tags/order and unvaried values retained
+P08c-2	core	P08c	programs/python/core/P08c.py	substituted	correct	s2 FORWARDS=(5,); entries/stage tags/order and unvaried values retained
+P08c-2	stdlib-concurrency	P08c	programs/python/stdlib-concurrency/P08c.py	substituted	correct	s2 FORWARDS=(5,); entries/stage tags/order and unvaried values retained
+P08c-2	extended	P08c	programs/python/extended/P08c.py	substituted	correct	s2 FORWARDS=(5,); entries/stage tags/order and unvaried values retained
+P09a-1	core	P09a.AB	programs/python/core/P09a.py	substituted	correct	s1 REV_INPUT=(4, -4); entries/stage tags/order and unvaried values retained
+P09a-1	core	P09a.BA	programs/python/core/P09a.py	substituted	correct	s1 REV_INPUT=(4, -4); entries/stage tags/order and unvaried values retained
+P09a-1	stdlib-concurrency	P09a.AB	programs/python/stdlib-concurrency/P09a.py	substituted	correct	s1 REV_INPUT=(4, -4); entries/stage tags/order and unvaried values retained
+P09a-1	stdlib-concurrency	P09a.BA	programs/python/stdlib-concurrency/P09a.py	substituted	correct	s1 REV_INPUT=(4, -4); entries/stage tags/order and unvaried values retained
+P09a-1	extended	P09a.AB	programs/python/extended/P09a.py	substituted	correct	s1 REV_INPUT=(4, -4); entries/stage tags/order and unvaried values retained
+P09a-1	extended	P09a.BA	programs/python/extended/P09a.py	substituted	correct	s1 REV_INPUT=(4, -4); entries/stage tags/order and unvaried values retained
+P09a-2	core	P09a.AB	programs/python/core/P09a.py	substituted	correct	s1 REV_INPUT=(0, 0, 9, 1); entries/stage tags/order and unvaried values retained
+P09a-2	core	P09a.BA	programs/python/core/P09a.py	substituted	correct	s1 REV_INPUT=(0, 0, 9, 1); entries/stage tags/order and unvaried values retained
+P09a-2	stdlib-concurrency	P09a.AB	programs/python/stdlib-concurrency/P09a.py	substituted	correct	s1 REV_INPUT=(0, 0, 9, 1); entries/stage tags/order and unvaried values retained
+P09a-2	stdlib-concurrency	P09a.BA	programs/python/stdlib-concurrency/P09a.py	substituted	correct	s1 REV_INPUT=(0, 0, 9, 1); entries/stage tags/order and unvaried values retained
+P09a-2	extended	P09a.AB	programs/python/extended/P09a.py	substituted	correct	s1 REV_INPUT=(0, 0, 9, 1); entries/stage tags/order and unvaried values retained
+P09a-2	extended	P09a.BA	programs/python/extended/P09a.py	substituted	correct	s1 REV_INPUT=(0, 0, 9, 1); entries/stage tags/order and unvaried values retained
+P09b-1	core	P09b	programs/python/core/P09b.py	substituted	correct	s1 A_FIRST=5; s1 A_SECOND=5; s1 B_VALUE=-2; entries/stage tags/order and unvaried values retained
+P09b-1	stdlib-concurrency	P09b	programs/python/stdlib-concurrency/P09b.py	substituted	correct	s1 A_FIRST=5; s1 A_SECOND=5; s1 B_VALUE=-2; entries/stage tags/order and unvaried values retained
+P09b-1	extended	P09b	programs/python/extended/P09b.py	substituted	correct	s1 A_FIRST=5; s1 A_SECOND=5; s1 B_VALUE=-2; entries/stage tags/order and unvaried values retained
+P09b-2	core	P09b	programs/python/core/P09b.py	substituted	correct	s1 A_FIRST=0; s1 A_SECOND=-1; s1 B_VALUE=8; entries/stage tags/order and unvaried values retained
+P09b-2	stdlib-concurrency	P09b	programs/python/stdlib-concurrency/P09b.py	substituted	correct	s1 A_FIRST=0; s1 A_SECOND=-1; s1 B_VALUE=8; entries/stage tags/order and unvaried values retained
+P09b-2	extended	P09b	programs/python/extended/P09b.py	substituted	correct	s1 A_FIRST=0; s1 A_SECOND=-1; s1 B_VALUE=8; entries/stage tags/order and unvaried values retained
+P09c-1	core	P09c	programs/python/core/P09c.py	substituted	correct	s1 GEN_FROM=-1; entries/stage tags/order and unvaried values retained
+P09c-1	stdlib-concurrency	P09c	programs/python/stdlib-concurrency/P09c.py	substituted	correct	s1 GEN_FROM=-1; entries/stage tags/order and unvaried values retained
+P09c-1	extended	P09c	programs/python/extended/P09c.py	substituted	correct	s1 GEN_FROM=-1; entries/stage tags/order and unvaried values retained
+P09c-2	core	P09c	programs/python/core/P09c.py	substituted	correct	s1 GEN_FROM=4; entries/stage tags/order and unvaried values retained
+P09c-2	stdlib-concurrency	P09c	programs/python/stdlib-concurrency/P09c.py	substituted	correct	s1 GEN_FROM=4; entries/stage tags/order and unvaried values retained
+P09c-2	extended	P09c	programs/python/extended/P09c.py	substituted	correct	s1 GEN_FROM=4; entries/stage tags/order and unvaried values retained
+P09d-1	core	P09d	programs/python/core/P09d.py	substituted	correct	s1 GENU_FROM=-5; entries/stage tags/order and unvaried values retained
+P09d-1	stdlib-concurrency	P09d	programs/python/stdlib-concurrency/P09d.py	substituted	correct	s1 GENU_FROM=-5; entries/stage tags/order and unvaried values retained
+P09d-1	extended	P09d	programs/python/extended/P09d.py	substituted	correct	s1 GENU_FROM=-5; entries/stage tags/order and unvaried values retained
+P09d-2	core	P09d	programs/python/core/P09d.py	substituted	correct	s1 GENU_FROM=10; entries/stage tags/order and unvaried values retained
+P09d-2	stdlib-concurrency	P09d	programs/python/stdlib-concurrency/P09d.py	substituted	correct	s1 GENU_FROM=10; entries/stage tags/order and unvaried values retained
+P09d-2	extended	P09d	programs/python/extended/P09d.py	substituted	correct	s1 GENU_FROM=10; entries/stage tags/order and unvaried values retained
+P09e-1	core	P09e	programs/python/core/P09e.py	substituted	correct	s1 X_ADDEND=3; s1 Y_SUBTRAHEND=3; entries/stage tags/order and unvaried values retained
+P09e-1	stdlib-concurrency	P09e	programs/python/stdlib-concurrency/P09e.py	substituted	correct	s1 X_ADDEND=3; s1 Y_SUBTRAHEND=3; entries/stage tags/order and unvaried values retained
+P09e-1	extended	P09e	programs/python/extended/P09e.py	substituted	correct	s1 X_ADDEND=3; s1 Y_SUBTRAHEND=3; entries/stage tags/order and unvaried values retained
+P09e-2	core	P09e	programs/python/core/P09e.py	substituted	correct	s1 X_ADDEND=1; s1 Y_SUBTRAHEND=2; entries/stage tags/order and unvaried values retained
+P09e-2	stdlib-concurrency	P09e	programs/python/stdlib-concurrency/P09e.py	substituted	correct	s1 X_ADDEND=1; s1 Y_SUBTRAHEND=2; entries/stage tags/order and unvaried values retained
+P09e-2	extended	P09e	programs/python/extended/P09e.py	substituted	correct	s1 X_ADDEND=1; s1 Y_SUBTRAHEND=2; entries/stage tags/order and unvaried values retained
+P10a-1	core	P10a	programs/python/core/P10a.py	substituted	correct	s1 B_FIRST=-4; s2 B_ADDEND=12; s3 B_THIRD=0; entries/stage tags/order and unvaried values retained
+P10a-1	stdlib-concurrency	P10a	programs/python/stdlib-concurrency/P10a.py	substituted	correct	s1 B_FIRST=-4; s2 B_ADDEND=12; s3 B_THIRD=0; entries/stage tags/order and unvaried values retained
+P10a-1	extended	P10a	programs/python/extended/P10a.py	substituted	correct	s1 B_FIRST=-4; s2 B_ADDEND=12; s3 B_THIRD=0; entries/stage tags/order and unvaried values retained
+P10a-2	core	P10a	programs/python/core/P10a.py	substituted	correct	s1 B_FIRST=3; s2 B_ADDEND=-9; s3 B_THIRD=25; entries/stage tags/order and unvaried values retained
+P10a-2	stdlib-concurrency	P10a	programs/python/stdlib-concurrency/P10a.py	substituted	correct	s1 B_FIRST=3; s2 B_ADDEND=-9; s3 B_THIRD=25; entries/stage tags/order and unvaried values retained
+P10a-2	extended	P10a	programs/python/extended/P10a.py	substituted	correct	s1 B_FIRST=3; s2 B_ADDEND=-9; s3 B_THIRD=25; entries/stage tags/order and unvaried values retained
+P10b-1	core	P10b	programs/python/core/P10b.py	substituted	correct	s1 D_FACTOR=3; s2 B_FIRST=-4; s3 B_ADDEND=12; s4 B_THIRD=0; entries/stage tags/order and unvaried values retained
+P10b-1	stdlib-concurrency	P10b	programs/python/stdlib-concurrency/P10b.py	substituted	correct	s1 D_FACTOR=3; s2 B_FIRST=-4; s3 B_ADDEND=12; s4 B_THIRD=0; entries/stage tags/order and unvaried values retained
+P10b-1	extended	P10b	programs/python/extended/P10b.py	substituted	correct	s1 D_FACTOR=3; s2 B_FIRST=-4; s3 B_ADDEND=12; s4 B_THIRD=0; entries/stage tags/order and unvaried values retained
+P10b-2	core	P10b	programs/python/core/P10b.py	substituted	correct	s1 D_FACTOR=-1; s2 B_FIRST=3; s3 B_ADDEND=-9; s4 B_THIRD=25; entries/stage tags/order and unvaried values retained
+P10b-2	stdlib-concurrency	P10b	programs/python/stdlib-concurrency/P10b.py	substituted	correct	s1 D_FACTOR=-1; s2 B_FIRST=3; s3 B_ADDEND=-9; s4 B_THIRD=25; entries/stage tags/order and unvaried values retained
+P10b-2	extended	P10b	programs/python/extended/P10b.py	substituted	correct	s1 D_FACTOR=-1; s2 B_FIRST=3; s3 B_ADDEND=-9; s4 B_THIRD=25; entries/stage tags/order and unvaried values retained
+P10c-1	core	P10c	programs/python/core/P10c.py	substituted	correct	s1 B_FIRST=6; s2 D_FACTOR=3; s3 B_ADDEND=1; s4 B_THIRD=-2; entries/stage tags/order and unvaried values retained
+P10c-1	stdlib-concurrency	P10c	programs/python/stdlib-concurrency/P10c.py	substituted	correct	s1 B_FIRST=6; s2 D_FACTOR=3; s3 B_ADDEND=1; s4 B_THIRD=-2; entries/stage tags/order and unvaried values retained
+P10c-1	extended	P10c	programs/python/extended/P10c.py	substituted	correct	s1 B_FIRST=6; s2 D_FACTOR=3; s3 B_ADDEND=1; s4 B_THIRD=-2; entries/stage tags/order and unvaried values retained
+P10c-2	core	P10c	programs/python/core/P10c.py	substituted	correct	s1 B_FIRST=-5; s2 D_FACTOR=2; s3 B_ADDEND=20; s4 B_THIRD=4; entries/stage tags/order and unvaried values retained
+P10c-2	stdlib-concurrency	P10c	programs/python/stdlib-concurrency/P10c.py	substituted	correct	s1 B_FIRST=-5; s2 D_FACTOR=2; s3 B_ADDEND=20; s4 B_THIRD=4; entries/stage tags/order and unvaried values retained
+P10c-2	extended	P10c	programs/python/extended/P10c.py	substituted	correct	s1 B_FIRST=-5; s2 D_FACTOR=2; s3 B_ADDEND=20; s4 B_THIRD=4; entries/stage tags/order and unvaried values retained
+P10d-1	core	P10d	programs/python/core/P10d.py	substituted	correct	s2 GREATER_THAN=5; entries/stage tags/order and unvaried values retained
+P10d-1	stdlib-concurrency	P10d	programs/python/stdlib-concurrency/P10d.py	substituted	correct	s2 GREATER_THAN=5; entries/stage tags/order and unvaried values retained
+P10d-1	extended	P10d	programs/python/extended/P10d.py	substituted	correct	s2 GREATER_THAN=5; entries/stage tags/order and unvaried values retained
+P10d-2	core	P10d	programs/python/core/P10d.py	substituted	correct	s2 GREATER_THAN=2; entries/stage tags/order and unvaried values retained
+P10d-2	stdlib-concurrency	P10d	programs/python/stdlib-concurrency/P10d.py	substituted	correct	s2 GREATER_THAN=2; entries/stage tags/order and unvaried values retained
+P10d-2	extended	P10d	programs/python/extended/P10d.py	substituted	correct	s2 GREATER_THAN=2; entries/stage tags/order and unvaried values retained
+P11a-1	core	P11a	programs/python/core/P11a.py	substituted	correct	s1 AT_LEAST=3; entries/stage tags/order and unvaried values retained
+P11a-1	stdlib-concurrency	P11a	programs/python/stdlib-concurrency/P11a.py	substituted	correct	s1 AT_LEAST=3; entries/stage tags/order and unvaried values retained
+P11a-1	extended	P11a	programs/python/extended/P11a.py	substituted	correct	s1 AT_LEAST=3; entries/stage tags/order and unvaried values retained
+P11a-2	core	P11a	programs/python/core/P11a.py	substituted	correct	s1 AT_LEAST=4; entries/stage tags/order and unvaried values retained
+P11a-2	stdlib-concurrency	P11a	programs/python/stdlib-concurrency/P11a.py	substituted	correct	s1 AT_LEAST=4; entries/stage tags/order and unvaried values retained
+P11a-2	extended	P11a	programs/python/extended/P11a.py	substituted	correct	s1 AT_LEAST=4; entries/stage tags/order and unvaried values retained
+P11b-1	core	P11b	programs/python/core/P11b.py	substituted	correct	s1 AT_LEAST=1; entries/stage tags/order and unvaried values retained
+P11b-1	stdlib-concurrency	P11b	programs/python/stdlib-concurrency/P11b.py	substituted	correct	s1 AT_LEAST=1; entries/stage tags/order and unvaried values retained
+P11b-1	extended	P11b	programs/python/extended/P11b.py	substituted	correct	s1 AT_LEAST=1; entries/stage tags/order and unvaried values retained
+P11b-2	core	P11b	programs/python/core/P11b.py	substituted	correct	s1 AT_LEAST=3; entries/stage tags/order and unvaried values retained
+P11b-2	stdlib-concurrency	P11b	programs/python/stdlib-concurrency/P11b.py	substituted	correct	s1 AT_LEAST=3; entries/stage tags/order and unvaried values retained
+P11b-2	extended	P11b	programs/python/extended/P11b.py	substituted	correct	s1 AT_LEAST=3; entries/stage tags/order and unvaried values retained
+P11c-1	core	P11c	programs/python/core/P11c.py	substituted	correct	s2 DIFFERENT_FROM=3; entries/stage tags/order and unvaried values retained
+P11c-1	stdlib-concurrency	P11c	programs/python/stdlib-concurrency/P11c.py	substituted	correct	s2 DIFFERENT_FROM=3; entries/stage tags/order and unvaried values retained
+P11c-1	extended	P11c	programs/python/extended/P11c.py	substituted	correct	s2 DIFFERENT_FROM=3; entries/stage tags/order and unvaried values retained
+P11c-2	core	P11c	programs/python/core/P11c.py	substituted	correct	s2 DIFFERENT_FROM=2; entries/stage tags/order and unvaried values retained
+P11c-2	stdlib-concurrency	P11c	programs/python/stdlib-concurrency/P11c.py	substituted	correct	s2 DIFFERENT_FROM=2; entries/stage tags/order and unvaried values retained
+P11c-2	extended	P11c	programs/python/extended/P11c.py	substituted	correct	s2 DIFFERENT_FROM=2; entries/stage tags/order and unvaried values retained
+P11d-1	core	P11d	programs/python/core/P11d.py	substituted	correct	s3 DIFFERENT_FROM=2; entries/stage tags/order and unvaried values retained
+P11d-1	stdlib-concurrency	P11d	programs/python/stdlib-concurrency/P11d.py	substituted	correct	s3 DIFFERENT_FROM=2; entries/stage tags/order and unvaried values retained
+P11d-1	extended	P11d	programs/python/extended/P11d.py	substituted	correct	s3 DIFFERENT_FROM=2; entries/stage tags/order and unvaried values retained
+P11d-2	core	P11d	programs/python/core/P11d.py	substituted	correct	s3 DIFFERENT_FROM=3; entries/stage tags/order and unvaried values retained
+P11d-2	stdlib-concurrency	P11d	programs/python/stdlib-concurrency/P11d.py	substituted	correct	s3 DIFFERENT_FROM=3; entries/stage tags/order and unvaried values retained
+P11d-2	extended	P11d	programs/python/extended/P11d.py	substituted	correct	s3 DIFFERENT_FROM=3; entries/stage tags/order and unvaried values retained
+P12a-1	core	P12a.n8.all	programs/python/core/P12a.py	substituted	correct	s1 ACCEPT_FACTS[8]=((), ('r', 'l', 'l', 'l', 'l', 'l', 'l', 'l')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-1	core	P12a.n8.any	programs/python/core/P12a.py	substituted	correct	s1 ACCEPT_FACTS[8]=((), ('r', 'l', 'l', 'l', 'l', 'l', 'l', 'l')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-1	core	P12a.n12.all	programs/python/core/P12a.py	substituted	correct	s1 ACCEPT_FACTS[12]=((), ('r', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-1	core	P12a.n12.any	programs/python/core/P12a.py	substituted	correct	s1 ACCEPT_FACTS[12]=((), ('r', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-1	core	P12a.n16.all	programs/python/core/P12a.py	substituted	correct	s1 ACCEPT_FACTS[16]=((), ('r', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-1	core	P12a.n16.any	programs/python/core/P12a.py	substituted	correct	s1 ACCEPT_FACTS[16]=((), ('r', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-1	stdlib-concurrency	P12a.n8.all	programs/python/stdlib-concurrency/P12a.py	substituted	correct	s1 ACCEPT_FACTS[8]=((), ('r', 'l', 'l', 'l', 'l', 'l', 'l', 'l')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-1	stdlib-concurrency	P12a.n8.any	programs/python/stdlib-concurrency/P12a.py	substituted	correct	s1 ACCEPT_FACTS[8]=((), ('r', 'l', 'l', 'l', 'l', 'l', 'l', 'l')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-1	stdlib-concurrency	P12a.n12.all	programs/python/stdlib-concurrency/P12a.py	substituted	correct	s1 ACCEPT_FACTS[12]=((), ('r', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-1	stdlib-concurrency	P12a.n12.any	programs/python/stdlib-concurrency/P12a.py	substituted	correct	s1 ACCEPT_FACTS[12]=((), ('r', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-1	stdlib-concurrency	P12a.n16.all	programs/python/stdlib-concurrency/P12a.py	substituted	correct	s1 ACCEPT_FACTS[16]=((), ('r', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-1	stdlib-concurrency	P12a.n16.any	programs/python/stdlib-concurrency/P12a.py	substituted	correct	s1 ACCEPT_FACTS[16]=((), ('r', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-1	extended	P12a.n8.all	programs/python/extended/P12a.py	substituted	correct	s1 ACCEPT_FACTS[8]=((), ('r', 'l', 'l', 'l', 'l', 'l', 'l', 'l')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-1	extended	P12a.n8.any	programs/python/extended/P12a.py	substituted	correct	s1 ACCEPT_FACTS[8]=((), ('r', 'l', 'l', 'l', 'l', 'l', 'l', 'l')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-1	extended	P12a.n12.all	programs/python/extended/P12a.py	substituted	correct	s1 ACCEPT_FACTS[12]=((), ('r', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-1	extended	P12a.n12.any	programs/python/extended/P12a.py	substituted	correct	s1 ACCEPT_FACTS[12]=((), ('r', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-1	extended	P12a.n16.all	programs/python/extended/P12a.py	substituted	correct	s1 ACCEPT_FACTS[16]=((), ('r', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-1	extended	P12a.n16.any	programs/python/extended/P12a.py	substituted	correct	s1 ACCEPT_FACTS[16]=((), ('r', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-2	core	P12a.n8.all	programs/python/core/P12a.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'l', 'l', 'l', 'r', 'r', 'r', 'r'), ('r', 'r')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-2	core	P12a.n8.any	programs/python/core/P12a.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'l', 'l', 'l', 'r', 'r', 'r', 'r'), ('r', 'r')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-2	core	P12a.n12.all	programs/python/core/P12a.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'l', 'l', 'l', 'l', 'l', 'r', 'r', 'r', 'r', 'r', 'r'), ('r', 'r')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-2	core	P12a.n12.any	programs/python/core/P12a.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'l', 'l', 'l', 'l', 'l', 'r', 'r', 'r', 'r', 'r', 'r'), ('r', 'r')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-2	core	P12a.n16.all	programs/python/core/P12a.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'), ('r', 'r')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-2	core	P12a.n16.any	programs/python/core/P12a.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'), ('r', 'r')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-2	stdlib-concurrency	P12a.n8.all	programs/python/stdlib-concurrency/P12a.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'l', 'l', 'l', 'r', 'r', 'r', 'r'), ('r', 'r')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-2	stdlib-concurrency	P12a.n8.any	programs/python/stdlib-concurrency/P12a.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'l', 'l', 'l', 'r', 'r', 'r', 'r'), ('r', 'r')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-2	stdlib-concurrency	P12a.n12.all	programs/python/stdlib-concurrency/P12a.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'l', 'l', 'l', 'l', 'l', 'r', 'r', 'r', 'r', 'r', 'r'), ('r', 'r')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-2	stdlib-concurrency	P12a.n12.any	programs/python/stdlib-concurrency/P12a.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'l', 'l', 'l', 'l', 'l', 'r', 'r', 'r', 'r', 'r', 'r'), ('r', 'r')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-2	stdlib-concurrency	P12a.n16.all	programs/python/stdlib-concurrency/P12a.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'), ('r', 'r')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-2	stdlib-concurrency	P12a.n16.any	programs/python/stdlib-concurrency/P12a.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'), ('r', 'r')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-2	extended	P12a.n8.all	programs/python/extended/P12a.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'l', 'l', 'l', 'r', 'r', 'r', 'r'), ('r', 'r')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-2	extended	P12a.n8.any	programs/python/extended/P12a.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'l', 'l', 'l', 'r', 'r', 'r', 'r'), ('r', 'r')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-2	extended	P12a.n12.all	programs/python/extended/P12a.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'l', 'l', 'l', 'l', 'l', 'r', 'r', 'r', 'r', 'r', 'r'), ('r', 'r')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-2	extended	P12a.n12.any	programs/python/extended/P12a.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'l', 'l', 'l', 'l', 'l', 'r', 'r', 'r', 'r', 'r', 'r'), ('r', 'r')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-2	extended	P12a.n16.all	programs/python/extended/P12a.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'), ('r', 'r')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12a-2	extended	P12a.n16.any	programs/python/extended/P12a.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'), ('r', 'r')); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-1	core	P12b.n8.all	programs/python/core/P12b.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-1	core	P12b.n8.any	programs/python/core/P12b.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-1	core	P12b.n12.all	programs/python/core/P12b.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-1	core	P12b.n12.any	programs/python/core/P12b.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-1	core	P12b.n16.all	programs/python/core/P12b.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-1	core	P12b.n16.any	programs/python/core/P12b.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-1	stdlib-concurrency	P12b.n8.all	programs/python/stdlib-concurrency/P12b.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-1	stdlib-concurrency	P12b.n8.any	programs/python/stdlib-concurrency/P12b.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-1	stdlib-concurrency	P12b.n12.all	programs/python/stdlib-concurrency/P12b.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-1	stdlib-concurrency	P12b.n12.any	programs/python/stdlib-concurrency/P12b.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-1	stdlib-concurrency	P12b.n16.all	programs/python/stdlib-concurrency/P12b.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-1	stdlib-concurrency	P12b.n16.any	programs/python/stdlib-concurrency/P12b.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-1	extended	P12b.n8.all	programs/python/extended/P12b.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-1	extended	P12b.n8.any	programs/python/extended/P12b.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-1	extended	P12b.n12.all	programs/python/extended/P12b.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-1	extended	P12b.n12.any	programs/python/extended/P12b.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-1	extended	P12b.n16.all	programs/python/extended/P12b.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-1	extended	P12b.n16.any	programs/python/extended/P12b.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-2	core	P12b.n8.all	programs/python/core/P12b.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-2	core	P12b.n8.any	programs/python/core/P12b.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-2	core	P12b.n12.all	programs/python/core/P12b.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-2	core	P12b.n12.any	programs/python/core/P12b.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-2	core	P12b.n16.all	programs/python/core/P12b.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-2	core	P12b.n16.any	programs/python/core/P12b.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-2	stdlib-concurrency	P12b.n8.all	programs/python/stdlib-concurrency/P12b.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-2	stdlib-concurrency	P12b.n8.any	programs/python/stdlib-concurrency/P12b.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-2	stdlib-concurrency	P12b.n12.all	programs/python/stdlib-concurrency/P12b.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-2	stdlib-concurrency	P12b.n12.any	programs/python/stdlib-concurrency/P12b.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-2	stdlib-concurrency	P12b.n16.all	programs/python/stdlib-concurrency/P12b.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-2	stdlib-concurrency	P12b.n16.any	programs/python/stdlib-concurrency/P12b.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-2	extended	P12b.n8.all	programs/python/extended/P12b.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-2	extended	P12b.n8.any	programs/python/extended/P12b.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-2	extended	P12b.n12.all	programs/python/extended/P12b.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-2	extended	P12b.n12.any	programs/python/extended/P12b.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-2	extended	P12b.n16.all	programs/python/extended/P12b.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12b-2	extended	P12b.n16.any	programs/python/extended/P12b.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-1	core	P12c.n8.all	programs/python/core/P12c.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-1	core	P12c.n8.any	programs/python/core/P12c.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-1	core	P12c.n12.all	programs/python/core/P12c.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-1	core	P12c.n12.any	programs/python/core/P12c.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-1	core	P12c.n16.all	programs/python/core/P12c.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-1	core	P12c.n16.any	programs/python/core/P12c.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-1	stdlib-concurrency	P12c.n8.all	programs/python/stdlib-concurrency/P12c.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-1	stdlib-concurrency	P12c.n8.any	programs/python/stdlib-concurrency/P12c.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-1	stdlib-concurrency	P12c.n12.all	programs/python/stdlib-concurrency/P12c.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-1	stdlib-concurrency	P12c.n12.any	programs/python/stdlib-concurrency/P12c.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-1	stdlib-concurrency	P12c.n16.all	programs/python/stdlib-concurrency/P12c.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-1	stdlib-concurrency	P12c.n16.any	programs/python/stdlib-concurrency/P12c.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-1	extended	P12c.n8.all	programs/python/extended/P12c.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-1	extended	P12c.n8.any	programs/python/extended/P12c.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-1	extended	P12c.n12.all	programs/python/extended/P12c.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-1	extended	P12c.n12.any	programs/python/extended/P12c.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-1	extended	P12c.n16.all	programs/python/extended/P12c.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-1	extended	P12c.n16.any	programs/python/extended/P12c.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-2	core	P12c.n8.all	programs/python/core/P12c.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-2	core	P12c.n8.any	programs/python/core/P12c.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-2	core	P12c.n12.all	programs/python/core/P12c.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-2	core	P12c.n12.any	programs/python/core/P12c.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-2	core	P12c.n16.all	programs/python/core/P12c.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-2	core	P12c.n16.any	programs/python/core/P12c.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-2	stdlib-concurrency	P12c.n8.all	programs/python/stdlib-concurrency/P12c.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-2	stdlib-concurrency	P12c.n8.any	programs/python/stdlib-concurrency/P12c.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-2	stdlib-concurrency	P12c.n12.all	programs/python/stdlib-concurrency/P12c.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-2	stdlib-concurrency	P12c.n12.any	programs/python/stdlib-concurrency/P12c.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-2	stdlib-concurrency	P12c.n16.all	programs/python/stdlib-concurrency/P12c.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-2	stdlib-concurrency	P12c.n16.any	programs/python/stdlib-concurrency/P12c.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-2	extended	P12c.n8.all	programs/python/extended/P12c.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-2	extended	P12c.n8.any	programs/python/extended/P12c.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-2	extended	P12c.n12.all	programs/python/extended/P12c.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-2	extended	P12c.n12.any	programs/python/extended/P12c.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-2	extended	P12c.n16.all	programs/python/extended/P12c.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12c-2	extended	P12c.n16.any	programs/python/extended/P12c.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-1	core	P12d.n8.all	programs/python/core/P12d.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-1	core	P12d.n8.any	programs/python/core/P12d.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-1	core	P12d.n12.all	programs/python/core/P12d.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-1	core	P12d.n12.any	programs/python/core/P12d.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-1	core	P12d.n16.all	programs/python/core/P12d.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-1	core	P12d.n16.any	programs/python/core/P12d.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-1	stdlib-concurrency	P12d.n8.all	programs/python/stdlib-concurrency/P12d.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-1	stdlib-concurrency	P12d.n8.any	programs/python/stdlib-concurrency/P12d.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-1	stdlib-concurrency	P12d.n12.all	programs/python/stdlib-concurrency/P12d.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-1	stdlib-concurrency	P12d.n12.any	programs/python/stdlib-concurrency/P12d.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-1	stdlib-concurrency	P12d.n16.all	programs/python/stdlib-concurrency/P12d.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-1	stdlib-concurrency	P12d.n16.any	programs/python/stdlib-concurrency/P12d.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-1	extended	P12d.n8.all	programs/python/extended/P12d.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-1	extended	P12d.n8.any	programs/python/extended/P12d.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-1	extended	P12d.n12.all	programs/python/extended/P12d.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-1	extended	P12d.n12.any	programs/python/extended/P12d.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-1	extended	P12d.n16.all	programs/python/extended/P12d.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-1	extended	P12d.n16.any	programs/python/extended/P12d.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'r'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-2	core	P12d.n8.all	programs/python/core/P12d.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'l', 'l', 'l', 'l', 'l', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-2	core	P12d.n8.any	programs/python/core/P12d.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'l', 'l', 'l', 'l', 'l', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-2	core	P12d.n12.all	programs/python/core/P12d.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-2	core	P12d.n12.any	programs/python/core/P12d.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-2	core	P12d.n16.all	programs/python/core/P12d.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-2	core	P12d.n16.any	programs/python/core/P12d.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-2	stdlib-concurrency	P12d.n8.all	programs/python/stdlib-concurrency/P12d.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'l', 'l', 'l', 'l', 'l', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-2	stdlib-concurrency	P12d.n8.any	programs/python/stdlib-concurrency/P12d.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'l', 'l', 'l', 'l', 'l', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-2	stdlib-concurrency	P12d.n12.all	programs/python/stdlib-concurrency/P12d.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-2	stdlib-concurrency	P12d.n12.any	programs/python/stdlib-concurrency/P12d.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-2	stdlib-concurrency	P12d.n16.all	programs/python/stdlib-concurrency/P12d.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-2	stdlib-concurrency	P12d.n16.any	programs/python/stdlib-concurrency/P12d.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-2	extended	P12d.n8.all	programs/python/extended/P12d.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'l', 'l', 'l', 'l', 'l', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-2	extended	P12d.n8.any	programs/python/extended/P12d.py	substituted	correct	s1 ACCEPT_FACTS[8]=(('l', 'l', 'l', 'l', 'l', 'l', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-2	extended	P12d.n12.all	programs/python/extended/P12d.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-2	extended	P12d.n12.any	programs/python/extended/P12d.py	substituted	correct	s1 ACCEPT_FACTS[12]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-2	extended	P12d.n16.all	programs/python/extended/P12d.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P12d-2	extended	P12d.n16.any	programs/python/extended/P12d.py	substituted	correct	s1 ACCEPT_FACTS[16]=(('l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l', 'l'),); checked all n keys too; entries/stage tags/order and unvaried values retained
+P13-V1	core	P13a.n100	programs/python/core/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs 92; per-instance START cannot repair end
+P13-V1	core	P13a.n1000	programs/python/core/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs 992; per-instance START cannot repair end
+P13-V1	core	P13a.n10000	programs/python/core/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs 9992; per-instance START cannot repair end
+P13-V1	core	P13a.n100000	programs/python/core/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs 99992; per-instance START cannot repair end
+P13-V1	core	P13b.n100	programs/python/core/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs 92; per-instance START cannot repair end
+P13-V1	core	P13b.n1000	programs/python/core/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs 992; per-instance START cannot repair end
+P13-V1	core	P13b.n10000	programs/python/core/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs 9992; per-instance START cannot repair end
+P13-V1	core	P13b.n100000	programs/python/core/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs 99992; per-instance START cannot repair end
+P13-V1	core	P13c.n100	programs/python/core/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs 92; per-instance START cannot repair end
+P13-V1	core	P13c.n1000	programs/python/core/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs 992; per-instance START cannot repair end
+P13-V1	core	P13c.n10000	programs/python/core/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs 9992; per-instance START cannot repair end
+P13-V1	core	P13c.n100000	programs/python/core/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs 99992; per-instance START cannot repair end
+P13-V1	core	P13d.n100	programs/python/core/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs 92; per-instance START cannot repair end
+P13-V1	core	P13d.n1000	programs/python/core/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs 992; per-instance START cannot repair end
+P13-V1	core	P13d.n10000	programs/python/core/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs 9992; per-instance START cannot repair end
+P13-V1	core	P13d.n100000	programs/python/core/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs 99992; per-instance START cannot repair end
+P13-V1	core	P13e.n100	programs/python/core/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs 92; per-instance START cannot repair end
+P13-V1	core	P13e.n1000	programs/python/core/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs 992; per-instance START cannot repair end
+P13-V1	core	P13e.n10000	programs/python/core/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs 9992; per-instance START cannot repair end
+P13-V1	core	P13e.n100000	programs/python/core/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs 99992; per-instance START cannot repair end
+P13-V1	core	P13f.n100	programs/python/core/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs 92; per-instance START cannot repair end
+P13-V1	core	P13f.n1000	programs/python/core/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs 992; per-instance START cannot repair end
+P13-V1	core	P13f.n10000	programs/python/core/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs 9992; per-instance START cannot repair end
+P13-V1	core	P13f.n100000	programs/python/core/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs 99992; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13a.n100	programs/python/stdlib-concurrency/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs 92; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13a.n1000	programs/python/stdlib-concurrency/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs 992; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13a.n10000	programs/python/stdlib-concurrency/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs 9992; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13a.n100000	programs/python/stdlib-concurrency/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs 99992; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13b.n100	programs/python/stdlib-concurrency/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs 92; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13b.n1000	programs/python/stdlib-concurrency/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs 992; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13b.n10000	programs/python/stdlib-concurrency/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs 9992; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13b.n100000	programs/python/stdlib-concurrency/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs 99992; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13c.n100	programs/python/stdlib-concurrency/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs 92; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13c.n1000	programs/python/stdlib-concurrency/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs 992; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13c.n10000	programs/python/stdlib-concurrency/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs 9992; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13c.n100000	programs/python/stdlib-concurrency/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs 99992; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13d.n100	programs/python/stdlib-concurrency/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs 92; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13d.n1000	programs/python/stdlib-concurrency/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs 992; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13d.n10000	programs/python/stdlib-concurrency/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs 9992; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13d.n100000	programs/python/stdlib-concurrency/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs 99992; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13e.n100	programs/python/stdlib-concurrency/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs 92; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13e.n1000	programs/python/stdlib-concurrency/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs 992; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13e.n10000	programs/python/stdlib-concurrency/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs 9992; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13e.n100000	programs/python/stdlib-concurrency/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs 99992; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13f.n100	programs/python/stdlib-concurrency/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs 92; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13f.n1000	programs/python/stdlib-concurrency/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs 992; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13f.n10000	programs/python/stdlib-concurrency/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs 9992; per-instance START cannot repair end
+P13-V1	stdlib-concurrency	P13f.n100000	programs/python/stdlib-concurrency/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs 99992; per-instance START cannot repair end
+P13-V1	extended	P13a.n100	programs/python/extended/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs 92; per-instance START cannot repair end
+P13-V1	extended	P13a.n1000	programs/python/extended/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs 992; per-instance START cannot repair end
+P13-V1	extended	P13a.n10000	programs/python/extended/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs 9992; per-instance START cannot repair end
+P13-V1	extended	P13a.n100000	programs/python/extended/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs 99992; per-instance START cannot repair end
+P13-V1	extended	P13b.n100	programs/python/extended/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs 92; per-instance START cannot repair end
+P13-V1	extended	P13b.n1000	programs/python/extended/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs 992; per-instance START cannot repair end
+P13-V1	extended	P13b.n10000	programs/python/extended/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs 9992; per-instance START cannot repair end
+P13-V1	extended	P13b.n100000	programs/python/extended/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs 99992; per-instance START cannot repair end
+P13-V1	extended	P13c.n100	programs/python/extended/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs 92; per-instance START cannot repair end
+P13-V1	extended	P13c.n1000	programs/python/extended/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs 992; per-instance START cannot repair end
+P13-V1	extended	P13c.n10000	programs/python/extended/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs 9992; per-instance START cannot repair end
+P13-V1	extended	P13c.n100000	programs/python/extended/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs 99992; per-instance START cannot repair end
+P13-V1	extended	P13d.n100	programs/python/extended/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs 92; per-instance START cannot repair end
+P13-V1	extended	P13d.n1000	programs/python/extended/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs 992; per-instance START cannot repair end
+P13-V1	extended	P13d.n10000	programs/python/extended/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs 9992; per-instance START cannot repair end
+P13-V1	extended	P13d.n100000	programs/python/extended/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs 99992; per-instance START cannot repair end
+P13-V1	extended	P13e.n100	programs/python/extended/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs 92; per-instance START cannot repair end
+P13-V1	extended	P13e.n1000	programs/python/extended/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs 992; per-instance START cannot repair end
+P13-V1	extended	P13e.n10000	programs/python/extended/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs 9992; per-instance START cannot repair end
+P13-V1	extended	P13e.n100000	programs/python/extended/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs 99992; per-instance START cannot repair end
+P13-V1	extended	P13f.n100	programs/python/extended/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs 92; per-instance START cannot repair end
+P13-V1	extended	P13f.n1000	programs/python/extended/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs 992; per-instance START cannot repair end
+P13-V1	extended	P13f.n10000	programs/python/extended/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs 9992; per-instance START cannot repair end
+P13-V1	extended	P13f.n100000	programs/python/extended/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs 99992; per-instance START cannot repair end
+P13-V2	core	P13a.n100	programs/python/core/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13a.n1000	programs/python/core/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13a.n10000	programs/python/core/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13a.n100000	programs/python/core/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13b.n100	programs/python/core/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13b.n1000	programs/python/core/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13b.n10000	programs/python/core/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13b.n100000	programs/python/core/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13c.n100	programs/python/core/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13c.n1000	programs/python/core/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13c.n10000	programs/python/core/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13c.n100000	programs/python/core/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13d.n100	programs/python/core/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13d.n1000	programs/python/core/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13d.n10000	programs/python/core/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13d.n100000	programs/python/core/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13e.n100	programs/python/core/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13e.n1000	programs/python/core/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13e.n10000	programs/python/core/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13e.n100000	programs/python/core/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13f.n100	programs/python/core/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13f.n1000	programs/python/core/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13f.n10000	programs/python/core/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	core	P13f.n100000	programs/python/core/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13a.n100	programs/python/stdlib-concurrency/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13a.n1000	programs/python/stdlib-concurrency/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13a.n10000	programs/python/stdlib-concurrency/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13a.n100000	programs/python/stdlib-concurrency/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13b.n100	programs/python/stdlib-concurrency/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13b.n1000	programs/python/stdlib-concurrency/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13b.n10000	programs/python/stdlib-concurrency/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13b.n100000	programs/python/stdlib-concurrency/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13c.n100	programs/python/stdlib-concurrency/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13c.n1000	programs/python/stdlib-concurrency/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13c.n10000	programs/python/stdlib-concurrency/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13c.n100000	programs/python/stdlib-concurrency/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13d.n100	programs/python/stdlib-concurrency/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13d.n1000	programs/python/stdlib-concurrency/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13d.n10000	programs/python/stdlib-concurrency/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13d.n100000	programs/python/stdlib-concurrency/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13e.n100	programs/python/stdlib-concurrency/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13e.n1000	programs/python/stdlib-concurrency/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13e.n10000	programs/python/stdlib-concurrency/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13e.n100000	programs/python/stdlib-concurrency/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13f.n100	programs/python/stdlib-concurrency/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13f.n1000	programs/python/stdlib-concurrency/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13f.n10000	programs/python/stdlib-concurrency/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	stdlib-concurrency	P13f.n100000	programs/python/stdlib-concurrency/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13a.n100	programs/python/extended/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13a.n1000	programs/python/extended/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13a.n10000	programs/python/extended/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13a.n100000	programs/python/extended/P13a.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13b.n100	programs/python/extended/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13b.n1000	programs/python/extended/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13b.n10000	programs/python/extended/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13b.n100000	programs/python/extended/P13b.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13c.n100	programs/python/extended/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13c.n1000	programs/python/extended/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13c.n10000	programs/python/extended/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13c.n100000	programs/python/extended/P13c.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13d.n100	programs/python/extended/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13d.n1000	programs/python/extended/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13d.n10000	programs/python/extended/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13d.n100000	programs/python/extended/P13d.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13e.n100	programs/python/extended/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13e.n1000	programs/python/extended/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13e.n10000	programs/python/extended/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13e.n100000	programs/python/extended/P13e.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13f.n100	programs/python/extended/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13f.n1000	programs/python/extended/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=1000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13f.n10000	programs/python/extended/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=10000 in code, but variant needs -1; per-instance START cannot repair end
+P13-V2	extended	P13f.n100000	programs/python/extended/P13f.py	cannot substitute	correct	only START is exposed; inclusive end is fixed to n=100000 in code, but variant needs -1; per-instance START cannot repair end
+P14-V1	core	P14a	programs/python/core/P14a.py	substituted	correct	s1 MESSAGE=('read', 'r1'); s2 MESSAGE='inc'; s3 MESSAGE='inc'; s4 MESSAGE='inc'; s5 MESSAGE=('read', 'r2'); entries/stage tags/order and unvaried values retained
+P14-V1	core	P14b	programs/python/core/P14b.py	substituted	correct	s1 MESSAGES=(('read', 'r1'), 'inc', 'inc', 'inc', ('read', 'r2')); entries/stage tags/order and unvaried values retained
+P14-V1	core	P14c	programs/python/core/P14c.py	substituted	correct	s1 MESSAGE=('read', 'r1'); s2 MESSAGE='inc'; s3 MESSAGE='inc'; s4 MESSAGE='inc'; s5 MESSAGE=('read', 'r2'); s6 MESSAGE=('read', 'r3'); s7 MESSAGE='inc'; entries/stage tags/order and unvaried values retained
+P14-V1	stdlib-concurrency	P14a	programs/python/stdlib-concurrency/P14a.py	substituted	correct	s1 MESSAGE=('read', 'r1'); s2 MESSAGE='inc'; s3 MESSAGE='inc'; s4 MESSAGE='inc'; s5 MESSAGE=('read', 'r2'); entries/stage tags/order and unvaried values retained
+P14-V1	stdlib-concurrency	P14b	programs/python/stdlib-concurrency/P14b.py	substituted	correct	s1 MESSAGES=(('read', 'r1'), 'inc', 'inc', 'inc', ('read', 'r2')); entries/stage tags/order and unvaried values retained
+P14-V1	stdlib-concurrency	P14c	programs/python/stdlib-concurrency/P14c.py	substituted	correct	s1 MESSAGE=('read', 'r1'); s2 MESSAGE='inc'; s3 MESSAGE='inc'; s4 MESSAGE='inc'; s5 MESSAGE=('read', 'r2'); s6 MESSAGE=('read', 'r3'); s7 MESSAGE='inc'; entries/stage tags/order and unvaried values retained
+P14-V1	extended	P14a	programs/python/extended/P14a.py	substituted	correct	s1 MESSAGE=('read', 'r1'); s2 MESSAGE='inc'; s3 MESSAGE='inc'; s4 MESSAGE='inc'; s5 MESSAGE=('read', 'r2'); entries/stage tags/order and unvaried values retained
+P14-V1	extended	P14b	programs/python/extended/P14b.py	substituted	correct	s1 MESSAGES=(('read', 'r1'), 'inc', 'inc', 'inc', ('read', 'r2')); entries/stage tags/order and unvaried values retained
+P14-V1	extended	P14c	programs/python/extended/P14c.py	substituted	correct	s1 MESSAGE=('read', 'r1'); s2 MESSAGE='inc'; s3 MESSAGE='inc'; s4 MESSAGE='inc'; s5 MESSAGE=('read', 'r2'); s6 MESSAGE=('read', 'r3'); s7 MESSAGE='inc'; entries/stage tags/order and unvaried values retained
+P14-V2	core	P14a	programs/python/core/P14a.py	substituted	correct	s1 MESSAGE='inc'; s2 MESSAGE=('read', 'r1'); s3 MESSAGE=('read', 'r2'); s4 MESSAGE='inc'; s5 MESSAGE='inc'; entries/stage tags/order and unvaried values retained
+P14-V2	core	P14b	programs/python/core/P14b.py	substituted	correct	s1 MESSAGES=('inc', ('read', 'r1'), ('read', 'r2'), 'inc', 'inc'); entries/stage tags/order and unvaried values retained
+P14-V2	core	P14c	programs/python/core/P14c.py	substituted	correct	s1 MESSAGE='inc'; s2 MESSAGE=('read', 'r1'); s3 MESSAGE=('read', 'r2'); s4 MESSAGE='inc'; s5 MESSAGE='inc'; s6 MESSAGE='inc'; s7 MESSAGE=('read', 'r3'); entries/stage tags/order and unvaried values retained
+P14-V2	stdlib-concurrency	P14a	programs/python/stdlib-concurrency/P14a.py	substituted	correct	s1 MESSAGE='inc'; s2 MESSAGE=('read', 'r1'); s3 MESSAGE=('read', 'r2'); s4 MESSAGE='inc'; s5 MESSAGE='inc'; entries/stage tags/order and unvaried values retained
+P14-V2	stdlib-concurrency	P14b	programs/python/stdlib-concurrency/P14b.py	substituted	correct	s1 MESSAGES=('inc', ('read', 'r1'), ('read', 'r2'), 'inc', 'inc'); entries/stage tags/order and unvaried values retained
+P14-V2	stdlib-concurrency	P14c	programs/python/stdlib-concurrency/P14c.py	substituted	correct	s1 MESSAGE='inc'; s2 MESSAGE=('read', 'r1'); s3 MESSAGE=('read', 'r2'); s4 MESSAGE='inc'; s5 MESSAGE='inc'; s6 MESSAGE='inc'; s7 MESSAGE=('read', 'r3'); entries/stage tags/order and unvaried values retained
+P14-V2	extended	P14a	programs/python/extended/P14a.py	substituted	correct	s1 MESSAGE='inc'; s2 MESSAGE=('read', 'r1'); s3 MESSAGE=('read', 'r2'); s4 MESSAGE='inc'; s5 MESSAGE='inc'; entries/stage tags/order and unvaried values retained
+P14-V2	extended	P14b	programs/python/extended/P14b.py	substituted	correct	s1 MESSAGES=('inc', ('read', 'r1'), ('read', 'r2'), 'inc', 'inc'); entries/stage tags/order and unvaried values retained
+P14-V2	extended	P14c	programs/python/extended/P14c.py	substituted	correct	s1 MESSAGE='inc'; s2 MESSAGE=('read', 'r1'); s3 MESSAGE=('read', 'r2'); s4 MESSAGE='inc'; s5 MESSAGE='inc'; s6 MESSAGE='inc'; s7 MESSAGE=('read', 'r3'); entries/stage tags/order and unvaried values retained
+P15a-1	core	P15a1	programs/python/core/P15a1.py	substituted	correct	s1 FIRST=(5,); s1 SECOND=(6, 7, 8); entries/stage tags/order and unvaried values retained
+P15a-1	core	P15a2	programs/python/core/P15a2.py	substituted	correct	s1 FIRST=(5,); s1 SECOND=(6, 7, 8); entries/stage tags/order and unvaried values retained
+P15a-1	stdlib-concurrency	P15a1	programs/python/stdlib-concurrency/P15a1.py	substituted	correct	s1 FIRST=(5,); s1 SECOND=(6, 7, 8); entries/stage tags/order and unvaried values retained
+P15a-1	stdlib-concurrency	P15a2	programs/python/stdlib-concurrency/P15a2.py	substituted	correct	s1 FIRST=(5,); s1 SECOND=(6, 7, 8); entries/stage tags/order and unvaried values retained
+P15a-1	extended	P15a1	programs/python/extended/P15a1.py	substituted	correct	s1 FIRST=(5,); s1 SECOND=(6, 7, 8); entries/stage tags/order and unvaried values retained
+P15a-1	extended	P15a2	programs/python/extended/P15a2.py	substituted	correct	s1 FIRST=(5,); s1 SECOND=(6, 7, 8); entries/stage tags/order and unvaried values retained
+P15a-2	core	P15a1	programs/python/core/P15a1.py	substituted	correct	s1 FIRST=(7, 3); s1 SECOND=(); entries/stage tags/order and unvaried values retained
+P15a-2	core	P15a2	programs/python/core/P15a2.py	substituted	correct	s1 FIRST=(7, 3); s1 SECOND=(); entries/stage tags/order and unvaried values retained
+P15a-2	stdlib-concurrency	P15a1	programs/python/stdlib-concurrency/P15a1.py	substituted	correct	s1 FIRST=(7, 3); s1 SECOND=(); entries/stage tags/order and unvaried values retained
+P15a-2	stdlib-concurrency	P15a2	programs/python/stdlib-concurrency/P15a2.py	substituted	correct	s1 FIRST=(7, 3); s1 SECOND=(); entries/stage tags/order and unvaried values retained
+P15a-2	extended	P15a1	programs/python/extended/P15a1.py	substituted	correct	s1 FIRST=(7, 3); s1 SECOND=(); entries/stage tags/order and unvaried values retained
+P15a-2	extended	P15a2	programs/python/extended/P15a2.py	substituted	correct	s1 FIRST=(7, 3); s1 SECOND=(); entries/stage tags/order and unvaried values retained
+P15b-1	core	P15b	programs/python/core/P15b.py	substituted	correct	s1 OTHER=(-6,); s1 SOUGHT=-6; entries/stage tags/order and unvaried values retained
+P15b-1	core	P15b2	programs/python/core/P15b2.py	substituted	correct	s1 OTHER=(-6,); s1 SOUGHT=-6; entries/stage tags/order and unvaried values retained
+P15b-1	stdlib-concurrency	P15b	programs/python/stdlib-concurrency/P15b.py	substituted	correct	s1 OTHER=(-6,); s1 SOUGHT=-6; entries/stage tags/order and unvaried values retained
+P15b-1	stdlib-concurrency	P15b2	programs/python/stdlib-concurrency/P15b2.py	substituted	correct	s1 OTHER=(-6,); s1 SOUGHT=-6; entries/stage tags/order and unvaried values retained
+P15b-1	extended	P15b	programs/python/extended/P15b.py	substituted	correct	s1 OTHER=(-6,); s1 SOUGHT=-6; entries/stage tags/order and unvaried values retained
+P15b-1	extended	P15b2	programs/python/extended/P15b2.py	substituted	correct	s1 OTHER=(-6,); s1 SOUGHT=-6; entries/stage tags/order and unvaried values retained
+P15b-2	core	P15b	programs/python/core/P15b.py	substituted	correct	s1 OTHER=(0,); s1 SOUGHT=0; entries/stage tags/order and unvaried values retained
+P15b-2	core	P15b2	programs/python/core/P15b2.py	substituted	correct	s1 OTHER=(0,); s1 SOUGHT=0; entries/stage tags/order and unvaried values retained
+P15b-2	stdlib-concurrency	P15b	programs/python/stdlib-concurrency/P15b.py	substituted	correct	s1 OTHER=(0,); s1 SOUGHT=0; entries/stage tags/order and unvaried values retained
+P15b-2	stdlib-concurrency	P15b2	programs/python/stdlib-concurrency/P15b2.py	substituted	correct	s1 OTHER=(0,); s1 SOUGHT=0; entries/stage tags/order and unvaried values retained
+P15b-2	extended	P15b	programs/python/extended/P15b.py	substituted	correct	s1 OTHER=(0,); s1 SOUGHT=0; entries/stage tags/order and unvaried values retained
+P15b-2	extended	P15b2	programs/python/extended/P15b2.py	substituted	correct	s1 OTHER=(0,); s1 SOUGHT=0; entries/stage tags/order and unvaried values retained
+P15c-1	core	P15c	programs/python/core/P15c.py	substituted	correct	s1 FIRST='b'; s1 SECOND='c'; entries/stage tags/order and unvaried values retained
+P15c-1	stdlib-concurrency	P15c	programs/python/stdlib-concurrency/P15c.py	substituted	correct	s1 FIRST='b'; s1 SECOND='c'; entries/stage tags/order and unvaried values retained
+P15c-1	extended	P15c	programs/python/extended/P15c.py	substituted	correct	s1 FIRST='b'; s1 SECOND='c'; entries/stage tags/order and unvaried values retained
+P15c-2	core	P15c	programs/python/core/P15c.py	substituted	correct	s1 FIRST='a'; s1 SECOND='a'; entries/stage tags/order and unvaried values retained
+P15c-2	stdlib-concurrency	P15c	programs/python/stdlib-concurrency/P15c.py	substituted	correct	s1 FIRST='a'; s1 SECOND='a'; entries/stage tags/order and unvaried values retained
+P15c-2	extended	P15c	programs/python/extended/P15c.py	substituted	correct	s1 FIRST='a'; s1 SECOND='a'; entries/stage tags/order and unvaried values retained
+P15d-1	core	P15d	programs/python/core/P15d.py	cannot substitute	correct	block holds actors only; stage 2 release and stage 3 request conflicts with code fixed to requests at stages 1/2 and release at stage 3
+P15d-1	stdlib-concurrency	P15d	programs/python/stdlib-concurrency/P15d.py	cannot substitute	correct	block holds actors only; stage 2 release and stage 3 request conflicts with code fixed to requests at stages 1/2 and release at stage 3
+P15d-1	extended	P15d	programs/python/extended/P15d.py	cannot substitute	correct	block holds actors only; stage 2 release and stage 3 request conflicts with code fixed to requests at stages 1/2 and release at stage 3
+P15d-2	core	P15d	programs/python/core/P15d.py	cannot substitute	correct	block holds actors only; stage 3 request conflicts with code fixed to requests at stages 1/2 and release at stage 3
+P15d-2	stdlib-concurrency	P15d	programs/python/stdlib-concurrency/P15d.py	cannot substitute	correct	block holds actors only; stage 3 request conflicts with code fixed to requests at stages 1/2 and release at stage 3
+P15d-2	extended	P15d	programs/python/extended/P15d.py	cannot substitute	correct	block holds actors only; stage 3 request conflicts with code fixed to requests at stages 1/2 and release at stage 3
+P16a-1	core	P16a.n100.ascending	programs/python/core/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	core	P16a.n100.descending	programs/python/core/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	core	P16a.n100.interleaved	programs/python/core/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	core	P16a.n1000.ascending	programs/python/core/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	core	P16a.n1000.descending	programs/python/core/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	core	P16a.n1000.interleaved	programs/python/core/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	core	P16a.n10000.ascending	programs/python/core/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	core	P16a.n10000.descending	programs/python/core/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	core	P16a.n10000.interleaved	programs/python/core/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	stdlib-concurrency	P16a.n100.ascending	programs/python/stdlib-concurrency/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	stdlib-concurrency	P16a.n100.descending	programs/python/stdlib-concurrency/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	stdlib-concurrency	P16a.n100.interleaved	programs/python/stdlib-concurrency/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	stdlib-concurrency	P16a.n1000.ascending	programs/python/stdlib-concurrency/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	stdlib-concurrency	P16a.n1000.descending	programs/python/stdlib-concurrency/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	stdlib-concurrency	P16a.n1000.interleaved	programs/python/stdlib-concurrency/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	stdlib-concurrency	P16a.n10000.ascending	programs/python/stdlib-concurrency/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	stdlib-concurrency	P16a.n10000.descending	programs/python/stdlib-concurrency/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	stdlib-concurrency	P16a.n10000.interleaved	programs/python/stdlib-concurrency/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	extended	P16a.n100.ascending	programs/python/extended/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	extended	P16a.n100.descending	programs/python/extended/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	extended	P16a.n100.interleaved	programs/python/extended/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	extended	P16a.n1000.ascending	programs/python/extended/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	extended	P16a.n1000.descending	programs/python/extended/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	extended	P16a.n1000.interleaved	programs/python/extended/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	extended	P16a.n10000.ascending	programs/python/extended/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	extended	P16a.n10000.descending	programs/python/extended/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-1	extended	P16a.n10000.interleaved	programs/python/extended/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_n
+P16a-2	core	P16a.n100.ascending	programs/python/core/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	core	P16a.n100.descending	programs/python/core/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	core	P16a.n100.interleaved	programs/python/core/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	core	P16a.n1000.ascending	programs/python/core/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	core	P16a.n1000.descending	programs/python/core/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	core	P16a.n1000.interleaved	programs/python/core/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	core	P16a.n10000.ascending	programs/python/core/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	core	P16a.n10000.descending	programs/python/core/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	core	P16a.n10000.interleaved	programs/python/core/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	stdlib-concurrency	P16a.n100.ascending	programs/python/stdlib-concurrency/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	stdlib-concurrency	P16a.n100.descending	programs/python/stdlib-concurrency/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	stdlib-concurrency	P16a.n100.interleaved	programs/python/stdlib-concurrency/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	stdlib-concurrency	P16a.n1000.ascending	programs/python/stdlib-concurrency/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	stdlib-concurrency	P16a.n1000.descending	programs/python/stdlib-concurrency/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	stdlib-concurrency	P16a.n1000.interleaved	programs/python/stdlib-concurrency/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	stdlib-concurrency	P16a.n10000.ascending	programs/python/stdlib-concurrency/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	stdlib-concurrency	P16a.n10000.descending	programs/python/stdlib-concurrency/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	stdlib-concurrency	P16a.n10000.interleaved	programs/python/stdlib-concurrency/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	extended	P16a.n100.ascending	programs/python/extended/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	extended	P16a.n100.descending	programs/python/extended/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	extended	P16a.n100.interleaved	programs/python/extended/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	extended	P16a.n1000.ascending	programs/python/extended/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	extended	P16a.n1000.descending	programs/python/extended/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	extended	P16a.n1000.interleaved	programs/python/extended/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	extended	P16a.n10000.ascending	programs/python/extended/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	extended	P16a.n10000.descending	programs/python/extended/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16a-2	extended	P16a.n10000.interleaved	programs/python/extended/P16a.py	cannot substitute	correct	VALUE fixes x_ceil(n/2), with index outside block; variant fixes x_1
+P16b-1	core	P16b.n100	programs/python/core/P16b.py	cannot substitute	correct	stage 3 VALUE applies to x_1 in code; variant applies fact to total; target is absent from block
+P16b-1	core	P16b.n1000	programs/python/core/P16b.py	cannot substitute	correct	stage 3 VALUE applies to x_1 in code; variant applies fact to total; target is absent from block
+P16b-1	core	P16b.n10000	programs/python/core/P16b.py	cannot substitute	correct	stage 3 VALUE applies to x_1 in code; variant applies fact to total; target is absent from block
+P16b-1	stdlib-concurrency	P16b.n100	programs/python/stdlib-concurrency/P16b.py	cannot substitute	correct	stage 3 VALUE applies to x_1 in code; variant applies fact to total; target is absent from block
+P16b-1	stdlib-concurrency	P16b.n1000	programs/python/stdlib-concurrency/P16b.py	cannot substitute	correct	stage 3 VALUE applies to x_1 in code; variant applies fact to total; target is absent from block
+P16b-1	stdlib-concurrency	P16b.n10000	programs/python/stdlib-concurrency/P16b.py	cannot substitute	correct	stage 3 VALUE applies to x_1 in code; variant applies fact to total; target is absent from block
+P16b-1	extended	P16b.n100	programs/python/extended/P16b.py	cannot substitute	correct	stage 3 VALUE applies to x_1 in code; variant applies fact to total; target is absent from block
+P16b-1	extended	P16b.n1000	programs/python/extended/P16b.py	cannot substitute	correct	stage 3 VALUE applies to x_1 in code; variant applies fact to total; target is absent from block
+P16b-1	extended	P16b.n10000	programs/python/extended/P16b.py	cannot substitute	correct	stage 3 VALUE applies to x_1 in code; variant applies fact to total; target is absent from block
+P16b-2	core	P16b.n100	programs/python/core/P16b.py	cannot substitute	correct	stage 3 VALUE applies to x_1 in code; variant applies fact to total; target is absent from block
+P16b-2	core	P16b.n1000	programs/python/core/P16b.py	cannot substitute	correct	stage 3 VALUE applies to x_1 in code; variant applies fact to total; target is absent from block
+P16b-2	core	P16b.n10000	programs/python/core/P16b.py	cannot substitute	correct	stage 3 VALUE applies to x_1 in code; variant applies fact to total; target is absent from block
+P16b-2	stdlib-concurrency	P16b.n100	programs/python/stdlib-concurrency/P16b.py	cannot substitute	correct	stage 3 VALUE applies to x_1 in code; variant applies fact to total; target is absent from block
+P16b-2	stdlib-concurrency	P16b.n1000	programs/python/stdlib-concurrency/P16b.py	cannot substitute	correct	stage 3 VALUE applies to x_1 in code; variant applies fact to total; target is absent from block
+P16b-2	stdlib-concurrency	P16b.n10000	programs/python/stdlib-concurrency/P16b.py	cannot substitute	correct	stage 3 VALUE applies to x_1 in code; variant applies fact to total; target is absent from block
+P16b-2	extended	P16b.n100	programs/python/extended/P16b.py	cannot substitute	correct	stage 3 VALUE applies to x_1 in code; variant applies fact to total; target is absent from block
+P16b-2	extended	P16b.n1000	programs/python/extended/P16b.py	cannot substitute	correct	stage 3 VALUE applies to x_1 in code; variant applies fact to total; target is absent from block
+P16b-2	extended	P16b.n10000	programs/python/extended/P16b.py	cannot substitute	correct	stage 3 VALUE applies to x_1 in code; variant applies fact to total; target is absent from block
+P16c-1	core	P16c.n100	programs/python/core/P16c.py	cannot substitute	correct	code fixes x_1/y_1 while variant fixes x_n/y_n; indices absent from block
+P16c-1	core	P16c.n1000	programs/python/core/P16c.py	cannot substitute	correct	code fixes x_1/y_1 while variant fixes x_n/y_n; indices absent from block
+P16c-1	core	P16c.n10000	programs/python/core/P16c.py	cannot substitute	correct	code fixes x_1/y_1 while variant fixes x_n/y_n; indices absent from block
+P16c-1	stdlib-concurrency	P16c.n100	programs/python/stdlib-concurrency/P16c.py	cannot substitute	correct	code fixes x_1/y_1 while variant fixes x_n/y_n; indices absent from block
+P16c-1	stdlib-concurrency	P16c.n1000	programs/python/stdlib-concurrency/P16c.py	cannot substitute	correct	code fixes x_1/y_1 while variant fixes x_n/y_n; indices absent from block
+P16c-1	stdlib-concurrency	P16c.n10000	programs/python/stdlib-concurrency/P16c.py	cannot substitute	correct	code fixes x_1/y_1 while variant fixes x_n/y_n; indices absent from block
+P16c-1	extended	P16c.n100	programs/python/extended/P16c.py	cannot substitute	correct	code fixes x_1/y_1 while variant fixes x_n/y_n; indices absent from block
+P16c-1	extended	P16c.n1000	programs/python/extended/P16c.py	cannot substitute	correct	code fixes x_1/y_1 while variant fixes x_n/y_n; indices absent from block
+P16c-1	extended	P16c.n10000	programs/python/extended/P16c.py	cannot substitute	correct	code fixes x_1/y_1 while variant fixes x_n/y_n; indices absent from block
+P16c-2	core	P16c.n100	programs/python/core/P16c.py	cannot substitute	correct	stage 2 X_FIRST can hold -9, but stage 3 fixes y_1 rather than y_(n/2); index absent from block
+P16c-2	core	P16c.n1000	programs/python/core/P16c.py	cannot substitute	correct	stage 2 X_FIRST can hold -9, but stage 3 fixes y_1 rather than y_(n/2); index absent from block
+P16c-2	core	P16c.n10000	programs/python/core/P16c.py	cannot substitute	correct	stage 2 X_FIRST can hold -9, but stage 3 fixes y_1 rather than y_(n/2); index absent from block
+P16c-2	stdlib-concurrency	P16c.n100	programs/python/stdlib-concurrency/P16c.py	cannot substitute	correct	stage 2 X_FIRST can hold -9, but stage 3 fixes y_1 rather than y_(n/2); index absent from block
+P16c-2	stdlib-concurrency	P16c.n1000	programs/python/stdlib-concurrency/P16c.py	cannot substitute	correct	stage 2 X_FIRST can hold -9, but stage 3 fixes y_1 rather than y_(n/2); index absent from block
+P16c-2	stdlib-concurrency	P16c.n10000	programs/python/stdlib-concurrency/P16c.py	cannot substitute	correct	stage 2 X_FIRST can hold -9, but stage 3 fixes y_1 rather than y_(n/2); index absent from block
+P16c-2	extended	P16c.n100	programs/python/extended/P16c.py	cannot substitute	correct	stage 2 X_FIRST can hold -9, but stage 3 fixes y_1 rather than y_(n/2); index absent from block
+P16c-2	extended	P16c.n1000	programs/python/extended/P16c.py	cannot substitute	correct	stage 2 X_FIRST can hold -9, but stage 3 fixes y_1 rather than y_(n/2); index absent from block
+P16c-2	extended	P16c.n10000	programs/python/extended/P16c.py	cannot substitute	correct	stage 2 X_FIRST can hold -9, but stage 3 fixes y_1 rather than y_(n/2); index absent from block
+P16d-1	core	P16d.n100	programs/python/core/P16d.py	cannot substitute	wrong	n=100: stage 2 X_FIRST=0 and stage 3 X_LAST=99 represent the variant as integer literals; one shared literal cannot cover all n, but per-instance substitution is possible
+P16d-1	core	P16d.n1000	programs/python/core/P16d.py	cannot substitute	wrong	n=1000: stage 2 X_FIRST=0 and stage 3 X_LAST=999 represent the variant as integer literals; one shared literal cannot cover all n, but per-instance substitution is possible
+P16d-1	core	P16d.n10000	programs/python/core/P16d.py	cannot substitute	wrong	n=10000: stage 2 X_FIRST=0 and stage 3 X_LAST=9999 represent the variant as integer literals; one shared literal cannot cover all n, but per-instance substitution is possible
+P16d-1	stdlib-concurrency	P16d.n100	programs/python/stdlib-concurrency/P16d.py	cannot substitute	wrong	n=100: stage 2 X_FIRST=0 and stage 3 X_LAST=99 represent the variant as integer literals; one shared literal cannot cover all n, but per-instance substitution is possible
+P16d-1	stdlib-concurrency	P16d.n1000	programs/python/stdlib-concurrency/P16d.py	cannot substitute	wrong	n=1000: stage 2 X_FIRST=0 and stage 3 X_LAST=999 represent the variant as integer literals; one shared literal cannot cover all n, but per-instance substitution is possible
+P16d-1	stdlib-concurrency	P16d.n10000	programs/python/stdlib-concurrency/P16d.py	cannot substitute	wrong	n=10000: stage 2 X_FIRST=0 and stage 3 X_LAST=9999 represent the variant as integer literals; one shared literal cannot cover all n, but per-instance substitution is possible
+P16d-1	extended	P16d.n100	programs/python/extended/P16d.py	cannot substitute	wrong	n=100: stage 2 X_FIRST=0 and stage 3 X_LAST=99 represent the variant as integer literals; one shared literal cannot cover all n, but per-instance substitution is possible
+P16d-1	extended	P16d.n1000	programs/python/extended/P16d.py	cannot substitute	wrong	n=1000: stage 2 X_FIRST=0 and stage 3 X_LAST=999 represent the variant as integer literals; one shared literal cannot cover all n, but per-instance substitution is possible
+P16d-1	extended	P16d.n10000	programs/python/extended/P16d.py	cannot substitute	wrong	n=10000: stage 2 X_FIRST=0 and stage 3 X_LAST=9999 represent the variant as integer literals; one shared literal cannot cover all n, but per-instance substitution is possible
+P16d-2	core	P16d.n100	programs/python/core/P16d.py	substituted	correct	s2 X_FIRST=4; s3 X_LAST=3; entries/stage tags/order and unvaried values retained
+P16d-2	core	P16d.n1000	programs/python/core/P16d.py	substituted	correct	s2 X_FIRST=4; s3 X_LAST=3; entries/stage tags/order and unvaried values retained
+P16d-2	core	P16d.n10000	programs/python/core/P16d.py	substituted	correct	s2 X_FIRST=4; s3 X_LAST=3; entries/stage tags/order and unvaried values retained
+P16d-2	stdlib-concurrency	P16d.n100	programs/python/stdlib-concurrency/P16d.py	substituted	correct	s2 X_FIRST=4; s3 X_LAST=3; entries/stage tags/order and unvaried values retained
+P16d-2	stdlib-concurrency	P16d.n1000	programs/python/stdlib-concurrency/P16d.py	substituted	correct	s2 X_FIRST=4; s3 X_LAST=3; entries/stage tags/order and unvaried values retained
+P16d-2	stdlib-concurrency	P16d.n10000	programs/python/stdlib-concurrency/P16d.py	substituted	correct	s2 X_FIRST=4; s3 X_LAST=3; entries/stage tags/order and unvaried values retained
+P16d-2	extended	P16d.n100	programs/python/extended/P16d.py	substituted	correct	s2 X_FIRST=4; s3 X_LAST=3; entries/stage tags/order and unvaried values retained
+P16d-2	extended	P16d.n1000	programs/python/extended/P16d.py	substituted	correct	s2 X_FIRST=4; s3 X_LAST=3; entries/stage tags/order and unvaried values retained
+P16d-2	extended	P16d.n10000	programs/python/extended/P16d.py	substituted	correct	s2 X_FIRST=4; s3 X_LAST=3; entries/stage tags/order and unvaried values retained
+P16d2-1	core	P16d2.n100	programs/python/core/P16d2.py	cannot substitute	correct	no constants block; last relation x_n=x_1 is fixed in code, while variant requires x_n=y_n
+P16d2-1	core	P16d2.n1000	programs/python/core/P16d2.py	cannot substitute	correct	no constants block; last relation x_n=x_1 is fixed in code, while variant requires x_n=y_n
+P16d2-1	core	P16d2.n10000	programs/python/core/P16d2.py	cannot substitute	correct	no constants block; last relation x_n=x_1 is fixed in code, while variant requires x_n=y_n
+P16d2-1	stdlib-concurrency	P16d2.n100	programs/python/stdlib-concurrency/P16d2.py	cannot substitute	correct	no constants block; last relation x_n=x_1 is fixed in code, while variant requires x_n=y_n
+P16d2-1	stdlib-concurrency	P16d2.n1000	programs/python/stdlib-concurrency/P16d2.py	cannot substitute	correct	no constants block; last relation x_n=x_1 is fixed in code, while variant requires x_n=y_n
+P16d2-1	stdlib-concurrency	P16d2.n10000	programs/python/stdlib-concurrency/P16d2.py	cannot substitute	correct	no constants block; last relation x_n=x_1 is fixed in code, while variant requires x_n=y_n
+P16d2-1	extended	P16d2.n100	programs/python/extended/P16d2.py	cannot substitute	correct	no constants block; last relation x_n=x_1 is fixed in code, while variant requires x_n=y_n
+P16d2-1	extended	P16d2.n1000	programs/python/extended/P16d2.py	cannot substitute	correct	no constants block; last relation x_n=x_1 is fixed in code, while variant requires x_n=y_n
+P16d2-1	extended	P16d2.n10000	programs/python/extended/P16d2.py	cannot substitute	correct	no constants block; last relation x_n=x_1 is fixed in code, while variant requires x_n=y_n
+P16d2-2	core	P16d2.n100	programs/python/core/P16d2.py	cannot substitute	correct	no constants block; last relation x_n=x_1 is fixed in code, while variant requires x_n=x_2
+P16d2-2	core	P16d2.n1000	programs/python/core/P16d2.py	cannot substitute	correct	no constants block; last relation x_n=x_1 is fixed in code, while variant requires x_n=x_2
+P16d2-2	core	P16d2.n10000	programs/python/core/P16d2.py	cannot substitute	correct	no constants block; last relation x_n=x_1 is fixed in code, while variant requires x_n=x_2
+P16d2-2	stdlib-concurrency	P16d2.n100	programs/python/stdlib-concurrency/P16d2.py	cannot substitute	correct	no constants block; last relation x_n=x_1 is fixed in code, while variant requires x_n=x_2
+P16d2-2	stdlib-concurrency	P16d2.n1000	programs/python/stdlib-concurrency/P16d2.py	cannot substitute	correct	no constants block; last relation x_n=x_1 is fixed in code, while variant requires x_n=x_2
+P16d2-2	stdlib-concurrency	P16d2.n10000	programs/python/stdlib-concurrency/P16d2.py	cannot substitute	correct	no constants block; last relation x_n=x_1 is fixed in code, while variant requires x_n=x_2
+P16d2-2	extended	P16d2.n100	programs/python/extended/P16d2.py	cannot substitute	correct	no constants block; last relation x_n=x_1 is fixed in code, while variant requires x_n=x_2
+P16d2-2	extended	P16d2.n1000	programs/python/extended/P16d2.py	cannot substitute	correct	no constants block; last relation x_n=x_1 is fixed in code, while variant requires x_n=x_2
+P16d2-2	extended	P16d2.n10000	programs/python/extended/P16d2.py	cannot substitute	correct	no constants block; last relation x_n=x_1 is fixed in code, while variant requires x_n=x_2

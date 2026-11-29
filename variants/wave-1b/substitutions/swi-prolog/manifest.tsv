@@ -1383,21 +1383,21 @@ P16c-2	constraints	P16	P16c	P16c.n10000	programs/swi-prolog/constraints/P16c.pl	
 P16c-2	session	P16	P16c	P16c.n100	programs/swi-prolog/session/P16c.pl		cannot substitute	stage 2 (x_1 = -9) fits x1_value, but stage 3 is y_j = 0 with j = n/2, and the block's y1_value gives y_1 = K, the position y_1 in the code
 P16c-2	session	P16	P16c	P16c.n1000	programs/swi-prolog/session/P16c.pl		cannot substitute	stage 2 (x_1 = -9) fits x1_value, but stage 3 is y_j = 0 with j = n/2, and the block's y1_value gives y_1 = K, the position y_1 in the code
 P16c-2	session	P16	P16c	P16c.n10000	programs/swi-prolog/session/P16c.pl		cannot substitute	stage 2 (x_1 = -9) fits x1_value, but stage 3 is y_j = 0 with j = n/2, and the block's y1_value gives y_1 = K, the position y_1 in the code
-P16d-1	plain	P16	P16d	P16d.n100	programs/swi-prolog/plain/P16d.pl		cannot substitute	stage 3 is x_n = n - 1, a value that depends on n; the block's xn_value(K) holds one integer for every n
-P16d-1	plain	P16	P16d	P16d.n1000	programs/swi-prolog/plain/P16d.pl		cannot substitute	stage 3 is x_n = n - 1, a value that depends on n; the block's xn_value(K) holds one integer for every n
-P16d-1	plain	P16	P16d	P16d.n10000	programs/swi-prolog/plain/P16d.pl		cannot substitute	stage 3 is x_n = n - 1, a value that depends on n; the block's xn_value(K) holds one integer for every n
-P16d-1	tabling	P16	P16d	P16d.n100	programs/swi-prolog/tabling/P16d.pl		cannot substitute	stage 3 is x_n = n - 1, a value that depends on n; the block's xn_value(K) holds one integer for every n
-P16d-1	tabling	P16	P16d	P16d.n1000	programs/swi-prolog/tabling/P16d.pl		cannot substitute	stage 3 is x_n = n - 1, a value that depends on n; the block's xn_value(K) holds one integer for every n
-P16d-1	tabling	P16	P16d	P16d.n10000	programs/swi-prolog/tabling/P16d.pl		cannot substitute	stage 3 is x_n = n - 1, a value that depends on n; the block's xn_value(K) holds one integer for every n
-P16d-1	coroutines	P16	P16d	P16d.n100	programs/swi-prolog/coroutines/P16d.pl		cannot substitute	stage 3 is x_n = n - 1, a value that depends on n; the block's xn_value(K) holds one integer for every n
-P16d-1	coroutines	P16	P16d	P16d.n1000	programs/swi-prolog/coroutines/P16d.pl		cannot substitute	stage 3 is x_n = n - 1, a value that depends on n; the block's xn_value(K) holds one integer for every n
-P16d-1	coroutines	P16	P16d	P16d.n10000	programs/swi-prolog/coroutines/P16d.pl		cannot substitute	stage 3 is x_n = n - 1, a value that depends on n; the block's xn_value(K) holds one integer for every n
-P16d-1	constraints	P16	P16d	P16d.n100	programs/swi-prolog/constraints/P16d.pl		cannot substitute	stage 3 is x_n = n - 1, a value that depends on n; the block's xn_value(K) holds one integer for every n
-P16d-1	constraints	P16	P16d	P16d.n1000	programs/swi-prolog/constraints/P16d.pl		cannot substitute	stage 3 is x_n = n - 1, a value that depends on n; the block's xn_value(K) holds one integer for every n
-P16d-1	constraints	P16	P16d	P16d.n10000	programs/swi-prolog/constraints/P16d.pl		cannot substitute	stage 3 is x_n = n - 1, a value that depends on n; the block's xn_value(K) holds one integer for every n
-P16d-1	session	P16	P16d	P16d.n100	programs/swi-prolog/session/P16d.pl		cannot substitute	stage 3 is x_n = n - 1, a value that depends on n; the block's xn_value(K) holds one integer for every n
-P16d-1	session	P16	P16d	P16d.n1000	programs/swi-prolog/session/P16d.pl		cannot substitute	stage 3 is x_n = n - 1, a value that depends on n; the block's xn_value(K) holds one integer for every n
-P16d-1	session	P16	P16d	P16d.n10000	programs/swi-prolog/session/P16d.pl		cannot substitute	stage 3 is x_n = n - 1, a value that depends on n; the block's xn_value(K) holds one integer for every n
+P16d-1	plain	P16	P16d	P16d.n100	programs/swi-prolog/plain/P16d.pl	programs/plain/P16d-1/P16d.n100/P16d.pl	substituted	correction after the independent check: one copy per instance, xn_value(n - 1)
+P16d-1	plain	P16	P16d	P16d.n1000	programs/swi-prolog/plain/P16d.pl	programs/plain/P16d-1/P16d.n1000/P16d.pl	substituted	correction after the independent check: one copy per instance, xn_value(n - 1)
+P16d-1	plain	P16	P16d	P16d.n10000	programs/swi-prolog/plain/P16d.pl	programs/plain/P16d-1/P16d.n10000/P16d.pl	substituted	correction after the independent check: one copy per instance, xn_value(n - 1)
+P16d-1	tabling	P16	P16d	P16d.n100	programs/swi-prolog/tabling/P16d.pl	programs/tabling/P16d-1/P16d.n100/P16d.pl	substituted	correction after the independent check: one copy per instance, xn_value(n - 1)
+P16d-1	tabling	P16	P16d	P16d.n1000	programs/swi-prolog/tabling/P16d.pl	programs/tabling/P16d-1/P16d.n1000/P16d.pl	substituted	correction after the independent check: one copy per instance, xn_value(n - 1)
+P16d-1	tabling	P16	P16d	P16d.n10000	programs/swi-prolog/tabling/P16d.pl	programs/tabling/P16d-1/P16d.n10000/P16d.pl	substituted	correction after the independent check: one copy per instance, xn_value(n - 1)
+P16d-1	coroutines	P16	P16d	P16d.n100	programs/swi-prolog/coroutines/P16d.pl	programs/coroutines/P16d-1/P16d.n100/P16d.pl	substituted	correction after the independent check: one copy per instance, xn_value(n - 1)
+P16d-1	coroutines	P16	P16d	P16d.n1000	programs/swi-prolog/coroutines/P16d.pl	programs/coroutines/P16d-1/P16d.n1000/P16d.pl	substituted	correction after the independent check: one copy per instance, xn_value(n - 1)
+P16d-1	coroutines	P16	P16d	P16d.n10000	programs/swi-prolog/coroutines/P16d.pl	programs/coroutines/P16d-1/P16d.n10000/P16d.pl	substituted	correction after the independent check: one copy per instance, xn_value(n - 1)
+P16d-1	constraints	P16	P16d	P16d.n100	programs/swi-prolog/constraints/P16d.pl	programs/constraints/P16d-1/P16d.n100/P16d.pl	substituted	correction after the independent check: one copy per instance, xn_value(n - 1)
+P16d-1	constraints	P16	P16d	P16d.n1000	programs/swi-prolog/constraints/P16d.pl	programs/constraints/P16d-1/P16d.n1000/P16d.pl	substituted	correction after the independent check: one copy per instance, xn_value(n - 1)
+P16d-1	constraints	P16	P16d	P16d.n10000	programs/swi-prolog/constraints/P16d.pl	programs/constraints/P16d-1/P16d.n10000/P16d.pl	substituted	correction after the independent check: one copy per instance, xn_value(n - 1)
+P16d-1	session	P16	P16d	P16d.n100	programs/swi-prolog/session/P16d.pl	programs/session/P16d-1/P16d.n100/P16d.pl	substituted	correction after the independent check: one copy per instance, xn_value(n - 1)
+P16d-1	session	P16	P16d	P16d.n1000	programs/swi-prolog/session/P16d.pl	programs/session/P16d-1/P16d.n1000/P16d.pl	substituted	correction after the independent check: one copy per instance, xn_value(n - 1)
+P16d-1	session	P16	P16d	P16d.n10000	programs/swi-prolog/session/P16d.pl	programs/session/P16d-1/P16d.n10000/P16d.pl	substituted	correction after the independent check: one copy per instance, xn_value(n - 1)
 P16d-2	plain	P16	P16d	P16d.n100	programs/swi-prolog/plain/P16d.pl	programs/plain/P16d-2/P16d.pl	substituted	
 P16d-2	plain	P16	P16d	P16d.n1000	programs/swi-prolog/plain/P16d.pl	programs/plain/P16d-2/P16d.pl	substituted	
 P16d-2	plain	P16	P16d	P16d.n10000	programs/swi-prolog/plain/P16d.pl	programs/plain/P16d-2/P16d.pl	substituted	

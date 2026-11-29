@@ -284,5 +284,28 @@ for variant, problem, sub, prog, instances, lines, note in rows:
             counts[status] += 1
             manifest.append("\t".join([variant, conf, problem, sub, inst, progpath, sub_rel, status, note]))
 
+# ---------------- alternative reading (coordinator's addition): the atom C coded 3, A 1 and B 2 unchanged
+ALT_STATUS = "substituted (alternative reading: C coded 3)"
+ALT_NOTE = "alternative reading: the encoding of atoms as integer codes extended to C = 3"
+ALT = [("P15c-1", "P15c", [ln(1, 2, 3)]),                          # grant(B, C, g)
+       ("P15d-2", "P15d", [ln(1, 1, 3), ln(2, 1, 2), ln(3, 1, 1)])]  # C, B, A request
+counts[ALT_STATUS] = 0
+for variant, prog, lines in ALT:
+    for conf, ext in CONFIGS:
+        progpath = "programs/algol-60/%s/%s%s" % (conf, prog, ext)
+        orig = os.path.join(CLONE, "programs/algol-60/%s/%s.constants" % (conf, prog))
+        otags = [l.split(":")[0].strip() for l in open(orig).read().splitlines() if l.strip()]
+        if otags != [str(k) for k, _ in lines]:
+            sys.exit("tags differ for alternative " + variant)
+        sub_rel = "programs/%s/%s-C3/%s.constants" % (conf, variant, prog)
+        dst = os.path.join(OUT, sub_rel)
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        body = text(lines)
+        if not os.path.exists(dst) or open(dst).read() != body:
+            open(dst, "w").write(body)
+            files += 1
+        counts[ALT_STATUS] += 1
+        manifest.append("\t".join([variant, conf, prog[:3], prog, prog, progpath, sub_rel, ALT_STATUS, ALT_NOTE]))
+
 open(os.path.join(OUT, "manifest.tsv"), "w").write("\n".join(manifest) + "\n")
 print("variants", len(variants), "programs", len(programs), "lines", len(manifest) - 1, counts, "files written", files)

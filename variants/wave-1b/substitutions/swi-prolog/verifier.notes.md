@@ -103,7 +103,19 @@ files beside the primary, and each gets its own copy or its own
 6. **P16c-2.** Its stage 2 (x₁ = −9) would fit `x1_value`, but its stage 3
    does not. A part-substitution would pose a different problem, so the
    program is recorded as `cannot substitute` and left unchanged.
-7. **P16d.** P16d-2 is substituted and P16d-1 is not, because P16d-1's stage 3 depends on n.
+7. **P16d-1 (correction after the independent check).** At first I recorded
+   P16d-1 as `cannot substitute`, because its stage 3 value xₙ = n − 1 depends
+   on n. An independent check found that one copy per instance needs no code
+   change, and the coordinator asked for it. For each P16d program and each
+   instance there is now a copy at
+   `programs/<configuration>/P16d-1/<instance id>/P16d.pl`. Stage 2 keeps
+   `x1_value(0)`, the variant's value, and stage 3 has `xn_value(99)`,
+   `xn_value(999)` or `xn_value(9999)`. That makes 15 copies. Each differs
+   from its source in that one line, and `check` exited 0 on each with no
+   errors and no warnings. The 15 manifest lines for P16d-1 are now
+   `substituted`, with these paths. This departs from the brief's "one
+   substitution per program": P16d-1 is the only variant with one
+   substitution per instance.
 
 ## cannot substitute (each recorded in the manifest, nothing repaired)
 
@@ -126,8 +138,8 @@ files beside the primary, and each gets its own copy or its own
   variants' stage 3 is a fact on total (total = 0, total = 1).
 - **P16c-1**: the block gives x₁ and y₁, positions fixed in the code. The variant's facts are on xₙ and yₙ.
 - **P16c-2**: stage 3 is y_j = 0 with j = n/2, and the block gives y₁ (see ambiguity 6).
-- **P16d-1**: stage 3 is xₙ = n − 1, a value that depends on n. `xn_value(K)`
-  holds one integer for every n.
+- **P16d-1**: was listed here at first and is now withdrawn: it is
+  substituted per instance (ambiguity 7).
 - **P16d2-1 and P16d2-2**: the program has no CONSTANTS block. Its last stage
   (xₙ = x₁) is code, and the variants replace it with xₙ = yₙ and xₙ = x₂.
 
@@ -151,23 +163,32 @@ files beside the primary, and each gets its own copy or its own
 
 ## check
 
-CHECK_SUMMARY
+`check` ran on all 710 copies (695, plus the 15 P16d-1 copies of the
+correction). Every one exited 0 with "check: no errors". It warned on 40
+copies only, all of P08a and P08c (both files, every configuration). In each,
+stage/3 calls `rev/2` (and in P08a `conc/3`), which nothing defines until a
+later stage asserts it. The program author's notes expect this warning
+(programs/swi-prolog/README.md, 1B ambiguity 8). It does not come from the
+substitution. The exit codes are in `check/exit-codes.tsv`.
 
 ## Counts
 
-- variants: 121, all in the manifest. 106 are substituted in full, and 15
-  have at least one `cannot substitute`. P16d has one of each: d-2 is
-  substituted and d-1 is not.
+These counts are after the P16d-1 correction.
+
+- variants: 121, all in the manifest. 107 are substituted in full, and 14
+  have `cannot substitute` lines (P13-V1/V2, P14-V1/V2, P15d-1/2, P16a-1/2,
+  P16b-1/2, P16c-1/2, P16d2-1/2).
 - programs: 427 in `programs/swi-prolog` and 402 served by some variant. The
   other 25 are P04d, P04f, P06e3, P08b and P08b-unknown-fail in five
   configurations, which have no variant.
-  - 330 programs have at least one substitution and 77 at least one `cannot substitute`.
-  - Counted as (variant, program) pairs: 695 substituted copies written and 149 `cannot substitute`.
+  - 330 programs have at least one substitution and 72 at least one `cannot substitute`.
+  - Copies written: 710 (695 one per variant and program, and 15 one per
+    P16d-1 instance). 144 (variant, program) pairs are `cannot substitute`.
 - manifest lines: 1,444 (header not counted):
-  - substituted: 965;
-  - cannot substitute: 479.
+  - substituted: 980;
+  - cannot substitute: 464.
     - P13: 240;
     - P16a: 90;
-    - P16b, P16c, P16d-1 and P16d2: 105;
+    - P16b, P16c and P16d2: 90;
     - P14: 34;
     - P15d: 10.
