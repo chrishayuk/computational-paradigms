@@ -187,6 +187,23 @@ classifiers, were also in those agents' notes
 (`results/absys/classes-1D/A/parts/`) and were redacted there with the same
 marker before the notes were committed.
 
+## Wave 1b (the hidden variants)
+
+`wave-1b/`, by the same rules and the same script.
+
+| file | role | agent |
+|---|---|---|
+| `verifier-<system>.jsonl` | the verifiers: substituted each variant's constants (`variants/wave-1b/substitutions/`) | Claude |
+| `admissibility-A.jsonl`, `admissibility-B.jsonl` | the two admissibility rulers (`variants/wave-1b/admissibility/`) | Claude, Codex |
+| `substitution-check-<system>.jsonl` | the independent checks of the substitutions (`variants/wave-1b/substitution-checks/`) | Codex |
+| `classifier-A-<system>-<problems>.jsonl`, `classifier-B-...` | the classifiers of the variant runs (`results/<system>/classes-wave-1b/`) | Claude, Codex |
+| `briefs/` | each role's brief, as rendered for it | |
+
+The verifiers' transcripts include their corrections, made on the
+coordinator's message after the independent checks (P16d-1 in SWI-Prolog
+and Python; ALGOL 60's C coded as 3). No paraphrase of the memory index
+was found in any of them.
+
 ## Correction to the batch 1A redaction
 
 The batch 1A screen looked for one wording of what the memory index's
