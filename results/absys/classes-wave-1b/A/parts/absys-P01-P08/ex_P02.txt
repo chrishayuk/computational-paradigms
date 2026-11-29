@@ -1,0 +1,2379 @@
+======================================================================
+P02-V1 absys P02a absys/absys/P02/raw-variants/P02-V1/P02a.behaviour.20261129T001817Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 12  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            w  uninstantiated
+            suspended   u + v = 12  (waits for two of its numbers: u, v);  w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            v = 15
+            w = -5
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys-depth-first P02a absys/absys-depth-first/P02/raw-variants/P02-V1/P02a.behaviour.20261129T005514Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 12  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            w  uninstantiated
+            suspended   u + v = 12  (waits for two of its numbers: u, v);  w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            v = 15
+            w = -5
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys-wake-back P02a absys/absys-wake-back/P02/raw-variants/P02-V1/P02a.behaviour.20261129T022638Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 12  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            w  uninstantiated
+            suspended   u + v = 12  (waits for two of its numbers: u, v);  w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            v = 15
+            w = -5
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys P02b.R1R2R3 absys/absys/P02/raw-variants/P02-V1/P02b.R1R2R3.behaviour.20261129T001822Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 12  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            w  uninstantiated
+            suspended   u + v = 12  (waits for two of its numbers: u, v);  w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            v = 15
+            w = -5
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys P02b.R1R3R2 absys/absys/P02/raw-variants/P02-V1/P02b.R1R3R2.behaviour.20261129T001825Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 12  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            v = 15
+        #0: u = -3
+        #0: v = 15
+        #0: w does not occur
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            v = 15
+            w = -5
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys P02b.R2R1R3 absys/absys/P02/raw-variants/P02-V1/P02b.R2R1R3.behaviour.20261129T001827Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v);  u + v = 12  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w = -5
+            u = -3
+            v = 15
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys P02b.R2R3R1 absys/absys/P02/raw-variants/P02-V1/P02b.R2R3R1.behaviour.20261129T001831Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u = -3
+            v  uninstantiated
+            suspended   w * -3 = v  (waits for two of its numbers: w, v)
+        #0: u = -3
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w = -5
+            u = -3
+            v = 15
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys P02b.R3R1R2 absys/absys/P02/raw-variants/P02-V1/P02b.R3R1R2.behaviour.20261129T001835Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+        #0: u = -3
+        #0: v does not occur
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            v = 15
+        #0: u = -3
+        #0: v = 15
+        #0: w does not occur
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            v = 15
+            w = -5
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys P02b.R3R2R1 absys/absys/P02/raw-variants/P02-V1/P02b.R3R2R1.behaviour.20261129T001839Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+        #0: u = -3
+        #0: v does not occur
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            w  uninstantiated
+            v  uninstantiated
+            suspended   w * -3 = v  (waits for two of its numbers: w, v)
+        #0: u = -3
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            w = -5
+            v = 15
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys-depth-first P02b.R1R2R3 absys/absys-depth-first/P02/raw-variants/P02-V1/P02b.R1R2R3.behaviour.20261129T005515Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 12  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            w  uninstantiated
+            suspended   u + v = 12  (waits for two of its numbers: u, v);  w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            v = 15
+            w = -5
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys-depth-first P02b.R1R3R2 absys/absys-depth-first/P02/raw-variants/P02-V1/P02b.R1R3R2.behaviour.20261129T005517Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 12  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            v = 15
+        #0: u = -3
+        #0: v = 15
+        #0: w does not occur
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            v = 15
+            w = -5
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys-depth-first P02b.R2R1R3 absys/absys-depth-first/P02/raw-variants/P02-V1/P02b.R2R1R3.behaviour.20261129T005518Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v);  u + v = 12  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w = -5
+            u = -3
+            v = 15
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys-depth-first P02b.R2R3R1 absys/absys-depth-first/P02/raw-variants/P02-V1/P02b.R2R3R1.behaviour.20261129T005519Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u = -3
+            v  uninstantiated
+            suspended   w * -3 = v  (waits for two of its numbers: w, v)
+        #0: u = -3
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w = -5
+            u = -3
+            v = 15
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys-depth-first P02b.R3R1R2 absys/absys-depth-first/P02/raw-variants/P02-V1/P02b.R3R1R2.behaviour.20261129T005520Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+        #0: u = -3
+        #0: v does not occur
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            v = 15
+        #0: u = -3
+        #0: v = 15
+        #0: w does not occur
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            v = 15
+            w = -5
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys-depth-first P02b.R3R2R1 absys/absys-depth-first/P02/raw-variants/P02-V1/P02b.R3R2R1.behaviour.20261129T005521Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+        #0: u = -3
+        #0: v does not occur
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            w  uninstantiated
+            v  uninstantiated
+            suspended   w * -3 = v  (waits for two of its numbers: w, v)
+        #0: u = -3
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            w = -5
+            v = 15
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys-wake-back P02b.R1R2R3 absys/absys-wake-back/P02/raw-variants/P02-V1/P02b.R1R2R3.behaviour.20261129T022638Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 12  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            w  uninstantiated
+            suspended   u + v = 12  (waits for two of its numbers: u, v);  w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            v = 15
+            w = -5
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys-wake-back P02b.R1R3R2 absys/absys-wake-back/P02/raw-variants/P02-V1/P02b.R1R3R2.behaviour.20261129T022639Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 12  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            v = 15
+        #0: u = -3
+        #0: v = 15
+        #0: w does not occur
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            v = 15
+            w = -5
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys-wake-back P02b.R2R1R3 absys/absys-wake-back/P02/raw-variants/P02-V1/P02b.R2R1R3.behaviour.20261129T022640Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v);  u + v = 12  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w = -5
+            u = -3
+            v = 15
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys-wake-back P02b.R2R3R1 absys/absys-wake-back/P02/raw-variants/P02-V1/P02b.R2R3R1.behaviour.20261129T022641Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u = -3
+            v  uninstantiated
+            suspended   w * -3 = v  (waits for two of its numbers: w, v)
+        #0: u = -3
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w = -5
+            u = -3
+            v = 15
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys-wake-back P02b.R3R1R2 absys/absys-wake-back/P02/raw-variants/P02-V1/P02b.R3R1R2.behaviour.20261129T022641Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+        #0: u = -3
+        #0: v does not occur
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            v = 15
+        #0: u = -3
+        #0: v = 15
+        #0: w does not occur
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            v = 15
+            w = -5
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys-wake-back P02b.R3R2R1 absys/absys-wake-back/P02/raw-variants/P02-V1/P02b.R3R2R1.behaviour.20261129T022642Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+        #0: u = -3
+        #0: v does not occur
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            w  uninstantiated
+            v  uninstantiated
+            suspended   w * -3 = v  (waits for two of its numbers: w, v)
+        #0: u = -3
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            w = -5
+            v = 15
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys P02c absys/absys/P02/raw-variants/P02-V1/P02c.behaviour.20261129T001842Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            v = 15
+            w = -5
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys-depth-first P02c absys/absys-depth-first/P02/raw-variants/P02-V1/P02c.behaviour.20261129T005523Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            v = 15
+            w = -5
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V1 absys-wake-back P02c absys/absys-wake-back/P02/raw-variants/P02-V1/P02c.behaviour.20261129T022643Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = -3
+            v = 15
+            w = -5
+        #0: u = -3
+        #0: v = 15
+        #0: w = -5
+        
+notes []
+======================================================================
+P02-V2 absys P02a absys/absys/P02/raw-variants/P02-V2/P02a.behaviour.20261129T001845Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 20  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            w  uninstantiated
+            suspended   u + v = 20  (waits for two of its numbers: u, v);  w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys-depth-first P02a absys/absys-depth-first/P02/raw-variants/P02-V2/P02a.behaviour.20261129T005524Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 20  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            w  uninstantiated
+            suspended   u + v = 20  (waits for two of its numbers: u, v);  w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys-wake-back P02a absys/absys-wake-back/P02/raw-variants/P02-V2/P02a.behaviour.20261129T022643Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 20  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            w  uninstantiated
+            suspended   u + v = 20  (waits for two of its numbers: u, v);  w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys P02b.R1R2R3 absys/absys/P02/raw-variants/P02-V2/P02b.R1R2R3.behaviour.20261129T001849Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 20  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            w  uninstantiated
+            suspended   u + v = 20  (waits for two of its numbers: u, v);  w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys P02b.R1R3R2 absys/absys/P02/raw-variants/P02-V2/P02b.R1R3R2.behaviour.20261129T001853Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 20  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 3
+            v = 17
+        #0: u = 3
+        #0: v = 17
+        #0: w does not occur
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys P02b.R2R1R3 absys/absys/P02/raw-variants/P02-V2/P02b.R2R1R3.behaviour.20261129T001856Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v);  u + v = 20  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys P02b.R2R3R1 absys/absys/P02/raw-variants/P02-V2/P02b.R2R3R1.behaviour.20261129T001900Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u = 3
+            v  uninstantiated
+            suspended   w * 3 = v  (waits for two of its numbers: w, v)
+        #0: u = 3
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys P02b.R3R1R2 absys/absys/P02/raw-variants/P02-V2/P02b.R3R1R2.behaviour.20261129T001903Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 3
+        #0: u = 3
+        #0: v does not occur
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 3
+            v = 17
+        #0: u = 3
+        #0: v = 17
+        #0: w does not occur
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys P02b.R3R2R1 absys/absys/P02/raw-variants/P02-V2/P02b.R3R2R1.behaviour.20261129T001906Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 3
+        #0: u = 3
+        #0: v does not occur
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 3
+            w  uninstantiated
+            v  uninstantiated
+            suspended   w * 3 = v  (waits for two of its numbers: w, v)
+        #0: u = 3
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys-depth-first P02b.R1R2R3 absys/absys-depth-first/P02/raw-variants/P02-V2/P02b.R1R2R3.behaviour.20261129T005525Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 20  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            w  uninstantiated
+            suspended   u + v = 20  (waits for two of its numbers: u, v);  w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys-depth-first P02b.R1R3R2 absys/absys-depth-first/P02/raw-variants/P02-V2/P02b.R1R3R2.behaviour.20261129T005526Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 20  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 3
+            v = 17
+        #0: u = 3
+        #0: v = 17
+        #0: w does not occur
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys-depth-first P02b.R2R1R3 absys/absys-depth-first/P02/raw-variants/P02-V2/P02b.R2R1R3.behaviour.20261129T005528Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v);  u + v = 20  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys-depth-first P02b.R2R3R1 absys/absys-depth-first/P02/raw-variants/P02-V2/P02b.R2R3R1.behaviour.20261129T005529Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u = 3
+            v  uninstantiated
+            suspended   w * 3 = v  (waits for two of its numbers: w, v)
+        #0: u = 3
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys-depth-first P02b.R3R1R2 absys/absys-depth-first/P02/raw-variants/P02-V2/P02b.R3R1R2.behaviour.20261129T005530Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 3
+        #0: u = 3
+        #0: v does not occur
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 3
+            v = 17
+        #0: u = 3
+        #0: v = 17
+        #0: w does not occur
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys-depth-first P02b.R3R2R1 absys/absys-depth-first/P02/raw-variants/P02-V2/P02b.R3R2R1.behaviour.20261129T005531Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 3
+        #0: u = 3
+        #0: v does not occur
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 3
+            w  uninstantiated
+            v  uninstantiated
+            suspended   w * 3 = v  (waits for two of its numbers: w, v)
+        #0: u = 3
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys-wake-back P02b.R1R2R3 absys/absys-wake-back/P02/raw-variants/P02-V2/P02b.R1R2R3.behaviour.20261129T022644Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 20  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            w  uninstantiated
+            suspended   u + v = 20  (waits for two of its numbers: u, v);  w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys-wake-back P02b.R1R3R2 absys/absys-wake-back/P02/raw-variants/P02-V2/P02b.R1R3R2.behaviour.20261129T022645Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 20  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 3
+            v = 17
+        #0: u = 3
+        #0: v = 17
+        #0: w does not occur
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys-wake-back P02b.R2R1R3 absys/absys-wake-back/P02/raw-variants/P02-V2/P02b.R2R1R3.behaviour.20261129T022646Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v);  u + v = 20  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys-wake-back P02b.R2R3R1 absys/absys-wake-back/P02/raw-variants/P02-V2/P02b.R2R3R1.behaviour.20261129T022646Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u = 3
+            v  uninstantiated
+            suspended   w * 3 = v  (waits for two of its numbers: w, v)
+        #0: u = 3
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys-wake-back P02b.R3R1R2 absys/absys-wake-back/P02/raw-variants/P02-V2/P02b.R3R1R2.behaviour.20261129T022647Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 3
+        #0: u = 3
+        #0: v does not occur
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 3
+            v = 17
+        #0: u = 3
+        #0: v = 17
+        #0: w does not occur
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys-wake-back P02b.R3R2R1 absys/absys-wake-back/P02/raw-variants/P02-V2/P02b.R3R2R1.behaviour.20261129T022648Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 3
+        #0: u = 3
+        #0: v does not occur
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 3
+            w  uninstantiated
+            v  uninstantiated
+            suspended   w * 3 = v  (waits for two of its numbers: w, v)
+        #0: u = 3
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys P02c absys/absys/P02/raw-variants/P02-V2/P02c.behaviour.20261129T001910Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys-depth-first P02c absys/absys-depth-first/P02/raw-variants/P02-V2/P02c.behaviour.20261129T005532Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V2 absys-wake-back P02c absys/absys-wake-back/P02/raw-variants/P02-V2/P02c.behaviour.20261129T022648Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P02-V3 absys P02a absys/absys/P02/raw-variants/P02-V3/P02a.behaviour.20261129T001913Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 0  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            w  uninstantiated
+            suspended   u + v = 0  (waits for two of its numbers: u, v);  w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            v = 0
+            w  uninstantiated
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys-depth-first P02a absys/absys-depth-first/P02/raw-variants/P02-V3/P02a.behaviour.20261129T005534Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 0  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            w  uninstantiated
+            suspended   u + v = 0  (waits for two of its numbers: u, v);  w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            v = 0
+            w  uninstantiated
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys-wake-back P02a absys/absys-wake-back/P02/raw-variants/P02-V3/P02a.behaviour.20261129T022649Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 0  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            w  uninstantiated
+            suspended   u + v = 0  (waits for two of its numbers: u, v);  w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            v = 0
+            w  uninstantiated
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys P02b.R1R2R3 absys/absys/P02/raw-variants/P02-V3/P02b.R1R2R3.behaviour.20261129T001917Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 0  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            w  uninstantiated
+            suspended   u + v = 0  (waits for two of its numbers: u, v);  w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            v = 0
+            w  uninstantiated
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys P02b.R1R3R2 absys/absys/P02/raw-variants/P02-V3/P02b.R1R3R2.behaviour.20261129T001921Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 0  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            v = 0
+        #0: u = 0
+        #0: v = 0
+        #0: w does not occur
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            v = 0
+            w  uninstantiated
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys P02b.R2R1R3 absys/absys/P02/raw-variants/P02-V3/P02b.R2R1R3.behaviour.20261129T001925Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v);  u + v = 0  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u = 0
+            v = 0
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys P02b.R2R3R1 absys/absys/P02/raw-variants/P02-V3/P02b.R2R3R1.behaviour.20261129T001928Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u = 0
+            v  uninstantiated
+            suspended   w * 0 = v  (waits for two of its numbers: w, v)
+        #0: u = 0
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u = 0
+            v = 0
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys P02b.R3R1R2 absys/absys/P02/raw-variants/P02-V3/P02b.R3R1R2.behaviour.20261129T001932Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+        #0: u = 0
+        #0: v does not occur
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            v = 0
+        #0: u = 0
+        #0: v = 0
+        #0: w does not occur
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            v = 0
+            w  uninstantiated
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys P02b.R3R2R1 absys/absys/P02/raw-variants/P02-V3/P02b.R3R2R1.behaviour.20261129T001936Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+        #0: u = 0
+        #0: v does not occur
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            w  uninstantiated
+            v  uninstantiated
+            suspended   w * 0 = v  (waits for two of its numbers: w, v)
+        #0: u = 0
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            w  uninstantiated
+            v = 0
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys-depth-first P02b.R1R2R3 absys/absys-depth-first/P02/raw-variants/P02-V3/P02b.R1R2R3.behaviour.20261129T005535Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 0  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            w  uninstantiated
+            suspended   u + v = 0  (waits for two of its numbers: u, v);  w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            v = 0
+            w  uninstantiated
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys-depth-first P02b.R1R3R2 absys/absys-depth-first/P02/raw-variants/P02-V3/P02b.R1R3R2.behaviour.20261129T005536Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 0  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            v = 0
+        #0: u = 0
+        #0: v = 0
+        #0: w does not occur
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            v = 0
+            w  uninstantiated
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys-depth-first P02b.R2R1R3 absys/absys-depth-first/P02/raw-variants/P02-V3/P02b.R2R1R3.behaviour.20261129T005537Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v);  u + v = 0  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u = 0
+            v = 0
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys-depth-first P02b.R2R3R1 absys/absys-depth-first/P02/raw-variants/P02-V3/P02b.R2R3R1.behaviour.20261129T005538Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u = 0
+            v  uninstantiated
+            suspended   w * 0 = v  (waits for two of its numbers: w, v)
+        #0: u = 0
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u = 0
+            v = 0
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys-depth-first P02b.R3R1R2 absys/absys-depth-first/P02/raw-variants/P02-V3/P02b.R3R1R2.behaviour.20261129T005540Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+        #0: u = 0
+        #0: v does not occur
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            v = 0
+        #0: u = 0
+        #0: v = 0
+        #0: w does not occur
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            v = 0
+            w  uninstantiated
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys-depth-first P02b.R3R2R1 absys/absys-depth-first/P02/raw-variants/P02-V3/P02b.R3R2R1.behaviour.20261129T005541Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+        #0: u = 0
+        #0: v does not occur
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            w  uninstantiated
+            v  uninstantiated
+            suspended   w * 0 = v  (waits for two of its numbers: w, v)
+        #0: u = 0
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            w  uninstantiated
+            v = 0
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys-wake-back P02b.R1R2R3 absys/absys-wake-back/P02/raw-variants/P02-V3/P02b.R1R2R3.behaviour.20261129T022650Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 0  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            w  uninstantiated
+            suspended   u + v = 0  (waits for two of its numbers: u, v);  w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            v = 0
+            w  uninstantiated
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys-wake-back P02b.R1R3R2 absys/absys-wake-back/P02/raw-variants/P02-V3/P02b.R1R3R2.behaviour.20261129T022650Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u  uninstantiated
+            v  uninstantiated
+            suspended   u + v = 0  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            v = 0
+        #0: u = 0
+        #0: v = 0
+        #0: w does not occur
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            v = 0
+            w  uninstantiated
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys-wake-back P02b.R2R1R3 absys/absys-wake-back/P02/raw-variants/P02-V3/P02b.R2R1R3.behaviour.20261129T022651Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v);  u + v = 0  (waits for two of its numbers: u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u = 0
+            v = 0
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys-wake-back P02b.R2R3R1 absys/absys-wake-back/P02/raw-variants/P02-V3/P02b.R2R3R1.behaviour.20261129T022652Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u  uninstantiated
+            v  uninstantiated
+            suspended   w * u = v  (waits for two of its numbers: w, u, v)
+        #0: u = u
+        #0: v = v
+        #0: w = w
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u = 0
+            v  uninstantiated
+            suspended   w * 0 = v  (waits for two of its numbers: w, v)
+        #0: u = 0
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            w  uninstantiated
+            u = 0
+            v = 0
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys-wake-back P02b.R3R1R2 absys/absys-wake-back/P02/raw-variants/P02-V3/P02b.R3R1R2.behaviour.20261129T022652Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+        #0: u = 0
+        #0: v does not occur
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            v = 0
+        #0: u = 0
+        #0: v = 0
+        #0: w does not occur
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            v = 0
+            w  uninstantiated
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys-wake-back P02b.R3R2R1 absys/absys-wake-back/P02/raw-variants/P02-V3/P02b.R3R2R1.behaviour.20261129T022653Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+        #0: u = 0
+        #0: v does not occur
+        #0: w does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            w  uninstantiated
+            v  uninstantiated
+            suspended   w * 0 = v  (waits for two of its numbers: w, v)
+        #0: u = 0
+        #0: v = v
+        #0: w = w
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            w  uninstantiated
+            v = 0
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys P02c absys/absys/P02/raw-variants/P02-V3/P02c.behaviour.20261129T001939Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            v = 0
+            w  uninstantiated
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys-depth-first P02c absys/absys-depth-first/P02/raw-variants/P02-V3/P02c.behaviour.20261129T005542Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            v = 0
+            w  uninstantiated
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []
+======================================================================
+P02-V3 absys-wake-back P02c absys/absys-wake-back/P02/raw-variants/P02-V3/P02c.behaviour.20261129T022654Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            u = 0
+            v = 0
+            w  uninstantiated
+        #0: u = 0
+        #0: v = 0
+        #0: w = w
+        
+notes []

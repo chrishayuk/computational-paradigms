@@ -1,0 +1,312 @@
+======================================================================
+P04a-1 absys P04a absys/absys/P04/raw-variants/P04a-1/P04a.behaviour.20261129T002040Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['budget'] err None budget_exh True alts 2 susp 0
+   raw: 2 derivations (1 still elaborating when the budget ran out):
+          derivation #1 (still elaborating)
+            procedures  loop
+            x  uninstantiated
+            to do       loop(x)
+          derivation #2 (hibernating)
+            procedures  loop
+            x = 6
+        #1: x = x
+        #2: x = 6
+        
+notes []
+======================================================================
+P04a-1 absys-depth-first P04a absys/absys-depth-first/P04/raw-variants/P04a-1/P04a.behaviour.20261129T005732Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['budget'] err None budget_exh True alts 2 susp 0
+   raw: 2 derivations (2 still elaborating when the budget ran out):
+          derivation #1 (still elaborating)
+            procedures  loop
+            x  uninstantiated
+            to do       loop(x)
+          derivation #2 (still elaborating)
+            procedures  loop
+            to do       x = 6
+        #1: x = x
+        #2: x does not occur
+        
+notes []
+======================================================================
+P04a-1 absys-wake-back P04a absys/absys-wake-back/P04/raw-variants/P04a-1/P04a.behaviour.20261129T022655Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['budget'] err None budget_exh True alts 2 susp 0
+   raw: 2 derivations (1 still elaborating when the budget ran out):
+          derivation #1 (still elaborating)
+            procedures  loop
+            x  uninstantiated
+            to do       loop(x)
+          derivation #2 (hibernating)
+            procedures  loop
+            x = 6
+        #1: x = x
+        #2: x = 6
+        
+notes []
+======================================================================
+P04a-2 absys P04a absys/absys/P04/raw-variants/P04a-2/P04a.behaviour.20261129T002044Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['budget'] err None budget_exh True alts 2 susp 0
+   raw: 2 derivations (1 still elaborating when the budget ran out):
+          derivation #1 (still elaborating)
+            procedures  loop
+            x  uninstantiated
+            to do       loop(x)
+          derivation #2 (hibernating)
+            procedures  loop
+            x = -4
+        #1: x = x
+        #2: x = -4
+        
+notes []
+======================================================================
+P04a-2 absys-depth-first P04a absys/absys-depth-first/P04/raw-variants/P04a-2/P04a.behaviour.20261129T005734Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['budget'] err None budget_exh True alts 2 susp 0
+   raw: 2 derivations (2 still elaborating when the budget ran out):
+          derivation #1 (still elaborating)
+            procedures  loop
+            x  uninstantiated
+            to do       loop(x)
+          derivation #2 (still elaborating)
+            procedures  loop
+            to do       x = -4
+        #1: x = x
+        #2: x does not occur
+        
+notes []
+======================================================================
+P04a-2 absys-wake-back P04a absys/absys-wake-back/P04/raw-variants/P04a-2/P04a.behaviour.20261129T022656Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['budget'] err None budget_exh True alts 2 susp 0
+   raw: 2 derivations (1 still elaborating when the budget ran out):
+          derivation #1 (still elaborating)
+            procedures  loop
+            x  uninstantiated
+            to do       loop(x)
+          derivation #2 (hibernating)
+            procedures  loop
+            x = -4
+        #1: x = x
+        #2: x = -4
+        
+notes []
+======================================================================
+P04b-1 absys P04b absys/absys/P04/raw-variants/P04b-1/P04b.behaviour.20261129T002047Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['budget'] err None budget_exh True alts 2 susp 0
+   raw: 2 derivations (1 still elaborating when the budget ran out):
+          derivation #1 (hibernating)
+            procedures  loop
+            x = 0
+          derivation #2 (still elaborating)
+            procedures  loop
+            x  uninstantiated
+            to do       loop(x)
+        #1: x = 0
+        #2: x = x
+        
+notes []
+======================================================================
+P04b-1 absys-depth-first P04b absys/absys-depth-first/P04/raw-variants/P04b-1/P04b.behaviour.20261129T005737Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['budget'] err None budget_exh True alts 2 susp 0
+   raw: 2 derivations (1 still elaborating when the budget ran out):
+          derivation #1 (hibernating)
+            procedures  loop
+            x = 0
+          derivation #2 (still elaborating)
+            procedures  loop
+            x  uninstantiated
+            to do       loop(x)
+        #1: x = 0
+        #2: x = x
+        
+notes []
+======================================================================
+P04b-1 absys-wake-back P04b absys/absys-wake-back/P04/raw-variants/P04b-1/P04b.behaviour.20261129T022657Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['budget'] err None budget_exh True alts 2 susp 0
+   raw: 2 derivations (1 still elaborating when the budget ran out):
+          derivation #1 (hibernating)
+            procedures  loop
+            x = 0
+          derivation #2 (still elaborating)
+            procedures  loop
+            x  uninstantiated
+            to do       loop(x)
+        #1: x = 0
+        #2: x = x
+        
+notes []
+======================================================================
+P04b-2 absys P04b absys/absys/P04/raw-variants/P04b-2/P04b.behaviour.20261129T002050Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['budget'] err None budget_exh True alts 2 susp 0
+   raw: 2 derivations (1 still elaborating when the budget ran out):
+          derivation #1 (hibernating)
+            procedures  loop
+            x = 'a'
+          derivation #2 (still elaborating)
+            procedures  loop
+            x  uninstantiated
+            to do       loop(x)
+        #1: x = 'a'
+        #2: x = x
+        
+notes []
+======================================================================
+P04b-2 absys-depth-first P04b absys/absys-depth-first/P04/raw-variants/P04b-2/P04b.behaviour.20261129T005739Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['budget'] err None budget_exh True alts 2 susp 0
+   raw: 2 derivations (1 still elaborating when the budget ran out):
+          derivation #1 (hibernating)
+            procedures  loop
+            x = 'a'
+          derivation #2 (still elaborating)
+            procedures  loop
+            x  uninstantiated
+            to do       loop(x)
+        #1: x = 'a'
+        #2: x = x
+        
+notes []
+======================================================================
+P04b-2 absys-wake-back P04b absys/absys-wake-back/P04/raw-variants/P04b-2/P04b.behaviour.20261129T022659Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['budget'] err None budget_exh True alts 2 susp 0
+   raw: 2 derivations (1 still elaborating when the budget ran out):
+          derivation #1 (hibernating)
+            procedures  loop
+            x = 'a'
+          derivation #2 (still elaborating)
+            procedures  loop
+            x  uninstantiated
+            to do       loop(x)
+        #1: x = 'a'
+        #2: x = x
+        
+notes []
+======================================================================
+P04c-1 absys P04c absys/absys/P04/raw-variants/P04c-1/P04c.behaviour.20261129T002053Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #12 (hibernating)
+            procedures  alist
+        
+notes []
+======================================================================
+P04c-1 absys-depth-first P04c absys/absys-depth-first/P04/raw-variants/P04c-1/P04c.behaviour.20261129T005741Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #12 (hibernating)
+            procedures  alist
+        
+notes []
+======================================================================
+P04c-1 absys-wake-back P04c absys/absys-wake-back/P04/raw-variants/P04c-1/P04c.behaviour.20261129T022700Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #12 (hibernating)
+            procedures  alist
+        
+notes []
+======================================================================
+P04c-2 absys P04c absys/absys/P04/raw-variants/P04c-2/P04c.behaviour.20261129T002055Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        
+notes []
+======================================================================
+P04c-2 absys-depth-first P04c absys/absys-depth-first/P04/raw-variants/P04c-2/P04c.behaviour.20261129T005742Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        
+notes []
+======================================================================
+P04c-2 absys-wake-back P04c absys/absys-wake-back/P04/raw-variants/P04c-2/P04c.behaviour.20261129T022701Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        
+notes []
+======================================================================
+P04e-1 absys P04e absys/absys/P04/raw-variants/P04e-1/P04e.behaviour.20261129T002058Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #15 (hibernating)
+            procedures  alist
+        
+notes []
+======================================================================
+P04e-1 absys-depth-first P04e absys/absys-depth-first/P04/raw-variants/P04e-1/P04e.behaviour.20261129T005743Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #15 (hibernating)
+            procedures  alist
+        
+notes []
+======================================================================
+P04e-1 absys-wake-back P04e absys/absys-wake-back/P04/raw-variants/P04e-1/P04e.behaviour.20261129T022701Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #15 (hibernating)
+            procedures  alist
+        
+notes []
+======================================================================
+P04e-2 absys P04e absys/absys/P04/raw-variants/P04e-2/P04e.behaviour.20261129T002100Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        
+notes []
+======================================================================
+P04e-2 absys-depth-first P04e absys/absys-depth-first/P04/raw-variants/P04e-2/P04e.behaviour.20261129T005745Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        
+notes []
+======================================================================
+P04e-2 absys-wake-back P04e absys/absys-wake-back/P04/raw-variants/P04e-2/P04e.behaviour.20261129T022702Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        
+notes []

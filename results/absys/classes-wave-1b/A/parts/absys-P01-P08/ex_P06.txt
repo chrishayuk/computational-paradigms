@@ -1,0 +1,378 @@
+======================================================================
+P06a-2 absys P06a absys/absys/P06/raw-variants/P06a-2/P06a.behaviour.20261129T002129Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P06a-2 absys-depth-first P06a absys/absys-depth-first/P06/raw-variants/P06a-2/P06a.behaviour.20261129T011317Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P06a-2 absys-wake-back P06a absys/absys-wake-back/P06/raw-variants/P06a-2/P06a.behaviour.20261129T023119Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P06b-1 absys P06b absys/absys/P06/raw-variants/P06b-1/P06b.behaviour.20261129T002132Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            x = 4
+        #0: x = 4
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P06b-1 absys-depth-first P06b absys/absys-depth-first/P06/raw-variants/P06b-1/P06b.behaviour.20261129T011318Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            x = 4
+        #0: x = 4
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P06b-1 absys-wake-back P06b absys/absys-wake-back/P06/raw-variants/P06b-1/P06b.behaviour.20261129T023119Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            x = 4
+        #0: x = 4
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P06c-1 absys P06c absys/absys/P06/raw-variants/P06c-1/P06c.behaviour.20261129T002135Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P06c-1 absys-depth-first P06c absys/absys-depth-first/P06/raw-variants/P06c-1/P06c.behaviour.20261129T011320Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P06c-1 absys-wake-back P06c absys/absys-wake-back/P06/raw-variants/P06c-1/P06c.behaviour.20261129T023120Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P06d-1 absys P06d absys/absys/P06/raw-variants/P06d-1/P06d.behaviour.20261129T002137Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #151 (hibernating)
+            procedures  mem, setdiff
+            d = [3,8]
+        #151: d = [3,8]
+        
+notes []
+======================================================================
+P06d-1 absys-depth-first P06d absys/absys-depth-first/P06/raw-variants/P06d-1/P06d.behaviour.20261129T011321Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #46 (hibernating)
+            procedures  mem, setdiff
+            d = [3,8]
+        #46: d = [3,8]
+        
+notes []
+======================================================================
+P06d-1 absys-wake-back P06d absys/absys-wake-back/P06/raw-variants/P06d-1/P06d.behaviour.20261129T023121Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #151 (hibernating)
+            procedures  mem, setdiff
+            d = [3,8]
+        #151: d = [3,8]
+        
+notes []
+======================================================================
+P06d-1 absys P06d absys/absys/P06/raw-variants/P06d-1/P06d.behaviour.20261129T002140Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  mem, setdiff
+            d = [3,8]
+        #0: d = [3,8]
+        
+notes []
+======================================================================
+P06d-1 absys-depth-first P06d absys/absys-depth-first/P06/raw-variants/P06d-1/P06d.behaviour.20261129T011323Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  mem, setdiff
+            d = [3,8]
+        #0: d = [3,8]
+        
+notes []
+======================================================================
+P06d-1 absys-wake-back P06d absys/absys-wake-back/P06/raw-variants/P06d-1/P06d.behaviour.20261129T023122Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  mem, setdiff
+            d = [3,8]
+        #0: d = [3,8]
+        
+notes []
+======================================================================
+P06d-2 absys P06d absys/absys/P06/raw-variants/P06d-2/P06d.behaviour.20261129T002143Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #37 (hibernating)
+            procedures  mem, setdiff
+            d = []
+        #37: d = []
+        
+notes []
+======================================================================
+P06d-2 absys-depth-first P06d absys/absys-depth-first/P06/raw-variants/P06d-2/P06d.behaviour.20261129T011324Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #13 (hibernating)
+            procedures  mem, setdiff
+            d = []
+        #13: d = []
+        
+notes []
+======================================================================
+P06d-2 absys-wake-back P06d absys/absys-wake-back/P06/raw-variants/P06d-2/P06d.behaviour.20261129T023122Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #37 (hibernating)
+            procedures  mem, setdiff
+            d = []
+        #37: d = []
+        
+notes []
+======================================================================
+P06d-2 absys P06d absys/absys/P06/raw-variants/P06d-2/P06d.behaviour.20261129T002146Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  mem, setdiff
+            d = []
+        #0: d = []
+        
+notes []
+======================================================================
+P06d-2 absys-depth-first P06d absys/absys-depth-first/P06/raw-variants/P06d-2/P06d.behaviour.20261129T011326Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  mem, setdiff
+            d = []
+        #0: d = []
+        
+notes []
+======================================================================
+P06d-2 absys-wake-back P06d absys/absys-wake-back/P06/raw-variants/P06d-2/P06d.behaviour.20261129T023123Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  mem, setdiff
+            d = []
+        #0: d = []
+        
+notes []
+======================================================================
+P06e1-1 absys P06e1 absys/absys/P06/raw-variants/P06e1-1/P06e1.behaviour.20261129T002149Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        
+notes []
+======================================================================
+P06e1-1 absys-depth-first P06e1 absys/absys-depth-first/P06/raw-variants/P06e1-1/P06e1.behaviour.20261129T011327Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        
+notes []
+======================================================================
+P06e1-1 absys-wake-back P06e1 absys/absys-wake-back/P06/raw-variants/P06e1-1/P06e1.behaviour.20261129T023124Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        
+notes []
+======================================================================
+P06e1-2 absys P06e1 absys/absys/P06/raw-variants/P06e1-2/P06e1.behaviour.20261129T002152Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        
+notes []
+======================================================================
+P06e1-2 absys-depth-first P06e1 absys/absys-depth-first/P06/raw-variants/P06e1-2/P06e1.behaviour.20261129T011328Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        
+notes []
+======================================================================
+P06e1-2 absys-wake-back P06e1 absys/absys-wake-back/P06/raw-variants/P06e1-2/P06e1.behaviour.20261129T023124Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        
+notes []
+======================================================================
+P06e2-1 absys P06e2 absys/absys/P06/raw-variants/P06e2-1/P06e2.behaviour.20261129T002155Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #4 (hibernating)
+            procedures  student, maths, takes, nonmajor
+        
+notes []
+======================================================================
+P06e2-1 absys-depth-first P06e2 absys/absys-depth-first/P06/raw-variants/P06e2-1/P06e2.behaviour.20261129T011330Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #4 (hibernating)
+            procedures  student, maths, takes, nonmajor
+        
+notes []
+======================================================================
+P06e2-1 absys-wake-back P06e2 absys/absys-wake-back/P06/raw-variants/P06e2-1/P06e2.behaviour.20261129T023125Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #4 (hibernating)
+            procedures  student, maths, takes, nonmajor
+        
+notes []
+======================================================================
+P06e2-2 absys P06e2 absys/absys/P06/raw-variants/P06e2-2/P06e2.behaviour.20261129T002156Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        
+notes []
+======================================================================
+P06e2-2 absys-depth-first P06e2 absys/absys-depth-first/P06/raw-variants/P06e2-2/P06e2.behaviour.20261129T011331Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        
+notes []
+======================================================================
+P06e2-2 absys-wake-back P06e2 absys/absys-wake-back/P06/raw-variants/P06e2-2/P06e2.behaviour.20261129T023126Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        
+notes []

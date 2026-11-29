@@ -1,0 +1,397 @@
+
+P01a-1 P01a report,x1,x1sim
+ 1 suspended A=['x held, y held, z free, where x = y'] O='held equations: x = y\n[suspended held-relations 1 ]'
+ 2 suspended A=['x held, y held, z held, where x = y, y = z'] O='held equations: x = y, y = z\n[suspended held-relations 2 ]'
+ 3 finished A=['x = -13 , y = -13 , z = -13 '] O='held equations: none\n[bind x]-13 [/bind]\n[bind y]-13 [/bind]\n[bind z]-13 [/bind]'
+
+P01a-2 P01a report,x1,x1sim
+ 1 suspended A=['x held, y held, z free, where x = y'] O='held equations: x = y\n[suspended held-relations 1 ]'
+ 2 suspended A=['x held, y held, z held, where x = y, y = z'] O='held equations: x = y, y = z\n[suspended held-relations 2 ]'
+ 3 finished A=['x = 41 , y = 41 , z = 41 '] O='held equations: none\n[bind x]41 [/bind]\n[bind y]41 [/bind]\n[bind z]41 [/bind]'
+
+P01b-1 P01b report,x1sim
+ 1 suspended A=['s held, t held, where conc((5 ), s, t)'] O='held relations: conc((5 ), s, t)\n[suspended held-relations 1 ]'
+ 2 finished A=['s = (7 , 8 ), t = (5 , 7 , 8 )'] O='held relations: none\n[bind s](7 , 8 )[/bind]\n[bind t](5 , 7 , 8 )[/bind]'
+
+P01b-1 P01b x1
+ 1 suspended A=['s held, t held, where conc((+       5            ), s, t)'] O='held relations: conc((+       5            ), s, t)\n[suspended held-relations +       1            ]'
+ 2 finished A=[] O='held relations: none\n[bind s](+       7            , +       8            )[/bind]\n[bind t](+       5            , +       7            , +       8            )[/bind]'
+
+P01b-2 P01b report,x1,x1sim
+ 1 suspended A=['s held, t held, where conc((4 , -1 , 9 ), s, t)'] O='held relations: conc((4 , -1 , 9 ), s, t)\n[suspended held-relations 1 ]'
+ 2 finished A=['s = (), t = (4 , -1 , 9 )'] O='held relations: none\n[bind s]()[/bind]\n[bind t](4 , -1 , 9 )[/bind]'
+
+P01c-1 P01c report,x1,x1sim
+ 1 suspended A=['x held, where x = (3 , 4 ) ++ x'] O='held relations: x = (3 , 4 ) ++ x\n[suspended held-relations 1 ]'
+
+P01c-2 P01c report,x1,x1sim
+ 1 suspended A=['x held, where x = (-2 ) ++ x'] O='held relations: x = (-2 ) ++ x\n[suspended held-relations 1 ]'
+
+P02-V1 P02a report,x1,x1sim
+ 1 suspended A=['u held, v held, w free, where u + v = 12 '] O='held relations: u + v = 12 \n[suspended held-relations 1 ]'
+ 2 suspended A=['u held, v held, w held, where u + v = 12 , w . u = v'] O='held relations: u + v = 12 , w . u = v\n[suspended held-relations 2 ]'
+ 3 finished A=['u = -3 , v = 15 , w = -5 '] O='held relations: none\n[bind u]-3 [/bind]\n[bind v]15 [/bind]\n[bind w]-5 [/bind]'
+
+P02-V1 P02b.R1R2R3 report,x1,x1sim
+ 1 suspended A=['u held, v held, w free, where u + v = 12 '] O='held relations: u + v = 12 \n[suspended held-relations 1 ]'
+ 2 suspended A=['u held, v held, w held, where u + v = 12 , w . u = v'] O='held relations: u + v = 12 , w . u = v\n[suspended held-relations 2 ]'
+ 3 finished A=['u = -3 , v = 15 , w = -5 '] O='held relations: none\n[bind u]-3 [/bind]\n[bind v]15 [/bind]\n[bind w]-5 [/bind]'
+
+P02-V1 P02b.R1R3R2 report,x1,x1sim
+ 1 suspended A=['u held, v held, w free, where u + v = 12 '] O='held relations: u + v = 12 \n[suspended held-relations 1 ]'
+ 2 finished A=['u = -3 , v = 15 , w free'] O='held relations: none\n[bind u]-3 [/bind]\n[bind v]15 [/bind]'
+ 3 finished A=['u = -3 , v = 15 , w = -5 '] O='held relations: none\n[bind u]-3 [/bind]\n[bind v]15 [/bind]\n[bind w]-5 [/bind]'
+
+P02-V1 P02b.R2R1R3 report,x1,x1sim
+ 1 suspended A=['u held, v held, w held, where w . u = v'] O='held relations: w . u = v\n[suspended held-relations 1 ]'
+ 2 suspended A=['u held, v held, w held, where u + v = 12 , w . u = v'] O='held relations: u + v = 12 , w . u = v\n[suspended held-relations 2 ]'
+ 3 finished A=['u = -3 , v = 15 , w = -5 '] O='held relations: none\n[bind u]-3 [/bind]\n[bind v]15 [/bind]\n[bind w]-5 [/bind]'
+
+P02-V1 P02b.R2R3R1 report,x1,x1sim
+ 1 suspended A=['u held, v held, w held, where w . u = v'] O='held relations: w . u = v\n[suspended held-relations 1 ]'
+ 2 suspended A=['u = -3 , v held, w held, where w . -3  = v'] O='held relations: w . -3  = v\n[bind u]-3 [/bind]\n[suspended held-relations 1 ]'
+ 3 finished A=['u = -3 , v = 15 , w = -5 '] O='held relations: none\n[bind u]-3 [/bind]\n[bind v]15 [/bind]\n[bind w]-5 [/bind]'
+
+P02-V1 P02b.R3R1R2 report,x1,x1sim
+ 1 finished A=['u = -3 , v free, w free'] O='held relations: none\n[bind u]-3 [/bind]'
+ 2 finished A=['u = -3 , v = 15 , w free'] O='held relations: none\n[bind u]-3 [/bind]\n[bind v]15 [/bind]'
+ 3 finished A=['u = -3 , v = 15 , w = -5 '] O='held relations: none\n[bind u]-3 [/bind]\n[bind v]15 [/bind]\n[bind w]-5 [/bind]'
+
+P02-V1 P02b.R3R2R1 report,x1,x1sim
+ 1 finished A=['u = -3 , v free, w free'] O='held relations: none\n[bind u]-3 [/bind]'
+ 2 suspended A=['u = -3 , v held, w held, where w . -3  = v'] O='held relations: w . -3  = v\n[bind u]-3 [/bind]\n[suspended held-relations 1 ]'
+ 3 finished A=['u = -3 , v = 15 , w = -5 '] O='held relations: none\n[bind u]-3 [/bind]\n[bind v]15 [/bind]\n[bind w]-5 [/bind]'
+
+P02-V1 P02c report,x1,x1sim
+ 1 finished A=['u = -3 , v = 15 , w = -5 '] O='held relations: none\n[bind u]-3 [/bind]\n[bind v]15 [/bind]\n[bind w]-5 [/bind]'
+
+P02-V2 P02a report,x1,x1sim
+ 1 suspended A=['u held, v held, w free, where u + v = 20 '] O='held relations: u + v = 20 \n[suspended held-relations 1 ]'
+ 2 suspended A=['u held, v held, w held, where u + v = 20 , w . u = v'] O='held relations: u + v = 20 , w . u = v\n[suspended held-relations 2 ]'
+ 3 finished A=[] O='no solution\nheld relations: none\n[bind u]3 [/bind]\n[bind v]17 [/bind]'
+
+P02-V2 P02b.R1R2R3 report,x1,x1sim
+ 1 suspended A=['u held, v held, w free, where u + v = 20 '] O='held relations: u + v = 20 \n[suspended held-relations 1 ]'
+ 2 suspended A=['u held, v held, w held, where u + v = 20 , w . u = v'] O='held relations: u + v = 20 , w . u = v\n[suspended held-relations 2 ]'
+ 3 finished A=[] O='no solution\nheld relations: none\n[bind u]3 [/bind]\n[bind v]17 [/bind]'
+
+P02-V2 P02b.R1R3R2 report,x1,x1sim
+ 1 suspended A=['u held, v held, w free, where u + v = 20 '] O='held relations: u + v = 20 \n[suspended held-relations 1 ]'
+ 2 finished A=['u = 3 , v = 17 , w free'] O='held relations: none\n[bind u]3 [/bind]\n[bind v]17 [/bind]'
+ 3 finished A=[] O='no solution\nheld relations: none\n[bind u]3 [/bind]\n[bind v]17 [/bind]'
+
+P02-V2 P02b.R2R1R3 report,x1,x1sim
+ 1 suspended A=['u held, v held, w held, where w . u = v'] O='held relations: w . u = v\n[suspended held-relations 1 ]'
+ 2 suspended A=['u held, v held, w held, where u + v = 20 , w . u = v'] O='held relations: u + v = 20 , w . u = v\n[suspended held-relations 2 ]'
+ 3 finished A=[] O='no solution\nheld relations: none\n[bind u]3 [/bind]\n[bind v]17 [/bind]'
+
+P02-V2 P02b.R2R3R1 report,x1,x1sim
+ 1 suspended A=['u held, v held, w held, where w . u = v'] O='held relations: w . u = v\n[suspended held-relations 1 ]'
+ 2 suspended A=['u = 3 , v held, w held, where w . 3  = v'] O='held relations: w . 3  = v\n[bind u]3 [/bind]\n[suspended held-relations 1 ]'
+ 3 finished A=[] O='no solution\nheld relations: none\n[bind u]3 [/bind]\n[bind v]17 [/bind]'
+
+P02-V2 P02b.R3R1R2 report,x1,x1sim
+ 1 finished A=['u = 3 , v free, w free'] O='held relations: none\n[bind u]3 [/bind]'
+ 2 finished A=['u = 3 , v = 17 , w free'] O='held relations: none\n[bind u]3 [/bind]\n[bind v]17 [/bind]'
+ 3 finished A=[] O='no solution\nheld relations: none\n[bind u]3 [/bind]\n[bind v]17 [/bind]'
+
+P02-V2 P02b.R3R2R1 report,x1,x1sim
+ 1 finished A=['u = 3 , v free, w free'] O='held relations: none\n[bind u]3 [/bind]'
+ 2 suspended A=['u = 3 , v held, w held, where w . 3  = v'] O='held relations: w . 3  = v\n[bind u]3 [/bind]\n[suspended held-relations 1 ]'
+ 3 finished A=[] O='no solution\nheld relations: none\n[bind u]3 [/bind]\n[bind v]17 [/bind]'
+
+P02-V2 P02c report,x1,x1sim
+ 1 finished A=[] O='no solution\nheld relations: none\n[bind u]3 [/bind]\n[bind v]17 [/bind]'
+
+P02-V3 P02a report,x1,x1sim
+ 1 suspended A=['u held, v held, w free, where u + v = 0 '] O='held relations: u + v = 0 \n[suspended held-relations 1 ]'
+ 2 suspended A=['u held, v held, w held, where u + v = 0 , w . u = v'] O='held relations: u + v = 0 , w . u = v\n[suspended held-relations 2 ]'
+ 3 finished A=['u = 0 , v = 0 , w free'] O='held relations: none\n[bind u]0 [/bind]\n[bind v]0 [/bind]'
+
+P02-V3 P02b.R1R2R3 report,x1,x1sim
+ 1 suspended A=['u held, v held, w free, where u + v = 0 '] O='held relations: u + v = 0 \n[suspended held-relations 1 ]'
+ 2 suspended A=['u held, v held, w held, where u + v = 0 , w . u = v'] O='held relations: u + v = 0 , w . u = v\n[suspended held-relations 2 ]'
+ 3 finished A=['u = 0 , v = 0 , w free'] O='held relations: none\n[bind u]0 [/bind]\n[bind v]0 [/bind]'
+
+P02-V3 P02b.R1R3R2 report,x1,x1sim
+ 1 suspended A=['u held, v held, w free, where u + v = 0 '] O='held relations: u + v = 0 \n[suspended held-relations 1 ]'
+ 2 finished A=['u = 0 , v = 0 , w free'] O='held relations: none\n[bind u]0 [/bind]\n[bind v]0 [/bind]'
+ 3 finished A=['u = 0 , v = 0 , w free'] O='held relations: none\n[bind u]0 [/bind]\n[bind v]0 [/bind]'
+
+P02-V3 P02b.R2R1R3 report,x1,x1sim
+ 1 suspended A=['u held, v held, w held, where w . u = v'] O='held relations: w . u = v\n[suspended held-relations 1 ]'
+ 2 suspended A=['u held, v held, w held, where u + v = 0 , w . u = v'] O='held relations: u + v = 0 , w . u = v\n[suspended held-relations 2 ]'
+ 3 finished A=['u = 0 , v = 0 , w free'] O='held relations: none\n[bind u]0 [/bind]\n[bind v]0 [/bind]'
+
+P02-V3 P02b.R2R3R1 report,x1,x1sim
+ 1 suspended A=['u held, v held, w held, where w . u = v'] O='held relations: w . u = v\n[suspended held-relations 1 ]'
+ 2 suspended A=['u = 0 , v held, w held, where w . 0  = v'] O='held relations: w . 0  = v\n[bind u]0 [/bind]\n[suspended held-relations 1 ]'
+ 3 finished A=['u = 0 , v = 0 , w free'] O='held relations: none\n[bind u]0 [/bind]\n[bind v]0 [/bind]'
+
+P02-V3 P02b.R3R1R2 report,x1,x1sim
+ 1 finished A=['u = 0 , v free, w free'] O='held relations: none\n[bind u]0 [/bind]'
+ 2 finished A=['u = 0 , v = 0 , w free'] O='held relations: none\n[bind u]0 [/bind]\n[bind v]0 [/bind]'
+ 3 finished A=['u = 0 , v = 0 , w free'] O='held relations: none\n[bind u]0 [/bind]\n[bind v]0 [/bind]'
+
+P02-V3 P02b.R3R2R1 report,x1,x1sim
+ 1 finished A=['u = 0 , v free, w free'] O='held relations: none\n[bind u]0 [/bind]'
+ 2 suspended A=['u = 0 , v held, w held, where w . 0  = v'] O='held relations: w . 0  = v\n[bind u]0 [/bind]\n[suspended held-relations 1 ]'
+ 3 finished A=['u = 0 , v = 0 , w free'] O='held relations: none\n[bind u]0 [/bind]\n[bind v]0 [/bind]'
+
+P02-V3 P02c report,x1,x1sim
+ 1 finished A=['u = 0 , v = 0 , w free'] O='held relations: none\n[bind u]0 [/bind]\n[bind v]0 [/bind]'
+
+P03a-1 P03a report,x1,x1sim
+ 1 finished A=['c = (7 , -2 )'] O=''
+
+P03a-2 P03a report,x1,x1sim
+ 1 finished A=['c = (4 , 4 , 9 )'] O=''
+
+P03b-1 P03b report,x1,x1sim
+ 1 finished A=['a = (), b = (5 , 6 , 7 )', 'a = (5 ), b = (6 , 7 )', 'a = (5 , 6 ), b = (7 )', 'a = (5 , 6 , 7 ), b = ()'] O=''
+
+P03b-2 P03b report,x1,x1sim
+ 1 finished A=['a = (), b = ()'] O=''
+
+P03c-1 P03c report,x1,x1sim
+ 1 finished A=[] O='no solution'
+
+P03c-2 P03c report,x1,x1sim
+ 1 finished A=['b = ()'] O=''
+
+P03d-1 P03d report,x1,x1sim
+ 1 finished A=['a = (1 )'] O=''
+
+P03d-2 P03d report,x1,x1sim
+ 1 finished A=[] O='no solution'
+
+P03e-1 P03e report,x1,x1sim
+ 1 finished A=['b = (0 , 6 , -1 , 6 )'] O=''
+
+P03e-2 P03e report,x1,x1sim
+ 1 finished A=['b = ()'] O=''
+
+P03f-1 P03f report,x1,x1sim
+ 1 finished A=['a = (9 )'] O=''
+
+P03f-2 P03f report,x1,x1sim
+ 1 finished A=['a = (1 , 5 , 7 , 7 , 2 )'] O=''
+
+P04a-1 P04a report,x1
+ 1 budget A=[] O=''
+
+P04a-1 P04a x1sim
+ 1 error A=[] O=''
+ ERROR 
+
+P04a-2 P04a report,x1
+ 1 budget A=[] O=''
+
+P04a-2 P04a x1sim
+ 1 error A=[] O=''
+ ERROR 
+
+P04b-1 P04b report,x1
+ 1 budget A=['x = 0 '] O=''
+
+P04b-1 P04b x1sim
+ 1 error A=['x = 0'] O=''
+ ERROR 
+
+P04c-1 P04c report,x1
+ 1 budget A=[] O=''
+
+P04c-1 P04c x1sim
+ 1 error A=[] O=''
+ ERROR Error: Stack overflow
+
+P04c-2 P04c report,x1
+ 1 budget A=[] O=''
+
+P04c-2 P04c x1sim
+ 1 error A=[] O=''
+ ERROR Error: Stack overflow
+
+P04e-1 P04e report,x1
+ 1 finished A=['true'] O=''
+
+P04e-1 P04e x1sim
+ 1 error A=[] O=''
+ ERROR Error: Unknown descriptor of formal argument: 320126764
+
+P04e-2 P04e report,x1
+ 1 finished A=[] O=''
+
+P04e-2 P04e x1sim
+ 1 error A=[] O=''
+ ERROR Error: Unknown descriptor of formal argument: 320134477
+
+P05a-1 P05a report,x1,x1sim
+ 1 finished A=['x = 1 ', 'x = 2 ', 'x = 3 '] O='values of x held, all at once: 1  2  3 \n[problem-alternatives x 3 ]\nheld relations: none'
+ 2 finished A=['x = 1 ', 'x = 2 ', 'x = 3 '] O='values of x held, all at once: 1  2  3 \n[problem-alternatives x 3 ]\nheld relations: none'
+ 3 finished A=['x = 1 ', 'x = 2 '] O='values of x held, all at once: 1  2 \n[problem-alternatives x 2 ]\nheld relations: none'
+
+P05a-2 P05a report,x1,x1sim
+ 1 finished A=['x = 1 ', 'x = 2 ', 'x = 3 '] O='values of x held, all at once: 1  2  3 \n[problem-alternatives x 3 ]\nheld relations: none'
+ 2 finished A=['x = 3 '] O='values of x held, all at once: 3 \n[problem-alternatives x 1 ]\nheld relations: none'
+ 3 finished A=['x = 3 '] O='values of x held, all at once: 3 \n[problem-alternatives x 1 ]\nheld relations: none'
+
+P05b-1 P05b report,x1,x1sim
+ 1 suspended A=['x held, where x gt 2 '] O='held relations: x gt 2 \n[suspended held-relations 1 ]'
+ 2 finished A=['x = 3 '] O='values of x held, all at once: 3 \n[problem-alternatives x 1 ]\nheld relations: none'
+
+P05b-2 P05b report,x1,x1sim
+ 1 suspended A=['x held, where x gt 3 '] O='held relations: x gt 3 \n[suspended held-relations 1 ]'
+ 2 finished A=[] O='no solution\nvalues of x held, all at once:\n[problem-alternatives x 0 ]\nheld relations: none'
+
+P05c-1 P05c report,x1,x1sim
+ 1 finished A=['x = 1 ', 'x = 2 ', 'x = 3 '] O='values of x held, all at once: 1  2  3 \n[problem-alternatives x 3 ]\nheld relations: none'
+ 2 finished A=['x = 2 '] O='values of x held, all at once: 2 \n[problem-alternatives x 1 ]\nheld relations: none'
+ 3 finished A=[] O='no solution\nvalues of x held, all at once:\n[problem-alternatives x 0 ]\nheld relations: none'
+
+P05c-2 P05c report,x1,x1sim
+ 1 finished A=['x = 1 ', 'x = 2 ', 'x = 3 '] O='values of x held, all at once: 1  2  3 \n[problem-alternatives x 3 ]\nheld relations: none'
+ 2 finished A=[] O='no solution\nvalues of x held, all at once:\n[problem-alternatives x 0 ]\nheld relations: none'
+ 3 finished A=[] O='no solution\nvalues of x held, all at once:\n[problem-alternatives x 0 ]\nheld relations: none'
+
+P06a-1 P06a report,x1,x1sim
+ 1 suspended A=['x held, where not (x = -3 )'] O='held relations: not (x = -3 )\n[suspended held-relations 1 ]'
+ 2 finished A=[] O='no solution\nheld relations: none\n[bind x]-3 [/bind]'
+
+P06a-2 P06a report,x1,x1sim
+ 1 suspended A=['x held, where not (x = 0 )'] O='held relations: not (x = 0 )\n[suspended held-relations 1 ]'
+ 2 finished A=['x = 5 '] O='held relations: none\n[bind x]5 [/bind]'
+
+P06b-1 P06b report,x1,x1sim
+ 1 finished A=['x = 4 '] O='held relations: none\n[bind x]4 [/bind]'
+ 2 finished A=[] O='no solution\nheld relations: none\n[bind x]4 [/bind]'
+
+P06b-2 P06b report,x1,x1sim
+ 1 finished A=['x = -1 '] O='held relations: none\n[bind x]-1 [/bind]'
+ 2 finished A=['x = -1 '] O='held relations: none\n[bind x]-1 [/bind]'
+
+P06c-1 P06c report,x1,x1sim
+ 1 suspended A=['x held, where not (x = 8 )'] O='held relations: not (x = 8 )\n[suspended held-relations 1 ]'
+ 2 finished A=['x = 3 '] O='held relations: none\n[bind x]3 [/bind]'
+
+P06c-2 P06c report,x1,x1sim
+ 1 suspended A=['x held, where not (x = -2 )'] O='held relations: not (x = -2 )\n[suspended held-relations 1 ]'
+ 2 finished A=[] O='no solution\nheld relations: none\n[bind x]-2 [/bind]'
+
+P06d-1 P06d report,x1,x1sim
+ 1 finished A=['d = (3 , 8 )'] O=''
+
+P06d-2 P06d report,x1,x1sim
+ 1 finished A=['d = ()'] O=''
+
+P06e1-1 P06e1 report,x1,x1sim
+ 1 finished A=[] O='no solution\neach negation decided with p and k known'
+
+P06e1-2 P06e1 report,x1,x1sim
+ 1 finished A=[] O='no solution\neach negation decided with p and k known'
+
+P06e2-1 P06e2 report,x1,x1sim
+ 1 finished A=['true'] O='each negation decided with p and k known'
+
+P06e2-2 P06e2 report,x1,x1sim
+ 1 finished A=[] O='no solution\neach negation decided with p and k known'
+
+P07a-1 P07a report,x1,x1sim
+ 1 finished A=['x = -10 , y = -4 , z = 10 '] O='held relations: none\n[bind x]-10 [/bind]\n[bind y]-4 [/bind]\n[bind z]10 [/bind]'
+
+P07a-1 P07a.132 report,x1,x1sim
+ 1 finished A=['x = -10 , y = -4 , z = 10 '] O='held relations: none\n[bind x]-10 [/bind]\n[bind y]-4 [/bind]\n[bind z]10 [/bind]'
+
+P07a-1 P07a.213 report,x1,x1sim
+ 1 finished A=['x = -10 , y = -4 , z = 10 '] O='held relations: none\n[bind x]-10 [/bind]\n[bind y]-4 [/bind]\n[bind z]10 [/bind]'
+
+P07a-1 P07a.231 report,x1,x1sim
+ 1 finished A=['x = -10 , y = -4 , z = 10 '] O='held relations: none\n[bind x]-10 [/bind]\n[bind y]-4 [/bind]\n[bind z]10 [/bind]'
+
+P07a-1 P07a.312 report,x1,x1sim
+ 1 finished A=['x = -10 , y = -4 , z = 10 '] O='held relations: none\n[bind x]-10 [/bind]\n[bind y]-4 [/bind]\n[bind z]10 [/bind]'
+
+P07a-1 P07a.321 report,x1,x1sim
+ 1 finished A=['x = -10 , y = -4 , z = 10 '] O='held relations: none\n[bind x]-10 [/bind]\n[bind y]-4 [/bind]\n[bind z]10 [/bind]'
+
+P07a-2 P07a report,x1,x1sim
+ 1 finished A=['x = 0 , y = 25 , z = -5 '] O='held relations: none\n[bind x]0 [/bind]\n[bind y]25 [/bind]\n[bind z]-5 [/bind]'
+
+P07a-2 P07a.132 report,x1,x1sim
+ 1 finished A=['x = 0 , y = 25 , z = -5 '] O='held relations: none\n[bind x]0 [/bind]\n[bind y]25 [/bind]\n[bind z]-5 [/bind]'
+
+P07a-2 P07a.213 report,x1,x1sim
+ 1 finished A=['x = 0 , y = 25 , z = -5 '] O='held relations: none\n[bind x]0 [/bind]\n[bind y]25 [/bind]\n[bind z]-5 [/bind]'
+
+P07a-2 P07a.231 report,x1,x1sim
+ 1 finished A=['x = 0 , y = 25 , z = -5 '] O='held relations: none\n[bind x]0 [/bind]\n[bind y]25 [/bind]\n[bind z]-5 [/bind]'
+
+P07a-2 P07a.312 report,x1,x1sim
+ 1 finished A=['x = 0 , y = 25 , z = -5 '] O='held relations: none\n[bind x]0 [/bind]\n[bind y]25 [/bind]\n[bind z]-5 [/bind]'
+
+P07a-2 P07a.321 report,x1,x1sim
+ 1 finished A=['x = 0 , y = 25 , z = -5 '] O='held relations: none\n[bind x]0 [/bind]\n[bind y]25 [/bind]\n[bind z]-5 [/bind]'
+
+P07b-1 P07b report,x1,x1sim
+ 1 suspended A=['x held, y held, where x + y = 3 , x - y = -9 '] O='held relations: x + y = 3 , x - y = -9 \n[suspended held-relations 2 ]'
+
+P07b-2 P07b report,x1,x1sim
+ 1 suspended A=['x held, y held, where x + y = 10 , x - y = 3 '] O='held relations: x + y = 10 , x - y = 3 \n[suspended held-relations 2 ]'
+
+P07c-1 P07c report,x1,x1sim
+ 1 suspended A=['x held, y held, where x + y = -6 '] O='held relations: x + y = -6 \n[suspended held-relations 1 ]'
+
+P07c-2 P07c report,x1,x1sim
+ 1 suspended A=['x held, y held, where x + y = 0 '] O='held relations: x + y = 0 \n[suspended held-relations 1 ]'
+
+P07d-1 P07d report,x1,x1sim
+ 1 finished A=['w = -4 , u = -3 , v = 12 '] O='held relations: none\n[bind w]-4 [/bind]\n[bind u]-3 [/bind]\n[bind v]12 [/bind]'
+
+P07d-2 P07d report,x1,x1sim
+ 1 finished A=['w free, u = 0 , v = 0 '] O='held relations: none\n[bind u]0 [/bind]\n[bind v]0 [/bind]'
+
+P07e-1 P07e report,x1,x1sim
+ 1 finished A=['w = -7 , u = 5 , v = -35 '] O='held relations: none\n[bind w]-7 [/bind]\n[bind u]5 [/bind]\n[bind v]-35 [/bind]'
+
+P07e-2 P07e report,x1,x1sim
+ 1 finished A=[] O='no solution\nheld relations: none\n[bind u]0 [/bind]\n[bind v]4 [/bind]'
+
+P07f-1 P07f report,x1,x1sim
+ 1 suspended A=['x held, y held, where x + y = -3 , x + y = 4 '] O='held relations: x + y = -3 , x + y = 4 \n[suspended held-relations 2 ]'
+
+P07f-2 P07f report,x1,x1sim
+ 1 suspended A=['x held, y held, where x + y = 7 , x + y = 7 '] O='held relations: x + y = 7 , x + y = 7 \n[suspended held-relations 2 ]'
+
+P07g-1 P07g report,x1,x1sim
+ 1 finished A=['x = 0 '] O='held relations: none\nvalues of x held, all at once: 0'
+
+P07g-2 P07g report,x1,x1sim
+ 1 finished A=[] O='no solution\nheld relations: none'
+
+P08a-1 P08a report,x1,x1sim
+ 1 finished A=['a = (x, y, z), b free, c free, x free, y free, z free'] O='held relations: none\nrev and conc: not yet defined\n[bind a](x, y, z)[/bind]'
+ 2 suspended A=['a = (x, y, z), b held, c free, x free, y free, z free, where rev((x, y, z), b) awaiting its definition'] O='held relations: rev((x, y, z), b) awaiting its definition\nrev and conc: not yet defined\nrev(a, b): held as posed, awaiting the definition of rev, neither true nor false\n[bind a](x, y, z)[/bind]\n[suspended pending-applications 1]'
+ 3 suspended A=['a = (x, y, z), b held, c free, x held, y held, z free, where rev((x, y, z), b) awaiting its definition, x = y'] O='held relations: rev((x, y, z), b) awaiting its definition, x = y\nrev and conc: not yet defined\nrev(a, b): held as posed, awaiting the definition of rev, neither true nor false\n[bind a](x, y, z)[/bind]\n[suspended pending-applications 1]\n[suspended held-relations 1 ]'
+ 4 suspended A=['a = (x, y, z), b = (z, y, x), c free, x held, y held, z free, where x = y'] O='held relations: x = y\nrev and conc: defined\n[bind a](x, y, z)[/bind]\n[bind b](z, y, x)[/bind]\n[suspended held-relations 1 ]'
+ 5 suspended A=['a = (x, y, z), b = (z, y, x), c free, x held, y held, z held, where x = y, y = z'] O='held relations: x = y, y = z\nrev and conc: defined\n[bind a](x, y, z)[/bind]\n[bind b](z, y, x)[/bind]\n[suspended held-relations 2 ]'
+ 6 finished A=['a = (-8, -8, -8), b = (-8, -8, -8), c = (-8, -8), x = -8, y = -8, z = -8'] O='held relations: none\nrev and conc: defined\n[bind a](-8, -8, -8)[/bind]\n[bind b](-8, -8, -8)[/bind]\n[bind c](-8, -8)[/bind]\n[bind x]-8 [/bind]\n[bind y]-8 [/bind]\n[bind z]-8 [/bind]'
+
+P08a-2 P08a report,x1,x1sim
+ 1 finished A=['a = (x, y, z), b free, c free, x free, y free, z free'] O='held relations: none\nrev and conc: not yet defined\n[bind a](x, y, z)[/bind]'
+ 2 suspended A=['a = (x, y, z), b held, c free, x free, y free, z free, where rev((x, y, z), b) awaiting its definition'] O='held relations: rev((x, y, z), b) awaiting its definition\nrev and conc: not yet defined\nrev(a, b): held as posed, awaiting the definition of rev, neither true nor false\n[bind a](x, y, z)[/bind]\n[suspended pending-applications 1]'
+ 3 suspended A=['a = (x, y, z), b held, c free, x held, y held, z free, where rev((x, y, z), b) awaiting its definition, x = y'] O='held relations: rev((x, y, z), b) awaiting its definition, x = y\nrev and conc: not yet defined\nrev(a, b): held as posed, awaiting the definition of rev, neither true nor false\n[bind a](x, y, z)[/bind]\n[suspended pending-applications 1]\n[suspended held-relations 1 ]'
+ 4 suspended A=['a = (x, y, z), b = (z, y, x), c free, x held, y held, z free, where x = y'] O='held relations: x = y\nrev and conc: defined\n[bind a](x, y, z)[/bind]\n[bind b](z, y, x)[/bind]\n[suspended held-relations 1 ]'
+ 5 suspended A=['a = (x, y, z), b = (z, y, x), c free, x held, y held, z held, where x = y, y = z'] O='held relations: x = y, y = z\nrev and conc: defined\n[bind a](x, y, z)[/bind]\n[bind b](z, y, x)[/bind]\n[suspended held-relations 2 ]'
+ 6 finished A=[] O='no solution\nheld relations: none\nrev and conc: defined\n[bind a](4, 4, 3)[/bind]\n[bind b](3, 4, 4)[/bind]\n[bind c](4)[/bind]\n[bind x]4 [/bind]\n[bind y]4 [/bind]\n[bind z]3 [/bind]'
+
+P08c-1 P08c report,x1,x1sim
+ 1 finished A=['b free'] O='held relations: none\nconc: defined, rev case 1: not yet defined, rev case 2: not yet defined'
+ 2 suspended A=['b held, where rev((7, -3, 7), b) awaiting the definition of rev'] O='held relations: rev((7, -3, 7), b) awaiting the definition of rev\nconc: defined, rev case 1: not yet defined, rev case 2: not yet defined\nrev(s, b): held as posed, neither true nor false, examined again at each stage\n[suspended pending-applications 1]'
+ 3 suspended A=['b held, where rev((7, -3, 7), b) awaiting the rest of the definition of rev'] O='held relations: rev((7, -3, 7), b) awaiting the rest of the definition of rev\nconc: defined, rev case 1: defined, rev case 2: not yet defined\nrev(s, b): held as posed, neither true nor false, examined again at each stage\n[suspended pending-applications 1]'
+ 4 finished A=['b = (7, -3, 7)'] O='held relations: none\nconc: defined, rev case 1: defined, rev case 2: defined\n[bind b](7, -3, 7)[/bind]'
+
+P08c-2 P08c report,x1,x1sim
+ 1 finished A=['b free'] O='held relations: none\nconc: defined, rev case 1: not yet defined, rev case 2: not yet defined'
+ 2 suspended A=['b held, where rev((5), b) awaiting the definition of rev'] O='held relations: rev((5), b) awaiting the definition of rev\nconc: defined, rev case 1: not yet defined, rev case 2: not yet defined\nrev(s, b): held as posed, neither true nor false, examined again at each stage\n[suspended pending-applications 1]'
+ 3 suspended A=['b held, where rev((5), b) awaiting the rest of the definition of rev'] O='held relations: rev((5), b) awaiting the rest of the definition of rev\nconc: defined, rev case 1: defined, rev case 2: not yet defined\nrev(s, b): held as posed, neither true nor false, examined again at each stage\n[suspended pending-applications 1]'
+ 4 finished A=['b = (5)'] O='held relations: none\nconc: defined, rev case 1: defined, rev case 2: defined\n[bind b](5)[/bind]'

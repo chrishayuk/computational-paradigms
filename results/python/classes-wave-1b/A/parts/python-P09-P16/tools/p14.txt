@@ -1,0 +1,426 @@
+== P14-V1 core P14a python/core/P14/raw-variants/P14-V1/P14a.behaviour.20261129T034502Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.held[the counter's state] = {'count': 0}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.held[the counter's state] = {'count': 1}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.held[the counter's state] = {'count': 2}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.held[the counter's state] = {'count': 3}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 5 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 0, r2 = 3']
+    observe: "main.bindings = {'r1': 0, 'r2': 3}\nmain.held[the counter's state] = {'count': 3}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0, r2 = 3\n'
+== P14-V1 core P14b python/core/P14/raw-variants/P14-V1/P14b.behaviour.20261129T034503Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 0, r2 = 3']
+    observe: "main.bindings = {'r1': 0, 'r2': 3}\nmain.held[the counter's state] = {'count': 3}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0, r2 = 3\n'
+== P14-V1 core P14c python/core/P14/raw-variants/P14-V1/P14c.behaviour.20261129T034504Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.held[the counter's state] = {'count': 0}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.held[the counter's state] = {'count': 1}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.held[the counter's state] = {'count': 2}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.held[the counter's state] = {'count': 3}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 5 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 0, r2 = 3']
+    observe: "main.bindings = {'r1': 0, 'r2': 3}\nmain.held[the counter's state] = {'count': 3}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0, r2 = 3\n'
+  STAGE 6 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 0, r2 = 3, r3 = 3']
+    observe: "main.bindings = {'r1': 0, 'r2': 3, 'r3': 3}\nmain.held[the counter's state] = {'count': 3}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0, r2 = 3, r3 = 3\n'
+  STAGE 7 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 0, r2 = 3, r3 = 3']
+    observe: "main.bindings = {'r1': 0, 'r2': 3, 'r3': 3}\nmain.held[the counter's state] = {'count': 4}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0, r2 = 3, r3 = 3\n'
+== P14-V1 stdlib-concurrency P14a python/stdlib-concurrency/P14/raw-variants/P14-V1/P14a.behaviour.20261129T034839Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 0}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 1}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 2}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 3}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 5 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:['r1 = 0, r2 = 3']
+    observe: "main.bindings = {'r1': 0, 'r2': 3}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 3}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0, r2 = 3\n'
+== P14-V1 stdlib-concurrency P14b python/stdlib-concurrency/P14/raw-variants/P14-V1/P14b.behaviour.20261129T034840Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'counter processes waiting for messages': 0}
+      answers q:no-enumeration:['r1 = 0, r2 = 3']
+    observe: "main.bindings = {'r1': 0, 'r2': 3}\nmain.suspended[counter processes waiting for messages] = []\nmain.held[the counter's state] = {'count': 3}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0, r2 = 3\n'
+== P14-V1 stdlib-concurrency P14c python/stdlib-concurrency/P14/raw-variants/P14-V1/P14c.behaviour.20261129T034841Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 0}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 1}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 2}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 3}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 5 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:['r1 = 0, r2 = 3']
+    observe: "main.bindings = {'r1': 0, 'r2': 3}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 3}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0, r2 = 3\n'
+  STAGE 6 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:['r1 = 0, r2 = 3, r3 = 3']
+    observe: "main.bindings = {'r1': 0, 'r2': 3, 'r3': 3}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 3}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0, r2 = 3, r3 = 3\n'
+  STAGE 7 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:['r1 = 0, r2 = 3, r3 = 3']
+    observe: "main.bindings = {'r1': 0, 'r2': 3, 'r3': 3}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 4}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 0, r2 = 3, r3 = 3\n'
+== P14-V1 extended P14a python/extended/P14/raw-variants/P14-V1/P14a.behaviour.20261129T034709Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.suspended[goals waiting for a binding] = {1: run(⟨⟩ ++ m, 0)}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.suspended[goals waiting for a binding] = {2: run(⟨⟩ ++ m, 1)}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.suspended[goals waiting for a binding] = {3: run(⟨⟩ ++ m, 2)}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.suspended[goals waiting for a binding] = {4: run(⟨⟩ ++ m, 3)}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 5 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:['r1 = 0, r2 = 3']
+    observe: "main.bindings = {'r1': 0, 'r2': 3}\nmain.suspended[goals waiting for a binding] = {5: run(⟨⟩ ++ m, 3)}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r1 = 0, r2 = 3\n'
+== P14-V1 extended P14b python/extended/P14/raw-variants/P14-V1/P14b.behaviour.20261129T034710Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'goals waiting for a binding': 0}
+      answers q:no-enumeration:['r2 = 3, r1 = 0']
+    observe: "main.bindings = {'r2': 3, 'r1': 0}\nmain.suspended[goals waiting for a binding] = {}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r2 = 3, r1 = 0\n'
+== P14-V1 extended P14c python/extended/P14/raw-variants/P14-V1/P14c.behaviour.20261129T034711Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.suspended[goals waiting for a binding] = {1: run(⟨⟩ ++ m, 0)}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.suspended[goals waiting for a binding] = {2: run(⟨⟩ ++ m, 1)}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.suspended[goals waiting for a binding] = {3: run(⟨⟩ ++ m, 2)}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:['r1 = 0']
+    observe: "main.bindings = {'r1': 0}\nmain.suspended[goals waiting for a binding] = {4: run(⟨⟩ ++ m, 3)}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r1 = 0\n'
+  STAGE 5 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:['r1 = 0, r2 = 3']
+    observe: "main.bindings = {'r1': 0, 'r2': 3}\nmain.suspended[goals waiting for a binding] = {5: run(⟨⟩ ++ m, 3)}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r1 = 0, r2 = 3\n'
+  STAGE 6 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:['r1 = 0, r2 = 3, r3 = 3']
+    observe: "main.bindings = {'r1': 0, 'r2': 3, 'r3': 3}\nmain.suspended[goals waiting for a binding] = {6: run(⟨⟩ ++ m, 3)}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r1 = 0, r2 = 3, r3 = 3\n'
+  STAGE 7 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:['r1 = 0, r2 = 3, r3 = 3']
+    observe: "main.bindings = {'r1': 0, 'r2': 3, 'r3': 3}\nmain.suspended[goals waiting for a binding] = {7: run(⟨⟩ ++ m, 4)}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r1 = 0, r2 = 3, r3 = 3\n'
+== P14-V2 core P14a python/core/P14/raw-variants/P14-V2/P14a.behaviour.20261129T034506Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {}\nmain.held[the counter's state] = {'count': 1}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: ''
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 1']
+    observe: "main.bindings = {'r1': 1}\nmain.held[the counter's state] = {'count': 1}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 1\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.held[the counter's state] = {'count': 1}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.held[the counter's state] = {'count': 2}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+  STAGE 5 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.held[the counter's state] = {'count': 3}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+== P14-V2 core P14b python/core/P14/raw-variants/P14-V2/P14b.behaviour.20261129T034507Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.held[the counter's state] = {'count': 3}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+== P14-V2 core P14c python/core/P14/raw-variants/P14-V2/P14c.behaviour.20261129T034508Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {}\nmain.held[the counter's state] = {'count': 1}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: ''
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 1']
+    observe: "main.bindings = {'r1': 1}\nmain.held[the counter's state] = {'count': 1}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 1\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.held[the counter's state] = {'count': 1}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.held[the counter's state] = {'count': 2}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+  STAGE 5 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.held[the counter's state] = {'count': 3}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+  STAGE 6 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.held[the counter's state] = {'count': 4}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+  STAGE 7 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['r1 = 1, r2 = 1, r3 = 4']
+    observe: "main.bindings = {'r1': 1, 'r2': 1, 'r3': 4}\nmain.held[the counter's state] = {'count': 4}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 1, r2 = 1, r3 = 4\n'
+== P14-V2 stdlib-concurrency P14a python/stdlib-concurrency/P14/raw-variants/P14-V2/P14a.behaviour.20261129T034843Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 1}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: ''
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:['r1 = 1']
+    observe: "main.bindings = {'r1': 1}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 1}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 1\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 1}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 2}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+  STAGE 5 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 3}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+== P14-V2 stdlib-concurrency P14b python/stdlib-concurrency/P14/raw-variants/P14-V2/P14b.behaviour.20261129T034844Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'counter processes waiting for messages': 0}
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.suspended[counter processes waiting for messages] = []\nmain.held[the counter's state] = {'count': 3}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+== P14-V2 stdlib-concurrency P14c python/stdlib-concurrency/P14/raw-variants/P14-V2/P14c.behaviour.20261129T034845Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 1}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: ''
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:['r1 = 1']
+    observe: "main.bindings = {'r1': 1}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 1}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 1\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 1}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 2}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+  STAGE 5 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 3}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+  STAGE 6 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 4}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+  STAGE 7 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'counter processes waiting for messages': 1}
+      answers q:no-enumeration:['r1 = 1, r2 = 1, r3 = 4']
+    observe: "main.bindings = {'r1': 1, 'r2': 1, 'r3': 4}\nmain.suspended[counter processes waiting for messages] = [<Thread(counter, started daemon 140737449010880)>]\nmain.held[the counter's state] = {'count': 4}\nmain.held[messages for which no case of run holds] = []\n"
+    stdout: 'r1 = 1, r2 = 1, r3 = 4\n'
+== P14-V2 extended P14a python/extended/P14/raw-variants/P14-V2/P14a.behaviour.20261129T034712Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:[]
+    observe: 'main.bindings = {}\nmain.suspended[goals waiting for a binding] = {1: run(⟨⟩ ++ m, 1)}\nmain.held[relations found not to hold] = []\n'
+    stdout: ''
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:['r1 = 1']
+    observe: "main.bindings = {'r1': 1}\nmain.suspended[goals waiting for a binding] = {2: run(⟨⟩ ++ m, 1)}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r1 = 1\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.suspended[goals waiting for a binding] = {3: run(⟨⟩ ++ m, 1)}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.suspended[goals waiting for a binding] = {4: run(⟨⟩ ++ m, 2)}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+  STAGE 5 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.suspended[goals waiting for a binding] = {5: run(⟨⟩ ++ m, 3)}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+== P14-V2 extended P14b python/extended/P14/raw-variants/P14-V2/P14b.behaviour.20261129T034713Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'goals waiting for a binding': 0}
+      answers q:no-enumeration:['r2 = 1, r1 = 1']
+    observe: "main.bindings = {'r2': 1, 'r1': 1}\nmain.suspended[goals waiting for a binding] = {}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r2 = 1, r1 = 1\n'
+== P14-V2 extended P14c python/extended/P14/raw-variants/P14-V2/P14c.behaviour.20261129T034715Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:[]
+    observe: 'main.bindings = {}\nmain.suspended[goals waiting for a binding] = {1: run(⟨⟩ ++ m, 1)}\nmain.held[relations found not to hold] = []\n'
+    stdout: ''
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:['r1 = 1']
+    observe: "main.bindings = {'r1': 1}\nmain.suspended[goals waiting for a binding] = {2: run(⟨⟩ ++ m, 1)}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r1 = 1\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.suspended[goals waiting for a binding] = {3: run(⟨⟩ ++ m, 1)}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.suspended[goals waiting for a binding] = {4: run(⟨⟩ ++ m, 2)}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+  STAGE 5 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.suspended[goals waiting for a binding] = {5: run(⟨⟩ ++ m, 3)}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+  STAGE 6 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:['r1 = 1, r2 = 1']
+    observe: "main.bindings = {'r1': 1, 'r2': 1}\nmain.suspended[goals waiting for a binding] = {6: run(⟨⟩ ++ m, 4)}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r1 = 1, r2 = 1\n'
+  STAGE 7 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'goals waiting for a binding': 1}
+      answers q:no-enumeration:['r1 = 1, r2 = 1, r3 = 4']
+    observe: "main.bindings = {'r1': 1, 'r2': 1, 'r3': 4}\nmain.suspended[goals waiting for a binding] = {7: run(⟨⟩ ++ m, 4)}\nmain.held[relations found not to hold] = []\n"
+    stdout: 'r1 = 1, r2 = 1, r3 = 4\n'

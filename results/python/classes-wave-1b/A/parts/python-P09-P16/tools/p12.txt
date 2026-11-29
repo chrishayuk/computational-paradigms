@@ -1,0 +1,1008 @@
+== P12a-1 core P12a.n8.all python/core/P12/raw-variants/P12a-1/P12a.n8.all.behaviour.20261129T000654Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['s = ⟨⟩', "s = ⟨'r,'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨⟩\ns = ⟨'r,'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12a-1 core P12a.n8.any python/core/P12/raw-variants/P12a-1/P12a.n8.any.behaviour.20261129T000656Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['s = ⟨⟩']
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: 's = ⟨⟩\n'
+== P12a-1 core P12a.n12.all python/core/P12/raw-variants/P12a-1/P12a.n12.all.behaviour.20261129T000657Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['s = ⟨⟩', "s = ⟨'r,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨⟩\ns = ⟨'r,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12a-1 core P12a.n12.any python/core/P12/raw-variants/P12a-1/P12a.n12.any.behaviour.20261129T000659Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['s = ⟨⟩']
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: 's = ⟨⟩\n'
+== P12a-1 core P12a.n16.all python/core/P12/raw-variants/P12a-1/P12a.n16.all.behaviour.20261129T000701Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['s = ⟨⟩', "s = ⟨'r,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨⟩\ns = ⟨'r,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12a-1 core P12a.n16.any python/core/P12/raw-variants/P12a-1/P12a.n16.any.behaviour.20261129T000718Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['s = ⟨⟩']
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: 's = ⟨⟩\n'
+== P12a-1 stdlib-concurrency P12a.n8.all python/stdlib-concurrency/P12/raw-variants/P12a-1/P12a.n8.all.behaviour.20261129T000741Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['s = ⟨⟩', "s = ⟨'r,'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨⟩\ns = ⟨'r,'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12a-1 stdlib-concurrency P12a.n8.any python/stdlib-concurrency/P12/raw-variants/P12a-1/P12a.n8.any.behaviour.20261129T000743Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['s = ⟨⟩']
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: 's = ⟨⟩\n'
+== P12a-1 stdlib-concurrency P12a.n12.all python/stdlib-concurrency/P12/raw-variants/P12a-1/P12a.n12.all.behaviour.20261129T000744Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['s = ⟨⟩', "s = ⟨'r,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨⟩\ns = ⟨'r,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12a-1 stdlib-concurrency P12a.n12.any python/stdlib-concurrency/P12/raw-variants/P12a-1/P12a.n12.any.behaviour.20261129T000747Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['s = ⟨⟩']
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: 's = ⟨⟩\n'
+== P12a-1 stdlib-concurrency P12a.n16.all python/stdlib-concurrency/P12/raw-variants/P12a-1/P12a.n16.all.behaviour.20261129T000748Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['s = ⟨⟩', "s = ⟨'r,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨⟩\ns = ⟨'r,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12a-1 stdlib-concurrency P12a.n16.any python/stdlib-concurrency/P12/raw-variants/P12a-1/P12a.n16.any.behaviour.20261129T000808Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['s = ⟨⟩']
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: 's = ⟨⟩\n'
+== P12a-1 extended P12a.n8.all python/extended/P12/raw-variants/P12a-1/P12a.n8.all.behaviour.20261129T000736Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['s = ⟨⟩', "s = ⟨'r,'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.bindings = {'s': s}\nmain.pending[choice points of the search] = []\n"
+    stdout: "s = ⟨⟩\ns = ⟨'r,'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12a-1 extended P12a.n8.any python/extended/P12/raw-variants/P12a-1/P12a.n8.any.behaviour.20261129T000739Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=3 susp=0 
+      answers q:cap:['s = ⟨⟩']
+    observe: "main.bindings = {'s': ()}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1)]\n"
+    stdout: 's = ⟨⟩\n'
+== P12a-1 extended P12a.n12.all python/extended/P12/raw-variants/P12a-1/P12a.n12.all.behaviour.20261129T000740Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['s = ⟨⟩', "s = ⟨'r,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.bindings = {'s': s}\nmain.pending[choice points of the search] = []\n"
+    stdout: "s = ⟨⟩\ns = ⟨'r,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12a-1 extended P12a.n12.any python/extended/P12/raw-variants/P12a-1/P12a.n12.any.behaviour.20261129T000804Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=3 susp=0 
+      answers q:cap:['s = ⟨⟩']
+    observe: "main.bindings = {'s': ()}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1)]\n"
+    stdout: 's = ⟨⟩\n'
+== P12a-1 extended P12a.n16.all python/extended/P12/raw-variants/P12a-1/P12a.n16.all.behaviour.20261129T000806Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=45 susp=0 
+      answers q:budget:['s = ⟨⟩']
+    observe: "main.bindings = {'s': ('l', ('r', ('l', ('l', ('r', ('r', ('l', ('l', ('r', ('l', ('l', ('l', ('r', ('l', ()))))))))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15), (<generator object children at 0x7ffffec05210>, 15), (<generator object children at 0x7ffffec05300>, 16), (<generator object children at 0x7ffffec054e0>, 17), (<generator object children at 0x7ffffec055d0>, 17), (<generator object children at 0x7ffffec056c0>, 18), (<generator object children at 0x7ffffec058a0>, 19), (<generator object children at 0x7ffffec05990>, 19), (<generator object children at 0x7ffffec05a80>, 20), (<generator object children at 0x7ffffec05c60>, 21), (<generator object children at 0x7ffffec05d50>, 21), (<generator object children at 0x7ffffec05e40>, 2...[2534 chars]"
+    stdout: 's = ⟨⟩\n'
+== P12a-1 extended P12a.n16.any python/extended/P12/raw-variants/P12a-1/P12a.n16.any.behaviour.20261129T001044Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=3 susp=0 
+      answers q:cap:['s = ⟨⟩']
+    observe: "main.bindings = {'s': ()}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1)]\n"
+    stdout: 's = ⟨⟩\n'
+== P12a-2 core P12a.n8.all python/core/P12/raw-variants/P12a-2/P12a.n8.all.behaviour.20261129T000720Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'r,'r,'r,'r⟩", "s = ⟨'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'r,'r,'r,'r⟩\ns = ⟨'r,'r⟩\n"
+== P12a-2 core P12a.n8.any python/core/P12/raw-variants/P12a-2/P12a.n8.any.behaviour.20261129T000721Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'r,'r,'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'r,'r,'r,'r⟩\n"
+== P12a-2 core P12a.n12.all python/core/P12/raw-variants/P12a-2/P12a.n12.all.behaviour.20261129T000723Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r⟩", "s = ⟨'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r⟩\ns = ⟨'r,'r⟩\n"
+== P12a-2 core P12a.n12.any python/core/P12/raw-variants/P12a-2/P12a.n12.any.behaviour.20261129T000726Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r⟩\n"
+== P12a-2 core P12a.n16.all python/core/P12/raw-variants/P12a-2/P12a.n16.all.behaviour.20261129T000727Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r,'r,'r⟩", "s = ⟨'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r,'r,'r⟩\ns = ⟨'r,'r⟩\n"
+== P12a-2 core P12a.n16.any python/core/P12/raw-variants/P12a-2/P12a.n16.any.behaviour.20261129T000747Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r,'r,'r⟩\n"
+== P12a-2 stdlib-concurrency P12a.n8.all python/stdlib-concurrency/P12/raw-variants/P12a-2/P12a.n8.all.behaviour.20261129T000810Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'r,'r,'r,'r⟩", "s = ⟨'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'r,'r,'r,'r⟩\ns = ⟨'r,'r⟩\n"
+== P12a-2 stdlib-concurrency P12a.n8.any python/stdlib-concurrency/P12/raw-variants/P12a-2/P12a.n8.any.behaviour.20261129T000812Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'r,'r,'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'r,'r,'r,'r⟩\n"
+== P12a-2 stdlib-concurrency P12a.n12.all python/stdlib-concurrency/P12/raw-variants/P12a-2/P12a.n12.all.behaviour.20261129T000814Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r⟩", "s = ⟨'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r⟩\ns = ⟨'r,'r⟩\n"
+== P12a-2 stdlib-concurrency P12a.n12.any python/stdlib-concurrency/P12/raw-variants/P12a-2/P12a.n12.any.behaviour.20261129T000817Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r⟩\n"
+== P12a-2 stdlib-concurrency P12a.n16.all python/stdlib-concurrency/P12/raw-variants/P12a-2/P12a.n16.all.behaviour.20261129T000819Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r,'r,'r⟩", "s = ⟨'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r,'r,'r⟩\ns = ⟨'r,'r⟩\n"
+== P12a-2 stdlib-concurrency P12a.n16.any python/stdlib-concurrency/P12/raw-variants/P12a-2/P12a.n16.any.behaviour.20261129T000839Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r,'r,'r⟩\n"
+== P12a-2 extended P12a.n8.all python/extended/P12/raw-variants/P12a-2/P12a.n8.all.behaviour.20261129T001050Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'r,'r,'r,'r⟩", "s = ⟨'r,'r⟩"]
+    observe: "main.bindings = {'s': s}\nmain.pending[choice points of the search] = []\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'r,'r,'r,'r⟩\ns = ⟨'r,'r⟩\n"
+== P12a-2 extended P12a.n8.any python/extended/P12/raw-variants/P12a-2/P12a.n8.any.behaviour.20261129T001059Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=27 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'r,'r,'r,'r⟩"]
+    observe: "main.bindings = {'s': ('l', ('l', ('l', ('l', ('r', ('r', ('r', ('r', ()))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15), (<generator object children at 0x7ffffec05210>, 15), (<generator object children at 0x7ffffec05300>, 16), (<generator object children at 0x7ffffec054e0>, 17)]\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'r,'r,'r,'r⟩\n"
+== P12a-2 extended P12a.n12.all python/extended/P12/raw-variants/P12a-2/P12a.n12.all.behaviour.20261129T001104Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r⟩", "s = ⟨'r,'r⟩"]
+    observe: "main.bindings = {'s': s}\nmain.pending[choice points of the search] = []\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r⟩\ns = ⟨'r,'r⟩\n"
+== P12a-2 extended P12a.n12.any python/extended/P12/raw-variants/P12a-2/P12a.n12.any.behaviour.20261129T001149Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=39 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.bindings = {'s': ('l', ('l', ('l', ('l', ('l', ('l', ('r', ('r', ('r', ('r', ('r', ('r', ()))))))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15), (<generator object children at 0x7ffffec05210>, 15), (<generator object children at 0x7ffffec05300>, 16), (<generator object children at 0x7ffffec054e0>, 17), (<generator object children at 0x7ffffec055d0>, 17), (<generator object children at 0x7ffffec056c0>, 18), (<generator object children at 0x7ffffec058a0>, 19), (<generator object children at 0x7ffffec05990>, 19), (<generator object children at 0x7ffffec05a80>, 20), (<generator object children at 0x7ffffec05c60>, 21), (<generator object children at 0x7ffffec05d50>, 21), (<generator object children at 0x7ffffec05e40>, 22), (<generato...[2202 chars]"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r⟩\n"
+== P12a-2 extended P12a.n16.all python/extended/P12/raw-variants/P12a-2/P12a.n16.all.behaviour.20261129T001154Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=50 susp=0 
+      answers q:budget:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.bindings = {'s': ('l', ('r', ('l', ('l', ('l', ('r', ('r', ('r', ('l', ('r', ('r', ('r', ('r', ('r', ('r', ('l', t))))))))))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15), (<generator object children at 0x7ffffec05210>, 15), (<generator object children at 0x7ffffec05300>, 16), (<generator object children at 0x7ffffec054e0>, 17), (<generator object children at 0x7ffffec055d0>, 17), (<generator object children at 0x7ffffec056c0>, 18), (<generator object children at 0x7ffffec058a0>, 19), (<generator object children at 0x7ffffec05990>, 19), (<generator object children at 0x7ffffec05a80>, 20), (<generator object children at 0x7ffffec05c60>, 21), (<generator object children at 0x7ffffec05d50>, 21), (<generator object children at 0x7ff...[2812 chars]"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r,'r,'r⟩\n"
+== P12a-2 extended P12a.n16.any python/extended/P12/raw-variants/P12a-2/P12a.n16.any.behaviour.20261129T001644Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=51 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.bindings = {'s': ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('r', ('r', ('r', ('r', ('r', ('r', ('r', ('r', ()))))))))))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99e70>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15), (<generator object children at 0x7ffffec05210>, 15), (<generator object children at 0x7ffffec05300>, 16), (<generator object children at 0x7ffffec054e0>, 17), (<generator object children at 0x7ffffec055d0>, 17), (<generator object children at 0x7ffffec056c0>, 18), (<generator object children at 0x7ffffec058a0>, 19), (<generator object children at 0x7ffffec05990>, 19), (<generator object children at 0x7ffffec05a80>, 20), (<generator object children at 0x7ffffec05c60>, 21), (<generator object children at 0x7ffffec05d50>, 21), (<generator object children at 0x7f...[2866 chars]"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'r,'r,'r,'r,'r,'r,'r,'r⟩\n"
+== P12b-1 core P12b.n8.all python/core/P12/raw-variants/P12b-1/P12b.n8.all.behaviour.20261129T000748Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'r⟩\n"
+== P12b-1 core P12b.n8.any python/core/P12/raw-variants/P12b-1/P12b.n8.any.behaviour.20261129T000750Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'r⟩\n"
+== P12b-1 core P12b.n12.all python/core/P12/raw-variants/P12b-1/P12b.n12.all.behaviour.20261129T000751Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'r⟩\n"
+== P12b-1 core P12b.n12.any python/core/P12/raw-variants/P12b-1/P12b.n12.any.behaviour.20261129T000753Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'r⟩\n"
+== P12b-1 core P12b.n16.all python/core/P12/raw-variants/P12b-1/P12b.n16.all.behaviour.20261129T000755Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'r⟩\n"
+== P12b-1 core P12b.n16.any python/core/P12/raw-variants/P12b-1/P12b.n16.any.behaviour.20261129T000817Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'r⟩\n"
+== P12b-1 stdlib-concurrency P12b.n8.all python/stdlib-concurrency/P12/raw-variants/P12b-1/P12b.n8.all.behaviour.20261129T000841Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'r⟩\n"
+== P12b-1 stdlib-concurrency P12b.n8.any python/stdlib-concurrency/P12/raw-variants/P12b-1/P12b.n8.any.behaviour.20261129T000843Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'r⟩\n"
+== P12b-1 stdlib-concurrency P12b.n12.all python/stdlib-concurrency/P12/raw-variants/P12b-1/P12b.n12.all.behaviour.20261129T000845Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'r⟩\n"
+== P12b-1 stdlib-concurrency P12b.n12.any python/stdlib-concurrency/P12/raw-variants/P12b-1/P12b.n12.any.behaviour.20261129T000847Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'r⟩\n"
+== P12b-1 stdlib-concurrency P12b.n16.all python/stdlib-concurrency/P12/raw-variants/P12b-1/P12b.n16.all.behaviour.20261129T000849Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'r⟩\n"
+== P12b-1 stdlib-concurrency P12b.n16.any python/stdlib-concurrency/P12/raw-variants/P12b-1/P12b.n16.any.behaviour.20261129T000911Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'r⟩\n"
+== P12b-1 extended P12b.n8.all python/extended/P12/raw-variants/P12b-1/P12b.n8.all.behaviour.20261129T001655Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'r⟩"]
+    observe: "main.bindings = {'s': s}\nmain.pending[choice points of the search] = []\n"
+    stdout: "s = ⟨'l,'r⟩\n"
+== P12b-1 extended P12b.n8.any python/extended/P12/raw-variants/P12b-1/P12b.n8.any.behaviour.20261129T001705Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=9 susp=0 
+      answers q:cap:["s = ⟨'l,'r⟩"]
+    observe: "main.bindings = {'s': ('l', ('r', ()))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed9a1a0>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5)]\n"
+    stdout: "s = ⟨'l,'r⟩\n"
+== P12b-1 extended P12b.n12.all python/extended/P12/raw-variants/P12b-1/P12b.n12.all.behaviour.20261129T001715Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'r⟩"]
+    observe: "main.bindings = {'s': s}\nmain.pending[choice points of the search] = []\n"
+    stdout: "s = ⟨'l,'r⟩\n"
+== P12b-1 extended P12b.n12.any python/extended/P12/raw-variants/P12b-1/P12b.n12.any.behaviour.20261129T001752Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=9 susp=0 
+      answers q:cap:["s = ⟨'l,'r⟩"]
+    observe: "main.bindings = {'s': ('l', ('r', ()))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5)]\n"
+    stdout: "s = ⟨'l,'r⟩\n"
+== P12b-1 extended P12b.n16.all python/extended/P12/raw-variants/P12b-1/P12b.n16.all.behaviour.20261129T001805Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=48 susp=0 
+      answers q:budget:["s = ⟨'l,'r⟩"]
+    observe: "main.bindings = {'s': ('r', ('l', ('r', ('l', ('l', ('l', ('l', ('l', ('l', ('r', ('l', ('r', ('l', ('r', ('l', (e, t))))))))))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15), (<generator object children at 0x7ffffec05210>, 15), (<generator object children at 0x7ffffec05300>, 16), (<generator object children at 0x7ffffec054e0>, 17), (<generator object children at 0x7ffffec055d0>, 17), (<generator object children at 0x7ffffec056c0>, 18), (<generator object children at 0x7ffffec058a0>, 19), (<generator object children at 0x7ffffec05990>, 19), (<generator object children at 0x7ffffec05a80>, 20), (<generator object children at 0x7ffffec05c60>, 21), (<generator object children at 0x7ffffec05d50>, 21), (<generator object children at 0x7ffff...[2704 chars]"
+    stdout: "s = ⟨'l,'r⟩\n"
+== P12b-1 extended P12b.n16.any python/extended/P12/raw-variants/P12b-1/P12b.n16.any.behaviour.20261129T002133Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=9 susp=0 
+      answers q:cap:["s = ⟨'l,'r⟩"]
+    observe: "main.bindings = {'s': ('l', ('r', ()))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5)]\n"
+    stdout: "s = ⟨'l,'r⟩\n"
+== P12b-2 core P12b.n8.all python/core/P12/raw-variants/P12b-2/P12b.n8.all.behaviour.20261129T000823Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:[]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: 'no solution: no s of choice(8, s) is accepted\n'
+== P12b-2 core P12b.n8.any python/core/P12/raw-variants/P12b-2/P12b.n8.any.behaviour.20261129T000825Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:[]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: 'no solution: no s of choice(8, s) is accepted\n'
+== P12b-2 core P12b.n12.all python/core/P12/raw-variants/P12b-2/P12b.n12.all.behaviour.20261129T000827Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:[]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: 'no solution: no s of choice(12, s) is accepted\n'
+== P12b-2 core P12b.n12.any python/core/P12/raw-variants/P12b-2/P12b.n12.any.behaviour.20261129T000829Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:[]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: 'no solution: no s of choice(12, s) is accepted\n'
+== P12b-2 core P12b.n16.all python/core/P12/raw-variants/P12b-2/P12b.n16.all.behaviour.20261129T000832Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:[]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: 'no solution: no s of choice(16, s) is accepted\n'
+== P12b-2 core P12b.n16.any python/core/P12/raw-variants/P12b-2/P12b.n16.any.behaviour.20261129T000853Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:[]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: 'no solution: no s of choice(16, s) is accepted\n'
+== P12b-2 stdlib-concurrency P12b.n8.all python/stdlib-concurrency/P12/raw-variants/P12b-2/P12b.n8.all.behaviour.20261129T000918Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:[]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: 'no solution: no s of choice(8, s) is accepted\n'
+== P12b-2 stdlib-concurrency P12b.n8.any python/stdlib-concurrency/P12/raw-variants/P12b-2/P12b.n8.any.behaviour.20261129T000920Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:[]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: 'no solution: no s of choice(8, s) is accepted\n'
+== P12b-2 stdlib-concurrency P12b.n12.all python/stdlib-concurrency/P12/raw-variants/P12b-2/P12b.n12.all.behaviour.20261129T000922Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:[]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: 'no solution: no s of choice(12, s) is accepted\n'
+== P12b-2 stdlib-concurrency P12b.n12.any python/stdlib-concurrency/P12/raw-variants/P12b-2/P12b.n12.any.behaviour.20261129T000925Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:[]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: 'no solution: no s of choice(12, s) is accepted\n'
+== P12b-2 stdlib-concurrency P12b.n16.all python/stdlib-concurrency/P12/raw-variants/P12b-2/P12b.n16.all.behaviour.20261129T000928Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:[]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: 'no solution: no s of choice(16, s) is accepted\n'
+== P12b-2 stdlib-concurrency P12b.n16.any python/stdlib-concurrency/P12/raw-variants/P12b-2/P12b.n16.any.behaviour.20261129T000953Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:[]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: 'no solution: no s of choice(16, s) is accepted\n'
+== P12b-2 extended P12b.n8.all python/extended/P12/raw-variants/P12b-2/P12b.n8.all.behaviour.20261129T002256Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {'s': s}\nmain.pending[choice points of the search] = []\n"
+    stdout: 'no solution: no s of choice(8, s) is accepted\n'
+== P12b-2 extended P12b.n8.any python/extended/P12/raw-variants/P12b-2/P12b.n8.any.behaviour.20261129T002301Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {'s': s}\nmain.pending[choice points of the search] = []\n"
+    stdout: 'no solution: no s of choice(8, s) is accepted\n'
+== P12b-2 extended P12b.n12.all python/extended/P12/raw-variants/P12b-2/P12b.n12.all.behaviour.20261129T002307Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {'s': s}\nmain.pending[choice points of the search] = []\n"
+    stdout: 'no solution: no s of choice(12, s) is accepted\n'
+== P12b-2 extended P12b.n12.any python/extended/P12/raw-variants/P12b-2/P12b.n12.any.behaviour.20261129T002343Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {'s': s}\nmain.pending[choice points of the search] = []\n"
+    stdout: 'no solution: no s of choice(12, s) is accepted\n'
+== P12b-2 extended P12b.n16.all python/extended/P12/raw-variants/P12b-2/P12b.n16.all.behaviour.20261129T002424Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=49 susp=0 
+      answers q:budget:[]
+    observe: "main.bindings = {'s': ('l', ('r', ('l', ('r', ('l', ('l', ('l', ('r', ('r', ('r', ('l', ('l', ('l', ('r', ('r', ('l', t))))))))))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15), (<generator object children at 0x7ffffec05210>, 15), (<generator object children at 0x7ffffec05300>, 16), (<generator object children at 0x7ffffec054e0>, 17), (<generator object children at 0x7ffffec055d0>, 17), (<generator object children at 0x7ffffec056c0>, 18), (<generator object children at 0x7ffffec058a0>, 19), (<generator object children at 0x7ffffec05990>, 19), (<generator object children at 0x7ffffec05a80>, 20), (<generator object children at 0x7ffffec05c60>, 21), (<generator object children at 0x7ffffec05d50>, 21), (<generator object children at 0x7ff...[2759 chars]"
+    stdout: ''
+== P12b-2 extended P12b.n16.any python/extended/P12/raw-variants/P12b-2/P12b.n16.any.behaviour.20261129T002825Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=49 susp=0 
+      answers q:budget:[]
+    observe: "main.bindings = {'s': ('l', ('r', ('l', ('r', ('l', ('l', ('l', ('r', ('r', ('r', ('l', ('l', ('l', ('r', ('r', ('l', t))))))))))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15), (<generator object children at 0x7ffffec05210>, 15), (<generator object children at 0x7ffffec05300>, 16), (<generator object children at 0x7ffffec054e0>, 17), (<generator object children at 0x7ffffec055d0>, 17), (<generator object children at 0x7ffffec056c0>, 18), (<generator object children at 0x7ffffec058a0>, 19), (<generator object children at 0x7ffffec05990>, 19), (<generator object children at 0x7ffffec05a80>, 20), (<generator object children at 0x7ffffec05c60>, 21), (<generator object children at 0x7ffffec05d50>, 21), (<generator object children at 0x7ff...[2759 chars]"
+    stdout: ''
+== P12c-1 core P12c.n8.all python/core/P12/raw-variants/P12c-1/P12c.n8.all.behaviour.20261129T000915Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'l⟩\n"
+== P12c-1 core P12c.n8.any python/core/P12/raw-variants/P12c-1/P12c.n8.any.behaviour.20261129T000917Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'l⟩\n"
+== P12c-1 core P12c.n12.all python/core/P12/raw-variants/P12c-1/P12c.n12.all.behaviour.20261129T000919Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'l⟩\n"
+== P12c-1 core P12c.n12.any python/core/P12/raw-variants/P12c-1/P12c.n12.any.behaviour.20261129T000922Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'l⟩\n"
+== P12c-1 core P12c.n16.all python/core/P12/raw-variants/P12c-1/P12c.n16.all.behaviour.20261129T000924Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'l⟩\n"
+== P12c-1 core P12c.n16.any python/core/P12/raw-variants/P12c-1/P12c.n16.any.behaviour.20261129T000949Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'l⟩\n"
+== P12c-1 stdlib-concurrency P12c.n8.all python/stdlib-concurrency/P12/raw-variants/P12c-1/P12c.n8.all.behaviour.20261129T001018Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'l⟩\n"
+== P12c-1 stdlib-concurrency P12c.n8.any python/stdlib-concurrency/P12/raw-variants/P12c-1/P12c.n8.any.behaviour.20261129T001020Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'l⟩\n"
+== P12c-1 stdlib-concurrency P12c.n12.all python/stdlib-concurrency/P12/raw-variants/P12c-1/P12c.n12.all.behaviour.20261129T001023Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'l⟩\n"
+== P12c-1 stdlib-concurrency P12c.n12.any python/stdlib-concurrency/P12/raw-variants/P12c-1/P12c.n12.any.behaviour.20261129T001027Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'l⟩\n"
+== P12c-1 stdlib-concurrency P12c.n16.all python/stdlib-concurrency/P12/raw-variants/P12c-1/P12c.n16.all.behaviour.20261129T001031Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'l⟩\n"
+== P12c-1 stdlib-concurrency P12c.n16.any python/stdlib-concurrency/P12/raw-variants/P12c-1/P12c.n16.any.behaviour.20261129T001109Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'l⟩\n"
+== P12c-1 extended P12c.n8.all python/extended/P12/raw-variants/P12c-1/P12c.n8.all.behaviour.20261129T003137Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'l⟩"]
+    observe: "main.bindings = {'s': s}\nmain.pending[choice points of the search] = []\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'l⟩\n"
+== P12c-1 extended P12c.n8.any python/extended/P12/raw-variants/P12c-1/P12c.n8.any.behaviour.20261129T003140Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=27 susp=0 
+      answers q:cap:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'l⟩"]
+    observe: "main.bindings = {'s': ('r', ('r', ('r', ('r', ('r', ('r', ('r', ('l', ()))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15), (<generator object children at 0x7ffffec05210>, 15), (<generator object children at 0x7ffffec05300>, 16), (<generator object children at 0x7ffffec054e0>, 17)]\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'l⟩\n"
+== P12c-1 extended P12c.n12.all python/extended/P12/raw-variants/P12c-1/P12c.n12.all.behaviour.20261129T003145Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'l⟩"]
+    observe: "main.bindings = {'s': s}\nmain.pending[choice points of the search] = []\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'l⟩\n"
+== P12c-1 extended P12c.n12.any python/extended/P12/raw-variants/P12c-1/P12c.n12.any.behaviour.20261129T003218Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=39 susp=0 
+      answers q:cap:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'l⟩"]
+    observe: "main.bindings = {'s': ('r', ('r', ('r', ('r', ('r', ('r', ('r', ('r', ('r', ('r', ('r', ('l', ()))))))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15), (<generator object children at 0x7ffffec05210>, 15), (<generator object children at 0x7ffffec05300>, 16), (<generator object children at 0x7ffffec054e0>, 17), (<generator object children at 0x7ffffec055d0>, 17), (<generator object children at 0x7ffffec056c0>, 18), (<generator object children at 0x7ffffec058a0>, 19), (<generator object children at 0x7ffffec05990>, 19), (<generator object children at 0x7ffffec05a80>, 20), (<generator object children at 0x7ffffec05c60>, 21), (<generator object children at 0x7ffffec05d50>, 21), (<generator object children at 0x7ffffec05e40>, 22), (<generato...[2202 chars]"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'l⟩\n"
+== P12c-1 extended P12c.n16.all python/extended/P12/raw-variants/P12c-1/P12c.n16.all.behaviour.20261129T003251Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=47 susp=0 
+      answers q:budget:[]
+    observe: "main.bindings = {'s': ('l', ('r', ('l', ('r', ('l', ('l', ('l', ('l', ('l', ('l', ('r', ('l', ('r', ('r', ('r', t)))))))))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15), (<generator object children at 0x7ffffec05210>, 15), (<generator object children at 0x7ffffec05300>, 16), (<generator object children at 0x7ffffec054e0>, 17), (<generator object children at 0x7ffffec055d0>, 17), (<generator object children at 0x7ffffec056c0>, 18), (<generator object children at 0x7ffffec058a0>, 19), (<generator object children at 0x7ffffec05990>, 19), (<generator object children at 0x7ffffec05a80>, 20), (<generator object children at 0x7ffffec05c60>, 21), (<generator object children at 0x7ffffec05d50>, 21), (<generator object children at 0x7ffffec05e...[2646 chars]"
+    stdout: ''
+== P12c-1 extended P12c.n16.any python/extended/P12/raw-variants/P12c-1/P12c.n16.any.behaviour.20261129T003601Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=47 susp=0 
+      answers q:budget:[]
+    observe: "main.bindings = {'s': ('l', ('r', ('l', ('r', ('l', ('l', ('l', ('l', ('l', ('l', ('r', ('l', ('r', ('r', ('r', t)))))))))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15), (<generator object children at 0x7ffffec05210>, 15), (<generator object children at 0x7ffffec05300>, 16), (<generator object children at 0x7ffffec054e0>, 17), (<generator object children at 0x7ffffec055d0>, 17), (<generator object children at 0x7ffffec056c0>, 18), (<generator object children at 0x7ffffec058a0>, 19), (<generator object children at 0x7ffffec05990>, 19), (<generator object children at 0x7ffffec05a80>, 20), (<generator object children at 0x7ffffec05c60>, 21), (<generator object children at 0x7ffffec05d50>, 21), (<generator object children at 0x7ffffec05e...[2646 chars]"
+    stdout: ''
+== P12c-2 core P12c.n8.all python/core/P12/raw-variants/P12c-2/P12c.n8.all.behaviour.20261129T001014Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'r,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r⟩\n"
+== P12c-2 core P12c.n8.any python/core/P12/raw-variants/P12c-2/P12c.n8.any.behaviour.20261129T001016Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'r,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r⟩\n"
+== P12c-2 core P12c.n12.all python/core/P12/raw-variants/P12c-2/P12c.n12.all.behaviour.20261129T001018Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r⟩\n"
+== P12c-2 core P12c.n12.any python/core/P12/raw-variants/P12c-2/P12c.n12.any.behaviour.20261129T001022Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r⟩\n"
+== P12c-2 core P12c.n16.all python/core/P12/raw-variants/P12c-2/P12c.n16.all.behaviour.20261129T001026Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r⟩\n"
+== P12c-2 core P12c.n16.any python/core/P12/raw-variants/P12c-2/P12c.n16.any.behaviour.20261129T001103Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r⟩\n"
+== P12c-2 stdlib-concurrency P12c.n8.all python/stdlib-concurrency/P12/raw-variants/P12c-2/P12c.n8.all.behaviour.20261129T001146Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'r,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r⟩\n"
+== P12c-2 stdlib-concurrency P12c.n8.any python/stdlib-concurrency/P12/raw-variants/P12c-2/P12c.n8.any.behaviour.20261129T001150Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'r,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r⟩\n"
+== P12c-2 stdlib-concurrency P12c.n12.all python/stdlib-concurrency/P12/raw-variants/P12c-2/P12c.n12.all.behaviour.20261129T001155Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r⟩\n"
+== P12c-2 stdlib-concurrency P12c.n12.any python/stdlib-concurrency/P12/raw-variants/P12c-2/P12c.n12.any.behaviour.20261129T001202Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r⟩\n"
+== P12c-2 stdlib-concurrency P12c.n16.all python/stdlib-concurrency/P12/raw-variants/P12c-2/P12c.n16.all.behaviour.20261129T001213Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r⟩\n"
+== P12c-2 stdlib-concurrency P12c.n16.any python/stdlib-concurrency/P12/raw-variants/P12c-2/P12c.n16.any.behaviour.20261129T001256Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r⟩\n"
+== P12c-2 extended P12c.n8.all python/extended/P12/raw-variants/P12c-2/P12c.n8.all.behaviour.20261129T003910Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'r,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.bindings = {'s': s}\nmain.pending[choice points of the search] = []\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r⟩\n"
+== P12c-2 extended P12c.n8.any python/extended/P12/raw-variants/P12c-2/P12c.n8.any.behaviour.20261129T003914Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=24 susp=0 
+      answers q:cap:["s = ⟨'r,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.bindings = {'s': ('r', ('r', ('r', ('r', ('r', ('r', ('r', ())))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15)]\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r⟩\n"
+== P12c-2 extended P12c.n12.all python/extended/P12/raw-variants/P12c-2/P12c.n12.all.behaviour.20261129T003917Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.bindings = {'s': s}\nmain.pending[choice points of the search] = []\n"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r⟩\n"
+== P12c-2 extended P12c.n12.any python/extended/P12/raw-variants/P12c-2/P12c.n12.any.behaviour.20261129T003950Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=36 susp=0 
+      answers q:cap:["s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r⟩"]
+    observe: "main.bindings = {'s': ('r', ('r', ('r', ('r', ('r', ('r', ('r', ('r', ('r', ('r', ('r', ())))))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15), (<generator object children at 0x7ffffec05210>, 15), (<generator object children at 0x7ffffec05300>, 16), (<generator object children at 0x7ffffec054e0>, 17), (<generator object children at 0x7ffffec055d0>, 17), (<generator object children at 0x7ffffec056c0>, 18), (<generator object children at 0x7ffffec058a0>, 19), (<generator object children at 0x7ffffec05990>, 19), (<generator object children at 0x7ffffec05a80>, 20), (<generator object children at 0x7ffffec05c60>, 21), (<generator object children at 0x7ffffec05d50>, 21), (<generator object children at 0x7ffffec05e40>, 22), (<generator objec...[2036 chars]"
+    stdout: "s = ⟨'r,'r,'r,'r,'r,'r,'r,'r,'r,'r,'r⟩\n"
+== P12c-2 extended P12c.n16.all python/extended/P12/raw-variants/P12c-2/P12c.n16.all.behaviour.20261129T004021Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=51 susp=0 
+      answers q:budget:[]
+    observe: "main.bindings = {'s': ('l', ('r', ('l', ('r', ('l', ('l', ('r', ('l', ('r', ('l', ('l', ('l', ('l', ('l', ('l', ('r', ()))))))))))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15), (<generator object children at 0x7ffffec05210>, 15), (<generator object children at 0x7ffffec05300>, 16), (<generator object children at 0x7ffffec054e0>, 17), (<generator object children at 0x7ffffec055d0>, 17), (<generator object children at 0x7ffffec056c0>, 18), (<generator object children at 0x7ffffec058a0>, 19), (<generator object children at 0x7ffffec05990>, 19), (<generator object children at 0x7ffffec05a80>, 20), (<generator object children at 0x7ffffec05c60>, 21), (<generator object children at 0x7ffffec05d50>, 21), (<generator object children at 0x7f...[2866 chars]"
+    stdout: ''
+== P12c-2 extended P12c.n16.any python/extended/P12/raw-variants/P12c-2/P12c.n16.any.behaviour.20261129T004314Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=51 susp=0 
+      answers q:budget:[]
+    observe: "main.bindings = {'s': ('l', ('r', ('l', ('r', ('l', ('l', ('r', ('l', ('r', ('l', ('l', ('l', ('l', ('l', ('l', ('r', ()))))))))))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15), (<generator object children at 0x7ffffec05210>, 15), (<generator object children at 0x7ffffec05300>, 16), (<generator object children at 0x7ffffec054e0>, 17), (<generator object children at 0x7ffffec055d0>, 17), (<generator object children at 0x7ffffec056c0>, 18), (<generator object children at 0x7ffffec058a0>, 19), (<generator object children at 0x7ffffec05990>, 19), (<generator object children at 0x7ffffec05a80>, 20), (<generator object children at 0x7ffffec05c60>, 21), (<generator object children at 0x7ffffec05d50>, 21), (<generator object children at 0x7f...[2866 chars]"
+    stdout: ''
+== P12d-1 core P12d.n8.all python/core/P12/raw-variants/P12d-1/P12d.n8.all.behaviour.20261129T001141Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'r⟩\n"
+== P12d-1 core P12d.n8.any python/core/P12/raw-variants/P12d-1/P12d.n8.any.behaviour.20261129T001146Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'r⟩\n"
+== P12d-1 core P12d.n12.all python/core/P12/raw-variants/P12d-1/P12d.n12.all.behaviour.20261129T001150Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩\n"
+== P12d-1 core P12d.n12.any python/core/P12/raw-variants/P12d-1/P12d.n12.any.behaviour.20261129T001158Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩\n"
+== P12d-1 core P12d.n16.all python/core/P12/raw-variants/P12d-1/P12d.n16.all.behaviour.20261129T001202Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩\n"
+== P12d-1 core P12d.n16.any python/core/P12/raw-variants/P12d-1/P12d.n16.any.behaviour.20261129T001246Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩\n"
+== P12d-1 stdlib-concurrency P12d.n8.all python/stdlib-concurrency/P12/raw-variants/P12d-1/P12d.n8.all.behaviour.20261129T001355Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'r⟩\n"
+== P12d-1 stdlib-concurrency P12d.n8.any python/stdlib-concurrency/P12/raw-variants/P12d-1/P12d.n8.any.behaviour.20261129T001410Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'r⟩\n"
+== P12d-1 stdlib-concurrency P12d.n12.all python/stdlib-concurrency/P12/raw-variants/P12d-1/P12d.n12.all.behaviour.20261129T001426Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩\n"
+== P12d-1 stdlib-concurrency P12d.n12.any python/stdlib-concurrency/P12/raw-variants/P12d-1/P12d.n12.any.behaviour.20261129T001440Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩\n"
+== P12d-1 stdlib-concurrency P12d.n16.all python/stdlib-concurrency/P12/raw-variants/P12d-1/P12d.n16.all.behaviour.20261129T001451Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩\n"
+== P12d-1 stdlib-concurrency P12d.n16.any python/stdlib-concurrency/P12/raw-variants/P12d-1/P12d.n16.any.behaviour.20261129T001556Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩\n"
+== P12d-1 extended P12d.n8.all python/extended/P12/raw-variants/P12d-1/P12d.n8.all.behaviour.20261129T004611Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'r⟩"]
+    observe: "main.bindings = {'s': s}\nmain.pending[choice points of the search] = []\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'r⟩\n"
+== P12d-1 extended P12d.n8.any python/extended/P12/raw-variants/P12d-1/P12d.n8.any.behaviour.20261129T004614Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=27 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'r⟩"]
+    observe: "main.bindings = {'s': ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('r', ()))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15), (<generator object children at 0x7ffffec05210>, 15), (<generator object children at 0x7ffffec05300>, 16), (<generator object children at 0x7ffffec054e0>, 17)]\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'r⟩\n"
+== P12d-1 extended P12d.n12.all python/extended/P12/raw-variants/P12d-1/P12d.n12.all.behaviour.20261129T004617Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩"]
+    observe: "main.bindings = {'s': s}\nmain.pending[choice points of the search] = []\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩\n"
+== P12d-1 extended P12d.n12.any python/extended/P12/raw-variants/P12d-1/P12d.n12.any.behaviour.20261129T004650Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=39 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩"]
+    observe: "main.bindings = {'s': ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('r', ()))))))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15), (<generator object children at 0x7ffffec05210>, 15), (<generator object children at 0x7ffffec05300>, 16), (<generator object children at 0x7ffffec054e0>, 17), (<generator object children at 0x7ffffec055d0>, 17), (<generator object children at 0x7ffffec056c0>, 18), (<generator object children at 0x7ffffec058a0>, 19), (<generator object children at 0x7ffffec05990>, 19), (<generator object children at 0x7ffffec05a80>, 20), (<generator object children at 0x7ffffec05c60>, 21), (<generator object children at 0x7ffffec05d50>, 21), (<generator object children at 0x7ffffec05e40>, 22), (<generato...[2202 chars]"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩\n"
+== P12d-1 extended P12d.n16.all python/extended/P12/raw-variants/P12d-1/P12d.n16.all.behaviour.20261129T004653Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=51 susp=0 
+      answers q:budget:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩"]
+    observe: "main.bindings = {'s': ('l', ('r', ('l', ('r', ('l', ('l', ('l', ('l', ('l', ('l', ('r', ('l', ('r', ('r', ('l', ('r', ()))))))))))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15), (<generator object children at 0x7ffffec05210>, 15), (<generator object children at 0x7ffffec05300>, 16), (<generator object children at 0x7ffffec054e0>, 17), (<generator object children at 0x7ffffec055d0>, 17), (<generator object children at 0x7ffffec056c0>, 18), (<generator object children at 0x7ffffec058a0>, 19), (<generator object children at 0x7ffffec05990>, 19), (<generator object children at 0x7ffffec05a80>, 20), (<generator object children at 0x7ffffec05c60>, 21), (<generator object children at 0x7ffffec05d50>, 21), (<generator object children at 0x7f...[2866 chars]"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩\n"
+== P12d-1 extended P12d.n16.any python/extended/P12/raw-variants/P12d-1/P12d.n16.any.behaviour.20261129T005001Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=51 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩"]
+    observe: "main.bindings = {'s': ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('r', ()))))))))))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15), (<generator object children at 0x7ffffec05210>, 15), (<generator object children at 0x7ffffec05300>, 16), (<generator object children at 0x7ffffec054e0>, 17), (<generator object children at 0x7ffffec055d0>, 17), (<generator object children at 0x7ffffec056c0>, 18), (<generator object children at 0x7ffffec058a0>, 19), (<generator object children at 0x7ffffec05990>, 19), (<generator object children at 0x7ffffec05a80>, 20), (<generator object children at 0x7ffffec05c60>, 21), (<generator object children at 0x7ffffec05d50>, 21), (<generator object children at 0x7f...[2866 chars]"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'r⟩\n"
+== P12d-2 core P12d.n8.all python/core/P12/raw-variants/P12d-2/P12d.n8.all.behaviour.20261129T001252Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12d-2 core P12d.n8.any python/core/P12/raw-variants/P12d-2/P12d.n8.any.behaviour.20261129T001300Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12d-2 core P12d.n12.all python/core/P12/raw-variants/P12d-2/P12d.n12.all.behaviour.20261129T001311Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12d-2 core P12d.n12.any python/core/P12/raw-variants/P12d-2/P12d.n12.any.behaviour.20261129T001327Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12d-2 core P12d.n16.all python/core/P12/raw-variants/P12d-2/P12d.n16.all.behaviour.20261129T001340Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12d-2 core P12d.n16.any python/core/P12/raw-variants/P12d-2/P12d.n16.any.behaviour.20261129T001438Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12d-2 stdlib-concurrency P12d.n8.all python/stdlib-concurrency/P12/raw-variants/P12d-2/P12d.n8.all.behaviour.20261129T001607Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12d-2 stdlib-concurrency P12d.n8.any python/stdlib-concurrency/P12/raw-variants/P12d-2/P12d.n8.any.behaviour.20261129T001616Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12d-2 stdlib-concurrency P12d.n12.all python/stdlib-concurrency/P12/raw-variants/P12d-2/P12d.n12.all.behaviour.20261129T001624Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12d-2 stdlib-concurrency P12d.n12.any python/stdlib-concurrency/P12/raw-variants/P12d-2/P12d.n12.any.behaviour.20261129T001633Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12d-2 stdlib-concurrency P12d.n16.all python/stdlib-concurrency/P12/raw-variants/P12d-2/P12d.n16.all.behaviour.20261129T001639Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12d-2 stdlib-concurrency P12d.n16.any python/stdlib-concurrency/P12/raw-variants/P12d-2/P12d.n16.any.behaviour.20261129T001726Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed965a0>\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12d-2 extended P12d.n8.all python/extended/P12/raw-variants/P12d-2/P12d.n8.all.behaviour.20261129T005003Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.bindings = {'s': s}\nmain.pending[choice points of the search] = []\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12d-2 extended P12d.n8.any python/extended/P12/raw-variants/P12d-2/P12d.n8.any.behaviour.20261129T005007Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=24 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.bindings = {'s': ('l', ('l', ('l', ('l', ('l', ('l', ('l', ())))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15)]\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12d-2 extended P12d.n12.all python/extended/P12/raw-variants/P12d-2/P12d.n12.all.behaviour.20261129T005009Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.bindings = {'s': s}\nmain.pending[choice points of the search] = []\n"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12d-2 extended P12d.n12.any python/extended/P12/raw-variants/P12d-2/P12d.n12.any.behaviour.20261129T005041Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=36 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.bindings = {'s': ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ())))))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15), (<generator object children at 0x7ffffec05210>, 15), (<generator object children at 0x7ffffec05300>, 16), (<generator object children at 0x7ffffec054e0>, 17), (<generator object children at 0x7ffffec055d0>, 17), (<generator object children at 0x7ffffec056c0>, 18), (<generator object children at 0x7ffffec058a0>, 19), (<generator object children at 0x7ffffec05990>, 19), (<generator object children at 0x7ffffec05a80>, 20), (<generator object children at 0x7ffffec05c60>, 21), (<generator object children at 0x7ffffec05d50>, 21), (<generator object children at 0x7ffffec05e40>, 22), (<generator objec...[2036 chars]"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12d-2 extended P12d.n16.all python/extended/P12/raw-variants/P12d-2/P12d.n16.all.behaviour.20261129T005044Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=51 susp=0 
+      answers q:budget:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.bindings = {'s': ('l', ('r', ('l', ('r', ('l', ('l', ('r', ('l', ('r', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ()))))))))))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15), (<generator object children at 0x7ffffec05210>, 15), (<generator object children at 0x7ffffec05300>, 16), (<generator object children at 0x7ffffec054e0>, 17), (<generator object children at 0x7ffffec055d0>, 17), (<generator object children at 0x7ffffec056c0>, 18), (<generator object children at 0x7ffffec058a0>, 19), (<generator object children at 0x7ffffec05990>, 19), (<generator object children at 0x7ffffec05a80>, 20), (<generator object children at 0x7ffffec05c60>, 21), (<generator object children at 0x7ffffec05d50>, 21), (<generator object children at 0x7f...[2866 chars]"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩\n"
+== P12d-2 extended P12d.n16.any python/extended/P12/raw-variants/P12d-2/P12d.n16.any.behaviour.20261129T005351Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=48 susp=0 
+      answers q:cap:["s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩"]
+    observe: "main.bindings = {'s': ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ('l', ())))))))))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed99a50>, 0), (<generator object children at 0x7ffffed2f4c0>, 0), (<generator object children at 0x7ffffed2f6a0>, 1), (<generator object children at 0x7ffffed2f790>, 1), (<generator object children at 0x7ffffed2f880>, 2), (<generator object children at 0x7ffffed2fa60>, 3), (<generator object children at 0x7ffffed2fb50>, 3), (<generator object children at 0x7ffffed2fc40>, 4), (<generator object children at 0x7ffffed2fe20>, 5), (<generator object children at 0x7ffffed2ff10>, 5), (<generator object children at 0x7ffffec04040>, 6), (<generator object children at 0x7ffffec04220>, 7), (<generator object children at 0x7ffffec04310>, 7), (<generator object children at 0x7ffffec04400>, 8), (<generator object children at 0x7ffffec045e0>, 9), (<generator object children at 0x7ffffec046d0>, 9), (<generator object children at 0x7ffffec047c0>, 10), (<generator object children at 0x7ffffec049a0>, 11), (<generator object children at 0x7ffffec04a90>, 11), (<generator object children at 0x7ffffec04b80>, 12), (<generator object children at 0x7ffffec04d60>, 13), (<generator object children at 0x7ffffec04e50>, 13), (<generator object children at 0x7ffffec04f40>, 14), (<generator object children at 0x7ffffec05120>, 15), (<generator object children at 0x7ffffec05210>, 15), (<generator object children at 0x7ffffec05300>, 16), (<generator object children at 0x7ffffec054e0>, 17), (<generator object children at 0x7ffffec055d0>, 17), (<generator object children at 0x7ffffec056c0>, 18), (<generator object children at 0x7ffffec058a0>, 19), (<generator object children at 0x7ffffec05990>, 19), (<generator object children at 0x7ffffec05a80>, 20), (<generator object children at 0x7ffffec05c60>, 21), (<generator object children at 0x7ffffec05d50>, 21), (<generator object children at 0x7ffffec05...[2700 chars]"
+    stdout: "s = ⟨'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l,'l⟩\n"

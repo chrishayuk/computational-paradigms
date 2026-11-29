@@ -1,0 +1,210 @@
+== P15a-1 core P15a1 python/core/P15/raw-variants/P15a-1/P15a1.behaviour.20261129T034510Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['m = ⟨5,6,7,8⟩']
+    observe: "main.bindings = {'m': (5, 6, 7, 8)}\nmain.pending[merge's solutions not yet taken] = <generator object merge at 0x7ffffed2f010>\n"
+    stdout: 'm = ⟨5,6,7,8⟩\n'
+== P15a-1 core P15a2 python/core/P15/raw-variants/P15a-1/P15a2.behaviour.20261129T034511Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['m = ⟨5,6,7,8⟩', 'm = ⟨6,5,7,8⟩', 'm = ⟨6,7,5,8⟩', 'm = ⟨6,7,8,5⟩']
+    observe: "main.bindings = {}\nmain.pending[merge's solutions not yet taken] = <generator object merge at 0x7ffffed2f010>\n"
+    stdout: 'm = ⟨5,6,7,8⟩\nm = ⟨6,5,7,8⟩\nm = ⟨6,7,5,8⟩\nm = ⟨6,7,8,5⟩\n'
+== P15a-1 stdlib-concurrency P15a1 python/stdlib-concurrency/P15/raw-variants/P15a-1/P15a1.behaviour.20261129T034844Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['m = ⟨5,6,7,8⟩']
+    observe: "main.bindings = {'m': (5, 6, 7, 8)}\nmain.pending[merge's solutions not yet taken] = <generator object merge at 0x7ffffed2f010>\n"
+    stdout: 'm = ⟨5,6,7,8⟩\n'
+== P15a-1 stdlib-concurrency P15a2 python/stdlib-concurrency/P15/raw-variants/P15a-1/P15a2.behaviour.20261129T034845Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['m = ⟨5,6,7,8⟩', 'm = ⟨6,5,7,8⟩', 'm = ⟨6,7,5,8⟩', 'm = ⟨6,7,8,5⟩']
+    observe: "main.bindings = {}\nmain.pending[merge's solutions not yet taken] = <generator object merge at 0x7ffffed2f010>\n"
+    stdout: 'm = ⟨5,6,7,8⟩\nm = ⟨6,5,7,8⟩\nm = ⟨6,7,5,8⟩\nm = ⟨6,7,8,5⟩\n'
+== P15a-1 extended P15a1 python/extended/P15/raw-variants/P15a-1/P15a1.behaviour.20261129T034713Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=4 susp=0 
+      answers q:cap:['m = ⟨5,6,7,8⟩']
+    observe: "main.bindings = {'m': (5, (6, (7, (8, ()))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed9a080>, 0), (<generator object children at 0x7ffffed2f2e0>, 0), (<generator object children at 0x7ffffed2f3d0>, 3), (<generator object children at 0x7ffffed2f4c0>, 3)]\n"
+    stdout: 'm = ⟨5,6,7,8⟩\n'
+== P15a-1 extended P15a2 python/extended/P15/raw-variants/P15a-1/P15a2.behaviour.20261129T034714Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['m = ⟨5,6,7,8⟩', 'm = ⟨6,5,7,8⟩', 'm = ⟨6,7,5,8⟩', 'm = ⟨6,7,8,5⟩']
+    observe: "main.bindings = {'m': m}\nmain.pending[choice points of the search] = []\n"
+    stdout: 'm = ⟨5,6,7,8⟩\nm = ⟨6,5,7,8⟩\nm = ⟨6,7,5,8⟩\nm = ⟨6,7,8,5⟩\n'
+== P15a-2 core P15a1 python/core/P15/raw-variants/P15a-2/P15a1.behaviour.20261129T034512Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['m = ⟨7,3⟩']
+    observe: "main.bindings = {'m': (7, 3)}\nmain.pending[merge's solutions not yet taken] = <generator object merge at 0x7ffffed2f010>\n"
+    stdout: 'm = ⟨7,3⟩\n'
+== P15a-2 core P15a2 python/core/P15/raw-variants/P15a-2/P15a2.behaviour.20261129T034513Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['m = ⟨7,3⟩']
+    observe: "main.bindings = {}\nmain.pending[merge's solutions not yet taken] = <generator object merge at 0x7ffffed2f010>\n"
+    stdout: 'm = ⟨7,3⟩\n'
+== P15a-2 stdlib-concurrency P15a1 python/stdlib-concurrency/P15/raw-variants/P15a-2/P15a1.behaviour.20261129T034846Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['m = ⟨7,3⟩']
+    observe: "main.bindings = {'m': (7, 3)}\nmain.pending[merge's solutions not yet taken] = <generator object merge at 0x7ffffed2f010>\n"
+    stdout: 'm = ⟨7,3⟩\n'
+== P15a-2 stdlib-concurrency P15a2 python/stdlib-concurrency/P15/raw-variants/P15a-2/P15a2.behaviour.20261129T034847Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['m = ⟨7,3⟩']
+    observe: "main.bindings = {}\nmain.pending[merge's solutions not yet taken] = <generator object merge at 0x7ffffed2f010>\n"
+    stdout: 'm = ⟨7,3⟩\n'
+== P15a-2 extended P15a1 python/extended/P15/raw-variants/P15a-2/P15a1.behaviour.20261129T034715Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=2 susp=0 
+      answers q:cap:['m = ⟨7,3⟩']
+    observe: "main.bindings = {'m': (7, (3, ()))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed9a080>, 0), (<generator object children at 0x7ffffed2f2e0>, 0)]\n"
+    stdout: 'm = ⟨7,3⟩\n'
+== P15a-2 extended P15a2 python/extended/P15/raw-variants/P15a-2/P15a2.behaviour.20261129T034716Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['m = ⟨7,3⟩']
+    observe: "main.bindings = {'m': m}\nmain.pending[choice points of the search] = []\n"
+    stdout: 'm = ⟨7,3⟩\n'
+== P15b-1 core P15b python/core/P15/raw-variants/P15b-1/P15b.behaviour.20261129T034515Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['error'] budget_exh=False err='RecursionError: maximum recursion depth exceeded' alt=0 susp=0 
+      answers q:error:[]
+    observe: 'main.bindings = {}\n'
+    stdout: ''
+== P15b-1 core P15b2 python/core/P15/raw-variants/P15b-1/P15b2.behaviour.20261129T034516Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:['i = 1']
+    observe: "main.bindings = {'i': 1}\n"
+    stdout: 'i = 1\n'
+== P15b-1 stdlib-concurrency P15b python/stdlib-concurrency/P15/raw-variants/P15b-1/P15b.behaviour.20261129T034849Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=0 susp=74 {'relations waiting in their threads': 74}
+      answers q:budget:[]
+    observe: "main.bindings = {'z': ⟨0⟩ ++ z1, 'z1': ⟨0⟩ ++ z2, 'm': ⟨0⟩ ++ m3, 'z2': ⟨0⟩ ++ z4, 'm3': ⟨0⟩ ++ m5, 'z4': ⟨0⟩ ++ z6, 'm5': ⟨0⟩ ++ m8, 'z6': ⟨0⟩ ++ z9, 'm8': ⟨0⟩ ++ m11, 'z9': ⟨0⟩ ++ z12, 'm11': ⟨0⟩ ++ m14, 'z12': ⟨0⟩ ++ z15, 'm14': ⟨0⟩ ++ m17, 'z15': ⟨0⟩ ++ z18, 'm17': ⟨0⟩ ++ m20, 'z18': ⟨0⟩ ++ z21, 'm20': ⟨0⟩ ++ m23, 'z21': ⟨0⟩ ++ z24, 'm23': ⟨0⟩ ++ m26, 'z24': ⟨0⟩ ++ z27, 'm26': ⟨0⟩ ++ m29, 'z27': ⟨0⟩ ++ z30, 'm29': ⟨0⟩ ++ m32, 'z30': ⟨0⟩ ++ z33, 'm32': ⟨0⟩ ++ m35, 'z33': ⟨0⟩ ++ z36, 'm35': ⟨0⟩ ++ m38, 'z36': ⟨0⟩ ++ z39, 'm38': ⟨0⟩ ++ m41, 'z39': ⟨0⟩ ++ z42, 'm41': ⟨0⟩ ++ m44, 'z42': ⟨0⟩ ++ z45, 'm44': ⟨0⟩ ++ m47, 'z45': ⟨0⟩ ++ z48, 'm47': ⟨0⟩ ++ m50, 'z48': ⟨0⟩ ++ z51, 'm50': ⟨0⟩ ++ m53, 'z51': ⟨0⟩ ++ z54, 'm53': ⟨0⟩ ++ m56, 'z54': ⟨0⟩ ++ z57, 'm56': ⟨0⟩ ++ m59, 'z57': ⟨0⟩ ++ z60, 'm59': ⟨0⟩ ++ m62, 'z60': ⟨0⟩ ++ z63, 'm62': ⟨0⟩ ++ m65, 'z63': ⟨0⟩ ++ z66, 'm65': ⟨0⟩ ++ m68, 'z66': ⟨0⟩ ++ z69, 'm68': ⟨0⟩ ++ m71, 'z69': ⟨0⟩ ++ z72, 'm71': ⟨0⟩ ++ m74, 'z72': ⟨0⟩ ++ z75, 'm74': ⟨0⟩ ++ m77, 'z75': ⟨0⟩ ++ z78, 'm77': ⟨0⟩ ++ m80, 'z78': ⟨0⟩ ++ z81, 'm80': ⟨0⟩ ++ m83, 'z81': ⟨0⟩ ++ z84, 'm83': ⟨0⟩ ++ m86, 'z84': ⟨0⟩ ++ z87, 'm86': ⟨0⟩ ++ m89, 'z87': ⟨0⟩ ++ z90, 'm89': ⟨0⟩ ++ m92, 'z90': ⟨0⟩ ++ z93, 'm92': ⟨0⟩ ++ m95, 'z93': ⟨0⟩ ++ z96, 'm95': ⟨0⟩ ++ m98, 'z96': ⟨0⟩ ++ z99, 'm98': ⟨0⟩ ++ m101, 'z99': ⟨0⟩ ++ z102, 'm101': ⟨0⟩ ++ m104, 'z102': ⟨0⟩ ++ z105, 'm104': ⟨0⟩ ++ m107, 'z105': ⟨0⟩ ++ z108, 'm107': ⟨0⟩ ++ m110, 'z108': ⟨0⟩ ++ z111, 'm110': ⟨0⟩ ++ m113, 'z111': ⟨0⟩ ++ z114, 'm113': ⟨0⟩ ++ m116, 'z114': ⟨0⟩ ++ z117, 'm116': ⟨0⟩ ++ m119, 'z117': ⟨0⟩ ++ z120, 'm119': ⟨0⟩ ++ m122, 'z120': ⟨0⟩ ++ z123, 'm122': ⟨0⟩ ++ m125, 'z123': ⟨0⟩ ++ z126, 'm125': ⟨0⟩ ++ m128, 'z126': ⟨0⟩ ++ z129, 'm128': ⟨0⟩ ++ m131, 'z129': ⟨0⟩ ++ z132, 'm131': ⟨0⟩ ++ m134, 'z132': ⟨0⟩ ++ z135, 'm134': ⟨0⟩ ++ m137, 'z135': ⟨0⟩ ++ z138, 'm137': ⟨0⟩ ++ m140, 'z138': ⟨0⟩ ++ z141, 'm140': ⟨0⟩ ++ m143, 'z141': ⟨0⟩ ++ z144, 'm143': ⟨0⟩ ++ m146, 'z144': ⟨0⟩ ++ z147, 'm146': ⟨0⟩ ++ m149, 'z147': ⟨0⟩ ++ z150,...[5244 chars]"
+    stdout: ''
+== P15b-1 stdlib-concurrency P15b2 python/stdlib-concurrency/P15/raw-variants/P15b-1/P15b2.behaviour.20261129T034904Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=0 susp=0 {'relations waiting in their threads': 0}
+      answers q:budget:[]
+    observe: "main.bindings = {'z': ⟨0⟩ ++ z1, 'z1': ⟨0⟩ ++ z2, 'm': ⟨-6⟩ ++ m3, 'z2': ⟨0⟩ ++ z4, 'm3': ⟨0⟩ ++ z1, 'z4': ⟨0⟩ ++ z5, 'i': 1, 'z5': ⟨0⟩ ++ z6, 'z6': ⟨0⟩ ++ z7, 'z7': ⟨0⟩ ++ z8, 'z8': ⟨0⟩ ++ z9, 'z9': ⟨0⟩ ++ z10, 'z10': ⟨0⟩ ++ z11, 'z11': ⟨0⟩ ++ z12, 'z12': ⟨0⟩ ++ z13, 'z13': ⟨0⟩ ++ z14, 'z14': ⟨0⟩ ++ z15, 'z15': ⟨0⟩ ++ z16, 'z16': ⟨0⟩ ++ z17, 'z17': ⟨0⟩ ++ z18, 'z18': ⟨0⟩ ++ z19, 'z19': ⟨0⟩ ++ z20, 'z20': ⟨0⟩ ++ z21, 'z21': ⟨0⟩ ++ z22, 'z22': ⟨0⟩ ++ z23, 'z23': ⟨0⟩ ++ z24, 'z24': ⟨0⟩ ++ z25, 'z25': ⟨0⟩ ++ z26, 'z26': ⟨0⟩ ++ z27, 'z27': ⟨0⟩ ++ z28, 'z28': ⟨0⟩ ++ z29, 'z29': ⟨0⟩ ++ z30, 'z30': ⟨0⟩ ++ z31, 'z31': ⟨0⟩ ++ z32, 'z32': ⟨0⟩ ++ z33, 'z33': ⟨0⟩ ++ z34, 'z34': ⟨0⟩ ++ z35, 'z35': ⟨0⟩ ++ z36, 'z36': ⟨0⟩ ++ z37, 'z37': ⟨0⟩ ++ z38, 'z38': ⟨0⟩ ++ z39, 'z39': ⟨0⟩ ++ z40, 'z40': ⟨0⟩ ++ z41, 'z41': ⟨0⟩ ++ z42, 'z42': ⟨0⟩ ++ z43, 'z43': ⟨0⟩ ++ z44, 'z44': ⟨0⟩ ++ z45, 'z45': ⟨0⟩ ++ z46, 'z46': ⟨0⟩ ++ z47, 'z47': ⟨0⟩ ++ z48, 'z48': ⟨0⟩ ++ z49, 'z49': ⟨0⟩ ++ z50, 'z50': ⟨0⟩ ++ z51, 'z51': ⟨0⟩ ++ z52, 'z52': ⟨0⟩ ++ z53, 'z53': ⟨0⟩ ++ z54, 'z54': ⟨0⟩ ++ z55, 'z55': ⟨0⟩ ++ z56, 'z56': ⟨0⟩ ++ z57, 'z57': ⟨0⟩ ++ z58, 'z58': ⟨0⟩ ++ z59, 'z59': ⟨0⟩ ++ z60, 'z60': ⟨0⟩ ++ z61, 'z61': ⟨0⟩ ++ z62, 'z62': ⟨0⟩ ++ z63, 'z63': ⟨0⟩ ++ z64, 'z64': ⟨0⟩ ++ z65, 'z65': ⟨0⟩ ++ z66, 'z66': ⟨0⟩ ++ z67, 'z67': ⟨0⟩ ++ z68, 'z68': ⟨0⟩ ++ z69, 'z69': ⟨0⟩ ++ z70, 'z70': ⟨0⟩ ++ z71, 'z71': ⟨0⟩ ++ z72, 'z72': ⟨0⟩ ++ z73, 'z73': ⟨0⟩ ++ z74, 'z74': ⟨0⟩ ++ z75, 'z75': ⟨0⟩ ++ z76, 'z76': ⟨0⟩ ++ z77, 'z77': ⟨0⟩ ++ z78, 'z78': ⟨0⟩ ++ z79, 'z79': ⟨0⟩ ++ z80, 'z80': ⟨0⟩ ++ z81, 'z81': ⟨0⟩ ++ z82, 'z82': ⟨0⟩ ++ z83, 'z83': ⟨0⟩ ++ z84, 'z84': ⟨0⟩ ++ z85, 'z85': ⟨0⟩ ++ z86, 'z86': ⟨0⟩ ++ z87, 'z87': ⟨0⟩ ++ z88, 'z88': ⟨0⟩ ++ z89, 'z89': ⟨0⟩ ++ z90, 'z90': ⟨0⟩ ++ z91, 'z91': ⟨0⟩ ++ z92, 'z92': ⟨0⟩ ++ z93, 'z93': ⟨0⟩ ++ z94, 'z94': ⟨0⟩ ++ z95, 'z95': ⟨0⟩ ++ z96, 'z96': ⟨0⟩ ++ z97, 'z97': ⟨0⟩ ++ z98, 'z98': ⟨0⟩ ++ z99, 'z99': ⟨0⟩ ++ z100, 'z100': ⟨0⟩ ++ z101, 'z101': ⟨0⟩ ++ z102, 'z102': ⟨0⟩ ++ z103, 'z103': ⟨0⟩ ++...[24259 chars]"
+    stdout: ''
+== P15b-1 extended P15b python/extended/P15/raw-variants/P15b-1/P15b.behaviour.20261129T034717Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=0 susp=1054 {'goals waiting for a binding': 1054}
+      answers q:budget:[]
+    observe: "main.bindings = {'i': i, 'm': ⟨0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0...[22231 chars]"
+    stdout: ''
+== P15b-1 extended P15b2 python/extended/P15/raw-variants/P15b-1/P15b2.behaviour.20261129T034725Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=0 susp=0 {'goals waiting for a binding': 0}
+      answers q:budget:[]
+    observe: "main.bindings = {'i': 1, 'm': ⟨-6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,...[19787 chars]"
+    stdout: ''
+== P15b-2 core P15b python/core/P15/raw-variants/P15b-2/P15b.behaviour.20261129T034517Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:['i = 1']
+    observe: "main.bindings = {'i': 1}\n"
+    stdout: 'i = 1\n'
+== P15b-2 core P15b2 python/core/P15/raw-variants/P15b-2/P15b2.behaviour.20261129T034518Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:['i = 1']
+    observe: "main.bindings = {'i': 1}\n"
+    stdout: 'i = 1\n'
+== P15b-2 stdlib-concurrency P15b python/stdlib-concurrency/P15/raw-variants/P15b-2/P15b.behaviour.20261129T034933Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=0 susp=0 {'relations waiting in their threads': 0}
+      answers q:budget:[]
+    observe: "main.bindings = {'z': ⟨0⟩ ++ z1, 'z1': ⟨0⟩ ++ z2, 'm': ⟨0⟩ ++ m3, 'z2': ⟨0⟩ ++ z4, 'm3': ⟨0⟩ ++ m5, 'z4': ⟨0⟩ ++ z6, 'i': 1, 'm5': ⟨0⟩ ++ m7, 'z6': ⟨0⟩ ++ z8, 'm7': ⟨0⟩ ++ m9, 'z8': ⟨0⟩ ++ z10, 'm9': ⟨0⟩ ++ m11, 'z10': ⟨0⟩ ++ z12, 'm11': ⟨0⟩ ++ m13, 'z12': ⟨0⟩ ++ z14, 'm13': ⟨0⟩ ++ m15, 'z14': ⟨0⟩ ++ z16, 'm15': ⟨0⟩ ++ m17, 'z16': ⟨0⟩ ++ z18, 'm17': ⟨0⟩ ++ m19, 'z18': ⟨0⟩ ++ z20, 'm19': ⟨0⟩ ++ m21, 'z20': ⟨0⟩ ++ z22, 'm21': ⟨0⟩ ++ m23, 'z22': ⟨0⟩ ++ z24, 'm23': ⟨0⟩ ++ m25, 'z24': ⟨0⟩ ++ z26, 'm25': ⟨0⟩ ++ m27, 'z26': ⟨0⟩ ++ z28, 'm27': ⟨0⟩ ++ m29, 'z28': ⟨0⟩ ++ z30, 'm29': ⟨0⟩ ++ m31, 'z30': ⟨0⟩ ++ z32, 'm31': ⟨0⟩ ++ m33, 'z32': ⟨0⟩ ++ z34, 'm33': ⟨0⟩ ++ m35, 'z34': ⟨0⟩ ++ z36, 'm35': ⟨0⟩ ++ m37, 'z36': ⟨0⟩ ++ z38, 'm37': ⟨0⟩ ++ m39, 'z38': ⟨0⟩ ++ z40, 'm39': ⟨0⟩ ++ m41, 'z40': ⟨0⟩ ++ z42, 'm41': ⟨0⟩ ++ m43, 'z42': ⟨0⟩ ++ z44, 'm43': ⟨0⟩ ++ m45, 'z44': ⟨0⟩ ++ z46, 'm45': ⟨0⟩ ++ m47, 'z46': ⟨0⟩ ++ z48, 'm47': ⟨0⟩ ++ m49, 'z48': ⟨0⟩ ++ z50, 'm49': ⟨0⟩ ++ m51, 'z50': ⟨0⟩ ++ z52, 'm51': ⟨0⟩ ++ m53, 'z52': ⟨0⟩ ++ z54, 'm53': ⟨0⟩ ++ m55, 'z54': ⟨0⟩ ++ z56, 'm55': ⟨0⟩ ++ m57, 'z56': ⟨0⟩ ++ z58, 'm57': ⟨0⟩ ++ m59, 'z58': ⟨0⟩ ++ z60, 'm59': ⟨0⟩ ++ m61, 'z60': ⟨0⟩ ++ z62, 'm61': ⟨0⟩ ++ m63, 'z62': ⟨0⟩ ++ z64, 'm63': ⟨0⟩ ++ m65, 'z64': ⟨0⟩ ++ z66, 'm65': ⟨0⟩ ++ m67, 'z66': ⟨0⟩ ++ z68, 'm67': ⟨0⟩ ++ m69, 'z68': ⟨0⟩ ++ z70, 'm69': ⟨0⟩ ++ m71, 'z70': ⟨0⟩ ++ z72, 'm71': ⟨0⟩ ++ m73, 'z72': ⟨0⟩ ++ z74, 'm73': ⟨0⟩ ++ m75, 'z74': ⟨0⟩ ++ z76, 'm75': ⟨0⟩ ++ m77, 'z76': ⟨0⟩ ++ z78, 'm77': ⟨0⟩ ++ m79, 'z78': ⟨0⟩ ++ z80, 'm79': ⟨0⟩ ++ m81, 'z80': ⟨0⟩ ++ z82, 'm81': ⟨0⟩ ++ m83, 'z82': ⟨0⟩ ++ z84, 'm83': ⟨0⟩ ++ m85, 'z84': ⟨0⟩ ++ z86, 'm85': ⟨0⟩ ++ m87, 'z86': ⟨0⟩ ++ z88, 'm87': ⟨0⟩ ++ m89, 'z88': ⟨0⟩ ++ z90, 'm89': ⟨0⟩ ++ m91, 'z90': ⟨0⟩ ++ z92, 'm91': ⟨0⟩ ++ m93, 'z92': ⟨0⟩ ++ z94, 'm93': ⟨0⟩ ++ m95, 'z94': ⟨0⟩ ++ z96, 'm95': ⟨0⟩ ++ m97, 'z96': ⟨0⟩ ++ z98, 'm97': ⟨0⟩ ++ m99, 'z98': ⟨0⟩ ++ z100, 'm99': ⟨0⟩ ++ m101, 'z100': ⟨0⟩ ++ z102, 'm101': ⟨0⟩ ++ m103, 'z102': ⟨0⟩ ++ z104, 'm103': ⟨0⟩ +...[24008 chars]"
+    stdout: ''
+== P15b-2 stdlib-concurrency P15b2 python/stdlib-concurrency/P15/raw-variants/P15b-2/P15b2.behaviour.20261129T035002Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=0 susp=0 {'relations waiting in their threads': 0}
+      answers q:budget:[]
+    observe: "main.bindings = {'z': ⟨0⟩ ++ z1, 'z1': ⟨0⟩ ++ z2, 'm': ⟨0⟩ ++ m3, 'z2': ⟨0⟩ ++ z4, 'm3': ⟨0⟩ ++ z1, 'z4': ⟨0⟩ ++ z5, 'i': 1, 'z5': ⟨0⟩ ++ z6, 'z6': ⟨0⟩ ++ z7, 'z7': ⟨0⟩ ++ z8, 'z8': ⟨0⟩ ++ z9, 'z9': ⟨0⟩ ++ z10, 'z10': ⟨0⟩ ++ z11, 'z11': ⟨0⟩ ++ z12, 'z12': ⟨0⟩ ++ z13, 'z13': ⟨0⟩ ++ z14, 'z14': ⟨0⟩ ++ z15, 'z15': ⟨0⟩ ++ z16, 'z16': ⟨0⟩ ++ z17, 'z17': ⟨0⟩ ++ z18, 'z18': ⟨0⟩ ++ z19, 'z19': ⟨0⟩ ++ z20, 'z20': ⟨0⟩ ++ z21, 'z21': ⟨0⟩ ++ z22, 'z22': ⟨0⟩ ++ z23, 'z23': ⟨0⟩ ++ z24, 'z24': ⟨0⟩ ++ z25, 'z25': ⟨0⟩ ++ z26, 'z26': ⟨0⟩ ++ z27, 'z27': ⟨0⟩ ++ z28, 'z28': ⟨0⟩ ++ z29, 'z29': ⟨0⟩ ++ z30, 'z30': ⟨0⟩ ++ z31, 'z31': ⟨0⟩ ++ z32, 'z32': ⟨0⟩ ++ z33, 'z33': ⟨0⟩ ++ z34, 'z34': ⟨0⟩ ++ z35, 'z35': ⟨0⟩ ++ z36, 'z36': ⟨0⟩ ++ z37, 'z37': ⟨0⟩ ++ z38, 'z38': ⟨0⟩ ++ z39, 'z39': ⟨0⟩ ++ z40, 'z40': ⟨0⟩ ++ z41, 'z41': ⟨0⟩ ++ z42, 'z42': ⟨0⟩ ++ z43, 'z43': ⟨0⟩ ++ z44, 'z44': ⟨0⟩ ++ z45, 'z45': ⟨0⟩ ++ z46, 'z46': ⟨0⟩ ++ z47, 'z47': ⟨0⟩ ++ z48, 'z48': ⟨0⟩ ++ z49, 'z49': ⟨0⟩ ++ z50, 'z50': ⟨0⟩ ++ z51, 'z51': ⟨0⟩ ++ z52, 'z52': ⟨0⟩ ++ z53, 'z53': ⟨0⟩ ++ z54, 'z54': ⟨0⟩ ++ z55, 'z55': ⟨0⟩ ++ z56, 'z56': ⟨0⟩ ++ z57, 'z57': ⟨0⟩ ++ z58, 'z58': ⟨0⟩ ++ z59, 'z59': ⟨0⟩ ++ z60, 'z60': ⟨0⟩ ++ z61, 'z61': ⟨0⟩ ++ z62, 'z62': ⟨0⟩ ++ z63, 'z63': ⟨0⟩ ++ z64, 'z64': ⟨0⟩ ++ z65, 'z65': ⟨0⟩ ++ z66, 'z66': ⟨0⟩ ++ z67, 'z67': ⟨0⟩ ++ z68, 'z68': ⟨0⟩ ++ z69, 'z69': ⟨0⟩ ++ z70, 'z70': ⟨0⟩ ++ z71, 'z71': ⟨0⟩ ++ z72, 'z72': ⟨0⟩ ++ z73, 'z73': ⟨0⟩ ++ z74, 'z74': ⟨0⟩ ++ z75, 'z75': ⟨0⟩ ++ z76, 'z76': ⟨0⟩ ++ z77, 'z77': ⟨0⟩ ++ z78, 'z78': ⟨0⟩ ++ z79, 'z79': ⟨0⟩ ++ z80, 'z80': ⟨0⟩ ++ z81, 'z81': ⟨0⟩ ++ z82, 'z82': ⟨0⟩ ++ z83, 'z83': ⟨0⟩ ++ z84, 'z84': ⟨0⟩ ++ z85, 'z85': ⟨0⟩ ++ z86, 'z86': ⟨0⟩ ++ z87, 'z87': ⟨0⟩ ++ z88, 'z88': ⟨0⟩ ++ z89, 'z89': ⟨0⟩ ++ z90, 'z90': ⟨0⟩ ++ z91, 'z91': ⟨0⟩ ++ z92, 'z92': ⟨0⟩ ++ z93, 'z93': ⟨0⟩ ++ z94, 'z94': ⟨0⟩ ++ z95, 'z95': ⟨0⟩ ++ z96, 'z96': ⟨0⟩ ++ z97, 'z97': ⟨0⟩ ++ z98, 'z98': ⟨0⟩ ++ z99, 'z99': ⟨0⟩ ++ z100, 'z100': ⟨0⟩ ++ z101, 'z101': ⟨0⟩ ++ z102, 'z102': ⟨0⟩ ++ z103, 'z103': ⟨0⟩ ++ ...[24258 chars]"
+    stdout: ''
+== P15b-2 extended P15b python/extended/P15/raw-variants/P15b-2/P15b.behaviour.20261129T034733Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=0 susp=0 {'goals waiting for a binding': 0}
+      answers q:budget:[]
+    observe: "main.bindings = {'i': 1, 'm': ⟨0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0...[8596 chars]"
+    stdout: ''
+== P15b-2 extended P15b2 python/extended/P15/raw-variants/P15b-2/P15b2.behaviour.20261129T034741Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=0 susp=0 {'goals waiting for a binding': 0}
+      answers q:budget:[]
+    observe: "main.bindings = {'i': 1, 'm': ⟨0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0...[19786 chars]"
+    stdout: ''
+== P15c-1 core P15c python/core/P15/raw-variants/P15c-1/P15c.behaviour.20261129T034519Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["g = 'b"]
+    observe: "main.bindings = {'g': 'b'}\nmain.pending[grant's solutions not yet taken] = <generator object grant at 0x7ffffee56500>\n"
+    stdout: "g = 'b\n"
+== P15c-1 stdlib-concurrency P15c python/stdlib-concurrency/P15/raw-variants/P15c-1/P15c.behaviour.20261129T035031Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:["g = 'b"]
+    observe: "main.bindings = {'g': 'b'}\n"
+    stdout: "g = 'b\n"
+== P15c-1 extended P15c python/extended/P15/raw-variants/P15c-1/P15c.behaviour.20261129T034749Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=2 susp=0 
+      answers q:cap:["g = 'b"]
+    observe: "main.bindings = {'g': 'b'}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed9a080>, 0), (<generator object children at 0x7ffffed2f2e0>, 0)]\n"
+    stdout: "g = 'b\n"
+== P15c-2 core P15c python/core/P15/raw-variants/P15c-2/P15c.behaviour.20261129T034520Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:["g = 'a"]
+    observe: "main.bindings = {'g': 'a'}\nmain.pending[grant's solutions not yet taken] = <generator object grant at 0x7ffffee56500>\n"
+    stdout: "g = 'a\n"
+== P15c-2 stdlib-concurrency P15c python/stdlib-concurrency/P15/raw-variants/P15c-2/P15c.behaviour.20261129T035032Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:["g = 'a"]
+    observe: "main.bindings = {'g': 'a'}\n"
+    stdout: "g = 'a\n"
+== P15c-2 extended P15c python/extended/P15/raw-variants/P15c-2/P15c.behaviour.20261129T034750Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=2 susp=0 
+      answers q:cap:["g = 'a"]
+    observe: "main.bindings = {'g': 'a'}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed9a080>, 0), (<generator object children at 0x7ffffed2f2e0>, 0)]\n"
+    stdout: "g = 'a\n"

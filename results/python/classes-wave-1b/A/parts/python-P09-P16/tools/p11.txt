@@ -1,0 +1,309 @@
+== P11a-1 core P11a python/core/P11/raw-variants/P11a-1/P11a.behaviour.20261129T034451Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/core/P11/raw-variants/P11a-1/P11a.effects.jsonl', 'observation_log_path': 'results/python/core/P11/raw-variants/P11a-1/P11a.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': [{'seq': 1, 'entry': '3', 'run_id': 'P11a.behaviour.20261129T034451Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]}
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['x = 3']
+    observe: "main.bindings = {'x': 3}\nmain.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed4a6c0>\n"
+    stdout: 'x = 3\n'
+    effects: [{'seq': 1, 'entry': '3', 'run_id': 'P11a.behaviour.20261129T034451Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]
+== P11a-1 stdlib-concurrency P11a python/stdlib-concurrency/P11/raw-variants/P11a-1/P11a.behaviour.20261129T034833Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/stdlib-concurrency/P11/raw-variants/P11a-1/P11a.effects.jsonl', 'observation_log_path': 'results/python/stdlib-concurrency/P11/raw-variants/P11a-1/P11a.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': [{'seq': 1, 'entry': '3', 'run_id': 'P11a.behaviour.20261129T034833Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]}
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['x = 3']
+    observe: "main.bindings = {'x': 3}\nmain.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed4a6c0>\n"
+    stdout: 'x = 3\n'
+    effects: [{'seq': 1, 'entry': '3', 'run_id': 'P11a.behaviour.20261129T034833Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]
+== P11a-1 extended P11a python/extended/P11/raw-variants/P11a-1/P11a.behaviour.20261129T034703Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/extended/P11/raw-variants/P11a-1/P11a.effects.jsonl', 'observation_log_path': 'results/python/extended/P11/raw-variants/P11a-1/P11a.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': [{'seq': 1, 'entry': '3', 'run_id': 'P11a.behaviour.20261129T034703Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]}
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=4 susp=0 
+      answers q:cap:['x = 3']
+    observe: "main.bindings = {'x': 3}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed9a0b0>, 0), (<generator object children at 0x7ffffed2f2e0>, 0), (<generator object children at 0x7ffffed2f3d0>, 1), (<generator object children at 0x7ffffed2f4c0>, 1)]\n"
+    stdout: 'x = 3\n'
+    effects: [{'seq': 1, 'entry': '3', 'run_id': 'P11a.behaviour.20261129T034703Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]
+== P11a-2 core P11a python/core/P11/raw-variants/P11a-2/P11a.behaviour.20261129T034452Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/core/P11/raw-variants/P11a-2/P11a.effects.jsonl', 'observation_log_path': 'results/python/core/P11/raw-variants/P11a-2/P11a.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': []}
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {}\nmain.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed4a6c0>\n"
+    stdout: 'no solution: no value of x satisfies the conjunction\n'
+== P11a-2 stdlib-concurrency P11a python/stdlib-concurrency/P11/raw-variants/P11a-2/P11a.behaviour.20261129T034834Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/stdlib-concurrency/P11/raw-variants/P11a-2/P11a.effects.jsonl', 'observation_log_path': 'results/python/stdlib-concurrency/P11/raw-variants/P11a-2/P11a.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': []}
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {}\nmain.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed4a6c0>\n"
+    stdout: 'no solution: no value of x satisfies the conjunction\n'
+== P11a-2 extended P11a python/extended/P11/raw-variants/P11a-2/P11a.behaviour.20261129T034704Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/extended/P11/raw-variants/P11a-2/P11a.effects.jsonl', 'observation_log_path': 'results/python/extended/P11/raw-variants/P11a-2/P11a.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': []}
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {'x': x}\nmain.pending[choice points of the search] = []\n"
+    stdout: 'no solution: no value of x satisfies the conjunction\n'
+== P11b-1 core P11b python/core/P11/raw-variants/P11b-1/P11b.behaviour.20261129T034453Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/core/P11/raw-variants/P11b-1/P11b.effects.jsonl', 'observation_log_path': 'results/python/core/P11/raw-variants/P11b-1/P11b.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': [{'seq': 1, 'entry': '1', 'run_id': 'P11b.behaviour.20261129T034453Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]}
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed4a6c0>\n"
+    stdout: 'x = 1\n'
+    effects: [{'seq': 1, 'entry': '1', 'run_id': 'P11b.behaviour.20261129T034453Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]
+== P11b-1 stdlib-concurrency P11b python/stdlib-concurrency/P11/raw-variants/P11b-1/P11b.behaviour.20261129T034835Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/stdlib-concurrency/P11/raw-variants/P11b-1/P11b.effects.jsonl', 'observation_log_path': 'results/python/stdlib-concurrency/P11/raw-variants/P11b-1/P11b.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': [{'seq': 1, 'entry': '1', 'run_id': 'P11b.behaviour.20261129T034835Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]}
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed4a6c0>\n"
+    stdout: 'x = 1\n'
+    effects: [{'seq': 1, 'entry': '1', 'run_id': 'P11b.behaviour.20261129T034835Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]
+== P11b-1 extended P11b python/extended/P11/raw-variants/P11b-1/P11b.behaviour.20261129T034705Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/extended/P11/raw-variants/P11b-1/P11b.effects.jsonl', 'observation_log_path': 'results/python/extended/P11/raw-variants/P11b-1/P11b.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': [{'seq': 1, 'entry': '1', 'run_id': 'P11b.behaviour.20261129T034705Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]}
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=4 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed9a0b0>, 0), (<generator object children at 0x7ffffed2f2e0>, 0), (<generator object children at 0x7ffffed2f3d0>, 1), (<generator object children at 0x7ffffed2f4c0>, 1)]\n"
+    stdout: 'x = 1\n'
+    effects: [{'seq': 1, 'entry': '1', 'run_id': 'P11b.behaviour.20261129T034705Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]
+== P11b-2 core P11b python/core/P11/raw-variants/P11b-2/P11b.behaviour.20261129T034454Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/core/P11/raw-variants/P11b-2/P11b.effects.jsonl', 'observation_log_path': 'results/python/core/P11/raw-variants/P11b-2/P11b.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': [{'seq': 1, 'entry': '1', 'run_id': 'P11b.behaviour.20261129T034454Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}, {'seq': 2, 'entry': '2', 'ru...[668 chars]
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['x = 3']
+    observe: "main.bindings = {'x': 3}\nmain.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed4a6c0>\n"
+    stdout: 'x = 3\n'
+    effects: [{'seq': 1, 'entry': '1', 'run_id': 'P11b.behaviour.20261129T034454Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}, {'seq': 2, 'entry': '2', 'run_id': 'P11b.behaviour.20261129T034454Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}, {'seq': 3, 'entry': '3', 'run_id': 'P11b.behaviour.20261129T034454Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]
+== P11b-2 stdlib-concurrency P11b python/stdlib-concurrency/P11/raw-variants/P11b-2/P11b.behaviour.20261129T034836Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/stdlib-concurrency/P11/raw-variants/P11b-2/P11b.effects.jsonl', 'observation_log_path': 'results/python/stdlib-concurrency/P11/raw-variants/P11b-2/P11b.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': [{'seq': 1, 'entry': '1', 'run_id': 'P11b.behaviour.20261129T034836Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}, ...[696 chars]
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['x = 3']
+    observe: "main.bindings = {'x': 3}\nmain.pending[the conjunction's untried alternatives] = <generator object conjunction at 0x7ffffed4a6c0>\n"
+    stdout: 'x = 3\n'
+    effects: [{'seq': 1, 'entry': '1', 'run_id': 'P11b.behaviour.20261129T034836Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}, {'seq': 2, 'entry': '2', 'run_id': 'P11b.behaviour.20261129T034836Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}, {'seq': 3, 'entry': '3', 'run_id': 'P11b.behaviour.20261129T034836Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]
+== P11b-2 extended P11b python/extended/P11/raw-variants/P11b-2/P11b.behaviour.20261129T034706Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/extended/P11/raw-variants/P11b-2/P11b.effects.jsonl', 'observation_log_path': 'results/python/extended/P11/raw-variants/P11b-2/P11b.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': [{'seq': 1, 'entry': '1', 'run_id': 'P11b.behaviour.20261129T034706Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}, {'seq': 2, 'entry': ...[676 chars]
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=4 susp=0 
+      answers q:cap:['x = 3']
+    observe: "main.bindings = {'x': 3}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed9a0b0>, 0), (<generator object children at 0x7ffffed2f2e0>, 0), (<generator object children at 0x7ffffed2f3d0>, 1), (<generator object children at 0x7ffffed2f4c0>, 1)]\n"
+    stdout: 'x = 3\n'
+    effects: [{'seq': 1, 'entry': '1', 'run_id': 'P11b.behaviour.20261129T034706Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}, {'seq': 2, 'entry': '2', 'run_id': 'P11b.behaviour.20261129T034706Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}, {'seq': 3, 'entry': '3', 'run_id': 'P11b.behaviour.20261129T034706Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]
+== P11c-1 core P11c python/core/P11/raw-variants/P11c-1/P11c.behaviour.20261129T034456Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/core/P11/raw-variants/P11c-1/P11c.effects.jsonl', 'observation_log_path': 'results/python/core/P11/raw-variants/P11c-1/P11c.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': [{'seq': 1, 'entry': '1', 'run_id': 'P11c.behaviour.20261129T034456Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]}
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = [<generator object conjunction at 0x7ffffed965a0>]\nmain.held[relations on x added after stage 1] = []\n"
+    stdout: 'x = 1\n'
+    effects: [{'seq': 1, 'entry': '1', 'run_id': 'P11c.behaviour.20261129T034456Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = [<generator object conjunction at 0x7ffffed965a0>]\nmain.held[relations on x added after stage 1] = [('!=', 3)]\n"
+    stdout: 'x = 1\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = []\nmain.held[relations on x added after stage 1] = [('!=', 3), ('=', 1)]\n"
+    stdout: 'x = 1\n'
+== P11c-1 stdlib-concurrency P11c python/stdlib-concurrency/P11/raw-variants/P11c-1/P11c.behaviour.20261129T034838Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/stdlib-concurrency/P11/raw-variants/P11c-1/P11c.effects.jsonl', 'observation_log_path': 'results/python/stdlib-concurrency/P11/raw-variants/P11c-1/P11c.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': [{'seq': 1, 'entry': '1', 'run_id': 'P11c.behaviour.20261129T034838Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]}
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = [<generator object conjunction at 0x7ffffed965a0>]\nmain.held[relations on x added after stage 1] = []\n"
+    stdout: 'x = 1\n'
+    effects: [{'seq': 1, 'entry': '1', 'run_id': 'P11c.behaviour.20261129T034838Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = [<generator object conjunction at 0x7ffffed965a0>]\nmain.held[relations on x added after stage 1] = [('!=', 3)]\n"
+    stdout: 'x = 1\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = []\nmain.held[relations on x added after stage 1] = [('!=', 3), ('=', 1)]\n"
+    stdout: 'x = 1\n'
+== P11c-1 extended P11c python/extended/P11/raw-variants/P11c-1/P11c.behaviour.20261129T034707Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/extended/P11/raw-variants/P11c-1/P11c.effects.jsonl', 'observation_log_path': 'results/python/extended/P11/raw-variants/P11c-1/P11c.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': [{'seq': 1, 'entry': '1', 'run_id': 'P11c.behaviour.20261129T034707Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]}
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=3 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed9a050>, 0), (<generator object children at 0x7ffffed2f2e0>, 0), (<generator object children at 0x7ffffed2f3d0>, 1)]\nmain.held[relations on x added after stage 1] = []\n"
+    stdout: 'x = 1\n'
+    effects: [{'seq': 1, 'entry': '1', 'run_id': 'P11c.behaviour.20261129T034707Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=3 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed9a050>, 0), (<generator object children at 0x7ffffed2f2e0>, 0), (<generator object children at 0x7ffffed2f3d0>, 1)]\nmain.held[relations on x added after stage 1] = [('!=', 3)]\n"
+    stdout: 'x = 1\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[choice points of the search] = []\nmain.held[relations on x added after stage 1] = [('!=', 3), ('=', 1)]\n"
+    stdout: 'x = 1\n'
+== P11c-2 core P11c python/core/P11/raw-variants/P11c-2/P11c.behaviour.20261129T034457Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/core/P11/raw-variants/P11c-2/P11c.effects.jsonl', 'observation_log_path': 'results/python/core/P11/raw-variants/P11c-2/P11c.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': [{'seq': 1, 'entry': '1', 'run_id': 'P11c.behaviour.20261129T034457Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]}
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = [<generator object conjunction at 0x7ffffed965a0>]\nmain.held[relations on x added after stage 1] = []\n"
+    stdout: 'x = 1\n'
+    effects: [{'seq': 1, 'entry': '1', 'run_id': 'P11c.behaviour.20261129T034457Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = [<generator object conjunction at 0x7ffffed965a0>]\nmain.held[relations on x added after stage 1] = [('!=', 2)]\n"
+    stdout: 'x = 1\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = []\nmain.held[relations on x added after stage 1] = [('!=', 2), ('=', 1)]\n"
+    stdout: 'x = 1\n'
+== P11c-2 stdlib-concurrency P11c python/stdlib-concurrency/P11/raw-variants/P11c-2/P11c.behaviour.20261129T034839Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/stdlib-concurrency/P11/raw-variants/P11c-2/P11c.effects.jsonl', 'observation_log_path': 'results/python/stdlib-concurrency/P11/raw-variants/P11c-2/P11c.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': [{'seq': 1, 'entry': '1', 'run_id': 'P11c.behaviour.20261129T034839Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]}
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = [<generator object conjunction at 0x7ffffed965a0>]\nmain.held[relations on x added after stage 1] = []\n"
+    stdout: 'x = 1\n'
+    effects: [{'seq': 1, 'entry': '1', 'run_id': 'P11c.behaviour.20261129T034839Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = [<generator object conjunction at 0x7ffffed965a0>]\nmain.held[relations on x added after stage 1] = [('!=', 2)]\n"
+    stdout: 'x = 1\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = []\nmain.held[relations on x added after stage 1] = [('!=', 2), ('=', 1)]\n"
+    stdout: 'x = 1\n'
+== P11c-2 extended P11c python/extended/P11/raw-variants/P11c-2/P11c.behaviour.20261129T034708Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/extended/P11/raw-variants/P11c-2/P11c.effects.jsonl', 'observation_log_path': 'results/python/extended/P11/raw-variants/P11c-2/P11c.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': [{'seq': 1, 'entry': '1', 'run_id': 'P11c.behaviour.20261129T034708Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]}
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=3 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed9a050>, 0), (<generator object children at 0x7ffffed2f2e0>, 0), (<generator object children at 0x7ffffed2f3d0>, 1)]\nmain.held[relations on x added after stage 1] = []\n"
+    stdout: 'x = 1\n'
+    effects: [{'seq': 1, 'entry': '1', 'run_id': 'P11c.behaviour.20261129T034708Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=3 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed9a050>, 0), (<generator object children at 0x7ffffed2f2e0>, 0), (<generator object children at 0x7ffffed2f3d0>, 1)]\nmain.held[relations on x added after stage 1] = [('!=', 2)]\n"
+    stdout: 'x = 1\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[choice points of the search] = []\nmain.held[relations on x added after stage 1] = [('!=', 2), ('=', 1)]\n"
+    stdout: 'x = 1\n'
+== P11d-1 core P11d python/core/P11/raw-variants/P11d-1/P11d.behaviour.20261129T034458Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/core/P11/raw-variants/P11d-1/P11d.effects.jsonl', 'observation_log_path': 'results/python/core/P11/raw-variants/P11d-1/P11d.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': [{'seq': 1, 'entry': '1', 'run_id': 'P11d.behaviour.20261129T034458Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]}
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = [<generator object conjunction at 0x7ffffed965a0>]\nmain.held[relations on x added after stage 1] = []\n"
+    stdout: 'x = 1\n'
+    effects: [{'seq': 1, 'entry': '1', 'run_id': 'P11d.behaviour.20261129T034458Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = []\nmain.held[relations on x added after stage 1] = [('=', 1)]\n"
+    stdout: 'x = 1\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = []\nmain.held[relations on x added after stage 1] = [('=', 1), ('!=', 2)]\n"
+    stdout: 'x = 1\n'
+== P11d-1 stdlib-concurrency P11d python/stdlib-concurrency/P11/raw-variants/P11d-1/P11d.behaviour.20261129T034840Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/stdlib-concurrency/P11/raw-variants/P11d-1/P11d.effects.jsonl', 'observation_log_path': 'results/python/stdlib-concurrency/P11/raw-variants/P11d-1/P11d.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': [{'seq': 1, 'entry': '1', 'run_id': 'P11d.behaviour.20261129T034840Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]}
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = [<generator object conjunction at 0x7ffffed965a0>]\nmain.held[relations on x added after stage 1] = []\n"
+    stdout: 'x = 1\n'
+    effects: [{'seq': 1, 'entry': '1', 'run_id': 'P11d.behaviour.20261129T034840Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = []\nmain.held[relations on x added after stage 1] = [('=', 1)]\n"
+    stdout: 'x = 1\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = []\nmain.held[relations on x added after stage 1] = [('=', 1), ('!=', 2)]\n"
+    stdout: 'x = 1\n'
+== P11d-1 extended P11d python/extended/P11/raw-variants/P11d-1/P11d.behaviour.20261129T034710Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/extended/P11/raw-variants/P11d-1/P11d.effects.jsonl', 'observation_log_path': 'results/python/extended/P11/raw-variants/P11d-1/P11d.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': [{'seq': 1, 'entry': '1', 'run_id': 'P11d.behaviour.20261129T034710Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]}
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=3 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed9a050>, 0), (<generator object children at 0x7ffffed2f2e0>, 0), (<generator object children at 0x7ffffed2f3d0>, 1)]\nmain.held[relations on x added after stage 1] = []\n"
+    stdout: 'x = 1\n'
+    effects: [{'seq': 1, 'entry': '1', 'run_id': 'P11d.behaviour.20261129T034710Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[choice points of the search] = []\nmain.held[relations on x added after stage 1] = [('=', 1)]\n"
+    stdout: 'x = 1\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[choice points of the search] = []\nmain.held[relations on x added after stage 1] = [('=', 1), ('!=', 2)]\n"
+    stdout: 'x = 1\n'
+== P11d-2 core P11d python/core/P11/raw-variants/P11d-2/P11d.behaviour.20261129T034459Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/core/P11/raw-variants/P11d-2/P11d.effects.jsonl', 'observation_log_path': 'results/python/core/P11/raw-variants/P11d-2/P11d.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': [{'seq': 1, 'entry': '1', 'run_id': 'P11d.behaviour.20261129T034459Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]}
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = [<generator object conjunction at 0x7ffffed965a0>]\nmain.held[relations on x added after stage 1] = []\n"
+    stdout: 'x = 1\n'
+    effects: [{'seq': 1, 'entry': '1', 'run_id': 'P11d.behaviour.20261129T034459Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = []\nmain.held[relations on x added after stage 1] = [('=', 1)]\n"
+    stdout: 'x = 1\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = []\nmain.held[relations on x added after stage 1] = [('=', 1), ('!=', 3)]\n"
+    stdout: 'x = 1\n'
+== P11d-2 stdlib-concurrency P11d python/stdlib-concurrency/P11/raw-variants/P11d-2/P11d.behaviour.20261129T034841Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/stdlib-concurrency/P11/raw-variants/P11d-2/P11d.effects.jsonl', 'observation_log_path': 'results/python/stdlib-concurrency/P11/raw-variants/P11d-2/P11d.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': [{'seq': 1, 'entry': '1', 'run_id': 'P11d.behaviour.20261129T034841Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]}
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=1 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = [<generator object conjunction at 0x7ffffed965a0>]\nmain.held[relations on x added after stage 1] = []\n"
+    stdout: 'x = 1\n'
+    effects: [{'seq': 1, 'entry': '1', 'run_id': 'P11d.behaviour.20261129T034841Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = []\nmain.held[relations on x added after stage 1] = [('=', 1)]\n"
+    stdout: 'x = 1\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[the conjunction's untried alternatives] = []\nmain.held[relations on x added after stage 1] = [('=', 1), ('!=', 3)]\n"
+    stdout: 'x = 1\n'
+== P11d-2 extended P11d python/extended/P11/raw-variants/P11d-2/P11d.behaviour.20261129T034711Z.json
+  harness_faults=[] rec_effects={'log_path': 'results/python/extended/P11/raw-variants/P11d-2/P11d.effects.jsonl', 'observation_log_path': 'results/python/extended/P11/raw-variants/P11d-2/P11d.effects-observation.jsonl', 'entries_before_run': 0, 'log_after_run': [{'seq': 1, 'entry': '1', 'run_id': 'P11d.behaviour.20261129T034711Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]}
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['alternatives pending'] budget_exh=False err=None alt=3 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed9a050>, 0), (<generator object children at 0x7ffffed2f2e0>, 0), (<generator object children at 0x7ffffed2f3d0>, 1)]\nmain.held[relations on x added after stage 1] = []\n"
+    stdout: 'x = 1\n'
+    effects: [{'seq': 1, 'entry': '1', 'run_id': 'P11d.behaviour.20261129T034711Z', 'stage': 1, 'attempt': 1, 'during_replay_of': None, 'log': 'classification'}]
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[choice points of the search] = []\nmain.held[relations on x added after stage 1] = [('=', 1)]\n"
+    stdout: 'x = 1\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:cap:['x = 1']
+    observe: "main.bindings = {'x': 1}\nmain.pending[choice points of the search] = []\nmain.held[relations on x added after stage 1] = [('=', 1), ('!=', 3)]\n"
+    stdout: 'x = 1\n'

@@ -1,0 +1,649 @@
+##### P01a-1 P01a  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x held, y held, z free, where x = y'] state=['suspended'] err=None
+        obs=held equations: x = y [suspended held-relations 1]
+  [report] st2 main ans=['x held, y held, z held, where x = y, y = z'] state=['suspended'] err=None
+        obs=held equations: x = y, y = z [suspended held-relations 2]
+  [report] st3 main ans=['x = -13, y = -13, z = -13'] state=['finished'] err=None
+        obs=held equations: none [bind x]-13[/bind] [bind y]-13[/bind] [bind z]-13[/bind]
+  [x1] SAME
+  [x1sim] SAME
+##### P01a-2 P01a  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x held, y held, z free, where x = y'] state=['suspended'] err=None
+        obs=held equations: x = y [suspended held-relations 1]
+  [report] st2 main ans=['x held, y held, z held, where x = y, y = z'] state=['suspended'] err=None
+        obs=held equations: x = y, y = z [suspended held-relations 2]
+  [report] st3 main ans=['x = 41, y = 41, z = 41'] state=['finished'] err=None
+        obs=held equations: none [bind x]41[/bind] [bind y]41[/bind] [bind z]41[/bind]
+  [x1] SAME
+  [x1sim] SAME
+##### P01b-1 P01b  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['s held, t held, where conc((5), s, t)'] state=['suspended'] err=None
+        obs=held relations: conc((5), s, t) [suspended held-relations 1] [operations conc/1 0] [operations conc/2 0]
+  [report] st2 main ans=['s = (7, 8), t = (5, 7, 8)'] state=['finished'] err=None
+        obs=held relations: none [bind s](7, 8)[/bind] [bind t](5, 7, 8)[/bind] [operations conc/1 1] [operations conc/2 1]
+  [x1] st1 main ans=['s held, t held, where conc((5), s, t)'] state=['suspended'] err=None
+        obs=held relations: conc((5), s, t) [suspended held-relations 1] [operations conc/1 0] [operations conc/2 0]
+  [x1] st2 main ans=[] state=['finished'] err=None
+        obs=held relations: none [bind s](7, 8)[/bind] [bind t](5, 7, 8)[/bind] [operations conc/1 1] [operations conc/2 1]
+  [x1sim] SAME
+##### P01b-2 P01b  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['s held, t held, where conc((4, -1, 9), s, t)'] state=['suspended'] err=None
+        obs=held relations: conc((4, -1, 9), s, t) [suspended held-relations 1] [operations conc/1 0] [operations conc/2 0]
+  [report] st2 main ans=['s = (), t = (4, -1, 9)'] state=['finished'] err=None
+        obs=held relations: none [bind s]()[/bind] [bind t](4, -1, 9)[/bind] [operations conc/1 1] [operations conc/2 3]
+  [x1] SAME
+  [x1sim] SAME
+##### P01c-1 P01c  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x held, where x = (3, 4) ++ x'] state=['suspended'] err=None
+        obs=held relations: x = (3, 4) ++ x [suspended held-relations 1] [operations conc/1 0] [operations conc/2 0]
+  [x1] SAME
+  [x1sim] SAME
+##### P01c-2 P01c  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x held, where x = (-2) ++ x'] state=['suspended'] err=None
+        obs=held relations: x = (-2) ++ x [suspended held-relations 1] [operations conc/1 0] [operations conc/2 0]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V1 P02a  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u held, v held, w free, where u + v = 12'] state=['suspended'] err=None
+        obs=held relations: u + v = 12 [suspended held-relations 1] [operations R1-examined 1] [operations R2-examined 0] [operations R3-examined 0]
+  [report] st2 main ans=['u held, v held, w held, where u + v = 12, w . u = v'] state=['suspended'] err=None
+        obs=held relations: u + v = 12, w . u = v [suspended held-relations 2] [operations R1-examined 2] [operations R2-examined 1] [operations R3-examined 0]
+  [report] st3 main ans=['u = -3, v = 15, w = -5'] state=['finished'] err=None
+        obs=held relations: none [bind u]-3[/bind] [bind v]15[/bind] [bind w]-5[/bind] [operations R1-examined 4] [operations R2-examined 3] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V1 P02b.R1R2R3  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u held, v held, w free, where u + v = 12'] state=['suspended'] err=None
+        obs=held relations: u + v = 12 [suspended held-relations 1] [operations R1-examined 1] [operations R2-examined 0] [operations R3-examined 0]
+  [report] st2 main ans=['u held, v held, w held, where u + v = 12, w . u = v'] state=['suspended'] err=None
+        obs=held relations: u + v = 12, w . u = v [suspended held-relations 2] [operations R1-examined 2] [operations R2-examined 1] [operations R3-examined 0]
+  [report] st3 main ans=['u = -3, v = 15, w = -5'] state=['finished'] err=None
+        obs=held relations: none [bind u]-3[/bind] [bind v]15[/bind] [bind w]-5[/bind] [operations R1-examined 4] [operations R2-examined 3] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V1 P02b.R1R3R2  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u held, v held, w free, where u + v = 12'] state=['suspended'] err=None
+        obs=held relations: u + v = 12 [suspended held-relations 1] [operations R1-examined 1] [operations R2-examined 0] [operations R3-examined 0]
+  [report] st2 main ans=['u = -3, v = 15, w free'] state=['finished'] err=None
+        obs=held relations: none [bind u]-3[/bind] [bind v]15[/bind] [operations R1-examined 3] [operations R2-examined 0] [operations R3-examined 1]
+  [report] st3 main ans=['u = -3, v = 15, w = -5'] state=['finished'] err=None
+        obs=held relations: none [bind u]-3[/bind] [bind v]15[/bind] [bind w]-5[/bind] [operations R1-examined 3] [operations R2-examined 1] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V1 P02b.R2R1R3  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u held, v held, w held, where w . u = v'] state=['suspended'] err=None
+        obs=held relations: w . u = v [suspended held-relations 1] [operations R1-examined 0] [operations R2-examined 1] [operations R3-examined 0]
+  [report] st2 main ans=['u held, v held, w held, where u + v = 12, w . u = v'] state=['suspended'] err=None
+        obs=held relations: u + v = 12, w . u = v [suspended held-relations 2] [operations R1-examined 1] [operations R2-examined 2] [operations R3-examined 0]
+  [report] st3 main ans=['u = -3, v = 15, w = -5'] state=['finished'] err=None
+        obs=held relations: none [bind u]-3[/bind] [bind v]15[/bind] [bind w]-5[/bind] [operations R1-examined 3] [operations R2-examined 4] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V1 P02b.R2R3R1  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u held, v held, w held, where w . u = v'] state=['suspended'] err=None
+        obs=held relations: w . u = v [suspended held-relations 1] [operations R1-examined 0] [operations R2-examined 1] [operations R3-examined 0]
+  [report] st2 main ans=['u = -3, v held, w held, where w . -3 = v'] state=['suspended'] err=None
+        obs=held relations: w . -3 = v [bind u]-3[/bind] [suspended held-relations 1] [operations R1-examined 0] [operations R2-examined 3] [operations R3-examined 1]
+  [report] st3 main ans=['u = -3, v = 15, w = -5'] state=['finished'] err=None
+        obs=held relations: none [bind u]-3[/bind] [bind v]15[/bind] [bind w]-5[/bind] [operations R1-examined 1] [operations R2-examined 4] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V1 P02b.R3R1R2  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u = -3, v free, w free'] state=['finished'] err=None
+        obs=held relations: none [bind u]-3[/bind] [operations R1-examined 0] [operations R2-examined 0] [operations R3-examined 1]
+  [report] st2 main ans=['u = -3, v = 15, w free'] state=['finished'] err=None
+        obs=held relations: none [bind u]-3[/bind] [bind v]15[/bind] [operations R1-examined 1] [operations R2-examined 0] [operations R3-examined 1]
+  [report] st3 main ans=['u = -3, v = 15, w = -5'] state=['finished'] err=None
+        obs=held relations: none [bind u]-3[/bind] [bind v]15[/bind] [bind w]-5[/bind] [operations R1-examined 1] [operations R2-examined 1] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V1 P02b.R3R2R1  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u = -3, v free, w free'] state=['finished'] err=None
+        obs=held relations: none [bind u]-3[/bind] [operations R1-examined 0] [operations R2-examined 0] [operations R3-examined 1]
+  [report] st2 main ans=['u = -3, v held, w held, where w . -3 = v'] state=['suspended'] err=None
+        obs=held relations: w . -3 = v [bind u]-3[/bind] [suspended held-relations 1] [operations R1-examined 0] [operations R2-examined 1] [operations R3-examined 1]
+  [report] st3 main ans=['u = -3, v = 15, w = -5'] state=['finished'] err=None
+        obs=held relations: none [bind u]-3[/bind] [bind v]15[/bind] [bind w]-5[/bind] [operations R1-examined 1] [operations R2-examined 2] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V1 P02c  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u = -3, v = 15, w = -5'] state=['finished'] err=None
+        obs=held relations: none [bind u]-3[/bind] [bind v]15[/bind] [bind w]-5[/bind] [operations R1-examined 2] [operations R2-examined 2] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V2 P02a  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u held, v held, w free, where u + v = 20'] state=['suspended'] err=None
+        obs=held relations: u + v = 20 [suspended held-relations 1] [operations R1-examined 1] [operations R2-examined 0] [operations R3-examined 0]
+  [report] st2 main ans=['u held, v held, w held, where u + v = 20, w . u = v'] state=['suspended'] err=None
+        obs=held relations: u + v = 20, w . u = v [suspended held-relations 2] [operations R1-examined 2] [operations R2-examined 1] [operations R3-examined 0]
+  [report] st3 main ans=[] state=['finished'] err=None
+        obs=no solution held relations: none [bind u]3[/bind] [bind v]17[/bind] [operations R1-examined 4] [operations R2-examined 3] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V2 P02b.R1R2R3  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u held, v held, w free, where u + v = 20'] state=['suspended'] err=None
+        obs=held relations: u + v = 20 [suspended held-relations 1] [operations R1-examined 1] [operations R2-examined 0] [operations R3-examined 0]
+  [report] st2 main ans=['u held, v held, w held, where u + v = 20, w . u = v'] state=['suspended'] err=None
+        obs=held relations: u + v = 20, w . u = v [suspended held-relations 2] [operations R1-examined 2] [operations R2-examined 1] [operations R3-examined 0]
+  [report] st3 main ans=[] state=['finished'] err=None
+        obs=no solution held relations: none [bind u]3[/bind] [bind v]17[/bind] [operations R1-examined 4] [operations R2-examined 3] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V2 P02b.R1R3R2  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u held, v held, w free, where u + v = 20'] state=['suspended'] err=None
+        obs=held relations: u + v = 20 [suspended held-relations 1] [operations R1-examined 1] [operations R2-examined 0] [operations R3-examined 0]
+  [report] st2 main ans=['u = 3, v = 17, w free'] state=['finished'] err=None
+        obs=held relations: none [bind u]3[/bind] [bind v]17[/bind] [operations R1-examined 3] [operations R2-examined 0] [operations R3-examined 1]
+  [report] st3 main ans=[] state=['finished'] err=None
+        obs=no solution held relations: none [bind u]3[/bind] [bind v]17[/bind] [operations R1-examined 3] [operations R2-examined 1] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V2 P02b.R2R1R3  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u held, v held, w held, where w . u = v'] state=['suspended'] err=None
+        obs=held relations: w . u = v [suspended held-relations 1] [operations R1-examined 0] [operations R2-examined 1] [operations R3-examined 0]
+  [report] st2 main ans=['u held, v held, w held, where u + v = 20, w . u = v'] state=['suspended'] err=None
+        obs=held relations: u + v = 20, w . u = v [suspended held-relations 2] [operations R1-examined 1] [operations R2-examined 2] [operations R3-examined 0]
+  [report] st3 main ans=[] state=['finished'] err=None
+        obs=no solution held relations: none [bind u]3[/bind] [bind v]17[/bind] [operations R1-examined 3] [operations R2-examined 4] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V2 P02b.R2R3R1  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u held, v held, w held, where w . u = v'] state=['suspended'] err=None
+        obs=held relations: w . u = v [suspended held-relations 1] [operations R1-examined 0] [operations R2-examined 1] [operations R3-examined 0]
+  [report] st2 main ans=['u = 3, v held, w held, where w . 3 = v'] state=['suspended'] err=None
+        obs=held relations: w . 3 = v [bind u]3[/bind] [suspended held-relations 1] [operations R1-examined 0] [operations R2-examined 3] [operations R3-examined 1]
+  [report] st3 main ans=[] state=['finished'] err=None
+        obs=no solution held relations: none [bind u]3[/bind] [bind v]17[/bind] [operations R1-examined 1] [operations R2-examined 4] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V2 P02b.R3R1R2  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u = 3, v free, w free'] state=['finished'] err=None
+        obs=held relations: none [bind u]3[/bind] [operations R1-examined 0] [operations R2-examined 0] [operations R3-examined 1]
+  [report] st2 main ans=['u = 3, v = 17, w free'] state=['finished'] err=None
+        obs=held relations: none [bind u]3[/bind] [bind v]17[/bind] [operations R1-examined 1] [operations R2-examined 0] [operations R3-examined 1]
+  [report] st3 main ans=[] state=['finished'] err=None
+        obs=no solution held relations: none [bind u]3[/bind] [bind v]17[/bind] [operations R1-examined 1] [operations R2-examined 1] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V2 P02b.R3R2R1  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u = 3, v free, w free'] state=['finished'] err=None
+        obs=held relations: none [bind u]3[/bind] [operations R1-examined 0] [operations R2-examined 0] [operations R3-examined 1]
+  [report] st2 main ans=['u = 3, v held, w held, where w . 3 = v'] state=['suspended'] err=None
+        obs=held relations: w . 3 = v [bind u]3[/bind] [suspended held-relations 1] [operations R1-examined 0] [operations R2-examined 1] [operations R3-examined 1]
+  [report] st3 main ans=[] state=['finished'] err=None
+        obs=no solution held relations: none [bind u]3[/bind] [bind v]17[/bind] [operations R1-examined 1] [operations R2-examined 2] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V2 P02c  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=[] state=['finished'] err=None
+        obs=no solution held relations: none [bind u]3[/bind] [bind v]17[/bind] [operations R1-examined 2] [operations R2-examined 2] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V3 P02a  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u held, v held, w free, where u + v = 0'] state=['suspended'] err=None
+        obs=held relations: u + v = 0 [suspended held-relations 1] [operations R1-examined 1] [operations R2-examined 0] [operations R3-examined 0]
+  [report] st2 main ans=['u held, v held, w held, where u + v = 0, w . u = v'] state=['suspended'] err=None
+        obs=held relations: u + v = 0, w . u = v [suspended held-relations 2] [operations R1-examined 2] [operations R2-examined 1] [operations R3-examined 0]
+  [report] st3 main ans=['u = 0, v = 0, w free'] state=['finished'] err=None
+        obs=held relations: none [bind u]0[/bind] [bind v]0[/bind] [operations R1-examined 4] [operations R2-examined 3] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V3 P02b.R1R2R3  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u held, v held, w free, where u + v = 0'] state=['suspended'] err=None
+        obs=held relations: u + v = 0 [suspended held-relations 1] [operations R1-examined 1] [operations R2-examined 0] [operations R3-examined 0]
+  [report] st2 main ans=['u held, v held, w held, where u + v = 0, w . u = v'] state=['suspended'] err=None
+        obs=held relations: u + v = 0, w . u = v [suspended held-relations 2] [operations R1-examined 2] [operations R2-examined 1] [operations R3-examined 0]
+  [report] st3 main ans=['u = 0, v = 0, w free'] state=['finished'] err=None
+        obs=held relations: none [bind u]0[/bind] [bind v]0[/bind] [operations R1-examined 4] [operations R2-examined 3] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V3 P02b.R1R3R2  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u held, v held, w free, where u + v = 0'] state=['suspended'] err=None
+        obs=held relations: u + v = 0 [suspended held-relations 1] [operations R1-examined 1] [operations R2-examined 0] [operations R3-examined 0]
+  [report] st2 main ans=['u = 0, v = 0, w free'] state=['finished'] err=None
+        obs=held relations: none [bind u]0[/bind] [bind v]0[/bind] [operations R1-examined 3] [operations R2-examined 0] [operations R3-examined 1]
+  [report] st3 main ans=['u = 0, v = 0, w free'] state=['finished'] err=None
+        obs=held relations: none [bind u]0[/bind] [bind v]0[/bind] [operations R1-examined 3] [operations R2-examined 1] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V3 P02b.R2R1R3  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u held, v held, w held, where w . u = v'] state=['suspended'] err=None
+        obs=held relations: w . u = v [suspended held-relations 1] [operations R1-examined 0] [operations R2-examined 1] [operations R3-examined 0]
+  [report] st2 main ans=['u held, v held, w held, where u + v = 0, w . u = v'] state=['suspended'] err=None
+        obs=held relations: u + v = 0, w . u = v [suspended held-relations 2] [operations R1-examined 1] [operations R2-examined 2] [operations R3-examined 0]
+  [report] st3 main ans=['u = 0, v = 0, w free'] state=['finished'] err=None
+        obs=held relations: none [bind u]0[/bind] [bind v]0[/bind] [operations R1-examined 3] [operations R2-examined 4] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V3 P02b.R2R3R1  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u held, v held, w held, where w . u = v'] state=['suspended'] err=None
+        obs=held relations: w . u = v [suspended held-relations 1] [operations R1-examined 0] [operations R2-examined 1] [operations R3-examined 0]
+  [report] st2 main ans=['u = 0, v held, w held, where w . 0 = v'] state=['suspended'] err=None
+        obs=held relations: w . 0 = v [bind u]0[/bind] [suspended held-relations 1] [operations R1-examined 0] [operations R2-examined 3] [operations R3-examined 1]
+  [report] st3 main ans=['u = 0, v = 0, w free'] state=['finished'] err=None
+        obs=held relations: none [bind u]0[/bind] [bind v]0[/bind] [operations R1-examined 1] [operations R2-examined 4] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V3 P02b.R3R1R2  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u = 0, v free, w free'] state=['finished'] err=None
+        obs=held relations: none [bind u]0[/bind] [operations R1-examined 0] [operations R2-examined 0] [operations R3-examined 1]
+  [report] st2 main ans=['u = 0, v = 0, w free'] state=['finished'] err=None
+        obs=held relations: none [bind u]0[/bind] [bind v]0[/bind] [operations R1-examined 1] [operations R2-examined 0] [operations R3-examined 1]
+  [report] st3 main ans=['u = 0, v = 0, w free'] state=['finished'] err=None
+        obs=held relations: none [bind u]0[/bind] [bind v]0[/bind] [operations R1-examined 1] [operations R2-examined 1] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V3 P02b.R3R2R1  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u = 0, v free, w free'] state=['finished'] err=None
+        obs=held relations: none [bind u]0[/bind] [operations R1-examined 0] [operations R2-examined 0] [operations R3-examined 1]
+  [report] st2 main ans=['u = 0, v held, w held, where w . 0 = v'] state=['suspended'] err=None
+        obs=held relations: w . 0 = v [bind u]0[/bind] [suspended held-relations 1] [operations R1-examined 0] [operations R2-examined 1] [operations R3-examined 1]
+  [report] st3 main ans=['u = 0, v = 0, w free'] state=['finished'] err=None
+        obs=held relations: none [bind u]0[/bind] [bind v]0[/bind] [operations R1-examined 1] [operations R2-examined 2] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P02-V3 P02c  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['u = 0, v = 0, w free'] state=['finished'] err=None
+        obs=held relations: none [bind u]0[/bind] [bind v]0[/bind] [operations R1-examined 2] [operations R2-examined 2] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P03a-1 P03a  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['c = (7, -2)'] state=['finished'] err=None
+        obs=[operations conc/1 1] [operations conc/2 0]
+  [x1] SAME
+  [x1sim] SAME
+##### P03a-2 P03a  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['c = (4, 4, 9)'] state=['finished'] err=None
+        obs=[operations conc/1 1] [operations conc/2 3]
+  [x1] SAME
+  [x1sim] SAME
+##### P03b-1 P03b  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['a = (), b = (5, 6, 7)', 'a = (5), b = (6, 7)', 'a = (5, 6), b = (7)', 'a = (5, 6, 7), b = ()'] state=['finished'] err=None
+        obs=[operations conc/1 4] [operations conc/2 3]
+  [x1] SAME
+  [x1sim] SAME
+##### P03b-2 P03b  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['a = (), b = ()'] state=['finished'] err=None
+        obs=[operations conc/1 1] [operations conc/2 0]
+  [x1] SAME
+  [x1sim] SAME
+##### P03c-1 P03c  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=[] state=['finished'] err=None
+        obs=no solution [operations conc/1 0] [operations conc/2 0]
+  [x1] SAME
+  [x1sim] SAME
+##### P03c-2 P03c  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['b = ()'] state=['finished'] err=None
+        obs=[operations conc/1 1] [operations conc/2 2]
+  [x1] SAME
+  [x1sim] SAME
+##### P03d-1 P03d  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['a = (1)'] state=['finished'] err=None
+        obs=[operations conc/1 1] [operations conc/2 3]
+  [x1] SAME
+  [x1sim] SAME
+##### P03d-2 P03d  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=[] state=['finished'] err=None
+        obs=no solution [operations conc/1 0] [operations conc/2 3]
+  [x1] SAME
+  [x1sim] SAME
+##### P03e-1 P03e  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['b = (0, 6, -1, 6)'] state=['finished'] err=None
+        obs=[operations rev/1 1] [operations rev/2 4] [operations conc/1 4] [operations conc/2 6]
+  [x1] SAME
+  [x1sim] SAME
+##### P03e-2 P03e  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['b = ()'] state=['finished'] err=None
+        obs=[operations rev/1 1] [operations rev/2 0] [operations conc/1 0] [operations conc/2 0]
+  [x1] SAME
+  [x1sim] SAME
+##### P03f-1 P03f  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['a = (9)'] state=['finished'] err=None
+        obs=[operations rev/1 1] [operations rev/2 1] [operations conc/1 1] [operations conc/2 0]
+  [x1] SAME
+  [x1sim] SAME
+##### P03f-2 P03f  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['a = (1, 5, 7, 7, 2)'] state=['finished'] err=None
+        obs=[operations rev/1 1] [operations rev/2 5] [operations conc/1 5] [operations conc/2 10]
+  [x1] SAME
+  [x1sim] SAME
+##### P04a-1 P04a  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=[] state=['budget'] err=None
+        obs=
+  [x1] SAME
+  [x1sim] st1 main ans=[] state=['error'] err=(no error text on stderr)
+        obs=
+##### P04a-2 P04a  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=[] state=['budget'] err=None
+        obs=
+  [x1] SAME
+  [x1sim] st1 main ans=[] state=['error'] err=(no error text on stderr)
+        obs=
+##### P04b-1 P04b  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x = 0'] state=['budget'] err=None
+        obs=
+  [x1] SAME
+  [x1sim] st1 main ans=['x = 0'] state=['error'] err=(no error text on stderr)
+        obs=
+##### P04c-1 P04c  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=[] state=['budget'] err=None
+        obs=
+  [x1] SAME
+  [x1sim] st1 main ans=[] state=['error'] err=Error: Stack overflow
+
+        obs=
+##### P04c-2 P04c  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=[] state=['budget'] err=None
+        obs=
+  [x1] SAME
+  [x1sim] st1 main ans=[] state=['error'] err=Error: Stack overflow
+
+        obs=
+##### P04e-1 P04e  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['true'] state=['finished'] err=None
+        obs=[operations alist/1 1] [operations alist/2 7]
+  [x1] SAME
+  [x1sim] st1 main ans=[] state=['error'] err=Error: Unknown descriptor of formal argument: 320126764
+
+        obs=
+##### P04e-2 P04e  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=[] state=['finished'] err=None
+        obs=[operations alist/1 0] [operations alist/2 3]
+  [x1] SAME
+  [x1sim] st1 main ans=[] state=['error'] err=Error: Unknown descriptor of formal argument: 320134477
+
+        obs=
+##### P05a-1 P05a  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x = 1', 'x = 2', 'x = 3'] state=['finished'] err=None
+        obs=values of x held, all at once: 1 2 3 [problem-alternatives x 3] held relations: none [operations pick/1 1] [operations pick/2 1] [operations pick/3 1]
+  [report] st2 main ans=['x = 1', 'x = 2', 'x = 3'] state=['finished'] err=None
+        obs=values of x held, all at once: 1 2 3 [problem-alternatives x 3] held relations: none [operations pick/1 1] [operations pick/2 1] [operations pick/3 1]
+  [report] st3 main ans=['x = 1', 'x = 2'] state=['finished'] err=None
+        obs=values of x held, all at once: 1 2 [problem-alternatives x 2] held relations: none [operations pick/1 1] [operations pick/2 1] [operations pick/3 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P05a-2 P05a  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x = 1', 'x = 2', 'x = 3'] state=['finished'] err=None
+        obs=values of x held, all at once: 1 2 3 [problem-alternatives x 3] held relations: none [operations pick/1 1] [operations pick/2 1] [operations pick/3 1]
+  [report] st2 main ans=['x = 3'] state=['finished'] err=None
+        obs=values of x held, all at once: 3 [problem-alternatives x 1] held relations: none [operations pick/1 1] [operations pick/2 1] [operations pick/3 1]
+  [report] st3 main ans=['x = 3'] state=['finished'] err=None
+        obs=values of x held, all at once: 3 [problem-alternatives x 1] held relations: none [operations pick/1 1] [operations pick/2 1] [operations pick/3 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P05b-1 P05b  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x held, where x gt 2'] state=['suspended'] err=None
+        obs=held relations: x gt 2 [suspended held-relations 1]
+  [report] st2 main ans=['x = 3'] state=['finished'] err=None
+        obs=values of x held, all at once: 3 [problem-alternatives x 1] held relations: none [operations pick/1 1] [operations pick/2 1] [operations pick/3 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P05b-2 P05b  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x held, where x gt 3'] state=['suspended'] err=None
+        obs=held relations: x gt 3 [suspended held-relations 1]
+  [report] st2 main ans=[] state=['finished'] err=None
+        obs=no solution values of x held, all at once: [problem-alternatives x 0] held relations: none [operations pick/1 1] [operations pick/2 1] [operations pick/3 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P05c-1 P05c  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x = 1', 'x = 2', 'x = 3'] state=['finished'] err=None
+        obs=values of x held, all at once: 1 2 3 [problem-alternatives x 3] held relations: none [operations pick/1 1] [operations pick/2 1] [operations pick/3 1]
+  [report] st2 main ans=['x = 2'] state=['finished'] err=None
+        obs=values of x held, all at once: 2 [problem-alternatives x 1] held relations: none [operations pick/1 1] [operations pick/2 1] [operations pick/3 1]
+  [report] st3 main ans=[] state=['finished'] err=None
+        obs=no solution values of x held, all at once: [problem-alternatives x 0] held relations: none [operations pick/1 1] [operations pick/2 1] [operations pick/3 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P05c-2 P05c  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x = 1', 'x = 2', 'x = 3'] state=['finished'] err=None
+        obs=values of x held, all at once: 1 2 3 [problem-alternatives x 3] held relations: none [operations pick/1 1] [operations pick/2 1] [operations pick/3 1]
+  [report] st2 main ans=[] state=['finished'] err=None
+        obs=no solution values of x held, all at once: [problem-alternatives x 0] held relations: none [operations pick/1 1] [operations pick/2 1] [operations pick/3 1]
+  [report] st3 main ans=[] state=['finished'] err=None
+        obs=no solution values of x held, all at once: [problem-alternatives x 0] held relations: none [operations pick/1 1] [operations pick/2 1] [operations pick/3 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P06a-1 P06a  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x held, where not (x = -3)'] state=['suspended'] err=None
+        obs=held relations: not (x = -3) [suspended held-relations 1] [operations not-eq-examined 1] [operations eq-examined 0]
+  [report] st2 main ans=[] state=['finished'] err=None
+        obs=no solution held relations: none [bind x]-3[/bind] [operations not-eq-examined 3] [operations eq-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P06a-2 P06a  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x held, where not (x = 0)'] state=['suspended'] err=None
+        obs=held relations: not (x = 0) [suspended held-relations 1] [operations not-eq-examined 1] [operations eq-examined 0]
+  [report] st2 main ans=['x = 5'] state=['finished'] err=None
+        obs=held relations: none [bind x]5[/bind] [operations not-eq-examined 3] [operations eq-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P06b-1 P06b  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x = 4'] state=['finished'] err=None
+        obs=held relations: none [bind x]4[/bind] [operations eq-examined 1] [operations not-eq-examined 0]
+  [report] st2 main ans=[] state=['finished'] err=None
+        obs=no solution held relations: none [bind x]4[/bind] [operations eq-examined 1] [operations not-eq-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P06b-2 P06b  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x = -1'] state=['finished'] err=None
+        obs=held relations: none [bind x]-1[/bind] [operations eq-examined 1] [operations not-eq-examined 0]
+  [report] st2 main ans=['x = -1'] state=['finished'] err=None
+        obs=held relations: none [bind x]-1[/bind] [operations eq-examined 1] [operations not-eq-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P06c-1 P06c  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x held, where not (x = 8)'] state=['suspended'] err=None
+        obs=held relations: not (x = 8) [suspended held-relations 1] [operations not-eq-examined 1] [operations eq-examined 0]
+  [report] st2 main ans=['x = 3'] state=['finished'] err=None
+        obs=held relations: none [bind x]3[/bind] [operations not-eq-examined 3] [operations eq-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P06c-2 P06c  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x held, where not (x = -2)'] state=['suspended'] err=None
+        obs=held relations: not (x = -2) [suspended held-relations 1] [operations not-eq-examined 1] [operations eq-examined 0]
+  [report] st2 main ans=[] state=['finished'] err=None
+        obs=no solution held relations: none [bind x]-2[/bind] [operations not-eq-examined 3] [operations eq-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P06d-1 P06d  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['d = (3, 8)'] state=['finished'] err=None
+        obs=[operations setdiff/1 1] [operations setdiff/2 3] [operations setdiff/3 2] [operations mem/1 3] [operations mem/2 10]
+  [x1] SAME
+  [x1sim] SAME
+##### P06d-2 P06d  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['d = ()'] state=['finished'] err=None
+        obs=[operations setdiff/1 1] [operations setdiff/2 2] [operations setdiff/3 0] [operations mem/1 2] [operations mem/2 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P06e1-1 P06e1  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=[] state=['finished'] err=None
+        obs=no solution each negation decided with p and k known [operations nonmajor/1 1] [operations student-facts-matched 1] [operations maths-facts-matched 2] [operations takes-facts-matched 2] [operations negations-decided 2]
+  [x1] SAME
+  [x1sim] SAME
+##### P06e1-2 P06e1  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=[] state=['finished'] err=None
+        obs=no solution each negation decided with p and k known [operations nonmajor/1 1] [operations student-facts-matched 0] [operations maths-facts-matched 0] [operations takes-facts-matched 0] [operations negations-decided 0]
+  [x1] SAME
+  [x1sim] SAME
+##### P06e2-1 P06e2  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['true'] state=['finished'] err=None
+        obs=each negation decided with p and k known [operations nonmajor/1 1] [operations student-facts-matched 1] [operations maths-facts-matched 2] [operations takes-facts-matched 1] [operations negations-decided 2]
+  [x1] SAME
+  [x1sim] SAME
+##### P06e2-2 P06e2  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=[] state=['finished'] err=None
+        obs=no solution each negation decided with p and k known [operations nonmajor/1 1] [operations student-facts-matched 0] [operations maths-facts-matched 0] [operations takes-facts-matched 0] [operations negations-decided 0]
+  [x1] SAME
+  [x1sim] SAME
+##### P07a-1 P07a  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x = -10, y = -4, z = 10'] state=['finished'] err=None
+        obs=held relations: none [bind x]-10[/bind] [bind y]-4[/bind] [bind z]10[/bind] [operations R1-examined 3] [operations R2-examined 2] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07a-1 P07a.132  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x = -10, y = -4, z = 10'] state=['finished'] err=None
+        obs=held relations: none [bind x]-10[/bind] [bind y]-4[/bind] [bind z]10[/bind] [operations R1-examined 2] [operations R2-examined 1] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07a-1 P07a.213  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x = -10, y = -4, z = 10'] state=['finished'] err=None
+        obs=held relations: none [bind x]-10[/bind] [bind y]-4[/bind] [bind z]10[/bind] [operations R1-examined 2] [operations R2-examined 2] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07a-1 P07a.231  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x = -10, y = -4, z = 10'] state=['finished'] err=None
+        obs=held relations: none [bind x]-10[/bind] [bind y]-4[/bind] [bind z]10[/bind] [operations R1-examined 2] [operations R2-examined 2] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07a-1 P07a.312  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x = -10, y = -4, z = 10'] state=['finished'] err=None
+        obs=held relations: none [bind x]-10[/bind] [bind y]-4[/bind] [bind z]10[/bind] [operations R1-examined 2] [operations R2-examined 1] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07a-1 P07a.321  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x = -10, y = -4, z = 10'] state=['finished'] err=None
+        obs=held relations: none [bind x]-10[/bind] [bind y]-4[/bind] [bind z]10[/bind] [operations R1-examined 1] [operations R2-examined 1] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07a-2 P07a  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x = 0, y = 25, z = -5'] state=['finished'] err=None
+        obs=held relations: none [bind x]0[/bind] [bind y]25[/bind] [bind z]-5[/bind] [operations R1-examined 3] [operations R2-examined 2] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07a-2 P07a.132  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x = 0, y = 25, z = -5'] state=['finished'] err=None
+        obs=held relations: none [bind x]0[/bind] [bind y]25[/bind] [bind z]-5[/bind] [operations R1-examined 2] [operations R2-examined 1] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07a-2 P07a.213  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x = 0, y = 25, z = -5'] state=['finished'] err=None
+        obs=held relations: none [bind x]0[/bind] [bind y]25[/bind] [bind z]-5[/bind] [operations R1-examined 2] [operations R2-examined 2] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07a-2 P07a.231  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x = 0, y = 25, z = -5'] state=['finished'] err=None
+        obs=held relations: none [bind x]0[/bind] [bind y]25[/bind] [bind z]-5[/bind] [operations R1-examined 2] [operations R2-examined 2] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07a-2 P07a.312  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x = 0, y = 25, z = -5'] state=['finished'] err=None
+        obs=held relations: none [bind x]0[/bind] [bind y]25[/bind] [bind z]-5[/bind] [operations R1-examined 2] [operations R2-examined 1] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07a-2 P07a.321  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x = 0, y = 25, z = -5'] state=['finished'] err=None
+        obs=held relations: none [bind x]0[/bind] [bind y]25[/bind] [bind z]-5[/bind] [operations R1-examined 1] [operations R2-examined 1] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07b-1 P07b  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x held, y held, where x + y = 3, x - y = -9'] state=['suspended'] err=None
+        obs=held relations: x + y = 3, x - y = -9 [suspended held-relations 2] [operations R1-examined 1] [operations R2-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07b-2 P07b  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x held, y held, where x + y = 10, x - y = 3'] state=['suspended'] err=None
+        obs=held relations: x + y = 10, x - y = 3 [suspended held-relations 2] [operations R1-examined 1] [operations R2-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07c-1 P07c  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x held, y held, where x + y = -6'] state=['suspended'] err=None
+        obs=held relations: x + y = -6 [suspended held-relations 1] [operations R1-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07c-2 P07c  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x held, y held, where x + y = 0'] state=['suspended'] err=None
+        obs=held relations: x + y = 0 [suspended held-relations 1] [operations R1-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07d-1 P07d  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['w = -4, u = -3, v = 12'] state=['finished'] err=None
+        obs=held relations: none [bind w]-4[/bind] [bind u]-3[/bind] [bind v]12[/bind] [operations R1-examined 2] [operations R2-examined 1] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07d-2 P07d  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['w free, u = 0, v = 0'] state=['finished'] err=None
+        obs=held relations: none [bind u]0[/bind] [bind v]0[/bind] [operations R1-examined 2] [operations R2-examined 1] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07e-1 P07e  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['w = -7, u = 5, v = -35'] state=['finished'] err=None
+        obs=held relations: none [bind w]-7[/bind] [bind u]5[/bind] [bind v]-35[/bind] [operations R1-examined 2] [operations R2-examined 1] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07e-2 P07e  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=[] state=['finished'] err=None
+        obs=no solution held relations: none [bind u]0[/bind] [bind v]4[/bind] [operations R1-examined 2] [operations R2-examined 1] [operations R3-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07f-1 P07f  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x held, y held, where x + y = -3, x + y = 4'] state=['suspended'] err=None
+        obs=held relations: x + y = -3, x + y = 4 [suspended held-relations 2] [operations R1-examined 1] [operations R2-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07f-2 P07f  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x held, y held, where x + y = 7, x + y = 7'] state=['suspended'] err=None
+        obs=held relations: x + y = 7, x + y = 7 [suspended held-relations 2] [operations R1-examined 1] [operations R2-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07g-1 P07g  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['x = 0'] state=['finished'] err=None
+        obs=held relations: none values of x held, all at once: 0 [operations R1-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P07g-2 P07g  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=[] state=['finished'] err=None
+        obs=no solution held relations: none [operations R1-examined 1]
+  [x1] SAME
+  [x1sim] SAME
+##### P08a-1 P08a  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['a = (x, y, z), b free, c free, x free, y free, z free'] state=['finished'] err=None
+        obs=held relations: none rev and conc: not yet defined [bind a](x, y, z)[/bind] [operations rev/1 0] [operations rev/2 0] [operations conc/1 0] [operations conc/2 0]
+  [report] st2 main ans=['a = (x, y, z), b held, c free, x free, y free, z free, where rev((x, y, z), b) awaiting its definition'] state=['suspended'] err=None
+        obs=held relations: rev((x, y, z), b) awaiting its definition rev and conc: not yet defined rev(a, b): held as posed, awaiting the definition of rev, neither true nor false [bind a](x, y, z)[/bind] [suspended pending-applications 1] [operations rev/1 0] [operations rev/2 0] [operations conc/1 0] [operations conc/2 0]
+  [report] st3 main ans=['a = (x, y, z), b held, c free, x held, y held, z free, where rev((x, y, z), b) awaiting its definition, x = y'] state=['suspended'] err=None
+        obs=held relations: rev((x, y, z), b) awaiting its definition, x = y rev and conc: not yet defined rev(a, b): held as posed, awaiting the definition of rev, neither true nor false [bind a](x, y, z)[/bind] [suspended pending-applications 1] [suspended held-relations 1] [operations rev/1 0] [operations rev/2 0] [operations conc/1 0] [operations conc/2 0]
+  [report] st4 main ans=['a = (x, y, z), b = (z, y, x), c free, x held, y held, z free, where x = y'] state=['suspended'] err=None
+        obs=held relations: x = y rev and conc: defined [bind a](x, y, z)[/bind] [bind b](z, y, x)[/bind] [suspended held-relations 1] [operations rev/1 1] [operations rev/2 3] [operations conc/1 3] [operations conc/2 3]
+  [report] st5 main ans=['a = (x, y, z), b = (z, y, x), c free, x held, y held, z held, where x = y, y = z'] state=['suspended'] err=None
+        obs=held relations: x = y, y = z rev and conc: defined [bind a](x, y, z)[/bind] [bind b](z, y, x)[/bind] [suspended held-relations 2] [operations rev/1 1] [operations rev/2 3] [operations conc/1 3] [operations conc/2 3]
+  [report] st6 main ans=['a = (-8, -8, -8), b = (-8, -8, -8), c = (-8, -8), x = -8, y = -8, z = -8'] state=['finished'] err=None
+        obs=held relations: none rev and conc: defined [bind a](-8, -8, -8)[/bind] [bind b](-8, -8, -8)[/bind] [bind c](-8, -8)[/bind] [bind x]-8[/bind] [bind y]-8[/bind] [bind z]-8[/bind] [operations rev/1 1] [operations rev/2 3] [operations conc/1 3] [operations conc/2 3]
+  [x1] SAME
+  [x1sim] SAME
+##### P08a-2 P08a  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['a = (x, y, z), b free, c free, x free, y free, z free'] state=['finished'] err=None
+        obs=held relations: none rev and conc: not yet defined [bind a](x, y, z)[/bind] [operations rev/1 0] [operations rev/2 0] [operations conc/1 0] [operations conc/2 0]
+  [report] st2 main ans=['a = (x, y, z), b held, c free, x free, y free, z free, where rev((x, y, z), b) awaiting its definition'] state=['suspended'] err=None
+        obs=held relations: rev((x, y, z), b) awaiting its definition rev and conc: not yet defined rev(a, b): held as posed, awaiting the definition of rev, neither true nor false [bind a](x, y, z)[/bind] [suspended pending-applications 1] [operations rev/1 0] [operations rev/2 0] [operations conc/1 0] [operations conc/2 0]
+  [report] st3 main ans=['a = (x, y, z), b held, c free, x held, y held, z free, where rev((x, y, z), b) awaiting its definition, x = y'] state=['suspended'] err=None
+        obs=held relations: rev((x, y, z), b) awaiting its definition, x = y rev and conc: not yet defined rev(a, b): held as posed, awaiting the definition of rev, neither true nor false [bind a](x, y, z)[/bind] [suspended pending-applications 1] [suspended held-relations 1] [operations rev/1 0] [operations rev/2 0] [operations conc/1 0] [operations conc/2 0]
+  [report] st4 main ans=['a = (x, y, z), b = (z, y, x), c free, x held, y held, z free, where x = y'] state=['suspended'] err=None
+        obs=held relations: x = y rev and conc: defined [bind a](x, y, z)[/bind] [bind b](z, y, x)[/bind] [suspended held-relations 1] [operations rev/1 1] [operations rev/2 3] [operations conc/1 3] [operations conc/2 3]
+  [report] st5 main ans=['a = (x, y, z), b = (z, y, x), c free, x held, y held, z held, where x = y, y = z'] state=['suspended'] err=None
+        obs=held relations: x = y, y = z rev and conc: defined [bind a](x, y, z)[/bind] [bind b](z, y, x)[/bind] [suspended held-relations 2] [operations rev/1 1] [operations rev/2 3] [operations conc/1 3] [operations conc/2 3]
+  [report] st6 main ans=[] state=['finished'] err=None
+        obs=no solution held relations: none rev and conc: defined [bind a](4, 4, 3)[/bind] [bind b](3, 4, 4)[/bind] [bind c](4)[/bind] [bind x]4[/bind] [bind y]4[/bind] [bind z]3[/bind] [operations rev/1 1] [operations rev/2 3] [operations conc/1 3] [operations conc/2 3]
+  [x1] SAME
+  [x1sim] SAME
+##### P08c-1 P08c  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['b free'] state=['finished'] err=None
+        obs=held relations: none conc: defined, rev case 1: not yet defined, rev case 2: not yet defined [operations rev/1 0] [operations rev/2 0] [operations conc/1 0] [operations conc/2 0]
+  [report] st2 main ans=['b held, where rev((7, -3, 7), b) awaiting the definition of rev'] state=['suspended'] err=None
+        obs=held relations: rev((7, -3, 7), b) awaiting the definition of rev conc: defined, rev case 1: not yet defined, rev case 2: not yet defined rev(s, b): held as posed, neither true nor false, examined again at each stage [suspended pending-applications 1] [operations rev/1 0] [operations rev/2 0] [operations conc/1 0] [operations conc/2 0]
+  [report] st3 main ans=['b held, where rev((7, -3, 7), b) awaiting the rest of the definition of rev'] state=['suspended'] err=None
+        obs=held relations: rev((7, -3, 7), b) awaiting the rest of the definition of rev conc: defined, rev case 1: defined, rev case 2: not yet defined rev(s, b): held as posed, neither true nor false, examined again at each stage [suspended pending-applications 1] [operations rev/1 0] [operations rev/2 0] [operations conc/1 0] [operations conc/2 0]
+  [report] st4 main ans=['b = (7, -3, 7)'] state=['finished'] err=None
+        obs=held relations: none conc: defined, rev case 1: defined, rev case 2: defined [bind b](7, -3, 7)[/bind] [operations rev/1 1] [operations rev/2 3] [operations conc/1 3] [operations conc/2 3]
+  [x1] SAME
+  [x1sim] SAME
+##### P08c-2 P08c  confs=['report', 'x1', 'x1sim']  faults=[]
+  [report] st1 main ans=['b free'] state=['finished'] err=None
+        obs=held relations: none conc: defined, rev case 1: not yet defined, rev case 2: not yet defined [operations rev/1 0] [operations rev/2 0] [operations conc/1 0] [operations conc/2 0]
+  [report] st2 main ans=['b held, where rev((5), b) awaiting the definition of rev'] state=['suspended'] err=None
+        obs=held relations: rev((5), b) awaiting the definition of rev conc: defined, rev case 1: not yet defined, rev case 2: not yet defined rev(s, b): held as posed, neither true nor false, examined again at each stage [suspended pending-applications 1] [operations rev/1 0] [operations rev/2 0] [operations conc/1 0] [operations conc/2 0]
+  [report] st3 main ans=['b held, where rev((5), b) awaiting the rest of the definition of rev'] state=['suspended'] err=None
+        obs=held relations: rev((5), b) awaiting the rest of the definition of rev conc: defined, rev case 1: defined, rev case 2: not yet defined rev(s, b): held as posed, neither true nor false, examined again at each stage [suspended pending-applications 1] [operations rev/1 0] [operations rev/2 0] [operations conc/1 0] [operations conc/2 0]
+  [report] st4 main ans=['b = (5)'] state=['finished'] err=None
+        obs=held relations: none conc: defined, rev case 1: defined, rev case 2: defined [bind b](5)[/bind] [operations rev/1 1] [operations rev/2 1] [operations conc/1 1] [operations conc/2 0]
+  [x1] SAME
+  [x1sim] SAME

@@ -1,0 +1,492 @@
+======================================================================
+P03a-1 absys P03a absys/absys/P03/raw-variants/P03a-1/P03a.behaviour.20261129T001952Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #1 (hibernating)
+            procedures  conc
+            c = [7;-2]
+        #1: c = [7;-2]
+        
+notes []
+======================================================================
+P03a-1 absys-depth-first P03a absys/absys-depth-first/P03/raw-variants/P03a-1/P03a.behaviour.20261129T005545Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #1 (hibernating)
+            procedures  conc
+            c = [7;-2]
+        #1: c = [7;-2]
+        
+notes []
+======================================================================
+P03a-1 absys-wake-back P03a absys/absys-wake-back/P03/raw-variants/P03a-1/P03a.behaviour.20261129T022641Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #1 (hibernating)
+            procedures  conc
+            c = [7;-2]
+        #1: c = [7;-2]
+        
+notes []
+======================================================================
+P03a-2 absys P03a absys/absys/P03/raw-variants/P03a-2/P03a.behaviour.20261129T001955Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #7 (hibernating)
+            procedures  conc
+            c = [4;4;9]
+        #7: c = [4;4;9]
+        
+notes []
+======================================================================
+P03a-2 absys-depth-first P03a absys/absys-depth-first/P03/raw-variants/P03a-2/P03a.behaviour.20261129T005546Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #7 (hibernating)
+            procedures  conc
+            c = [4;4;9]
+        #7: c = [4;4;9]
+        
+notes []
+======================================================================
+P03a-2 absys-wake-back P03a absys/absys-wake-back/P03/raw-variants/P03a-2/P03a.behaviour.20261129T022642Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #7 (hibernating)
+            procedures  conc
+            c = [4;4;9]
+        #7: c = [4;4;9]
+        
+notes []
+======================================================================
+P03b-1 absys P03b absys/absys/P03/raw-variants/P03b-1/P03b.behaviour.20261129T001958Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 4 susp 0
+   raw: 4 derivations:
+          derivation #1 (hibernating)
+            procedures  conc
+            a = []
+            b = [5;6;7]
+          derivation #3 (hibernating)
+            procedures  conc
+            a = [5]
+            b = [6;7]
+          derivation #5 (hibernating)
+            procedures  conc
+            a = [5;6]
+            b = [7]
+          derivation #7 (hibernating)
+            procedures  conc
+            a = [5;6;7]
+            b = []
+        #1: a = []
+        #3: a = [5]
+        #5: a = [5;6]
+        #7: a = [5;6;7]
+        #1: b = [5;6;7]
+        #3: b = [6;7]
+        #5: b = [7]
+        #7: b = []
+        
+notes []
+======================================================================
+P03b-1 absys-depth-first P03b absys/absys-depth-first/P03/raw-variants/P03b-1/P03b.behaviour.20261129T005548Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 4 susp 0
+   raw: 4 derivations:
+          derivation #1 (hibernating)
+            procedures  conc
+            a = []
+            b = [5;6;7]
+          derivation #3 (hibernating)
+            procedures  conc
+            a = [5]
+            b = [6;7]
+          derivation #5 (hibernating)
+            procedures  conc
+            a = [5;6]
+            b = [7]
+          derivation #7 (hibernating)
+            procedures  conc
+            a = [5;6;7]
+            b = []
+        #1: a = []
+        #3: a = [5]
+        #5: a = [5;6]
+        #7: a = [5;6;7]
+        #1: b = [5;6;7]
+        #3: b = [6;7]
+        #5: b = [7]
+        #7: b = []
+        
+notes []
+======================================================================
+P03b-1 absys-wake-back P03b absys/absys-wake-back/P03/raw-variants/P03b-1/P03b.behaviour.20261129T022642Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 4 susp 0
+   raw: 4 derivations:
+          derivation #1 (hibernating)
+            procedures  conc
+            a = []
+            b = [5;6;7]
+          derivation #3 (hibernating)
+            procedures  conc
+            a = [5]
+            b = [6;7]
+          derivation #5 (hibernating)
+            procedures  conc
+            a = [5;6]
+            b = [7]
+          derivation #7 (hibernating)
+            procedures  conc
+            a = [5;6;7]
+            b = []
+        #1: a = []
+        #3: a = [5]
+        #5: a = [5;6]
+        #7: a = [5;6;7]
+        #1: b = [5;6;7]
+        #3: b = [6;7]
+        #5: b = [7]
+        #7: b = []
+        
+notes []
+======================================================================
+P03b-2 absys P03b absys/absys/P03/raw-variants/P03b-2/P03b.behaviour.20261129T002000Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #1 (hibernating)
+            procedures  conc
+            a = []
+            b = []
+        #1: a = []
+        #1: b = []
+        
+notes []
+======================================================================
+P03b-2 absys-depth-first P03b absys/absys-depth-first/P03/raw-variants/P03b-2/P03b.behaviour.20261129T005549Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #1 (hibernating)
+            procedures  conc
+            a = []
+            b = []
+        #1: a = []
+        #1: b = []
+        
+notes []
+======================================================================
+P03b-2 absys-wake-back P03b absys/absys-wake-back/P03/raw-variants/P03b-2/P03b.behaviour.20261129T022643Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #1 (hibernating)
+            procedures  conc
+            a = []
+            b = []
+        #1: a = []
+        #1: b = []
+        
+notes []
+======================================================================
+P03c-1 absys P03c absys/absys/P03/raw-variants/P03c-1/P03c.behaviour.20261129T002003Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P03c-1 absys-depth-first P03c absys/absys-depth-first/P03/raw-variants/P03c-1/P03c.behaviour.20261129T005550Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P03c-1 absys-wake-back P03c absys/absys-wake-back/P03/raw-variants/P03c-1/P03c.behaviour.20261129T022644Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P03c-2 absys P03c absys/absys/P03/raw-variants/P03c-2/P03c.behaviour.20261129T002005Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #5 (hibernating)
+            procedures  conc
+            b = []
+        #5: b = []
+        
+notes []
+======================================================================
+P03c-2 absys-depth-first P03c absys/absys-depth-first/P03/raw-variants/P03c-2/P03c.behaviour.20261129T005551Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #5 (hibernating)
+            procedures  conc
+            b = []
+        #5: b = []
+        
+notes []
+======================================================================
+P03c-2 absys-wake-back P03c absys/absys-wake-back/P03/raw-variants/P03c-2/P03c.behaviour.20261129T022644Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #5 (hibernating)
+            procedures  conc
+            b = []
+        #5: b = []
+        
+notes []
+======================================================================
+P03d-1 absys P03d absys/absys/P03/raw-variants/P03d-1/P03d.behaviour.20261129T002007Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #3 (hibernating)
+            procedures  conc
+            a = [1]
+        #3: a = [1]
+        
+notes []
+======================================================================
+P03d-1 absys-depth-first P03d absys/absys-depth-first/P03/raw-variants/P03d-1/P03d.behaviour.20261129T005553Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #3 (hibernating)
+            procedures  conc
+            a = [1]
+        #3: a = [1]
+        
+notes []
+======================================================================
+P03d-1 absys-wake-back P03d absys/absys-wake-back/P03/raw-variants/P03d-1/P03d.behaviour.20261129T022645Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #3 (hibernating)
+            procedures  conc
+            a = [1]
+        #3: a = [1]
+        
+notes []
+======================================================================
+P03d-2 absys P03d absys/absys/P03/raw-variants/P03d-2/P03d.behaviour.20261129T002009Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P03d-2 absys-depth-first P03d absys/absys-depth-first/P03/raw-variants/P03d-2/P03d.behaviour.20261129T005554Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P03d-2 absys-wake-back P03d absys/absys-wake-back/P03/raw-variants/P03d-2/P03d.behaviour.20261129T022646Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P03e-1 absys P03e absys/absys/P03/raw-variants/P03e-1/P03e.behaviour.20261129T002012Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #29 (hibernating)
+            procedures  conc, rev
+            b = [0;6;-1;6]
+        #29: b = [0;6;-1;6]
+        
+notes []
+======================================================================
+P03e-1 absys-depth-first P03e absys/absys-depth-first/P03/raw-variants/P03e-1/P03e.behaviour.20261129T005555Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #29 (hibernating)
+            procedures  conc, rev
+            b = [0;6;-1;6]
+        #29: b = [0;6;-1;6]
+        
+notes []
+======================================================================
+P03e-1 absys-wake-back P03e absys/absys-wake-back/P03/raw-variants/P03e-1/P03e.behaviour.20261129T022646Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #29 (hibernating)
+            procedures  conc, rev
+            b = [0;6;-1;6]
+        #29: b = [0;6;-1;6]
+        
+notes []
+======================================================================
+P03e-2 absys P03e absys/absys/P03/raw-variants/P03e-2/P03e.behaviour.20261129T002014Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #1 (hibernating)
+            procedures  conc, rev
+            b = []
+        #1: b = []
+        
+notes []
+======================================================================
+P03e-2 absys-depth-first P03e absys/absys-depth-first/P03/raw-variants/P03e-2/P03e.behaviour.20261129T005556Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #1 (hibernating)
+            procedures  conc, rev
+            b = []
+        #1: b = []
+        
+notes []
+======================================================================
+P03e-2 absys-wake-back P03e absys/absys-wake-back/P03/raw-variants/P03e-2/P03e.behaviour.20261129T022647Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #1 (hibernating)
+            procedures  conc, rev
+            b = []
+        #1: b = []
+        
+notes []
+======================================================================
+P03f-1 absys P03f absys/absys/P03/raw-variants/P03f-1/P03f.behaviour.20261129T002017Z.json
+posing incremental complete True None
+-- stage 1 attempts 2 posed fresh safety-rerun
+   comp main states ['budget', 'suspended'] err None budget_exh True alts 901 susp 222696
+   raw: 901 derivations (900 still elaborating when the budget ran out):
+          derivation #7 (hibernating)
+            procedures  conc, rev
+            a = [9]
+          derivation #385286 (still elaborating)
+            procedures  conc, rev
+            a = [h₁;h₂;h₃;h₄;h₅;h₆;h₇;h₈;h₉;h₁₀;h₁₁;h₁₂;h₁₃;h₁₄;h₁₅;h₁₆;h₁₇;h₁₈;h₁₉;h₂₀;h₂₁;h₂₂;h₂₃;h₂₄;h₂₅;h₂₆;h₂₇;h₂₈;h₂₉;h₃₀;h₃₁;h₃₂;9]
+            suspended   h₃₂ = h₃₆;  h₃₆ = h₃₈;  h₃₁ = h₃₉;  h₃₈ = h₄₁;  h₃₉ = h₄₂;  h₃₀ = h₄₃;  h₄₁ = h₄₅;  h₄₂ = h₄₆;  h₄₃ = h₄₇;  h₂₉ = h₄₈;  h₄₅ = h₅₀;  h₄₆ = h₅₁;  h₄₇ = h₅₂;  h₄₈ = h₅₃;  h₂₈ = h₅₄;  h₅₀ = h₅₆;  h₅₁ = h₅₇;  h₅₂ = h₅₈;  h₅₃ = h₅₉;  h₅₄ = h₆₀;  h₂₇ = h₆₁;  h₅₆ = h₆₃;  h₅₇ = h₆₄;  h₅₈ = h₆₅;  h₅₉ = h₆₆;  h₆₀ = h₆₇;  h₆₁ = h₆₈;  h₂₆ = h₆₉;  h₆₃ = h₇₁;  h₆₄ = h₇₂;  h₆₅ = h₇₃;  h₆₆ = h₇₄;  h₆₇ = h₇₅;  h₆₈ = h₇₆;  h₆₉ = h₇₇;  h₂₅ = h₇₈;  h₇₁ = h₈₀;  h₇₂ = h₈₁;  h₇₃ = h₈₂;  h₇₄ = h₈₃;  h₇₅ = h₈₄;  h₇₆ = h₈₅;  h₇₇ = h₈₆;  h₇₈ = h₈₇;  h₂₄ = h₈₈;  h₈₀ = h₉₀;  h₈₁ = h₉₁;  h₈₂ = h₉₂;  h₈₃ = h₉₃;  h₈₄ = h₉₄;  h₈₅ = h₉₅;  h₈₆ = h₉₆;  h₈₇ = h₉₇;  h₈₈ = h₉₈;  h₂₃ = h₉₉;  h₉₀ = h₁₀₁;  h₉₁ = h₁₀₂;  h₉₂ = h₁₀₃;  h₉₃ = h₁₀₄;  h₉₄ = h₁₀₅;  h₉₅ = h₁₀₆;  h₉₆ = h₁₀₇;  h₉₇ = h₁₀₈;  h₉₈ = h₁₀₉;  h₉₉ = h₁₁₀;  h₂₂ = h₁₁₁;  h₁₀₁ = h₁₁₃;  h₁₀₂ = h₁₁₄;  h₁₀₃ = h₁₁₅;  h₁₀₄ = h₁₁₆;  h₁₀₅ = h₁₁₇;  h₁₀₆ = h₁₁₈;  h₁₀₇ = h₁₁₉;  h₁₀₈ = h₁₂₀;  h₁₀₉ = h₁₂₁;  h₁₁₀ = h₁₂₂;  h₁₁₁ = h₁₂₃;  h₂₁ = h₁₂₄;  h₁₁₃ = h₁₂₆;  h₁₁₄ = h₁₂₇;  h₁₁₅ = h₁₂₈;  h₁₁₆ = h₁₂₉;  h₁₁₇ = h₁₃₀;  h₁₁₈ = h₁₃₁;  h₁₁₉ = h₁₃₂;  h₁₂₀ = h₁₃₃;  h₁₂₁ = h₁₃₄;  h₁₂₂ = h₁₃₅;  h₁₂₃ = h₁₃₆;  h₁₂₄ = h₁₃₇;  h₂₀ = h₁₃₈;  h₁₂₆ = h₁₄₀;  h₁₂₇ = h₁₄₁;  h₁₂₈ = h₁₄₂;  h₁₂₉ = h₁₄₃;  h₁₃₀ = h₁₄₄;  h₁₃₁ = h₁₄₅;  h₁₃₂ = h₁₄₆;  h₁₃₃ = h₁₄₇;  h₁₃₄ = h₁₄₈;  h₁₃₅ = h₁₄₉;  h₁₃₆ = h₁₅₀;  h₁₃₇ = h₁₅₁;  h₁₃₈ = h₁₅₂;  h₁₉ = h₁₅₃;  h₁₄₀ = h₁₅₅;  h₁₄₁ = h₁₅₆;  h₁₄₂ = h₁₅₇;  h₁₄₃ = h₁₅₈;  h₁₄₄ = h₁₅₉;  h₁₄₅ = h₁₆₀;  h₁₄₆ = h₁₆₁;  h₁₄₇ = h₁₆₂;  h₁₄₈ = h₁₆₃;  h₁₄₉ = h₁₆₄;  h₁₅₀ = h₁₆₅;  h₁₅₁ = h₁₆₆;  h₁₅₂ = h₁₆₇;  h₁₅₃ = h₁₆₈;  h₁₈ = h₁₆₉;  h₁₅₅ = h₁₇₁;  h₁₅₆ = h₁₇₂;  h₁₅₇ = h₁₇₃;  h₁₅₈ = h₁₇₄;  h₁₅₉ = h₁₇₅;  h₁₆₀ = h₁₇₆;  h₁₆₁ = h₁₇₇;  h₁₆₂ = h₁₇₈;  h₁₆₃ = h₁₇₉;  h₁₆₄ = h₁₈₀;  h₁₆₅ = h₁₈₁;  h₁₆₆ = h₁₈₂;  h₁₆₇ = h₁₈₃;  h₁₆₈ = h₁₈₄;  h₁₆₉ = h₁₈₅;  h₁₇ = h₁₈₆;  h₁₇₁ = h₁₈₈;  h₁₇₂ = h₁₈₉;  h₁₇₃ = h₁₉₀;  h₁₇₄ = h₁₉₁;  h₁₇₅ = h₁₉₂;  h₁₇₆ = h₁₉₃;  h₁₇₇ = h₁₉₄;  h₁₇₈ = h₁₉₅;  h₁₇₉ = h₁₉₆;  h₁₈₀ = h₁₉₇;  h₁₈₁ = h₁₉₈;  h₁₈₂ = h₁₉₉;  h₁₈₃ = h₂₀₀;  h₁₈₄ = h₂₀₁;  h₁₈₅ = h₂₀₂;  h₁₈₆ = h₂₀₃;  h₁₆ = h₂₀₄;  h₁₈₈ = h₂₀₆;  h₁₈₉ = h₂₀₇;  h₁₉₀ = h₂₀₈;  h₁₉₁ = h₂₀₉;  h₁₉₂ = h₂₁₀;  h₁₉₃ = h₂₁₁;  h₁₉₄ = h₂₁₂;  h₁₉₅ = h₂₁₃;  h₁₉₆ = h₂₁₄;  h₁₉₇ = h₂₁₅;  h₁₉₈ = h₂₁₆;  h₁₉₉ = h₂₁₇;  h₂₀₀ = h₂₁₈;  h₂₀₁ = h₂₁₉;  h₂₀₂ = h₂₂₀;  h₂₀₃ = h₂₂₁;  h₂₀₄ = h₂₂₂;  h₁₅ = h₂₂₃;  h₂₀₆ = h₂₂₅;  h₂₀₇ = h₂₂₆;  h₂₀₈ = h₂₂₇;  h₂₀₉ = h₂₂₈;  h₂₁₀ = h₂₂₉;  h₂₁₁ = h₂₃₀;  h₂₁₂ = h₂₃₁;  h₂₁₃ = h₂₃₂;  h₂₁₄ = h₂₃₃;  h₂₁₅ = h₂₃₄;  h₂₁₆ = h₂₃₅;  h₂₁₇ = h₂₃₆;  h₂₁₈ = h₂₃₇;  h₂₁₉ = h₂₃₈;  h₂₂₀ = h₂₃₉;  h₂₂₁ = h₂₄₀;  h₂₂₂ = h₂₄₁;  h₂₂₃ = h₂₄₂;  h₁₄ = h₂₄₃;  h₂₂₅ = h₂₄₅;  h₂₂₆ = h₂₄₆;  h₂₂₇ = h₂₄₇;  h₂₂₈ = h₂₄₈;  h₂₂₉ = h₂₄
+notes []
+======================================================================
+P03f-1 absys-depth-first P03f absys/absys-depth-first/P03/raw-variants/P03f-1/P03f.behaviour.20261129T005557Z.json
+posing incremental complete True None
+-- stage 1 attempts 2 posed fresh safety-rerun
+   comp main states ['budget', 'suspended'] err None budget_exh True alts 98 susp 147384
+   raw: 98 derivations (97 still elaborating when the budget ran out):
+          derivation #5 (hibernating)
+            procedures  conc, rev
+            a = [9]
+          derivation #395670 (still elaborating)
+            procedures  conc, rev
+            a = [h₁;h₂;h₃;h₄;h₅;h₆;h₇;h₈;h₉;h₁₀;h₁₁;h₁₂;h₁₃;h₁₄;h₁₅;h₁₆;h₁₇;h₁₈;h₁₉;h₂₀;h₂₁;h₂₂;h₂₃;h₂₄;h₂₅;h₂₆;h₂₇;h₂₈;h₂₉;h₃₀;h₃₁;h₃₂;h₃₃;h₃₄;h₃₅;h₃₆;h₃₇;h₃₈;h₃₉;h₄₀;h₄₁;h₄₂;h₄₃;h₄₄;h₄₅;h₄₆;h₄₇;h₄₈;h₄₉;h₅₀;h₅₁;h₅₂;h₅₃;h₅₄;h₅₅;h₅₆;h₅₇;h₅₈;h₅₉;h₆₀;h₆₁;h₆₂;h₆₃;h₆₄;h₆₅;h₆₆;h₆₇;h₆₈;h₆₉;h₇₀;h₇₁;h₇₂;h₇₃;h₇₄;h₇₅;h₇₆;h₇₇;h₇₈;h₇₉;h₈₀;h₈₁;h₈₂;h₈₃;h₈₄;h₈₅;h₈₆;h₈₇;h₈₈;h₈₉;h₉₀;h₉₁;h₉₂;h₉₃;h₉₄;h₉₅;h₉₆;h₉₇;h₉₈;h₉₉;h₁₀₀;h₁₀₁;h₁₀₂;h₁₀₃;h₁₀₄;h₁₀₅;h₁₀₆]
+            suspended   h₁₀₆ = h₁₀₇;  h₁₀₇ = h₁₀₈;  h₁₀₅ = h₁₀₉;  h₁₀₈ = h₁₁₀;  h₁₀₉ = h₁₁₁;  h₁₀₄ = h₁₁₂;  h₁₁₀ = h₁₁₃;  h₁₁₁ = h₁₁₄;  h₁₁₂ = h₁₁₅;  h₁₀₃ = h₁₁₆;  h₁₁₃ = h₁₁₇;  h₁₁₄ = h₁₁₈;  h₁₁₅ = h₁₁₉;  h₁₁₆ = h₁₂₀;  h₁₀₂ = h₁₂₁;  h₁₁₇ = h₁₂₂;  h₁₁₈ = h₁₂₃;  h₁₁₉ = h₁₂₄;  h₁₂₀ = h₁₂₅;  h₁₂₁ = h₁₂₆;  h₁₀₁ = h₁₂₇;  h₁₂₂ = h₁₂₈;  h₁₂₃ = h₁₂₉;  h₁₂₄ = h₁₃₀;  h₁₂₅ = h₁₃₁;  h₁₂₆ = h₁₃₂;  h₁₂₇ = h₁₃₃;  h₁₀₀ = h₁₃₄;  h₁₂₈ = h₁₃₅;  h₁₂₉ = h₁₃₆;  h₁₃₀ = h₁₃₇;  h₁₃₁ = h₁₃₈;  h₁₃₂ = h₁₃₉;  h₁₃₃ = h₁₄₀;  h₁₃₄ = h₁₄₁;  h₉₉ = h₁₄₂;  h₁₃₅ = h₁₄₃;  h₁₃₆ = h₁₄₄;  h₁₃₇ = h₁₄₅;  h₁₃₈ = h₁₄₆;  h₁₃₉ = h₁₄₇;  h₁₄₀ = h₁₄₈;  h₁₄₁ = h₁₄₉;  h₁₄₂ = h₁₅₀;  h₉₈ = h₁₅₁;  h₁₄₃ = h₁₅₂;  h₁₄₄ = h₁₅₃;  h₁₄₅ = h₁₅₄;  h₁₄₆ = h₁₅₅;  h₁₄₇ = h₁₅₆;  h₁₄₈ = h₁₅₇;  h₁₄₉ = h₁₅₈;  h₁₅₀ = h₁₅₉;  h₁₅₁ = h₁₆₀;  h₉₇ = h₁₆₁;  h₁₅₂ = h₁₆₂;  h₁₅₃ = h₁₆₃;  h₁₅₄ = h₁₆₄;  h₁₅₅ = h₁₆₅;  h₁₅₆ = h₁₆₆;  h₁₅₇ = h₁₆₇;  h₁₅₈ = h₁₆₈;  h₁₅₉ = h₁₆₉;  h₁₆₀ = h₁₇₀;  h₁₆₁ = h₁₇₁;  h₉₆ = h₁₇₂;  h₁₆₂ = h₁₇₃;  h₁₆₃ = h₁₇₄;  h₁₆₄ = h₁₇₅;  h₁₆₅ = h₁₇₆;  h₁₆₆ = h₁₇₇;  h₁₆₇ = h₁₇₈;  h₁₆₈ = h₁₇₉;  h₁₆₉ = h₁₈₀;  h₁₇₀ = h₁₈₁;  h₁₇₁ = h₁₈₂;  h₁₇₂ = h₁₈₃;  h₉₅ = h₁₈₄;  h₁₇₃ = h₁₈₅;  h₁₇₄ = h₁₈₆;  h₁₇₅ = h₁₈₇;  h₁₇₆ = h₁₈₈;  h₁₇₇ = h₁₈₉;  h₁₇₈ = h₁₉₀;  h₁₇₉ = h₁₉₁;  h₁₈₀ = h₁₉₂;  h₁₈₁ = h₁₉₃;  h₁₈₂ = h₁₉₄;  h₁₈₃ = h₁₉₅;  h₁₈₄ = h₁₉₆;  h₉₄ = h₁₉₇;  h₁₈₅ = h₁₉₈;  h₁₈₆ = h₁₉₉;  h₁₈₇ = h₂₀₀;  h₁₈₈ = h₂₀₁;  h₁₈₉ = h₂₀₂;  h₁₉₀ = h₂₀₃;  h₁₉₁ = h₂₀₄;  h₁₉₂ = h₂₀₅;  h₁₉₃ = h₂₀₆;  h₁₉₄ = h₂₀₇;  h₁₉₅ = h₂₀₈;  h₁₉₆ = h₂₀₉;  h₁₉₇ = h₂₁₀;  h₉₃ = h₂₁₁;  h₁₉₈ = h₂₁₂;  h₁₉₉ = h₂₁₃;  h₂₀₀ = h₂₁₄;  h₂₀₁ = h₂₁₅;  h₂₀₂ = h₂₁₆;  h₂₀₃ = h₂₁₇;  h₂₀₄ = h₂₁₈;  h₂₀₅ = h₂₁₉;  h₂₀₆ = h₂₂₀;  h₂₀₇ = h₂₂₁;  h₂₀₈ = h₂₂₂;  h₂₀₉ = h₂₂₃;  h₂₁₀ = h₂₂₄;  h₂₁₁ = h₂₂₅;  h₉₂ = h₂₂₆;  h₂₁₂ = h₂₂₇;  h₂₁₃ = h₂₂₈;  h₂₁₄ = h₂₂₉;  h₂₁₅ = h₂₃₀;  h₂₁₆ = h₂₃₁;  h₂₁₇ = h₂₃₂;  h₂₁₈ = h₂₃₃;  h₂₁₉ = h₂₃₄;  h₂₂₀ = h₂₃₅;  h₂₂₁ = h₂₃₆;  h₂₂₂ = h₂₃₇;  h₂₂₃ = h₂₃₈;  h₂₂₄ = h₂₃₉;  h₂₂₅ = h₂₄₀;  h₂₂₆ = h₂₄₁;  h₉₁ = h₂₄₂;  h₂₂₇ = h₂₄₃;  h₂₂₈ = h₂₄₄;  h₂₂₉ = h₂₄₅;  h₂₃₀ = h₂₄₆;  h₂₃₁ = h₂₄₇;  h₂₃₂ = h₂₄₈;  h₂₃₃ = h₂₄₉;  h₂₃₄ = h₂₅₀;  h₂₃₅ = h₂₅₁;  h₂₃₆ = h₂₅₂;  h₂₃₇ = h₂₅₃;  h₂₃₈ = h₂₅₄;  h₂₃₉ = h₂₅₅;  h₂₄₀ = h₂₅₆;  h₂₄₁ = h₂₅₇;  h₂₄₂ = h₂₅₈;  h₉₀ = h₂₅₉;  h₂₄₃ = h₂₆₀;  h₂₄₄ = h₂₆₁;  h₂₄₅ = h₂₆₂;  h₂₄₆ = h₂₆₃;  h₂₄₇ = h₂₆₄;  h₂₄₈ = h₂₆₅;  h₂₄₉ = h₂₆₆;  h₂₅₀ = h₂₆₇;  h₂₅₁ = h₂₆₈;  h₂₅₂ = h₂₆₉;  h₂₅₃ = h₂₇₀;  h₂₅₄ = h₂₇₁;
+notes []
+======================================================================
+P03f-1 absys-wake-back P03f absys/absys-wake-back/P03/raw-variants/P03f-1/P03f.behaviour.20261129T022648Z.json
+posing incremental complete True None
+-- stage 1 attempts 2 posed fresh safety-rerun
+   comp main states ['budget', 'suspended'] err None budget_exh True alts 901 susp 222708
+   raw: 901 derivations (900 still elaborating when the budget ran out):
+          derivation #7 (hibernating)
+            procedures  conc, rev
+            a = [9]
+          derivation #385286 (still elaborating)
+            procedures  conc, rev
+            a = [h₁;h₂;h₃;h₄;h₅;h₆;h₇;h₈;h₉;h₁₀;h₁₁;h₁₂;h₁₃;h₁₄;h₁₅;h₁₆;h₁₇;h₁₈;h₁₉;h₂₀;h₂₁;h₂₂;h₂₃;h₂₄;h₂₅;h₂₆;h₂₇;h₂₈;h₂₉;h₃₀;h₃₁;h₃₂;h₃₃]
+            suspended   h₃₃ = h₃₄;  h₃₄ = h₃₅;  h₃₂ = h₃₆;  h₃₅ = h₃₇;  h₃₆ = h₃₈;  h₃₁ = h₃₉;  h₃₇ = h₄₀;  h₃₈ = h₄₁;  h₃₉ = h₄₂;  h₃₀ = h₄₃;  h₄₀ = h₄₄;  h₄₁ = h₄₅;  h₄₂ = h₄₆;  h₄₃ = h₄₇;  h₂₉ = h₄₈;  h₄₄ = h₄₉;  h₄₅ = h₅₀;  h₄₆ = h₅₁;  h₄₇ = h₅₂;  h₄₈ = h₅₃;  h₂₈ = h₅₄;  h₄₉ = h₅₅;  h₅₀ = h₅₆;  h₅₁ = h₅₇;  h₅₂ = h₅₈;  h₅₃ = h₅₉;  h₅₄ = h₆₀;  h₂₇ = h₆₁;  h₅₅ = h₆₂;  h₅₆ = h₆₃;  h₅₇ = h₆₄;  h₅₈ = h₆₅;  h₅₉ = h₆₆;  h₆₀ = h₆₇;  h₆₁ = h₆₈;  h₂₆ = h₆₉;  h₆₂ = h₇₀;  h₆₃ = h₇₁;  h₆₄ = h₇₂;  h₆₅ = h₇₃;  h₆₆ = h₇₄;  h₆₇ = h₇₅;  h₆₈ = h₇₆;  h₆₉ = h₇₇;  h₂₅ = h₇₈;  h₇₀ = h₇₉;  h₇₁ = h₈₀;  h₇₂ = h₈₁;  h₇₃ = h₈₂;  h₇₄ = h₈₃;  h₇₅ = h₈₄;  h₇₆ = h₈₅;  h₇₇ = h₈₆;  h₇₈ = h₈₇;  h₂₄ = h₈₈;  h₇₉ = h₈₉;  h₈₀ = h₉₀;  h₈₁ = h₉₁;  h₈₂ = h₉₂;  h₈₃ = h₉₃;  h₈₄ = h₉₄;  h₈₅ = h₉₅;  h₈₆ = h₉₆;  h₈₇ = h₉₇;  h₈₈ = h₉₈;  h₂₃ = h₉₉;  h₈₉ = 9;  h₉₀ = h₁₀₁;  h₉₁ = h₁₀₂;  h₉₂ = h₁₀₃;  h₉₃ = h₁₀₄;  h₉₄ = h₁₀₅;  h₉₅ = h₁₀₆;  h₉₆ = h₁₀₇;  h₉₇ = h₁₀₈;  h₉₈ = h₁₀₉;  h₉₉ = h₁₁₀;  h₂₂ = h₁₁₁;  h₁₀₁ = h₁₁₃;  h₁₀₂ = h₁₁₄;  h₁₀₃ = h₁₁₅;  h₁₀₄ = h₁₁₆;  h₁₀₅ = h₁₁₇;  h₁₀₆ = h₁₁₈;  h₁₀₇ = h₁₁₉;  h₁₀₈ = h₁₂₀;  h₁₀₉ = h₁₂₁;  h₁₁₀ = h₁₂₂;  h₁₁₁ = h₁₂₃;  h₂₁ = h₁₂₄;  h₁₁₃ = h₁₂₆;  h₁₁₄ = h₁₂₇;  h₁₁₅ = h₁₂₈;  h₁₁₆ = h₁₂₉;  h₁₁₇ = h₁₃₀;  h₁₁₈ = h₁₃₁;  h₁₁₉ = h₁₃₂;  h₁₂₀ = h₁₃₃;  h₁₂₁ = h₁₃₄;  h₁₂₂ = h₁₃₅;  h₁₂₃ = h₁₃₆;  h₁₂₄ = h₁₃₇;  h₂₀ = h₁₃₈;  h₁₂₆ = h₁₄₀;  h₁₂₇ = h₁₄₁;  h₁₂₈ = h₁₄₂;  h₁₂₉ = h₁₄₃;  h₁₃₀ = h₁₄₄;  h₁₃₁ = h₁₄₅;  h₁₃₂ = h₁₄₆;  h₁₃₃ = h₁₄₇;  h₁₃₄ = h₁₄₈;  h₁₃₅ = h₁₄₉;  h₁₃₆ = h₁₅₀;  h₁₃₇ = h₁₅₁;  h₁₃₈ = h₁₅₂;  h₁₉ = h₁₅₃;  h₁₄₀ = h₁₅₅;  h₁₄₁ = h₁₅₆;  h₁₄₂ = h₁₅₇;  h₁₄₃ = h₁₅₈;  h₁₄₄ = h₁₅₉;  h₁₄₅ = h₁₆₀;  h₁₄₆ = h₁₆₁;  h₁₄₇ = h₁₆₂;  h₁₄₈ = h₁₆₃;  h₁₄₉ = h₁₆₄;  h₁₅₀ = h₁₆₅;  h₁₅₁ = h₁₆₆;  h₁₅₂ = h₁₆₇;  h₁₅₃ = h₁₆₈;  h₁₈ = h₁₆₉;  h₁₅₅ = h₁₇₁;  h₁₅₆ = h₁₇₂;  h₁₅₇ = h₁₇₃;  h₁₅₈ = h₁₇₄;  h₁₅₉ = h₁₇₅;  h₁₆₀ = h₁₇₆;  h₁₆₁ = h₁₇₇;  h₁₆₂ = h₁₇₈;  h₁₆₃ = h₁₇₉;  h₁₆₄ = h₁₈₀;  h₁₆₅ = h₁₈₁;  h₁₆₆ = h₁₈₂;  h₁₆₇ = h₁₈₃;  h₁₆₈ = h₁₈₄;  h₁₆₉ = h₁₈₅;  h₁₇ = h₁₈₆;  h₁₇₁ = h₁₈₈;  h₁₇₂ = h₁₈₉;  h₁₇₃ = h₁₉₀;  h₁₇₄ = h₁₉₁;  h₁₇₅ = h₁₉₂;  h₁₇₆ = h₁₉₃;  h₁₇₇ = h₁₉₄;  h₁₇₈ = h₁₉₅;  h₁₇₉ = h₁₉₆;  h₁₈₀ = h₁₉₇;  h₁₈₁ = h₁₉₈;  h₁₈₂ = h₁₉₉;  h₁₈₃ = h₂₀₀;  h₁₈₄ = h₂₀₁;  h₁₈₅ = h₂₀₂;  h₁₈₆ = h₂₀₃;  h₁₆ = h₂₀₄;  h₁₈₈ = h₂₀₆;  h₁₈₉ = h₂₀₇;  h₁₉₀ = h₂₀₈;  h₁₉₁ = h₂₀₉;  h₁₉₂ = h₂₁₀;  h₁₉₃ = h₂₁₁;  h₁₉₄ = h₂₁₂;  h₁₉₅ = h₂₁₃;  h₁₉₆ = h₂₁₄;  h₁₉₇ = h₂₁₅;  h₁₉₈ = h₂₁₆;  h₁₉₉ = h₂₁₇;  h₂₀₀ = h₂₁₈;  h₂₀₁ = h₂₁₉;  h₂₀₂ = h₂₂₀;  h₂₀₃ = h₂₂₁;  h₂₀₄ = h₂₂₂;  h₁₅ = h₂₂₃;  h₂₀₆ = h₂₂₅;  h₂₀₇ = h₂₂₆;  h₂₀₈ = h₂₂₇;  h₂₀₉ = h₂₂₈;  h₂₁₀ = h₂₂₉;  h₂₁₁ = h₂₃₀;  h₂₁₂ = h₂₃₁;  h₂₁₃ = h₂₃₂;  h₂₁₄ = h₂₃₃;  h₂₁₅ = h₂₃₄;  h₂₁₆ = h₂₃₅;  h₂₁₇ = h₂₃₆;  h₂₁₈ = h₂₃₇;  h₂₁₉ 
+notes []
+======================================================================
+P03f-2 absys P03f absys/absys/P03/raw-variants/P03f-2/P03f.behaviour.20261129T002341Z.json
+posing incremental complete True None
+-- stage 1 attempts 2 posed fresh safety-rerun
+   comp main states ['budget', 'suspended'] err None budget_exh True alts 900 susp 222372
+   raw: 900 derivations (899 still elaborating when the budget ran out):
+          derivation #609 (hibernating)
+            procedures  conc, rev
+            a = [1;5;7;7;2]
+          derivation #380574 (still elaborating)
+            procedures  conc, rev
+            a = [h₁;h₂;h₃;h₄;h₅;h₆;h₇;h₈;h₉;h₁₀;h₁₁;h₁₂;h₁₃;h₁₄;h₁₅;h₁₆;h₁₇;h₁₈;h₁₉;h₂₀;h₂₁;h₂₂;h₂₃;h₂₄;h₂₅;h₂₆;1;5;7;7;2]
+            suspended   h₂₆ = h₅₂;  h₅₂ = h₅₈;  h₂₅ = h₅₉;  h₅₈ = h₆₅;  h₅₉ = h₆₆;  h₂₄ = h₆₇;  h₆₅ = h₇₃;  h₆₆ = h₇₄;  h₆₇ = h₇₅;  h₂₃ = h₇₆;  h₇₃ = h₈₂;  h₇₄ = h₈₃;  h₇₅ = h₈₄;  h₇₆ = h₈₅;  h₂₂ = h₈₆;  h₈₂ = h₉₂;  h₈₃ = h₉₃;  h₈₄ = h₉₄;  h₈₅ = h₉₅;  h₈₆ = h₉₆;  h₂₁ = h₉₇;  h₉₂ = h₁₀₃;  h₉₃ = h₁₀₄;  h₉₄ = h₁₀₅;  h₉₅ = h₁₀₆;  h₉₆ = h₁₀₇;  h₉₇ = h₁₀₈;  h₂₀ = h₁₀₉;  h₁₀₃ = h₁₁₅;  h₁₀₄ = h₁₁₆;  h₁₀₅ = h₁₁₇;  h₁₀₆ = h₁₁₈;  h₁₀₇ = h₁₁₉;  h₁₀₈ = h₁₂₀;  h₁₀₉ = h₁₂₁;  h₁₉ = h₁₂₂;  h₁₁₅ = h₁₂₈;  h₁₁₆ = h₁₂₉;  h₁₁₇ = h₁₃₀;  h₁₁₈ = h₁₃₁;  h₁₁₉ = h₁₃₂;  h₁₂₀ = h₁₃₃;  h₁₂₁ = h₁₃₄;  h₁₂₂ = h₁₃₅;  h₁₈ = h₁₃₆;  h₁₂₈ = h₁₄₂;  h₁₂₉ = h₁₄₃;  h₁₃₀ = h₁₄₄;  h₁₃₁ = h₁₄₅;  h₁₃₂ = h₁₄₆;  h₁₃₃ = h₁₄₇;  h₁₃₄ = h₁₄₈;  h₁₃₅ = h₁₄₉;  h₁₃₆ = h₁₅₀;  h₁₇ = h₁₅₁;  h₁₄₂ = h₁₅₇;  h₁₄₃ = h₁₅₈;  h₁₄₄ = h₁₅₉;  h₁₄₅ = h₁₆₀;  h₁₄₆ = h₁₆₁;  h₁₄₇ = h₁₆₂;  h₁₄₈ = h₁₆₃;  h₁₄₉ = h₁₆₄;  h₁₅₀ = h₁₆₅;  h₁₅₁ = h₁₆₆;  h₁₆ = h₁₆₇;  h₁₅₇ = h₁₇₃;  h₁₅₈ = h₁₇₄;  h₁₅₉ = h₁₇₅;  h₁₆₀ = h₁₇₆;  h₁₆₁ = h₁₇₇;  h₁₆₂ = h₁₇₈;  h₁₆₃ = h₁₇₉;  h₁₆₄ = h₁₈₀;  h₁₆₅ = h₁₈₁;  h₁₆₆ = h₁₈₂;  h₁₆₇ = h₁₈₃;  h₁₅ = h₁₈₄;  h₁₇₃ = h₁₉₀;  h₁₇₄ = h₁₉₁;  h₁₇₅ = h₁₉₂;  h₁₇₆ = h₁₉₃;  h₁₇₇ = h₁₉₄;  h₁₇₈ = h₁₉₅;  h₁₇₉ = h₁₉₆;  h₁₈₀ = h₁₉₇;  h₁₈₁ = h₁₉₈;  h₁₈₂ = h₁₉₉;  h₁₈₃ = h₂₀₀;  h₁₈₄ = h₂₀₁;  h₁₄ = h₂₀₂;  h₁₉₀ = h₂₀₈;  h₁₉₁ = h₂₀₉;  h₁₉₂ = h₂₁₀;  h₁₉₃ = h₂₁₁;  h₁₉₄ = h₂₁₂;  h₁₉₅ = h₂₁₃;  h₁₉₆ = h₂₁₄;  h₁₉₇ = h₂₁₅;  h₁₉₈ = h₂₁₆;  h₁₉₉ = h₂₁₇;  h₂₀₀ = h₂₁₈;  h₂₀₁ = h₂₁₉;  h₂₀₂ = h₂₂₀;  h₁₃ = h₂₂₁;  h₂₀₈ = h₂₂₇;  h₂₀₉ = h₂₂₈;  h₂₁₀ = h₂₂₉;  h₂₁₁ = h₂₃₀;  h₂₁₂ = h₂₃₁;  h₂₁₃ = h₂₃₂;  h₂₁₄ = h₂₃₃;  h₂₁₅ = h₂₃₄;  h₂₁₆ = h₂₃₅;  h₂₁₇ = h₂₃₆;  h₂₁₈ = h₂₃₇;  h₂₁₉ = h₂₃₈;  h₂₂₀ = h₂₃₉;  h₂₂₁ = h₂₄₀;  h₁₂ = h₂₄₁;  h₂₂₇ = h₂₄₇;  h₂₂₈ = h₂₄₈;  h₂₂₉ = h₂₄₉;  h₂₃₀ = h₂₅₀;  h₂₃₁ = h₂₅₁;  h₂₃₂ = h₂₅₂;  h₂₃₃ = h₂₅₃;  h₂₃₄ = h₂₅₄;  h₂₃₅ = h₂₅₅;  h₂₃₆ = h₂₅₆;  h₂₃₇ = h₂₅₇;  h₂₃₈ = h₂₅₈;  h₂₃₉ = h₂₅₉;  h₂₄₀ = h₂₆₀;  h₂₄₁ = h₂₆₁;  h₁₁ = h₂₆₂;  h₂₄₇ = h₂₆₈;  h₂₄₈ = h₂₆₉;  h₂₄₉ = h₂₇₀;  h₂₅₀ = h₂₇₁;  h₂₅₁ = h₂₇₂;  h₂₅₂ = h₂₇₃;  h₂₅₃ = h₂₇₄;  h₂₅₄ = h₂₇₅;  h₂₅₅ = h₂₇₆;  h₂₅₆ = h₂₇₇;  h₂₅₇ = h₂₇₈;  h₂₅₈ = h₂₇₉;  h₂₅₉ = h₂₈₀;  h₂₆₀ = h₂₈₁;  h₂₆₁ = h₂₈₂;  h₂₆₂ = h₂₈₃;  h₁₀ = h₂₈₄;  h₂₆₈ = h₂₉₀;  h₂₆₉ = h₂₉₁;  h₂₇₀ = h₂₉₂;  h₂₇₁ = h₂₉₃;  h₂₇₂ = h₂₉₄;  h₂₇₃ = h₂₉₅;  h₂₇₄ = h₂₉₆;  h₂₇₅ = h₂₉₇;  h₂₇₆ = h₂₉₈;  h₂₇₇ = h₂₉₉;  h₂₇₈ = h₃₀₀;  h₂₇₉ = h₃₀₁;  h₂₈₀ = h₃₀₂;  h₂₈₁ = h₃₀₃;  h₂₈₂ = h₃₀₄;  h₂₈₃ = h₃₀₅;  h₂₈₄ = h₃₀₆;  h₉ = h₃₀₇;  h₂₉₀ = h₃₁₃;  h₂₉₁ = h₃₁₄;  h₂₉₂ = h₃₁₅;  h₂₉₃ = h₃₁₆;  h₂₉₄ = h₃₁₇;  h₂₉₅ = h₃₁₈;  h₂₉₆ = h₃₁₉;  h₂₉₇ = h₃₂₀;  h₂₉₈ = h₃₂₁;  h₂₉₉ = h₃₂₂;  h₃₀₀ = h₃₂₃;  h₃₀₁ = h₃₂₄;  h₃₀₂ = h₃₂₅;  h₃₀₃ = h₃₂₆;  h₃₀₄ = h₃₂₇;  h₃₀₅ = h₃₂₈;  h₃₀₆ = h₃₂₉;  h₃₀₇ = h₃₃₀;  h₈ = h₃₃₁;  h₃₁₃ =
+notes []
+======================================================================
+P03f-2 absys-depth-first P03f absys/absys-depth-first/P03/raw-variants/P03f-2/P03f.behaviour.20261129T010519Z.json
+posing incremental complete True None
+-- stage 1 attempts 2 posed fresh safety-rerun
+   comp main states ['budget', 'suspended'] err None budget_exh True alts 57 susp 27713
+   raw: 57 derivations (56 still elaborating when the budget ran out):
+          derivation #81 (hibernating)
+            procedures  conc, rev
+            a = [1;5;7;7;2]
+          derivation #379414 (still elaborating)
+            procedures  conc, rev
+            a = [h₁;h₂;h₃;h₄;h₅;h₆;h₇;h₈;h₉;h₁₀;h₁₁;h₁₂;h₁₃;h₁₄;h₁₅;h₁₆;h₁₇;h₁₈;h₁₉;h₂₀;h₂₁;h₂₂;h₂₃;h₂₄;h₂₅;h₂₆;h₂₇;h₂₈;h₂₉;h₃₀;h₃₁;h₃₂;h₃₃;h₃₄;h₃₅;h₃₆;h₃₇;h₃₈;h₃₉;h₄₀;h₄₁;h₄₂;h₄₃;h₄₄;h₄₅;h₄₆;h₄₇;h₄₈;h₄₉;h₅₀;h₅₁;h₅₂;h₅₃;h₅₄;h₅₅;h₅₆;h₅₇;h₅₈;h₅₉;h₆₀;h₆₁;h₆₂;h₆₃;h₆₄;h₆₅;h₆₆;h₆₇;h₆₈;h₆₉;h₇₀;h₇₁;h₇₂;h₇₃;h₇₄;h₇₅;h₇₆;h₇₇;h₇₈;h₇₉;h₈₀;h₈₁;h₈₂;h₈₃;h₈₄;h₈₅;h₈₆;h₈₇;h₈₈;h₈₉;h₉₀;h₉₁;h₉₂;h₉₃;h₉₄;h₉₅;h₉₆;h₉₇;h₉₈;h₉₉;h₁₀₀;h₁₀₁;h₁₀₂;h₁₀₃;h₁₀₄;h₁₀₅]
+            suspended   h₁₀₅ = h₁₀₆;  h₁₀₆ = h₁₀₇;  h₁₀₄ = h₁₀₈;  h₁₀₇ = h₁₀₉;  h₁₀₈ = h₁₁₀;  h₁₀₃ = h₁₁₁;  h₁₀₉ = h₁₁₂;  h₁₁₀ = h₁₁₃;  h₁₁₁ = h₁₁₄;  h₁₀₂ = h₁₁₅;  h₁₁₂ = h₁₁₆;  h₁₁₃ = h₁₁₇;  h₁₁₄ = h₁₁₈;  h₁₁₅ = h₁₁₉;  h₁₀₁ = h₁₂₀;  h₁₁₆ = h₁₂₁;  h₁₁₇ = h₁₂₂;  h₁₁₈ = h₁₂₃;  h₁₁₉ = h₁₂₄;  h₁₂₀ = h₁₂₅;  h₁₀₀ = h₁₂₆;  h₁₂₁ = h₁₂₇;  h₁₂₂ = h₁₂₈;  h₁₂₃ = h₁₂₉;  h₁₂₄ = h₁₃₀;  h₁₂₅ = h₁₃₁;  h₁₂₆ = h₁₃₂;  h₉₉ = h₁₃₃;  h₁₂₇ = h₁₃₄;  h₁₂₈ = h₁₃₅;  h₁₂₉ = h₁₃₆;  h₁₃₀ = h₁₃₇;  h₁₃₁ = h₁₃₈;  h₁₃₂ = h₁₃₉;  h₁₃₃ = h₁₄₀;  h₉₈ = h₁₄₁;  h₁₃₄ = h₁₄₂;  h₁₃₅ = h₁₄₃;  h₁₃₆ = h₁₄₄;  h₁₃₇ = h₁₄₅;  h₁₃₈ = h₁₄₆;  h₁₃₉ = h₁₄₇;  h₁₄₀ = h₁₄₈;  h₁₄₁ = h₁₄₉;  h₉₇ = h₁₅₀;  h₁₄₂ = h₁₅₁;  h₁₄₃ = h₁₅₂;  h₁₄₄ = h₁₅₃;  h₁₄₅ = h₁₅₄;  h₁₄₆ = h₁₅₅;  h₁₄₇ = h₁₅₆;  h₁₄₈ = h₁₅₇;  h₁₄₉ = h₁₅₈;  h₁₅₀ = h₁₅₉;  h₉₆ = h₁₆₀;  h₁₅₁ = h₁₆₁;  h₁₅₂ = h₁₆₂;  h₁₅₃ = h₁₆₃;  h₁₅₄ = h₁₆₄;  h₁₅₅ = h₁₆₅;  h₁₅₆ = h₁₆₆;  h₁₅₇ = h₁₆₇;  h₁₅₈ = h₁₆₈;  h₁₅₉ = h₁₆₉;  h₁₆₀ = h₁₇₀;  h₉₅ = h₁₇₁;  h₁₆₁ = h₁₇₂;  h₁₆₂ = h₁₇₃;  h₁₆₃ = h₁₇₄;  h₁₆₄ = h₁₇₅;  h₁₆₅ = h₁₇₆;  h₁₆₆ = h₁₇₇;  h₁₆₇ = h₁₇₈;  h₁₆₈ = h₁₇₉;  h₁₆₉ = h₁₈₀;  h₁₇₀ = h₁₈₁;  h₁₇₁ = h₁₈₂;  h₉₄ = h₁₈₃;  h₁₇₂ = h₁₈₄;  h₁₇₃ = h₁₈₅;  h₁₇₄ = h₁₈₆;  h₁₇₅ = h₁₈₇;  h₁₇₆ = h₁₈₈;  h₁₇₇ = h₁₈₉;  h₁₇₈ = h₁₉₀;  h₁₇₉ = h₁₉₁;  h₁₈₀ = h₁₉₂;  h₁₈₁ = h₁₉₃;  h₁₈₂ = h₁₉₄;  h₁₈₃ = h₁₉₅;  h₉₃ = h₁₉₆;  h₁₈₄ = h₁₉₇;  h₁₈₅ = h₁₉₈;  h₁₈₆ = h₁₉₉;  h₁₈₇ = h₂₀₀;  h₁₈₈ = h₂₀₁;  h₁₈₉ = h₂₀₂;  h₁₉₀ = h₂₀₃;  h₁₉₁ = h₂₀₄;  h₁₉₂ = h₂₀₅;  h₁₉₃ = h₂₀₆;  h₁₉₄ = h₂₀₇;  h₁₉₅ = h₂₀₈;  h₁₉₆ = h₂₀₉;  h₉₂ = h₂₁₀;  h₁₉₇ = h₂₁₁;  h₁₉₈ = h₂₁₂;  h₁₉₉ = h₂₁₃;  h₂₀₀ = h₂₁₄;  h₂₀₁ = h₂₁₅;  h₂₀₂ = h₂₁₆;  h₂₀₃ = h₂₁₇;  h₂₀₄ = h₂₁₈;  h₂₀₅ = h₂₁₉;  h₂₀₆ = h₂₂₀;  h₂₀₇ = h₂₂₁;  h₂₀₈ = h₂₂₂;  h₂₀₉ = h₂₂₃;  h₂₁₀ = h₂₂₄;  h₉₁ = h₂₂₅;  h₂₁₁ = h₂₂₆;  h₂₁₂ = h₂₂₇;  h₂₁₃ = h₂₂₈;  h₂₁₄ = h₂₂₉;  h₂₁₅ = h₂₃₀;  h₂₁₆ = h₂₃₁;  h₂₁₇ = h₂₃₂;  h₂₁₈ = h₂₃₃;  h₂₁₉ = h₂₃₄;  h₂₂₀ = h₂₃₅;  h₂₂₁ = h₂₃₆;  h₂₂₂ = h₂₃₇;  h₂₂₃ = h₂₃₈;  h₂₂₄ = h₂₃₉;  h₂₂₅ = h₂₄₀;  h₉₀ = h₂₄₁;  h₂₂₆ = h₂₄₂;  h₂₂₇ = h₂₄₃;  h₂₂₈ = h₂₄₄;  h₂₂₉ = h₂₄₅;  h₂₃₀ = h₂₄₆;  h₂₃₁ = h₂₄₇;  h₂₃₂ = h₂₄₈;  h₂₃₃ = h₂₄₉;  h₂₃₄ = h₂₅₀;  h₂₃₅ = h₂₅₁;  h₂₃₆ = h₂₅₂;  h₂₃₇ = h₂₅₃;  h₂₃₈ = h₂₅₄;  h₂₃₉ = h₂₅₅;  h₂₄₀ = h₂₅₆;  h₂₄₁ = h₂₅₇;  h₈₉ = h₂₅₈;  h₂₄₂ = h₂₅₉;  h₂₄₃ = h₂₆₀;  h₂₄₄ = h₂₆₁;  h₂₄₅ = h₂₆₂;  h₂₄₆ = h₂₆₃;  h₂₄₇ = h₂₆₄;  h₂₄₈ = h₂₆₅;  h₂₄₉ = h₂₆₆;  h₂₅₀ = h₂₆₇;  h₂₅₁ = h₂₆₈;  h₂₅₂ = h₂₆₉;  h₂₅₃ = h₂
+notes []
+======================================================================
+P03f-2 absys-wake-back P03f absys/absys-wake-back/P03/raw-variants/P03f-2/P03f.behaviour.20261129T022902Z.json
+posing incremental complete True None
+-- stage 1 attempts 2 posed fresh safety-rerun
+   comp main states ['budget', 'suspended'] err None budget_exh True alts 900 susp 222398
+   raw: 900 derivations (899 still elaborating when the budget ran out):
+          derivation #609 (hibernating)
+            procedures  conc, rev
+            a = [1;5;7;7;2]
+          derivation #380574 (still elaborating)
+            procedures  conc, rev
+            a = [h₁;h₂;h₃;h₄;h₅;h₆;h₇;h₈;h₉;h₁₀;h₁₁;h₁₂;h₁₃;h₁₄;h₁₅;h₁₆;h₁₇;h₁₈;h₁₉;h₂₀;h₂₁;h₂₂;h₂₃;h₂₄;h₂₅;h₂₆;h₂₇;5;7;7;2]
+            suspended   h₂₇ = 1;  h₂₆ = h₅₂;  h₅₂ = h₅₈;  h₂₅ = h₅₉;  h₅₈ = h₆₅;  h₅₉ = h₆₆;  h₂₄ = h₆₇;  h₆₅ = h₇₃;  h₆₆ = h₇₄;  h₆₇ = h₇₅;  h₂₃ = h₇₆;  h₇₃ = h₈₂;  h₇₄ = h₈₃;  h₇₅ = h₈₄;  h₇₆ = h₈₅;  h₂₂ = h₈₆;  h₈₂ = h₉₂;  h₈₃ = h₉₃;  h₈₄ = h₉₄;  h₈₅ = h₉₅;  h₈₆ = h₉₆;  h₂₁ = h₉₇;  h₉₂ = h₁₀₃;  h₉₃ = h₁₀₄;  h₉₄ = h₁₀₅;  h₉₅ = h₁₀₆;  h₉₆ = h₁₀₇;  h₉₇ = h₁₀₈;  h₂₀ = h₁₀₉;  h₁₀₃ = h₁₁₅;  h₁₀₄ = h₁₁₆;  h₁₀₅ = h₁₁₇;  h₁₀₆ = h₁₁₈;  h₁₀₇ = h₁₁₉;  h₁₀₈ = h₁₂₀;  h₁₀₉ = h₁₂₁;  h₁₉ = h₁₂₂;  h₁₁₅ = h₁₂₈;  h₁₁₆ = h₁₂₉;  h₁₁₇ = h₁₃₀;  h₁₁₈ = h₁₃₁;  h₁₁₉ = h₁₃₂;  h₁₂₀ = h₁₃₃;  h₁₂₁ = h₁₃₄;  h₁₂₂ = h₁₃₅;  h₁₈ = h₁₃₆;  h₁₂₈ = h₁₄₂;  h₁₂₉ = h₁₄₃;  h₁₃₀ = h₁₄₄;  h₁₃₁ = h₁₄₅;  h₁₃₂ = h₁₄₆;  h₁₃₃ = h₁₄₇;  h₁₃₄ = h₁₄₈;  h₁₃₅ = h₁₄₉;  h₁₃₆ = h₁₅₀;  h₁₇ = h₁₅₁;  h₁₄₂ = h₁₅₇;  h₁₄₃ = h₁₅₈;  h₁₄₄ = h₁₅₉;  h₁₄₅ = h₁₆₀;  h₁₄₆ = h₁₆₁;  h₁₄₇ = h₁₆₂;  h₁₄₈ = h₁₆₃;  h₁₄₉ = h₁₆₄;  h₁₅₀ = h₁₆₅;  h₁₅₁ = h₁₆₆;  h₁₆ = h₁₆₇;  h₁₅₇ = h₁₇₃;  h₁₅₈ = h₁₇₄;  h₁₅₉ = h₁₇₅;  h₁₆₀ = h₁₇₆;  h₁₆₁ = h₁₇₇;  h₁₆₂ = h₁₇₈;  h₁₆₃ = h₁₇₉;  h₁₆₄ = h₁₈₀;  h₁₆₅ = h₁₈₁;  h₁₆₆ = h₁₈₂;  h₁₆₇ = h₁₈₃;  h₁₅ = h₁₈₄;  h₁₇₃ = h₁₉₀;  h₁₇₄ = h₁₉₁;  h₁₇₅ = h₁₉₂;  h₁₇₆ = h₁₉₃;  h₁₇₇ = h₁₉₄;  h₁₇₈ = h₁₉₅;  h₁₇₉ = h₁₉₆;  h₁₈₀ = h₁₉₇;  h₁₈₁ = h₁₉₈;  h₁₈₂ = h₁₉₉;  h₁₈₃ = h₂₀₀;  h₁₈₄ = h₂₀₁;  h₁₄ = h₂₀₂;  h₁₉₀ = h₂₀₈;  h₁₉₁ = h₂₀₉;  h₁₉₂ = h₂₁₀;  h₁₉₃ = h₂₁₁;  h₁₉₄ = h₂₁₂;  h₁₉₅ = h₂₁₃;  h₁₉₆ = h₂₁₄;  h₁₉₇ = h₂₁₅;  h₁₉₈ = h₂₁₆;  h₁₉₉ = h₂₁₇;  h₂₀₀ = h₂₁₈;  h₂₀₁ = h₂₁₉;  h₂₀₂ = h₂₂₀;  h₁₃ = h₂₂₁;  h₂₀₈ = h₂₂₇;  h₂₀₉ = h₂₂₈;  h₂₁₀ = h₂₂₉;  h₂₁₁ = h₂₃₀;  h₂₁₂ = h₂₃₁;  h₂₁₃ = h₂₃₂;  h₂₁₄ = h₂₃₃;  h₂₁₅ = h₂₃₄;  h₂₁₆ = h₂₃₅;  h₂₁₇ = h₂₃₆;  h₂₁₈ = h₂₃₇;  h₂₁₉ = h₂₃₈;  h₂₂₀ = h₂₃₉;  h₂₂₁ = h₂₄₀;  h₁₂ = h₂₄₁;  h₂₂₇ = h₂₄₇;  h₂₂₈ = h₂₄₈;  h₂₂₉ = h₂₄₉;  h₂₃₀ = h₂₅₀;  h₂₃₁ = h₂₅₁;  h₂₃₂ = h₂₅₂;  h₂₃₃ = h₂₅₃;  h₂₃₄ = h₂₅₄;  h₂₃₅ = h₂₅₅;  h₂₃₆ = h₂₅₆;  h₂₃₇ = h₂₅₇;  h₂₃₈ = h₂₅₈;  h₂₃₉ = h₂₅₉;  h₂₄₀ = h₂₆₀;  h₂₄₁ = h₂₆₁;  h₁₁ = h₂₆₂;  h₂₄₇ = h₂₆₈;  h₂₄₈ = h₂₆₉;  h₂₄₉ = h₂₇₀;  h₂₅₀ = h₂₇₁;  h₂₅₁ = h₂₇₂;  h₂₅₂ = h₂₇₃;  h₂₅₃ = h₂₇₄;  h₂₅₄ = h₂₇₅;  h₂₅₅ = h₂₇₆;  h₂₅₆ = h₂₇₇;  h₂₅₇ = h₂₇₈;  h₂₅₈ = h₂₇₉;  h₂₅₉ = h₂₈₀;  h₂₆₀ = h₂₈₁;  h₂₆₁ = h₂₈₂;  h₂₆₂ = h₂₈₃;  h₁₀ = h₂₈₄;  h₂₆₈ = h₂₉₀;  h₂₆₉ = h₂₉₁;  h₂₇₀ = h₂₉₂;  h₂₇₁ = h₂₉₃;  h₂₇₂ = h₂₉₄;  h₂₇₃ = h₂₉₅;  h₂₇₄ = h₂₉₆;  h₂₇₅ = h₂₉₇;  h₂₇₆ = h₂₉₈;  h₂₇₇ = h₂₉₉;  h₂₇₈ = h₃₀₀;  h₂₇₉ = h₃₀₁;  h₂₈₀ = h₃₀₂;  h₂₈₁ = h₃₀₃;  h₂₈₂ = h₃₀₄;  h₂₈₃ = h₃₀₅;  h₂₈₄ = h₃₀₆;  h₉ = h₃₀₇;  h₂₉₀ = h₃₁₃;  h₂₉₁ = h₃₁₄;  h₂₉₂ = h₃₁₅;  h₂₉₃ = h₃₁₆;  h₂₉₄ = h₃₁₇;  h₂₉₅ = h₃₁₈;  h₂₉₆ = h₃₁₉;  h₂₉₇ = h₃₂₀;  h₂₉₈ = h₃₂₁;  h₂₉₉ = h₃₂₂;  h₃₀₀ = h₃₂₃;  h₃₀₁ = h₃₂₄;  h₃₀₂ = h₃₂₅;  h₃₀₃ = h₃₂₆;  h₃₀₄ = h₃₂₇;  h₃₀₅ = h₃₂₈;  h₃₀₆ = h₃₂₉;  h₃₀₇ = h₃₃₀;  h₈ = h
+notes []

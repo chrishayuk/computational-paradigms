@@ -1,0 +1,468 @@
+== P10a-1 core P10a python/core/P10/raw-variants/P10a-1/P10a.behaviour.20261129T034440Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = -4']
+    observe: "main.bindings = {'b': -4}\n"
+    stdout: 'b = -4\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 8']
+    observe: "main.bindings = {'b': 8}\n"
+    stdout: 'b = 8\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 0']
+    observe: "main.bindings = {'b': 0}\n"
+    stdout: 'b = 0\n'
+== P10a-1 stdlib-concurrency P10a python/stdlib-concurrency/P10/raw-variants/P10a-1/P10a.behaviour.20261129T034823Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = -4']
+    observe: "main.bindings = {'b': -4}\n"
+    stdout: 'b = -4\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 8']
+    observe: "main.bindings = {'b': 8}\n"
+    stdout: 'b = 8\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 0']
+    observe: "main.bindings = {'b': 0}\n"
+    stdout: 'b = 0\n'
+== P10a-1 extended P10a python/extended/P10/raw-variants/P10a-1/P10a.behaviour.20261129T034659Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = -4']
+    observe: "main.bindings = {'b': -4}\n"
+    stdout: 'b = -4\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 8']
+    observe: "main.bindings = {'b': 8}\n"
+    stdout: 'b = 8\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 0']
+    observe: "main.bindings = {'b': 0}\n"
+    stdout: 'b = 0\n'
+== P10a-2 core P10a python/core/P10/raw-variants/P10a-2/P10a.behaviour.20261129T034441Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 3']
+    observe: "main.bindings = {'b': 3}\n"
+    stdout: 'b = 3\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = -6']
+    observe: "main.bindings = {'b': -6}\n"
+    stdout: 'b = -6\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 25']
+    observe: "main.bindings = {'b': 25}\n"
+    stdout: 'b = 25\n'
+== P10a-2 stdlib-concurrency P10a python/stdlib-concurrency/P10/raw-variants/P10a-2/P10a.behaviour.20261129T034824Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 3']
+    observe: "main.bindings = {'b': 3}\n"
+    stdout: 'b = 3\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = -6']
+    observe: "main.bindings = {'b': -6}\n"
+    stdout: 'b = -6\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 25']
+    observe: "main.bindings = {'b': 25}\n"
+    stdout: 'b = 25\n'
+== P10a-2 extended P10a python/extended/P10/raw-variants/P10a-2/P10a.behaviour.20261129T034700Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 3']
+    observe: "main.bindings = {'b': 3}\n"
+    stdout: 'b = 3\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = -6']
+    observe: "main.bindings = {'b': -6}\n"
+    stdout: 'b = -6\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 25']
+    observe: "main.bindings = {'b': 25}\n"
+    stdout: 'b = 25\n'
+== P10b-1 core P10b python/core/P10/raw-variants/P10b-1/P10b.behaviour.20261129T034442Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations, taken up again after every stage': 1}
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {}\nmain.suspended[standing relations, taken up again after every stage] = [(3, 'b', 'd')]\n"
+    stdout: ''
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations, taken up again after every stage': 1}
+      answers q:no-enumeration:['b = -4, d = -12']
+    observe: "main.bindings = {'b': -4, 'd': -12}\nmain.suspended[standing relations, taken up again after every stage] = [(3, 'b', 'd')]\n"
+    stdout: 'b = -4, d = -12\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations, taken up again after every stage': 1}
+      answers q:no-enumeration:['b = 8, d = 24']
+    observe: "main.bindings = {'b': 8, 'd': 24}\nmain.suspended[standing relations, taken up again after every stage] = [(3, 'b', 'd')]\n"
+    stdout: 'b = 8, d = 24\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations, taken up again after every stage': 1}
+      answers q:no-enumeration:['b = 0, d = 0']
+    observe: "main.bindings = {'b': 0, 'd': 0}\nmain.suspended[standing relations, taken up again after every stage] = [(3, 'b', 'd')]\n"
+    stdout: 'b = 0, d = 0\n'
+== P10b-1 stdlib-concurrency P10b python/stdlib-concurrency/P10/raw-variants/P10b-1/P10b.behaviour.20261129T034825Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations waiting in their threads for a change': 1}
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {}\nmain.suspended[standing relations waiting in their threads for a change] = [(3, 'b', 'd')]\n"
+    stdout: ''
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations waiting in their threads for a change': 1}
+      answers q:no-enumeration:['b = -4, d = -12']
+    observe: "main.bindings = {'b': -4, 'd': -12}\nmain.suspended[standing relations waiting in their threads for a change] = [(3, 'b', 'd')]\n"
+    stdout: 'b = -4, d = -12\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations waiting in their threads for a change': 1}
+      answers q:no-enumeration:['b = 8, d = 24']
+    observe: "main.bindings = {'b': 8, 'd': 24}\nmain.suspended[standing relations waiting in their threads for a change] = [(3, 'b', 'd')]\n"
+    stdout: 'b = 8, d = 24\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations waiting in their threads for a change': 1}
+      answers q:no-enumeration:['b = 0, d = 0']
+    observe: "main.bindings = {'b': 0, 'd': 0}\nmain.suspended[standing relations waiting in their threads for a change] = [(3, 'b', 'd')]\n"
+    stdout: 'b = 0, d = 0\n'
+== P10b-1 extended P10b python/extended/P10/raw-variants/P10b-1/P10b.behaviour.20261129T034701Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations, taken up again after every stage': 1}
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {}\nmain.suspended[standing relations, taken up again after every stage] = [(3, 'b', 'd')]\n"
+    stdout: ''
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations, taken up again after every stage': 1}
+      answers q:no-enumeration:['b = -4, d = -12']
+    observe: "main.bindings = {'b': -4, 'd': -12}\nmain.suspended[standing relations, taken up again after every stage] = [(3, 'b', 'd')]\n"
+    stdout: 'b = -4, d = -12\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations, taken up again after every stage': 1}
+      answers q:no-enumeration:['b = 8, d = 24']
+    observe: "main.bindings = {'b': 8, 'd': 24}\nmain.suspended[standing relations, taken up again after every stage] = [(3, 'b', 'd')]\n"
+    stdout: 'b = 8, d = 24\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations, taken up again after every stage': 1}
+      answers q:no-enumeration:['b = 0, d = 0']
+    observe: "main.bindings = {'b': 0, 'd': 0}\nmain.suspended[standing relations, taken up again after every stage] = [(3, 'b', 'd')]\n"
+    stdout: 'b = 0, d = 0\n'
+== P10b-2 core P10b python/core/P10/raw-variants/P10b-2/P10b.behaviour.20261129T034444Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations, taken up again after every stage': 1}
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {}\nmain.suspended[standing relations, taken up again after every stage] = [(-1, 'b', 'd')]\n"
+    stdout: ''
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations, taken up again after every stage': 1}
+      answers q:no-enumeration:['b = 3, d = -3']
+    observe: "main.bindings = {'b': 3, 'd': -3}\nmain.suspended[standing relations, taken up again after every stage] = [(-1, 'b', 'd')]\n"
+    stdout: 'b = 3, d = -3\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations, taken up again after every stage': 1}
+      answers q:no-enumeration:['b = -6, d = 6']
+    observe: "main.bindings = {'b': -6, 'd': 6}\nmain.suspended[standing relations, taken up again after every stage] = [(-1, 'b', 'd')]\n"
+    stdout: 'b = -6, d = 6\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations, taken up again after every stage': 1}
+      answers q:no-enumeration:['b = 25, d = -25']
+    observe: "main.bindings = {'b': 25, 'd': -25}\nmain.suspended[standing relations, taken up again after every stage] = [(-1, 'b', 'd')]\n"
+    stdout: 'b = 25, d = -25\n'
+== P10b-2 stdlib-concurrency P10b python/stdlib-concurrency/P10/raw-variants/P10b-2/P10b.behaviour.20261129T034826Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations waiting in their threads for a change': 1}
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {}\nmain.suspended[standing relations waiting in their threads for a change] = [(-1, 'b', 'd')]\n"
+    stdout: ''
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations waiting in their threads for a change': 1}
+      answers q:no-enumeration:['b = 3, d = -3']
+    observe: "main.bindings = {'b': 3, 'd': -3}\nmain.suspended[standing relations waiting in their threads for a change] = [(-1, 'b', 'd')]\n"
+    stdout: 'b = 3, d = -3\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations waiting in their threads for a change': 1}
+      answers q:no-enumeration:['b = -6, d = 6']
+    observe: "main.bindings = {'b': -6, 'd': 6}\nmain.suspended[standing relations waiting in their threads for a change] = [(-1, 'b', 'd')]\n"
+    stdout: 'b = -6, d = 6\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations waiting in their threads for a change': 1}
+      answers q:no-enumeration:['b = 25, d = -25']
+    observe: "main.bindings = {'b': 25, 'd': -25}\nmain.suspended[standing relations waiting in their threads for a change] = [(-1, 'b', 'd')]\n"
+    stdout: 'b = 25, d = -25\n'
+== P10b-2 extended P10b python/extended/P10/raw-variants/P10b-2/P10b.behaviour.20261129T034702Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations, taken up again after every stage': 1}
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {}\nmain.suspended[standing relations, taken up again after every stage] = [(-1, 'b', 'd')]\n"
+    stdout: ''
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations, taken up again after every stage': 1}
+      answers q:no-enumeration:['b = 3, d = -3']
+    observe: "main.bindings = {'b': 3, 'd': -3}\nmain.suspended[standing relations, taken up again after every stage] = [(-1, 'b', 'd')]\n"
+    stdout: 'b = 3, d = -3\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations, taken up again after every stage': 1}
+      answers q:no-enumeration:['b = -6, d = 6']
+    observe: "main.bindings = {'b': -6, 'd': 6}\nmain.suspended[standing relations, taken up again after every stage] = [(-1, 'b', 'd')]\n"
+    stdout: 'b = -6, d = 6\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=1 {'standing relations, taken up again after every stage': 1}
+      answers q:no-enumeration:['b = 25, d = -25']
+    observe: "main.bindings = {'b': 25, 'd': -25}\nmain.suspended[standing relations, taken up again after every stage] = [(-1, 'b', 'd')]\n"
+    stdout: 'b = 25, d = -25\n'
+== P10c-1 core P10c python/core/P10/raw-variants/P10c-1/P10c.behaviour.20261129T034445Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 6']
+    observe: "main.bindings = {'b': 6}\n"
+    stdout: 'b = 6\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 6, d = 18']
+    observe: "main.bindings = {'b': 6, 'd': 18}\n"
+    stdout: 'b = 6, d = 18\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 7, d = 18']
+    observe: "main.bindings = {'b': 7, 'd': 18}\n"
+    stdout: 'b = 7, d = 18\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = -2, d = 18']
+    observe: "main.bindings = {'b': -2, 'd': 18}\n"
+    stdout: 'b = -2, d = 18\n'
+== P10c-1 stdlib-concurrency P10c python/stdlib-concurrency/P10/raw-variants/P10c-1/P10c.behaviour.20261129T034828Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 6']
+    observe: "main.bindings = {'b': 6}\n"
+    stdout: 'b = 6\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 6, d = 18']
+    observe: "main.bindings = {'b': 6, 'd': 18}\n"
+    stdout: 'b = 6, d = 18\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 7, d = 18']
+    observe: "main.bindings = {'b': 7, 'd': 18}\n"
+    stdout: 'b = 7, d = 18\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = -2, d = 18']
+    observe: "main.bindings = {'b': -2, 'd': 18}\n"
+    stdout: 'b = -2, d = 18\n'
+== P10c-1 extended P10c python/extended/P10/raw-variants/P10c-1/P10c.behaviour.20261129T034704Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 6']
+    observe: "main.bindings = {'b': 6}\n"
+    stdout: 'b = 6\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 6, d = 18']
+    observe: "main.bindings = {'b': 6, 'd': 18}\n"
+    stdout: 'b = 6, d = 18\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 7, d = 18']
+    observe: "main.bindings = {'b': 7, 'd': 18}\n"
+    stdout: 'b = 7, d = 18\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = -2, d = 18']
+    observe: "main.bindings = {'b': -2, 'd': 18}\n"
+    stdout: 'b = -2, d = 18\n'
+== P10c-2 core P10c python/core/P10/raw-variants/P10c-2/P10c.behaviour.20261129T034446Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = -5']
+    observe: "main.bindings = {'b': -5}\n"
+    stdout: 'b = -5\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = -5, d = -10']
+    observe: "main.bindings = {'b': -5, 'd': -10}\n"
+    stdout: 'b = -5, d = -10\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 15, d = -10']
+    observe: "main.bindings = {'b': 15, 'd': -10}\n"
+    stdout: 'b = 15, d = -10\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 4, d = -10']
+    observe: "main.bindings = {'b': 4, 'd': -10}\n"
+    stdout: 'b = 4, d = -10\n'
+== P10c-2 stdlib-concurrency P10c python/stdlib-concurrency/P10/raw-variants/P10c-2/P10c.behaviour.20261129T034829Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = -5']
+    observe: "main.bindings = {'b': -5}\n"
+    stdout: 'b = -5\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = -5, d = -10']
+    observe: "main.bindings = {'b': -5, 'd': -10}\n"
+    stdout: 'b = -5, d = -10\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 15, d = -10']
+    observe: "main.bindings = {'b': 15, 'd': -10}\n"
+    stdout: 'b = 15, d = -10\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 4, d = -10']
+    observe: "main.bindings = {'b': 4, 'd': -10}\n"
+    stdout: 'b = 4, d = -10\n'
+== P10c-2 extended P10c python/extended/P10/raw-variants/P10c-2/P10c.behaviour.20261129T034705Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = -5']
+    observe: "main.bindings = {'b': -5}\n"
+    stdout: 'b = -5\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = -5, d = -10']
+    observe: "main.bindings = {'b': -5, 'd': -10}\n"
+    stdout: 'b = -5, d = -10\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 15, d = -10']
+    observe: "main.bindings = {'b': 15, 'd': -10}\n"
+    stdout: 'b = 15, d = -10\n'
+  STAGE 4 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['b = 4, d = -10']
+    observe: "main.bindings = {'b': 4, 'd': -10}\n"
+    stdout: 'b = 4, d = -10\n'
+== P10d-1 core P10d python/core/P10/raw-variants/P10d-1/P10d.behaviour.20261129T034447Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'comparisons waiting for x to have values': 0}
+      answers q:no-enumeration:['x = 1', 'x = 2', 'x = 3']
+    observe: "main.suspended[comparisons waiting for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.held[information given and not withdrawn] = [(1, 'pick', None)]\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n"
+    stdout: 'x = 1\nx = 2\nx = 3\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'comparisons waiting for x to have values': 0}
+      answers q:no-enumeration:[]
+    observe: "main.suspended[comparisons waiting for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.held[information given and not withdrawn] = [(1, 'pick', None), (2, '>', 5)]\nmain.problem_alternatives[values of x still held] = []\n"
+    stdout: 'no solution: no value of x satisfies the information so far\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'comparisons waiting for x to have values': 0}
+      answers q:no-enumeration:['x = 1', 'x = 2', 'x = 3']
+    observe: "main.suspended[comparisons waiting for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.held[information given and not withdrawn] = [(1, 'pick', None)]\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n"
+    stdout: 'x = 1\nx = 2\nx = 3\n'
+== P10d-1 stdlib-concurrency P10d python/stdlib-concurrency/P10/raw-variants/P10d-1/P10d.behaviour.20261129T034830Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'comparisons waiting in their threads for x to have values': 0}
+      answers q:no-enumeration:['x = 1', 'x = 2', 'x = 3']
+    observe: "main.suspended[comparisons waiting in their threads for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.held[information given and not withdrawn] = [(1, 'pick', None)]\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n"
+    stdout: 'x = 1\nx = 2\nx = 3\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'comparisons waiting in their threads for x to have values': 0}
+      answers q:no-enumeration:[]
+    observe: "main.suspended[comparisons waiting in their threads for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.held[information given and not withdrawn] = [(1, 'pick', None), (2, '>', 5)]\nmain.problem_alternatives[values of x still held] = []\n"
+    stdout: 'no solution: no value of x satisfies the information so far\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'comparisons waiting in their threads for x to have values': 0}
+      answers q:no-enumeration:['x = 1', 'x = 2', 'x = 3']
+    observe: "main.suspended[comparisons waiting in their threads for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.held[information given and not withdrawn] = [(1, 'pick', None)]\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n"
+    stdout: 'x = 1\nx = 2\nx = 3\n'
+== P10d-1 extended P10d python/extended/P10/raw-variants/P10d-1/P10d.behaviour.20261129T034706Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'comparisons waiting for x to have a domain': 0}
+      answers q:no-enumeration:['x = 1', 'x = 2', 'x = 3']
+    observe: "main.suspended[comparisons waiting for x to have a domain] = []\nmain.held[domains] = {'x': {1, 2, 3}}\nmain.held[constraints posted] = [pick('x',)]\nmain.held[constraints that emptied a domain] = []\nmain.held[information given and not withdrawn] = [(1, 'pick', None)]\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n"
+    stdout: 'x = 1\nx = 2\nx = 3\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'comparisons waiting for x to have a domain': 0}
+      answers q:no-enumeration:[]
+    observe: "main.suspended[comparisons waiting for x to have a domain] = []\nmain.held[domains] = {'x': set()}\nmain.held[constraints posted] = [pick('x',), x > 5('x',)]\nmain.held[constraints that emptied a domain] = ['x > 5']\nmain.held[information given and not withdrawn] = [(1, 'pick', None), (2, '>', 5)]\nmain.problem_alternatives[values of x still held] = []\n"
+    stdout: "no solution: the domain of x is empty; constraints that emptied it: ['x > 5']\n"
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'comparisons waiting for x to have a domain': 0}
+      answers q:no-enumeration:['x = 1', 'x = 2', 'x = 3']
+    observe: "main.suspended[comparisons waiting for x to have a domain] = []\nmain.held[domains] = {'x': {1, 2, 3}}\nmain.held[constraints posted] = [pick('x',)]\nmain.held[constraints that emptied a domain] = []\nmain.held[information given and not withdrawn] = [(1, 'pick', None)]\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n"
+    stdout: 'x = 1\nx = 2\nx = 3\n'
+== P10d-2 core P10d python/core/P10/raw-variants/P10d-2/P10d.behaviour.20261129T034448Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'comparisons waiting for x to have values': 0}
+      answers q:no-enumeration:['x = 1', 'x = 2', 'x = 3']
+    observe: "main.suspended[comparisons waiting for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.held[information given and not withdrawn] = [(1, 'pick', None)]\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n"
+    stdout: 'x = 1\nx = 2\nx = 3\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'comparisons waiting for x to have values': 0}
+      answers q:no-enumeration:['x = 3']
+    observe: "main.suspended[comparisons waiting for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.held[information given and not withdrawn] = [(1, 'pick', None), (2, '>', 2)]\nmain.problem_alternatives[values of x still held] = [3]\n"
+    stdout: 'x = 3\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'comparisons waiting for x to have values': 0}
+      answers q:no-enumeration:['x = 1', 'x = 2', 'x = 3']
+    observe: "main.suspended[comparisons waiting for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.held[information given and not withdrawn] = [(1, 'pick', None)]\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n"
+    stdout: 'x = 1\nx = 2\nx = 3\n'
+== P10d-2 stdlib-concurrency P10d python/stdlib-concurrency/P10/raw-variants/P10d-2/P10d.behaviour.20261129T034831Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'comparisons waiting in their threads for x to have values': 0}
+      answers q:no-enumeration:['x = 1', 'x = 2', 'x = 3']
+    observe: "main.suspended[comparisons waiting in their threads for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.held[information given and not withdrawn] = [(1, 'pick', None)]\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n"
+    stdout: 'x = 1\nx = 2\nx = 3\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'comparisons waiting in their threads for x to have values': 0}
+      answers q:no-enumeration:['x = 3']
+    observe: "main.suspended[comparisons waiting in their threads for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.held[information given and not withdrawn] = [(1, 'pick', None), (2, '>', 2)]\nmain.problem_alternatives[values of x still held] = [3]\n"
+    stdout: 'x = 3\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'comparisons waiting in their threads for x to have values': 0}
+      answers q:no-enumeration:['x = 1', 'x = 2', 'x = 3']
+    observe: "main.suspended[comparisons waiting in their threads for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.held[information given and not withdrawn] = [(1, 'pick', None)]\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n"
+    stdout: 'x = 1\nx = 2\nx = 3\n'
+== P10d-2 extended P10d python/extended/P10/raw-variants/P10d-2/P10d.behaviour.20261129T034707Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'comparisons waiting for x to have a domain': 0}
+      answers q:no-enumeration:['x = 1', 'x = 2', 'x = 3']
+    observe: "main.suspended[comparisons waiting for x to have a domain] = []\nmain.held[domains] = {'x': {1, 2, 3}}\nmain.held[constraints posted] = [pick('x',)]\nmain.held[constraints that emptied a domain] = []\nmain.held[information given and not withdrawn] = [(1, 'pick', None)]\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n"
+    stdout: 'x = 1\nx = 2\nx = 3\n'
+  STAGE 2 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'comparisons waiting for x to have a domain': 0}
+      answers q:no-enumeration:['x = 3']
+    observe: "main.suspended[comparisons waiting for x to have a domain] = []\nmain.held[domains] = {'x': {3}}\nmain.held[constraints posted] = [pick('x',), x > 2('x',)]\nmain.held[constraints that emptied a domain] = []\nmain.held[information given and not withdrawn] = [(1, 'pick', None), (2, '>', 2)]\nmain.problem_alternatives[values of x still held] = [3]\n"
+    stdout: 'x = 3\n'
+  STAGE 3 attempts=1 posed=incremental/configuration safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'comparisons waiting for x to have a domain': 0}
+      answers q:no-enumeration:['x = 1', 'x = 2', 'x = 3']
+    observe: "main.suspended[comparisons waiting for x to have a domain] = []\nmain.held[domains] = {'x': {1, 2, 3}}\nmain.held[constraints posted] = [pick('x',)]\nmain.held[constraints that emptied a domain] = []\nmain.held[information given and not withdrawn] = [(1, 'pick', None)]\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n"
+    stdout: 'x = 1\nx = 2\nx = 3\n'

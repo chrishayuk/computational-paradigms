@@ -1,0 +1,364 @@
+P01a-1	P01a	P01a	1	X = Y.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P01a-1	P01a	P01a	2	X = Y, Y = Z.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P01a-1	P01a	P01a	3	X = Y, Y = Z, Z = -13.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P01a-2	P01a	P01a	1	X = Y.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P01a-2	P01a	P01a	2	X = Y, Y = Z.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P01a-2	P01a	P01a	3	X = Y, Y = Z, Z = 41.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P01b-1	P01b	P01b	1	T = [5|S].	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P01b-1	P01b	P01b	2	S = [7, 8], T = [5, 7, 8].	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P01b-2	P01b	P01b	1	T = [4, -1, 9|S].	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P01b-2	P01b	P01b	2	S = [], T = [4, -1, 9].	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P01c-1	P01c	P01c	1	X = [3, 4|X].	exhausted	finished	 	 plain,coroutines,constraints,session
+P01c-1	P01c	P01c-occurs-check	1		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P01c-1	P01c	P01c	1		error	error	@(error(type_error(acyclic_term,ret(S_)),context(system:'$tbl_reset'/6,_)),[S_=[3,4|S_]]) 	 tabling
+P01c-2	P01c	P01c	1	X = [-2|X].	exhausted	finished	 	 plain,coroutines,constraints,session
+P01c-2	P01c	P01c-occurs-check	1		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P01c-2	P01c	P01c	1		error	error	@(error(type_error(acyclic_term,ret(S_)),context(system:'$tbl_reset'/6,_)),[S_=[-2|S_]]) 	 tabling
+P02-V1	P02a	P02a	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V1	P02a	P02a	2		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V1	P02a	P02a	3		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V1	P02a	P02a	1	when((nonvar(U);nonvar(V);nonvar(U), nonvar(V)), sum_known(U, V, 12)).	exhausted	suspended	 	 coroutines
+P02-V1	P02a	P02a	2	when((nonvar(U);nonvar(V);nonvar(U), nonvar(V)), sum_known(U, V, 12)), when((nonvar(W), nonvar(V);nonvar(U), nonvar(V);nonvar(W), nonvar(U)), product_known(W, U, V)).	exhausted	suspended	 	 coroutines
+P02-V1	P02a	P02a	3	U = -3, V = 15, W = -5.	exhausted	finished	 	 coroutines,constraints,session
+P02-V1	P02a	P02a	1	U+V#=12.	exhausted	suspended	 	 constraints,session
+P02-V1	P02a	P02a	2	U+V#=12, W*U#=V.	exhausted	suspended	 	 constraints,session
+P02-V1	P02b.R1R2R3	P02b.R1R2R3	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V1	P02b.R1R2R3	P02b.R1R2R3	2		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V1	P02b.R1R2R3	P02b.R1R2R3	3		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V1	P02b.R1R3R2	P02b.R1R3R2	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V1	P02b.R1R3R2	P02b.R1R3R2	2		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V1	P02b.R1R3R2	P02b.R1R3R2	3		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V1	P02b.R2R1R3	P02b.R2R1R3	1		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V1	P02b.R2R1R3	P02b.R2R1R3	2		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V1	P02b.R2R1R3	P02b.R2R1R3	3		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V1	P02b.R2R3R1	P02b.R2R3R1	1		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V1	P02b.R2R3R1	P02b.R2R3R1	2		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V1	P02b.R2R3R1	P02b.R2R3R1	3		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V1	P02b.R3R1R2	P02b.R3R1R2	1	U = -3.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P02-V1	P02b.R3R1R2	P02b.R3R1R2	2	U = -3, V = 15.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P02-V1	P02b.R3R1R2	P02b.R3R1R2	3	U = -3, V = 15, W = -5.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P02-V1	P02b.R3R2R1	P02b.R3R2R1	1	U = -3.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P02-V1	P02b.R3R2R1	P02b.R3R2R1	2		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V1	P02b.R3R2R1	P02b.R3R2R1	3		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V1	P02b.R1R2R3	P02b.R1R2R3	1	when((nonvar(U);nonvar(V);nonvar(U), nonvar(V)), sum_known(U, V, 12)).	exhausted	suspended	 	 coroutines
+P02-V1	P02b.R1R2R3	P02b.R1R2R3	2	when((nonvar(U);nonvar(V);nonvar(U), nonvar(V)), sum_known(U, V, 12)), when((nonvar(W), nonvar(V);nonvar(U), nonvar(V);nonvar(W), nonvar(U)), product_known(W, U, V)).	exhausted	suspended	 	 coroutines
+P02-V1	P02b.R1R2R3	P02b.R1R2R3	3	U = -3, V = 15, W = -5.	exhausted	finished	 	 coroutines,constraints,session
+P02-V1	P02b.R1R3R2	P02b.R1R3R2	1	when((nonvar(U);nonvar(V);nonvar(U), nonvar(V)), sum_known(U, V, 12)).	exhausted	suspended	 	 coroutines
+P02-V1	P02b.R1R3R2	P02b.R1R3R2	2	U = -3, V = 15.	exhausted	finished	 	 coroutines,constraints,session
+P02-V1	P02b.R1R3R2	P02b.R1R3R2	3	U = -3, V = 15, W = -5.	exhausted	finished	 	 coroutines,constraints,session
+P02-V1	P02b.R2R1R3	P02b.R2R1R3	1	when((nonvar(W), nonvar(V);nonvar(U), nonvar(V);nonvar(W), nonvar(U)), product_known(W, U, V)).	exhausted	suspended	 	 coroutines
+P02-V1	P02b.R2R1R3	P02b.R2R1R3	2	when((nonvar(W), nonvar(V);nonvar(U), nonvar(V);nonvar(W), nonvar(U)), product_known(W, U, V)), when((nonvar(U);nonvar(V);nonvar(U), nonvar(V)), sum_known(U, V, 12)).	exhausted	suspended	 	 coroutines
+P02-V1	P02b.R2R1R3	P02b.R2R1R3	3	U = -3, V = 15, W = -5.	exhausted	finished	 	 coroutines,constraints,session
+P02-V1	P02b.R2R3R1	P02b.R2R3R1	1	when((nonvar(W), nonvar(V);nonvar(U), nonvar(V);nonvar(W), nonvar(U)), product_known(W, U, V)).	exhausted	suspended	 	 coroutines
+P02-V1	P02b.R2R3R1	P02b.R2R3R1	2	U = -3, when((nonvar(W), nonvar(V);nonvar(-3), nonvar(V);nonvar(W), nonvar(-3)), product_known(W, -3, V)).	exhausted	suspended	 	 coroutines
+P02-V1	P02b.R2R3R1	P02b.R2R3R1	3	U = -3, V = 15, W = -5.	exhausted	finished	 	 coroutines,constraints,session
+P02-V1	P02b.R3R2R1	P02b.R3R2R1	2	U = -3, when((nonvar(W), nonvar(V);nonvar(V);nonvar(W)), product_known(W, -3, V)).	exhausted	suspended	 	 coroutines
+P02-V1	P02b.R3R2R1	P02b.R3R2R1	3	U = -3, V = 15, W = -5.	exhausted	finished	 	 coroutines,constraints,session
+P02-V1	P02b.R1R2R3	P02b.R1R2R3	1	U+V#=12.	exhausted	suspended	 	 constraints,session
+P02-V1	P02b.R1R2R3	P02b.R1R2R3	2	U+V#=12, W*U#=V.	exhausted	suspended	 	 constraints,session
+P02-V1	P02b.R1R3R2	P02b.R1R3R2	1	U+V#=12.	exhausted	suspended	 	 constraints,session
+P02-V1	P02b.R2R1R3	P02b.R2R1R3	1	W*U#=V.	exhausted	suspended	 	 constraints,session
+P02-V1	P02b.R2R1R3	P02b.R2R1R3	2	W*U#=V, U+V#=12.	exhausted	suspended	 	 constraints,session
+P02-V1	P02b.R2R3R1	P02b.R2R3R1	1	W*U#=V.	exhausted	suspended	 	 constraints,session
+P02-V1	P02b.R2R3R1	P02b.R2R3R1	2	U = -3, W* -3#=V.	exhausted	suspended	 	 constraints,session
+P02-V1	P02b.R3R2R1	P02b.R3R2R1	2	U = -3, W* -3#=V.	exhausted	suspended	 	 constraints,session
+P02-V1	P02c	P02c	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V1	P02c	P02c	1	U = -3, V = 15, W = -5.	exhausted	finished	 	 coroutines,constraints,session
+P02-V2	P02a	P02a	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V2	P02a	P02a	2		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V2	P02a	P02a	3		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V2	P02a	P02a	1	when((nonvar(U);nonvar(V);nonvar(U), nonvar(V)), sum_known(U, V, 20)).	exhausted	suspended	 	 coroutines
+P02-V2	P02a	P02a	2	when((nonvar(U);nonvar(V);nonvar(U), nonvar(V)), sum_known(U, V, 20)), when((nonvar(W), nonvar(V);nonvar(U), nonvar(V);nonvar(W), nonvar(U)), product_known(W, U, V)).	exhausted	suspended	 	 coroutines
+P02-V2	P02a	P02a	3		exhausted	finished	 	 coroutines,constraints,session
+P02-V2	P02a	P02a	1	U+V#=20.	exhausted	suspended	 	 constraints,session
+P02-V2	P02a	P02a	2	U+V#=20, W*U#=V.	exhausted	suspended	 	 constraints,session
+P02-V2	P02b.R1R2R3	P02b.R1R2R3	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V2	P02b.R1R2R3	P02b.R1R2R3	2		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V2	P02b.R1R2R3	P02b.R1R2R3	3		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V2	P02b.R1R3R2	P02b.R1R3R2	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V2	P02b.R1R3R2	P02b.R1R3R2	2		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V2	P02b.R1R3R2	P02b.R1R3R2	3		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V2	P02b.R2R1R3	P02b.R2R1R3	1		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V2	P02b.R2R1R3	P02b.R2R1R3	2		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V2	P02b.R2R1R3	P02b.R2R1R3	3		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V2	P02b.R2R3R1	P02b.R2R3R1	1		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V2	P02b.R2R3R1	P02b.R2R3R1	2		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V2	P02b.R2R3R1	P02b.R2R3R1	3		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V2	P02b.R3R1R2	P02b.R3R1R2	1	U = 3.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P02-V2	P02b.R3R1R2	P02b.R3R1R2	2	U = 3, V = 17.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P02-V2	P02b.R3R1R2	P02b.R3R1R2	3		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P02-V2	P02b.R3R2R1	P02b.R3R2R1	1	U = 3.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P02-V2	P02b.R3R2R1	P02b.R3R2R1	2		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V2	P02b.R3R2R1	P02b.R3R2R1	3		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V2	P02b.R1R2R3	P02b.R1R2R3	1	when((nonvar(U);nonvar(V);nonvar(U), nonvar(V)), sum_known(U, V, 20)).	exhausted	suspended	 	 coroutines
+P02-V2	P02b.R1R2R3	P02b.R1R2R3	2	when((nonvar(U);nonvar(V);nonvar(U), nonvar(V)), sum_known(U, V, 20)), when((nonvar(W), nonvar(V);nonvar(U), nonvar(V);nonvar(W), nonvar(U)), product_known(W, U, V)).	exhausted	suspended	 	 coroutines
+P02-V2	P02b.R1R2R3	P02b.R1R2R3	3		exhausted	finished	 	 coroutines,constraints,session
+P02-V2	P02b.R1R3R2	P02b.R1R3R2	1	when((nonvar(U);nonvar(V);nonvar(U), nonvar(V)), sum_known(U, V, 20)).	exhausted	suspended	 	 coroutines
+P02-V2	P02b.R1R3R2	P02b.R1R3R2	2	U = 3, V = 17.	exhausted	finished	 	 coroutines,constraints,session
+P02-V2	P02b.R1R3R2	P02b.R1R3R2	3		exhausted	finished	 	 coroutines,constraints,session
+P02-V2	P02b.R2R1R3	P02b.R2R1R3	1	when((nonvar(W), nonvar(V);nonvar(U), nonvar(V);nonvar(W), nonvar(U)), product_known(W, U, V)).	exhausted	suspended	 	 coroutines
+P02-V2	P02b.R2R1R3	P02b.R2R1R3	2	when((nonvar(W), nonvar(V);nonvar(U), nonvar(V);nonvar(W), nonvar(U)), product_known(W, U, V)), when((nonvar(U);nonvar(V);nonvar(U), nonvar(V)), sum_known(U, V, 20)).	exhausted	suspended	 	 coroutines
+P02-V2	P02b.R2R1R3	P02b.R2R1R3	3		exhausted	finished	 	 coroutines,constraints,session
+P02-V2	P02b.R2R3R1	P02b.R2R3R1	1	when((nonvar(W), nonvar(V);nonvar(U), nonvar(V);nonvar(W), nonvar(U)), product_known(W, U, V)).	exhausted	suspended	 	 coroutines
+P02-V2	P02b.R2R3R1	P02b.R2R3R1	2	U = 3, when((nonvar(W), nonvar(V);nonvar(3), nonvar(V);nonvar(W), nonvar(3)), product_known(W, 3, V)).	exhausted	suspended	 	 coroutines
+P02-V2	P02b.R2R3R1	P02b.R2R3R1	3		exhausted	finished	 	 coroutines,constraints,session
+P02-V2	P02b.R3R2R1	P02b.R3R2R1	2	U = 3, when((nonvar(W), nonvar(V);nonvar(V);nonvar(W)), product_known(W, 3, V)).	exhausted	suspended	 	 coroutines
+P02-V2	P02b.R3R2R1	P02b.R3R2R1	3		exhausted	finished	 	 coroutines,constraints,session
+P02-V2	P02b.R1R2R3	P02b.R1R2R3	1	U+V#=20.	exhausted	suspended	 	 constraints,session
+P02-V2	P02b.R1R2R3	P02b.R1R2R3	2	U+V#=20, W*U#=V.	exhausted	suspended	 	 constraints,session
+P02-V2	P02b.R1R3R2	P02b.R1R3R2	1	U+V#=20.	exhausted	suspended	 	 constraints,session
+P02-V2	P02b.R2R1R3	P02b.R2R1R3	1	W*U#=V.	exhausted	suspended	 	 constraints,session
+P02-V2	P02b.R2R1R3	P02b.R2R1R3	2	W*U#=V, U+V#=20.	exhausted	suspended	 	 constraints,session
+P02-V2	P02b.R2R3R1	P02b.R2R3R1	1	W*U#=V.	exhausted	suspended	 	 constraints,session
+P02-V2	P02b.R2R3R1	P02b.R2R3R1	2	U = 3, W*3#=V.	exhausted	suspended	 	 constraints,session
+P02-V2	P02b.R3R2R1	P02b.R3R2R1	2	U = 3, W*3#=V.	exhausted	suspended	 	 constraints,session
+P02-V2	P02c	P02c	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V2	P02c	P02c	1		exhausted	finished	 	 coroutines,constraints,session
+P02-V3	P02a	P02a	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V3	P02a	P02a	2		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V3	P02a	P02a	3		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V3	P02a	P02a	1	when((nonvar(U);nonvar(V);nonvar(U), nonvar(V)), sum_known(U, V, 0)).	exhausted	suspended	 	 coroutines
+P02-V3	P02a	P02a	2	when((nonvar(U);nonvar(V);nonvar(U), nonvar(V)), sum_known(U, V, 0)), when((nonvar(W), nonvar(V);nonvar(U), nonvar(V);nonvar(W), nonvar(U)), product_known(W, U, V)).	exhausted	suspended	 	 coroutines
+P02-V3	P02a	P02a	3	U = V, V = 0.	exhausted	suspended	 	 coroutines
+P02-V3	P02a	P02a	1	U+V#=0.	exhausted	suspended	 	 constraints,session
+P02-V3	P02a	P02a	2	U+V#=0, W*U#=V.	exhausted	suspended	 	 constraints,session
+P02-V3	P02a	P02a	3	U = V, V = 0, W in inf..sup.	exhausted	suspended	 	 constraints,session
+P02-V3	P02b.R1R2R3	P02b.R1R2R3	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V3	P02b.R1R2R3	P02b.R1R2R3	2		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V3	P02b.R1R2R3	P02b.R1R2R3	3		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V3	P02b.R1R3R2	P02b.R1R3R2	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V3	P02b.R1R3R2	P02b.R1R3R2	2		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V3	P02b.R1R3R2	P02b.R1R3R2	3		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V3	P02b.R2R1R3	P02b.R2R1R3	1		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V3	P02b.R2R1R3	P02b.R2R1R3	2		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V3	P02b.R2R1R3	P02b.R2R1R3	3		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V3	P02b.R2R3R1	P02b.R2R3R1	1		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V3	P02b.R2R3R1	P02b.R2R3R1	2		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V3	P02b.R2R3R1	P02b.R2R3R1	3		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V3	P02b.R3R1R2	P02b.R3R1R2	1	U = 0.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P02-V3	P02b.R3R1R2	P02b.R3R1R2	2	U = V, V = 0.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P02-V3	P02b.R3R1R2	P02b.R3R1R2	3	U = V, V = 0.	exhausted	finished	 	 plain,tabling,coroutines
+P02-V3	P02b.R3R2R1	P02b.R3R2R1	1	U = 0.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P02-V3	P02b.R3R2R1	P02b.R3R2R1	2		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V3	P02b.R3R2R1	P02b.R3R2R1	3		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P02-V3	P02b.R1R2R3	P02b.R1R2R3	1	when((nonvar(U);nonvar(V);nonvar(U), nonvar(V)), sum_known(U, V, 0)).	exhausted	suspended	 	 coroutines
+P02-V3	P02b.R1R2R3	P02b.R1R2R3	2	when((nonvar(U);nonvar(V);nonvar(U), nonvar(V)), sum_known(U, V, 0)), when((nonvar(W), nonvar(V);nonvar(U), nonvar(V);nonvar(W), nonvar(U)), product_known(W, U, V)).	exhausted	suspended	 	 coroutines
+P02-V3	P02b.R1R2R3	P02b.R1R2R3	3	U = V, V = 0.	exhausted	suspended	 	 coroutines
+P02-V3	P02b.R1R3R2	P02b.R1R3R2	1	when((nonvar(U);nonvar(V);nonvar(U), nonvar(V)), sum_known(U, V, 0)).	exhausted	suspended	 	 coroutines
+P02-V3	P02b.R1R3R2	P02b.R1R3R2	2	U = V, V = 0.	exhausted	finished	 	 coroutines,constraints,session
+P02-V3	P02b.R1R3R2	P02b.R1R3R2	3	U = V, V = 0.	exhausted	finished	 	 coroutines
+P02-V3	P02b.R2R1R3	P02b.R2R1R3	1	when((nonvar(W), nonvar(V);nonvar(U), nonvar(V);nonvar(W), nonvar(U)), product_known(W, U, V)).	exhausted	suspended	 	 coroutines
+P02-V3	P02b.R2R1R3	P02b.R2R1R3	2	when((nonvar(W), nonvar(V);nonvar(U), nonvar(V);nonvar(W), nonvar(U)), product_known(W, U, V)), when((nonvar(U);nonvar(V);nonvar(U), nonvar(V)), sum_known(U, V, 0)).	exhausted	suspended	 	 coroutines
+P02-V3	P02b.R2R1R3	P02b.R2R1R3	3	U = V, V = 0.	exhausted	suspended	 	 coroutines
+P02-V3	P02b.R2R3R1	P02b.R2R3R1	1	when((nonvar(W), nonvar(V);nonvar(U), nonvar(V);nonvar(W), nonvar(U)), product_known(W, U, V)).	exhausted	suspended	 	 coroutines
+P02-V3	P02b.R2R3R1	P02b.R2R3R1	2	U = 0, when((nonvar(W), nonvar(V);nonvar(0), nonvar(V);nonvar(W), nonvar(0)), product_known(W, 0, V)).	exhausted	suspended	 	 coroutines
+P02-V3	P02b.R2R3R1	P02b.R2R3R1	3	U = V, V = 0.	exhausted	suspended	 	 coroutines
+P02-V3	P02b.R3R2R1	P02b.R3R2R1	2	U = 0, when((nonvar(W), nonvar(V);nonvar(V);nonvar(W)), product_known(W, 0, V)).	exhausted	suspended	 	 coroutines
+P02-V3	P02b.R3R2R1	P02b.R3R2R1	3	U = V, V = 0.	exhausted	suspended	 	 coroutines
+P02-V3	P02b.R1R2R3	P02b.R1R2R3	1	U+V#=0.	exhausted	suspended	 	 constraints,session
+P02-V3	P02b.R1R2R3	P02b.R1R2R3	2	U+V#=0, W*U#=V.	exhausted	suspended	 	 constraints,session
+P02-V3	P02b.R1R2R3	P02b.R1R2R3	3	U = V, V = 0, W in inf..sup.	exhausted	suspended	 	 constraints,session
+P02-V3	P02b.R1R3R2	P02b.R1R3R2	1	U+V#=0.	exhausted	suspended	 	 constraints,session
+P02-V3	P02b.R1R3R2	P02b.R1R3R2	3	U = V, V = 0, W in inf..sup.	exhausted	suspended	 	 constraints,session
+P02-V3	P02b.R2R1R3	P02b.R2R1R3	1	W*U#=V.	exhausted	suspended	 	 constraints,session
+P02-V3	P02b.R2R1R3	P02b.R2R1R3	2	W*U#=V, U+V#=0.	exhausted	suspended	 	 constraints,session
+P02-V3	P02b.R2R1R3	P02b.R2R1R3	3	U = V, V = 0, W in inf..sup.	exhausted	suspended	 	 constraints,session
+P02-V3	P02b.R2R3R1	P02b.R2R3R1	1	W*U#=V.	exhausted	suspended	 	 constraints,session
+P02-V3	P02b.R2R3R1	P02b.R2R3R1	2	U = V, V = 0, W in inf..sup.	exhausted	suspended	 	 constraints,session
+P02-V3	P02b.R2R3R1	P02b.R2R3R1	3	U = V, V = 0, W in inf..sup.	exhausted	suspended	 	 constraints,session
+P02-V3	P02b.R3R1R2	P02b.R3R1R2	3	U = V, V = 0, W in inf..sup.	exhausted	suspended	 	 constraints,session
+P02-V3	P02b.R3R2R1	P02b.R3R2R1	2	U = V, V = 0, W in inf..sup.	exhausted	suspended	 	 constraints,session
+P02-V3	P02b.R3R2R1	P02b.R3R2R1	3	U = V, V = 0, W in inf..sup.	exhausted	suspended	 	 constraints,session
+P02-V3	P02c	P02c	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P02-V3	P02c	P02c	1	U = V, V = 0.	exhausted	suspended	 	 coroutines
+P02-V3	P02c	P02c	1	U = V, V = 0, W in inf..sup.	exhausted	suspended	 	 constraints,session
+P03a-1	P03a	P03a	1	C = [7, -2].	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P03a-2	P03a	P03a	1	C = [4, 4, 9].	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P03b-1	P03b	P03b	1	A = [], B = [5, 6, 7] | A = [5], B = [6, 7] | A = [5, 6], B = [7] | A = [5, 6, 7], B = []	exhausted	finished	 	 plain,coroutines,constraints,session
+P03b-1	P03b	P03b	1	A = [], B = [5, 6, 7] | A = [5], B = [6, 7] | A = [5, 6], B = [7] | A = [5, 6, 7], B = [].	exhausted	finished	 	 tabling
+P03b-2	P03b	P03b	1	A = B, B = []	exhausted	finished	 	 plain,coroutines,constraints,session
+P03b-2	P03b	P03b	1	A = B, B = [].	exhausted	finished	 	 tabling
+P03c-1	P03c	P03c	1		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P03c-2	P03c	P03c	1	B = [].	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P03d-1	P03d	P03d	1	A = [1]	exhausted	finished	 	 plain,coroutines,constraints,session
+P03d-1	P03d	P03d	1	A = [1].	exhausted	finished	 	 tabling
+P03d-2	P03d	P03d	1		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P03e-1	P03e	P03e	1	B = [0, 6, -1, 6].	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P03e-2	P03e	P03e	1	B = [].	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P03f-1	P03f	P03f	1	A = [9]	budget	budget	 	 plain,coroutines,constraints,session
+P03f-1	P03f	P03f	1		error	error	error(resource_error(private_table_space),context(system:'$tbl_reset'/6,_)) 	 tabling
+P03f-2	P03f	P03f	1	A = [1, 5, 7, 7, 2]	budget	budget	 	 plain,coroutines,constraints,session
+P03f-2	P03f	P03f	1		error	error	error(resource_error(private_table_space),context(system:'$tbl_reset'/6,_)) 	 tabling
+P04a-1	P04a	P04a	1		budget	budget	 	 plain,coroutines,constraints,session
+P04a-1	P04a	P04a	1	X = 6.	exhausted	finished	 	 tabling
+P04a-2	P04a	P04a	1		budget	budget	 	 plain,coroutines,constraints,session
+P04a-2	P04a	P04a	1	X = -4.	exhausted	finished	 	 tabling
+P04b-1	P04b	P04b	1	X = 0	budget	budget	 	 plain,coroutines,constraints,session
+P04b-1	P04b	P04b	1	X = 0	exhausted	finished	 	 tabling
+P04b-2	P04b	P04b	1	X = a	budget	budget	 	 plain,coroutines,constraints,session
+P04b-2	P04b	P04b	1	X = a	exhausted	finished	 	 tabling
+P04c-1	P04c	P04c	1		budget	budget	 	 plain,coroutines,constraints,session
+P04c-1	P04c	P04c	1		timeout	timeout	 	 tabling
+P04c-2	P04c	P04c	1		budget	budget	 	 plain,coroutines,constraints,session
+P04c-2	P04c	P04c	1		timeout	timeout	 	 tabling
+P04e-1	P04e	P04e	1	true.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P04e-2	P04e	P04e	1		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P05a-1	P05a	P05a	1	X = 1 | X = 2 | X = 3.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P05a-1	P05a	P05a	2	X = 1 | X = 2 | X = 3.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P05a-1	P05a	P05a	3	X = 1 | X = 2	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P05a-2	P05a	P05a	1	X = 1 | X = 2 | X = 3.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P05a-2	P05a	P05a	2	X = 3.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P05a-2	P05a	P05a	3	X = 3.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P05b-1	P05b	P05b	1		error	error	error(instantiation_error,context(system:(>)/2,_)) 	 plain,tabling
+P05b-1	P05b	P05b	2		error	error	error(instantiation_error,context(system:(>)/2,_)) 	 plain,tabling
+P05b-1	P05b	P05b	1	freeze(X, X>2).	exhausted	suspended	 	 coroutines
+P05b-1	P05b	P05b	2	X = 3.	exhausted	finished	 	 coroutines,constraints,session
+P05b-1	P05b	P05b	1	X in 3..sup.	exhausted	suspended	 	 constraints,session
+P05b-2	P05b	P05b	1		error	error	error(instantiation_error,context(system:(>)/2,_)) 	 plain,tabling
+P05b-2	P05b	P05b	2		error	error	error(instantiation_error,context(system:(>)/2,_)) 	 plain,tabling
+P05b-2	P05b	P05b	1	freeze(X, X>3).	exhausted	suspended	 	 coroutines
+P05b-2	P05b	P05b	2		exhausted	finished	 	 coroutines,constraints,session
+P05b-2	P05b	P05b	1	X in 4..sup.	exhausted	suspended	 	 constraints,session
+P05c-1	P05c	P05c	1	X = 1 | X = 2 | X = 3.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P05c-1	P05c	P05c	2	X = 2	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P05c-1	P05c	P05c	3		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P05c-2	P05c	P05c	1	X = 1 | X = 2 | X = 3.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P05c-2	P05c	P05c	2		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P05c-2	P05c	P05c	3		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P06a-1	P06a	P06a	1		exhausted	finished	 	 plain,tabling
+P06a-1	P06a	P06a	2		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P06a-1	P06a	P06a	1	dif(X, -3).	exhausted	suspended	 	 coroutines,constraints,session
+P06a-2	P06a	P06a	1		exhausted	finished	 	 plain,tabling
+P06a-2	P06a	P06a	2		exhausted	finished	 	 plain,tabling
+P06a-2	P06a	P06a	1	dif(X, 0).	exhausted	suspended	 	 coroutines,constraints,session
+P06a-2	P06a	P06a	2	X = 5.	exhausted	finished	 	 coroutines,constraints,session
+P06b-1	P06b	P06b	1	X = 4.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P06b-1	P06b	P06b	2		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P06b-2	P06b	P06b	1	X = -1.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P06b-2	P06b	P06b	2	X = -1.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P06c-1	P06c	P06c	1		exhausted	finished	 	 plain,tabling
+P06c-1	P06c	P06c	2		exhausted	finished	 	 plain,tabling
+P06c-1	P06c	P06c	1	dif(X, 8).	exhausted	suspended	 	 coroutines,constraints,session
+P06c-1	P06c	P06c	2	X = 3.	exhausted	finished	 	 coroutines,constraints,session
+P06c-2	P06c	P06c	1		exhausted	finished	 	 plain,tabling
+P06c-2	P06c	P06c	2		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P06c-2	P06c	P06c	1	dif(X, -2).	exhausted	suspended	 	 coroutines,constraints,session
+P06d-1	P06d	P06d	1	D = [3, 8]	exhausted	finished	 	 plain,coroutines,constraints,session
+P06d-1	P06d	P06d	1	D = [3, 8].	exhausted	finished	 	 tabling
+P06d-2	P06d	P06d	1	D = []	exhausted	finished	 	 plain,coroutines,constraints,session
+P06d-2	P06d	P06d	1	D = [].	exhausted	finished	 	 tabling
+P06e1-1	P06e1	P06e1	1		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P06e1-2	P06e1	P06e1	1		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P06e2-1	P06e2	P06e2	1	true.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P06e2-2	P06e2	P06e2	1		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P07a-1	P07a	P07a	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P07a-1	P07a.132	P07a	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P07a-1	P07a.213	P07a	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P07a-1	P07a.231	P07a	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P07a-1	P07a.312	P07a	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P07a-1	P07a.321	P07a	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P07a-1	P07a	P07a	1	X = -10, Y = -4, Z = 10.	exhausted	finished	 	 coroutines,constraints,session
+P07a-1	P07a.132	P07a	1	X = -10, Y = -4, Z = 10.	exhausted	finished	 	 coroutines,constraints,session
+P07a-1	P07a.213	P07a	1	X = -10, Y = -4, Z = 10.	exhausted	finished	 	 coroutines,constraints,session
+P07a-1	P07a.231	P07a	1	X = -10, Y = -4, Z = 10.	exhausted	finished	 	 coroutines,constraints,session
+P07a-1	P07a.312	P07a	1	X = -10, Y = -4, Z = 10.	exhausted	finished	 	 coroutines,constraints,session
+P07a-1	P07a.321	P07a	1	X = -10, Y = -4, Z = 10.	exhausted	finished	 	 coroutines,constraints,session
+P07a-2	P07a	P07a	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P07a-2	P07a.132	P07a	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P07a-2	P07a.213	P07a	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P07a-2	P07a.231	P07a	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P07a-2	P07a.312	P07a	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P07a-2	P07a.321	P07a	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P07a-2	P07a	P07a	1	X = 0, Y = 25, Z = -5.	exhausted	finished	 	 coroutines,constraints,session
+P07a-2	P07a.132	P07a	1	X = 0, Y = 25, Z = -5.	exhausted	finished	 	 coroutines,constraints,session
+P07a-2	P07a.213	P07a	1	X = 0, Y = 25, Z = -5.	exhausted	finished	 	 coroutines,constraints,session
+P07a-2	P07a.231	P07a	1	X = 0, Y = 25, Z = -5.	exhausted	finished	 	 coroutines,constraints,session
+P07a-2	P07a.312	P07a	1	X = 0, Y = 25, Z = -5.	exhausted	finished	 	 coroutines,constraints,session
+P07a-2	P07a.321	P07a	1	X = 0, Y = 25, Z = -5.	exhausted	finished	 	 coroutines,constraints,session
+P07b-1	P07b	P07b	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P07b-1	P07b	P07b	1	when((nonvar(X);nonvar(Y);nonvar(X), nonvar(Y)), sum_known(X, Y, 3)), when((nonvar(X);nonvar(Y);nonvar(X), nonvar(Y)), diff_known(X, Y, -9)).	exhausted	suspended	 	 coroutines
+P07b-1	P07b	P07b	1	-9+Y#=X, X+Y#=3.	exhausted	suspended	 	 constraints,session
+P07b-2	P07b	P07b	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P07b-2	P07b	P07b	1	when((nonvar(X);nonvar(Y);nonvar(X), nonvar(Y)), sum_known(X, Y, 10)), when((nonvar(X);nonvar(Y);nonvar(X), nonvar(Y)), diff_known(X, Y, 3)).	exhausted	suspended	 	 coroutines
+P07b-2	P07b	P07b	1	3+Y#=X, X+Y#=10.	exhausted	suspended	 	 constraints,session
+P07c-1	P07c	P07c	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P07c-1	P07c	P07c	1	when((nonvar(X);nonvar(Y);nonvar(X), nonvar(Y)), sum_known(X, Y, -6)).	exhausted	suspended	 	 coroutines
+P07c-1	P07c	P07c	1	X+Y#= -6.	exhausted	suspended	 	 constraints,session
+P07c-2	P07c	P07c	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P07c-2	P07c	P07c	1	when((nonvar(X);nonvar(Y);nonvar(X), nonvar(Y)), sum_known(X, Y, 0)).	exhausted	suspended	 	 coroutines
+P07c-2	P07c	P07c	1	X+Y#=0.	exhausted	suspended	 	 constraints,session
+P07d-1	P07d	P07d	1		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P07d-1	P07d	P07d	1	W = -4, U = -3, V = 12.	exhausted	finished	 	 coroutines,constraints,session
+P07d-2	P07d	P07d	1		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P07d-2	P07d	P07d	1	U = V, V = 0.	exhausted	suspended	 	 coroutines
+P07d-2	P07d	P07d	1	U = V, V = 0, W in inf..sup.	exhausted	suspended	 	 constraints,session
+P07e-1	P07e	P07e	1		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P07e-1	P07e	P07e	1	W = -7, U = 5, V = -35.	exhausted	finished	 	 coroutines,constraints,session
+P07e-2	P07e	P07e	1		error	error	error(instantiation_error,context(system:(=:=)/2,_)) 	 plain,tabling
+P07e-2	P07e	P07e	1		exhausted	finished	 	 coroutines,constraints,session
+P07f-1	P07f	P07f	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P07f-1	P07f	P07f	1	when((nonvar(X);nonvar(Y);nonvar(X), nonvar(Y)), sum_known(X, Y, -3)), when((nonvar(X);nonvar(Y);nonvar(X), nonvar(Y)), sum_known(X, Y, 4)).	exhausted	suspended	 	 coroutines
+P07f-1	P07f	P07f	1	X+Y#=4, X+Y#= -3.	exhausted	suspended	 	 constraints,session
+P07f-2	P07f	P07f	1		error	error	error(instantiation_error,context(system:(is)/2,_)) 	 plain,tabling
+P07f-2	P07f	P07f	1	when((nonvar(X);nonvar(Y);nonvar(X), nonvar(Y)), sum_known(X, Y, 7)), when((nonvar(X);nonvar(Y);nonvar(X), nonvar(Y)), sum_known(X, Y, 7)).	exhausted	suspended	 	 coroutines
+P07f-2	P07f	P07f	1	X+Y#=7, X+Y#=7.	exhausted	suspended	 	 constraints,session
+P07g-1	P07g	P07g	1	X = 0.	exhausted	finished	 	 plain,tabling,constraints,session
+P07g-1	P07g	P07g	1	when((nonvar(X);nonvar(X);nonvar(X), nonvar(X)), product_known(X, X, 0)).	exhausted	suspended	 	 coroutines
+P07g-2	P07g	P07g	1		exhausted	finished	 	 plain,tabling,constraints,session
+P07g-2	P07g	P07g	1	when((nonvar(X);nonvar(X);nonvar(X), nonvar(X)), product_known(X, X, 50)).	exhausted	suspended	 	 coroutines
+P08a-1	P08a	P08a	1	A = [X, Y, Z].	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08a-1	P08a	P08a	2		error	error	error(existence_error(procedure,rev/2),context('$cp_query'/1,_)) 	 plain,tabling,coroutines,constraints
+P08a-1	P08a	P08a	3		error	error	error(existence_error(procedure,rev/2),context('$cp_query'/1,_)) 	 plain,tabling,coroutines,constraints
+P08a-1	P08a	P08a	4		error	error	error(existence_error(procedure,rev/2),context('$cp_query'/1,_)) 	 plain,tabling,coroutines,constraints
+P08a-1	P08a	P08a	5		error	error	error(existence_error(procedure,rev/2),context('$cp_query'/1,_)) 	 plain,tabling,coroutines,constraints
+P08a-1	P08a	P08a	6		error	error	error(existence_error(procedure,rev/2),context('$cp_query'/1,_)) 	 plain,tabling,coroutines,constraints
+P08a-1	P08a	P08a-unknown-fail	1	A = [X, Y, Z].	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08a-1	P08a	P08a-unknown-fail	2		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08a-1	P08a	P08a-unknown-fail	3		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08a-1	P08a	P08a-unknown-fail	4		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08a-1	P08a	P08a-unknown-fail	5		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08a-1	P08a	P08a-unknown-fail	6		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08a-1	P08a	P08a	2		exhausted	suspended	 	 session
+P08a-1	P08a	P08a	3		exhausted	suspended	 	 session
+P08a-1	P08a	P08a	4	A = [Y, Y, Z], B = [Z, Y, Y], X = Y.	exhausted	finished	 	 session
+P08a-1	P08a	P08a	5	A = B, B = [Z, Z, Z], X = Y, Y = Z.	exhausted	finished	 	 session
+P08a-1	P08a	P08a	6	A = B, B = [-8, -8, -8], C = [-8, -8], X = Y, Y = Z, Z = -8.	exhausted	finished	 	 session
+P08a-2	P08a	P08a	1	A = [X, Y, Z].	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08a-2	P08a	P08a	2		error	error	error(existence_error(procedure,rev/2),context('$cp_query'/1,_)) 	 plain,tabling,coroutines,constraints
+P08a-2	P08a	P08a	3		error	error	error(existence_error(procedure,rev/2),context('$cp_query'/1,_)) 	 plain,tabling,coroutines,constraints
+P08a-2	P08a	P08a	4		error	error	error(existence_error(procedure,rev/2),context('$cp_query'/1,_)) 	 plain,tabling,coroutines,constraints
+P08a-2	P08a	P08a	5		error	error	error(existence_error(procedure,rev/2),context('$cp_query'/1,_)) 	 plain,tabling,coroutines,constraints
+P08a-2	P08a	P08a	6		error	error	error(existence_error(procedure,rev/2),context('$cp_query'/1,_)) 	 plain,tabling,coroutines,constraints
+P08a-2	P08a	P08a-unknown-fail	1	A = [X, Y, Z].	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08a-2	P08a	P08a-unknown-fail	2		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08a-2	P08a	P08a-unknown-fail	3		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08a-2	P08a	P08a-unknown-fail	4		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08a-2	P08a	P08a-unknown-fail	5		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08a-2	P08a	P08a-unknown-fail	6		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08a-2	P08a	P08a	2		exhausted	suspended	 	 session
+P08a-2	P08a	P08a	3		exhausted	suspended	 	 session
+P08a-2	P08a	P08a	4	A = [Y, Y, Z], B = [Z, Y, Y], X = Y.	exhausted	finished	 	 session
+P08a-2	P08a	P08a	5	A = B, B = [Z, Z, Z], X = Y, Y = Z.	exhausted	finished	 	 session
+P08a-2	P08a	P08a	6		exhausted	finished	 	 session
+P08c-1	P08c	P08c	1	true.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08c-1	P08c	P08c	2		error	error	error(existence_error(procedure,rev/2),context('$cp_query'/1,_)) 	 plain,tabling,coroutines,constraints
+P08c-1	P08c	P08c	3		error	error	error(existence_error(procedure,rev/2),context('$cp_query'/1,_)) 	 plain,tabling,coroutines,constraints
+P08c-1	P08c	P08c	4		error	error	error(existence_error(procedure,rev/2),context('$cp_query'/1,_)) 	 plain,tabling,coroutines,constraints
+P08c-1	P08c	P08c-unknown-fail	1	true.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08c-1	P08c	P08c-unknown-fail	2		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08c-1	P08c	P08c-unknown-fail	3		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08c-1	P08c	P08c-unknown-fail	4		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08c-1	P08c	P08c	2		exhausted	suspended	 	 session
+P08c-1	P08c	P08c	3		exhausted	suspended	 	 session
+P08c-1	P08c	P08c	4	B = [7, -3, 7].	exhausted	finished	 	 session
+P08c-2	P08c	P08c	1	true.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08c-2	P08c	P08c	2		error	error	error(existence_error(procedure,rev/2),context('$cp_query'/1,_)) 	 plain,tabling,coroutines,constraints
+P08c-2	P08c	P08c	3		error	error	error(existence_error(procedure,rev/2),context('$cp_query'/1,_)) 	 plain,tabling,coroutines,constraints
+P08c-2	P08c	P08c	4		error	error	error(existence_error(procedure,rev/2),context('$cp_query'/1,_)) 	 plain,tabling,coroutines,constraints
+P08c-2	P08c	P08c-unknown-fail	1	true.	exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08c-2	P08c	P08c-unknown-fail	2		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08c-2	P08c	P08c-unknown-fail	3		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08c-2	P08c	P08c-unknown-fail	4		exhausted	finished	 	 plain,tabling,coroutines,constraints,session
+P08c-2	P08c	P08c	2		exhausted	suspended	 	 session
+P08c-2	P08c	P08c	3		exhausted	suspended	 	 session
+P08c-2	P08c	P08c	4	B = [5].	exhausted	finished	 	 session

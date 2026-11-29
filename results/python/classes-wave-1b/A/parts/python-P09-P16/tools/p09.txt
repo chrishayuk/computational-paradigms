@@ -1,0 +1,306 @@
+== P09a-1 core P09a.AB python/core/P09/raw-variants/P09a-1/P09a.AB.behaviour.20261129T034424Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+    comp A states=['error'] budget_exh=False err='RecursionError: maximum recursion depth exceeded' alt=0 susp=0 
+      answers A:error:[]
+    comp B states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers B:no-enumeration:['b = ⟨-4,4⟩']
+    observe: "A.bindings = {}\nA.pending[loop(x), not yet exhausted] = <generator object loop at 0x7ffffee56ec0>\nB.bindings = {'b': (-4, 4)}\n"
+    stdout: 'b = ⟨-4,4⟩\n'
+== P09a-1 core P09a.BA python/core/P09/raw-variants/P09a-1/P09a.BA.behaviour.20261129T034425Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+    comp B states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers B:no-enumeration:['b = ⟨-4,4⟩']
+    comp A states=['error'] budget_exh=False err='RecursionError: maximum recursion depth exceeded' alt=0 susp=0 
+      answers A:error:[]
+    observe: "B.bindings = {'b': (-4, 4)}\nA.bindings = {}\nA.pending[loop(x), not yet exhausted] = <generator object loop at 0x7ffffee56bc0>\n"
+    stdout: 'b = ⟨-4,4⟩\n'
+== P09a-1 stdlib-concurrency P09a.AB python/stdlib-concurrency/P09/raw-variants/P09a-1/P09a.AB.behaviour.20261129T034821Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+    comp A states=['error'] budget_exh=False err='RecursionError: maximum recursion depth exceeded' alt=0 susp=0 
+      answers A:error:[]
+    comp B states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers B:no-enumeration:['b = ⟨-4,4⟩']
+    observe: "A.bindings = {}\nA.pending[loop(x), not yet exhausted] = <generator object loop at 0x7ffffee56ec0>\nB.bindings = {'b': (-4, 4)}\n"
+    stdout: 'b = ⟨-4,4⟩\n'
+== P09a-1 stdlib-concurrency P09a.BA python/stdlib-concurrency/P09/raw-variants/P09a-1/P09a.BA.behaviour.20261129T034822Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+    comp B states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers B:no-enumeration:['b = ⟨-4,4⟩']
+    comp A states=['error'] budget_exh=False err='RecursionError: maximum recursion depth exceeded' alt=0 susp=0 
+      answers A:error:[]
+    observe: "B.bindings = {'b': (-4, 4)}\nA.bindings = {}\nA.pending[loop(x), not yet exhausted] = <generator object loop at 0x7ffffee56bc0>\n"
+    stdout: 'b = ⟨-4,4⟩\n'
+== P09a-1 extended P09a.AB python/extended/P09/raw-variants/P09a-1/P09a.AB.behaviour.20261129T034652Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+    comp A states=['budget'] budget_exh=True err=None alt=12821 susp=0 
+      answers A:budget:[]
+    comp B states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers B:no-enumeration:['b = ⟨-4,4⟩']
+    observe: "A.bindings = {'x': x}\nA.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed9a230>, 0), (<generator object children at 0x7ffffed2f6a0>, 0), (<generator object children at 0x7ffffed2f790>, 0), (<generator object children at 0x7ffffed2f880>, 0), (<generator object children at 0x7ffffed2f970>, 0), (<generator object children at 0x7ffffed2fa60>, 0), (<generator object children at 0x7ffffed2fb50>, 0), (<generator object children at 0x7ffffed2fc40>, 0), (<generator object children at 0x7ffffed2fd30>, 0), (<generator object children at 0x7ffffed2fe20>, 0), (<generator object c...[666818 chars]"
+    stdout: 'b = ⟨-4,4⟩\n'
+== P09a-1 extended P09a.BA python/extended/P09/raw-variants/P09a-1/P09a.BA.behaviour.20261129T034654Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+    comp B states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers B:no-enumeration:['b = ⟨-4,4⟩']
+    comp A states=['budget'] budget_exh=True err=None alt=12821 susp=0 
+      answers A:budget:[]
+    observe: "B.bindings = {'b': b}\nB.pending[choice points of the search] = []\nA.bindings = {'x': x}\nA.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed9a140>, 0), (<generator object children at 0x7ffffed2fb50>, 0), (<generator object children at 0x7ffffed2fc40>, 0), (<generator object children at 0x7ffffed2fd30>, 0), (<generator object children at 0x7ffffed2fe20>, 0), (<generator object children at 0x7ffffed2ff10>, 0), (<generator object children at 0x7ffffec04040>, 0), (<generator object children at 0x7ffffec04130>, 0), (<generator object children at 0x7ffffec04220>, 0), (<gene...[666818 chars]"
+    stdout: 'b = ⟨-4,4⟩\n'
+== P09a-2 core P09a.AB python/core/P09/raw-variants/P09a-2/P09a.AB.behaviour.20261129T034427Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+    comp A states=['error'] budget_exh=False err='RecursionError: maximum recursion depth exceeded' alt=0 susp=0 
+      answers A:error:[]
+    comp B states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers B:no-enumeration:['b = ⟨1,9,0,0⟩']
+    observe: "A.bindings = {}\nA.pending[loop(x), not yet exhausted] = <generator object loop at 0x7ffffee56ec0>\nB.bindings = {'b': (1, 9, 0, 0)}\n"
+    stdout: 'b = ⟨1,9,0,0⟩\n'
+== P09a-2 core P09a.BA python/core/P09/raw-variants/P09a-2/P09a.BA.behaviour.20261129T034428Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+    comp B states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers B:no-enumeration:['b = ⟨1,9,0,0⟩']
+    comp A states=['error'] budget_exh=False err='RecursionError: maximum recursion depth exceeded' alt=0 susp=0 
+      answers A:error:[]
+    observe: "B.bindings = {'b': (1, 9, 0, 0)}\nA.bindings = {}\nA.pending[loop(x), not yet exhausted] = <generator object loop at 0x7ffffee56bc0>\n"
+    stdout: 'b = ⟨1,9,0,0⟩\n'
+== P09a-2 stdlib-concurrency P09a.AB python/stdlib-concurrency/P09/raw-variants/P09a-2/P09a.AB.behaviour.20261129T034824Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+    comp A states=['error'] budget_exh=False err='RecursionError: maximum recursion depth exceeded' alt=0 susp=0 
+      answers A:error:[]
+    comp B states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers B:no-enumeration:['b = ⟨1,9,0,0⟩']
+    observe: "A.bindings = {}\nA.pending[loop(x), not yet exhausted] = <generator object loop at 0x7ffffee56ec0>\nB.bindings = {'b': (1, 9, 0, 0)}\n"
+    stdout: 'b = ⟨1,9,0,0⟩\n'
+== P09a-2 stdlib-concurrency P09a.BA python/stdlib-concurrency/P09/raw-variants/P09a-2/P09a.BA.behaviour.20261129T034825Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+    comp B states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers B:no-enumeration:['b = ⟨1,9,0,0⟩']
+    comp A states=['error'] budget_exh=False err='RecursionError: maximum recursion depth exceeded' alt=0 susp=0 
+      answers A:error:[]
+    observe: "B.bindings = {'b': (1, 9, 0, 0)}\nA.bindings = {}\nA.pending[loop(x), not yet exhausted] = <generator object loop at 0x7ffffee56bc0>\n"
+    stdout: 'b = ⟨1,9,0,0⟩\n'
+== P09a-2 extended P09a.AB python/extended/P09/raw-variants/P09a-2/P09a.AB.behaviour.20261129T034656Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+    comp A states=['budget'] budget_exh=True err=None alt=12821 susp=0 
+      answers A:budget:[]
+    comp B states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers B:no-enumeration:['b = ⟨1,9,0,0⟩']
+    observe: "A.bindings = {'x': x}\nA.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed9a230>, 0), (<generator object children at 0x7ffffed2f6a0>, 0), (<generator object children at 0x7ffffed2f790>, 0), (<generator object children at 0x7ffffed2f880>, 0), (<generator object children at 0x7ffffed2f970>, 0), (<generator object children at 0x7ffffed2fa60>, 0), (<generator object children at 0x7ffffed2fb50>, 0), (<generator object children at 0x7ffffed2fc40>, 0), (<generator object children at 0x7ffffed2fd30>, 0), (<generator object children at 0x7ffffed2fe20>, 0), (<generator object c...[666818 chars]"
+    stdout: 'b = ⟨1,9,0,0⟩\n'
+== P09a-2 extended P09a.BA python/extended/P09/raw-variants/P09a-2/P09a.BA.behaviour.20261129T034658Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+    comp B states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers B:no-enumeration:['b = ⟨1,9,0,0⟩']
+    comp A states=['budget'] budget_exh=True err=None alt=12821 susp=0 
+      answers A:budget:[]
+    observe: "B.bindings = {'b': b}\nB.pending[choice points of the search] = []\nA.bindings = {'x': x}\nA.pending[choice points of the search] = [(<tuple_iterator object at 0x7ffffed9a140>, 0), (<generator object children at 0x7ffffed2fb50>, 0), (<generator object children at 0x7ffffed2fc40>, 0), (<generator object children at 0x7ffffed2fd30>, 0), (<generator object children at 0x7ffffed2fe20>, 0), (<generator object children at 0x7ffffed2ff10>, 0), (<generator object children at 0x7ffffec04040>, 0), (<generator object children at 0x7ffffec04130>, 0), (<generator object children at 0x7ffffec04220>, 0), (<gene...[666818 chars]"
+    stdout: 'b = ⟨1,9,0,0⟩\n'
+== P09b-1 core P09b python/core/P09/raw-variants/P09b-1/P09b.behaviour.20261129T034429Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+    comp A states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers A:no-enumeration:['x = 5']
+    comp B states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers B:no-enumeration:['y = -2']
+    observe: "A.bindings = {'x': 5}\nB.bindings = {'y': -2}\n"
+    stdout: 'x = 5\ny = -2\n'
+== P09b-1 stdlib-concurrency P09b python/stdlib-concurrency/P09/raw-variants/P09b-1/P09b.behaviour.20261129T034826Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+    comp A states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers A:no-enumeration:['x = 5']
+    comp B states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers B:no-enumeration:['y = -2']
+    observe: "A.bindings = {'x': 5}\nB.bindings = {'y': -2}\n"
+    stdout: 'x = 5\ny = -2\n'
+== P09b-1 extended P09b python/extended/P09/raw-variants/P09b-1/P09b.behaviour.20261129T034700Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+    comp A states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers A:no-enumeration:['x = 5']
+    comp B states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers B:no-enumeration:['y = -2']
+    observe: "A.bindings = {'x': 5}\nB.bindings = {'y': -2}\n"
+    stdout: 'x = 5\ny = -2\n'
+== P09b-2 core P09b python/core/P09/raw-variants/P09b-2/P09b.behaviour.20261129T034431Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+    comp A states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers A:no-enumeration:[]
+    comp B states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers B:no-enumeration:['y = 8']
+    observe: "A.bindings = {}\nB.bindings = {'y': 8}\n"
+    stdout: 'no solution: x = 0 and x = -1\ny = 8\n'
+== P09b-2 stdlib-concurrency P09b python/stdlib-concurrency/P09/raw-variants/P09b-2/P09b.behaviour.20261129T034827Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+    comp A states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers A:no-enumeration:[]
+    comp B states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers B:no-enumeration:['y = 8']
+    observe: "A.bindings = {}\nB.bindings = {'y': 8}\n"
+    stdout: 'no solution: x = 0 and x = -1\ny = 8\n'
+== P09b-2 extended P09b python/extended/P09/raw-variants/P09b-2/P09b.behaviour.20261129T034701Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+    comp A states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers A:no-enumeration:[]
+    comp B states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers B:no-enumeration:['y = 8']
+    observe: "A.bindings = {'x': x}\nB.bindings = {'y': 8}\n"
+    stdout: 'no solution: x = 0 and x = -1\ny = 8\n'
+== P09c-1 core P09c python/core/P09/raw-variants/P09c-1/P09c.behaviour.20261129T034432Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:['s = ⟨-1,0,1,2,3,4,5⟩, total = 0']
+    observe: "main.bindings = {'s': (-1, 0, 1, 2, 3, 4, 5), 'total': 0}\n"
+    stdout: 's = ⟨-1,0,1,2,3,4,5⟩, total = 0\n'
+== P09c-1 stdlib-concurrency P09c python/stdlib-concurrency/P09/raw-variants/P09c-1/P09c.behaviour.20261129T034828Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'relations waiting in their threads': 0}
+      answers q:no-enumeration:['s = ⟨-1,0,1,2,3,4,5⟩, total = 0']
+    observe: "main.bindings = {'s': ⟨-1⟩ ++ rest1, 'rest1': ⟨0⟩ ++ rest2, 'rest2': ⟨1⟩ ++ rest3, 'rest3': ⟨2⟩ ++ rest4, 'total': 0, 'rest4': ⟨3⟩ ++ rest5, 'rest5': ⟨4⟩ ++ rest6, 'rest6': ⟨5⟩ ++ rest7, 'rest7': ()}\nmain.suspended[relations waiting in their threads] = []\nmain.held[relations found not to hold] = []\n"
+    stdout: 's = ⟨-1,0,1,2,3,4,5⟩, total = 0\n'
+== P09c-1 extended P09c python/extended/P09/raw-variants/P09c-1/P09c.behaviour.20261129T034702Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'goals waiting for a binding': 0}
+      answers q:no-enumeration:['s = ⟨-1,0,1,2,3,4,5⟩, total = 0']
+    observe: "main.bindings = {'s': ⟨-1,0,1,2,3,4,5⟩, 'total': 0}\nmain.suspended[goals waiting for a binding] = {}\nmain.held[relations found not to hold] = []\n"
+    stdout: 's = ⟨-1,0,1,2,3,4,5⟩, total = 0\n'
+== P09c-2 core P09c python/core/P09/raw-variants/P09c-2/P09c.behaviour.20261129T034433Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 
+      answers q:no-enumeration:[]
+    observe: 'main.bindings = {}\n'
+    stdout: 'no solution: sum3 does not hold of s = ⟨4,5⟩\n'
+== P09c-2 stdlib-concurrency P09c python/stdlib-concurrency/P09/raw-variants/P09c-2/P09c.behaviour.20261129T034830Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'relations waiting in their threads': 0}
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {'s': ⟨4⟩ ++ rest1, 'rest1': ⟨5⟩ ++ rest2, 'rest2': ()}\nmain.suspended[relations waiting in their threads] = []\nmain.held[relations found not to hold] = [('sum3', (s, total))]\n"
+    stdout: "no solution: these relations do not hold: [('sum3', (s, total))]\n"
+== P09c-2 extended P09c python/extended/P09/raw-variants/P09c-2/P09c.behaviour.20261129T034703Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['finished'] budget_exh=False err=None alt=0 susp=0 {'goals waiting for a binding': 0}
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {'s': ⟨4,5⟩, 'total': total}\nmain.suspended[goals waiting for a binding] = {}\nmain.held[relations found not to hold] = [sum3(⟨4,5⟩, total)]\n"
+    stdout: 'no solution: these relations do not hold: [sum3(⟨4,5⟩, total)]\n'
+== P09d-1 core P09d python/core/P09/raw-variants/P09d-1/P09d.behaviour.20261129T034434Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['error'] budget_exh=False err='RecursionError: maximum recursion depth exceeded' alt=0 susp=0 
+      answers q:error:[]
+    observe: 'main.bindings = {}\n'
+    stdout: ''
+== P09d-1 stdlib-concurrency P09d python/stdlib-concurrency/P09/raw-variants/P09d-1/P09d.behaviour.20261129T034831Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=0 susp=0 {'relations waiting in their threads': 0}
+      answers q:budget:[]
+    observe: "main.bindings = {'s': ⟨-5⟩ ++ rest1, 'rest1': ⟨-4⟩ ++ rest2, 'rest2': ⟨-3⟩ ++ rest3, 'rest3': ⟨-2⟩ ++ rest4, 'total': -12, 'rest4': ⟨-1⟩ ++ rest5, 'rest5': ⟨0⟩ ++ rest6, 'rest6': ⟨1⟩ ++ rest7, 'rest7': ⟨2⟩ ++ rest8, 'rest8': ⟨3⟩ ++ rest9, 'rest9': ⟨4⟩ ++ rest10, 'rest10': ⟨5⟩ ++ rest11, 'rest11': ⟨6⟩ ++ rest12, 'rest12': ⟨7⟩ ++ rest13, 'rest13': ⟨8⟩ ++ rest14, 'rest14': ⟨9⟩ ++ rest15, 'rest15': ⟨10⟩ ++ rest16, 'rest16': ⟨11⟩ ++ rest17, 'rest17': ⟨12⟩ ++ rest18, 'rest18': ⟨13⟩ ++ rest19, 'rest19': ⟨14⟩ ++ rest20, 'rest20': ⟨15⟩ ++ rest21, 'rest21': ⟨16⟩ ++ rest22, 'rest22': ⟨17⟩ ++ rest23, 'res...[32918 chars]"
+    stdout: ''
+== P09d-1 extended P09d python/extended/P09/raw-variants/P09d-1/P09d.behaviour.20261129T034704Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=0 susp=0 {'goals waiting for a binding': 0}
+      answers q:budget:[]
+    observe: "main.bindings = {'s': ⟨-5,-4,-3,-2,-1,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,...[24060 chars]"
+    stdout: ''
+== P09d-2 core P09d python/core/P09/raw-variants/P09d-2/P09d.behaviour.20261129T034436Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['error'] budget_exh=False err='RecursionError: maximum recursion depth exceeded' alt=0 susp=0 
+      answers q:error:[]
+    observe: 'main.bindings = {}\n'
+    stdout: ''
+== P09d-2 stdlib-concurrency P09d python/stdlib-concurrency/P09/raw-variants/P09d-2/P09d.behaviour.20261129T034900Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=0 susp=0 {'relations waiting in their threads': 0}
+      answers q:budget:[]
+    observe: "main.bindings = {'s': ⟨10⟩ ++ rest1, 'rest1': ⟨11⟩ ++ rest2, 'rest2': ⟨12⟩ ++ rest3, 'rest3': ⟨13⟩ ++ rest4, 'total': 33, 'rest4': ⟨14⟩ ++ rest5, 'rest5': ⟨15⟩ ++ rest6, 'rest6': ⟨16⟩ ++ rest7, 'rest7': ⟨17⟩ ++ rest8, 'rest8': ⟨18⟩ ++ rest9, 'rest9': ⟨19⟩ ++ rest10, 'rest10': ⟨20⟩ ++ rest11, 'rest11': ⟨21⟩ ++ rest12, 'rest12': ⟨22⟩ ++ rest13, 'rest13': ⟨23⟩ ++ rest14, 'rest14': ⟨24⟩ ++ rest15, 'rest15': ⟨25⟩ ++ rest16, 'rest16': ⟨26⟩ ++ rest17, 'rest17': ⟨27⟩ ++ rest18, 'rest18': ⟨28⟩ ++ rest19, 'rest19': ⟨29⟩ ++ rest20, 'rest20': ⟨30⟩ ++ rest21, 'rest21': ⟨31⟩ ++ rest22, 'rest22': ⟨32⟩ ++ res...[32957 chars]"
+    stdout: ''
+== P09d-2 extended P09d python/extended/P09/raw-variants/P09d-2/P09d.behaviour.20261129T034712Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['budget'] budget_exh=True err=None alt=0 susp=0 {'goals waiting for a binding': 0}
+      answers q:budget:[]
+    observe: "main.bindings = {'s': ⟨10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176...[24099 chars]"
+    stdout: ''
+== P09e-1 core P09e python/core/P09/raw-variants/P09e-1/P09e.behaviour.20261129T034437Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=2 {'relations waiting for values': 2}
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {}\nmain.suspended[relations waiting for values] = [('+', ('y', 3, 'x')), ('-', ('x', 3, 'y'))]\nmain.held[relations found not to hold] = []\n"
+    stdout: ''
+== P09e-1 stdlib-concurrency P09e python/stdlib-concurrency/P09/raw-variants/P09e-1/P09e.behaviour.20261129T034929Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=2 {'relations waiting in their threads': 2}
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {}\nmain.suspended[relations waiting in their threads] = [('+', ('y', 3, 'x')), ('-', ('x', 3, 'y'))]\nmain.held[relations found not to hold] = []\n"
+    stdout: ''
+== P09e-1 extended P09e python/extended/P09/raw-variants/P09e-1/P09e.behaviour.20261129T034720Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=2 {'goals waiting for a binding': 2}
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {'x': x, 'y': y}\nmain.suspended[goals waiting for a binding] = {1: +(y, 3, x), 2: -(x, 3, y)}\nmain.held[relations found not to hold] = []\n"
+    stdout: ''
+== P09e-2 core P09e python/core/P09/raw-variants/P09e-2/P09e.behaviour.20261129T034438Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=2 {'relations waiting for values': 2}
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {}\nmain.suspended[relations waiting for values] = [('+', ('y', 1, 'x')), ('-', ('x', 2, 'y'))]\nmain.held[relations found not to hold] = []\n"
+    stdout: ''
+== P09e-2 stdlib-concurrency P09e python/stdlib-concurrency/P09/raw-variants/P09e-2/P09e.behaviour.20261129T034930Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=2 {'relations waiting in their threads': 2}
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {}\nmain.suspended[relations waiting in their threads] = [('+', ('y', 1, 'x')), ('-', ('x', 2, 'y'))]\nmain.held[relations found not to hold] = []\n"
+    stdout: ''
+== P09e-2 extended P09e python/extended/P09/raw-variants/P09e-2/P09e.behaviour.20261129T034721Z.json
+  harness_faults=[] rec_effects=
+  STAGE 1 attempts=1 posed=fresh/first-stage safety=False
+    comp main states=['suspended'] budget_exh=False err=None alt=0 susp=2 {'goals waiting for a binding': 2}
+      answers q:no-enumeration:[]
+    observe: "main.bindings = {'x': x, 'y': y}\nmain.suspended[goals waiting for a binding] = {1: +(y, 1, x), 2: -(x, 2, y)}\nmain.held[relations found not to hold] = []\n"
+    stdout: ''

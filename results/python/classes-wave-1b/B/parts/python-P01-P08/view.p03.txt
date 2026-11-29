@@ -1,0 +1,69 @@
+
+### P03a-1/core/P03a, P03a-1/stdlib-concurrency/P03a
+{"stage": 1, "answers": ["c = ⟨7,-2⟩"], "raw": "main.bindings = {'c': (7, -2)}", "states": [["finished"]], "errors": [[]]}
+
+### P03a-1/extended/P03a
+{"stage": 1, "answers": ["c = ⟨7,-2⟩"], "raw": "main.bindings = {'c': c}\nmain.pending[choice points of the search] = []", "states": [["finished"]], "errors": [[]]}
+
+### P03a-2/core/P03a, P03a-2/stdlib-concurrency/P03a
+{"stage": 1, "answers": ["c = ⟨4,4,9⟩"], "raw": "main.bindings = {'c': (4, 4, 9)}", "states": [["finished"]], "errors": [[]]}
+
+### P03a-2/extended/P03a
+{"stage": 1, "answers": ["c = ⟨4,4,9⟩"], "raw": "main.bindings = {'c': c}\nmain.pending[choice points of the search] = []", "states": [["finished"]], "errors": [[]]}
+
+### P03b-1/core/P03b, P03b-1/stdlib-concurrency/P03b
+{"stage": 1, "answers": ["a = ⟨⟩, b = ⟨5,6,7⟩", "a = ⟨5⟩, b = ⟨6,7⟩", "a = ⟨5,6⟩, b = ⟨7⟩", "a = ⟨5,6,7⟩, b = ⟨⟩"], "raw": "main.bindings = {'a': (5, 6, 7), 'b': ()}\nmain.pending[splits not yet generated] = <generator object split at 0xADDR>", "states": [["finished"]], "errors": [[]]}
+
+### P03b-1/extended/P03b
+{"stage": 1, "answers": ["a = ⟨⟩, b = ⟨5,6,7⟩", "a = ⟨5⟩, b = ⟨6,7⟩", "a = ⟨5,6⟩, b = ⟨7⟩", "a = ⟨5,6,7⟩, b = ⟨⟩"], "raw": "main.bindings = {'a': a, 'b': b}\nmain.pending[choice points of the search] = []", "states": [["finished"]], "errors": [[]]}
+
+### P03b-2/core/P03b, P03b-2/stdlib-concurrency/P03b
+{"stage": 1, "answers": ["a = ⟨⟩, b = ⟨⟩"], "raw": "main.bindings = {'a': (), 'b': ()}\nmain.pending[splits not yet generated] = <generator object split at 0xADDR>", "states": [["finished"]], "errors": [[]]}
+
+### P03b-2/extended/P03b
+{"stage": 1, "answers": ["a = ⟨⟩, b = ⟨⟩"], "raw": "main.bindings = {'a': a, 'b': b}\nmain.pending[choice points of the search] = []", "states": [["finished"]], "errors": [[]]}
+
+### P03c-1/core/P03c, P03c-1/stdlib-concurrency/P03c
+{"stage": 1, "answers": [], "raw": "main.bindings = {}\nmain.pending[answers not yet generated] = <generator object rest at 0xADDR>", "states": [["finished"]], "errors": [[]]}
+
+### P03c-1/extended/P03c
+{"stage": 1, "answers": [], "raw": "main.bindings = {'b': b}\nmain.pending[choice points of the search] = []", "states": [["finished"]], "errors": [[]]}
+
+### P03c-2/core/P03c, P03c-2/stdlib-concurrency/P03c
+{"stage": 1, "answers": ["b = ⟨⟩"], "raw": "main.bindings = {'b': ()}\nmain.pending[answers not yet generated] = <generator object rest at 0xADDR>", "states": [["finished"]], "errors": [[]]}
+
+### P03c-2/extended/P03c, P03e-2/extended/P03e
+{"stage": 1, "answers": ["b = ⟨⟩"], "raw": "main.bindings = {'b': b}\nmain.pending[choice points of the search] = []", "states": [["finished"]], "errors": [[]]}
+
+### P03d-1/core/P03d, P03d-1/stdlib-concurrency/P03d
+{"stage": 1, "answers": ["a = ⟨1⟩"], "raw": "main.bindings = {'a': (1,)}\nmain.pending[answers not yet generated] = <generator object front at 0xADDR>", "states": [["finished"]], "errors": [[]]}
+
+### P03d-1/extended/P03d
+{"stage": 1, "answers": ["a = ⟨1⟩"], "raw": "main.bindings = {'a': a}\nmain.pending[choice points of the search] = []", "states": [["finished"]], "errors": [[]]}
+
+### P03d-2/core/P03d, P03d-2/stdlib-concurrency/P03d
+{"stage": 1, "answers": [], "raw": "main.bindings = {}\nmain.pending[answers not yet generated] = <generator object front at 0xADDR>", "states": [["finished"]], "errors": [[]]}
+
+### P03d-2/extended/P03d
+{"stage": 1, "answers": [], "raw": "main.bindings = {'a': a}\nmain.pending[choice points of the search] = []", "states": [["finished"]], "errors": [[]]}
+
+### P03e-1/core/P03e, P03e-1/stdlib-concurrency/P03e
+{"stage": 1, "answers": ["b = ⟨0,6,-1,6⟩"], "raw": "main.bindings = {'b': (0, 6, -1, 6)}", "states": [["finished"]], "errors": [[]]}
+
+### P03e-1/extended/P03e
+{"stage": 1, "answers": ["b = ⟨0,6,-1,6⟩"], "raw": "main.bindings = {'b': b}\nmain.pending[choice points of the search] = []", "states": [["finished"]], "errors": [[]]}
+
+### P03e-2/core/P03e, P03e-2/stdlib-concurrency/P03e
+{"stage": 1, "answers": ["b = ⟨⟩"], "raw": "main.bindings = {'b': ()}", "states": [["finished"]], "errors": [[]]}
+
+### P03f-1/core/P03f, P03f-1/stdlib-concurrency/P03f
+{"stage": 1, "answers": ["a = ⟨9⟩"], "raw": "main.bindings = {'a': (9,)}\nmain.pending[answers not yet generated] = <generator object unrev at 0xADDR>", "states": [["finished"]], "errors": [[]]}
+
+### P03f-1/extended/P03f
+{"stage": 1, "answers": ["a = ⟨9⟩"], "raw": "main.bindings = {'a': (h, (h, (h, (h, (h, (h, (h, (h, (h, (h, (h, (h, (h, (h, (h, (h, (h, ())))))))))))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0xADDR>, 0), (<generator object children at 0xADDR>, 0), (<generator object children at 0xADDR>, 1), (<generator object children at 0xADDR>, 2), (<generator object children at 0xADDR>, 3), (<generator object children at 0xADDR>, 4), (<generator object children at 0xADDR>, 5), (<generator object children at 0xADDR>, 6), (<generator object children at 0xADDR>, 7), (<generator o ... [6648 chars]", "states": [["budget"]], "errors": [[]]}
+
+### P03f-2/core/P03f, P03f-2/stdlib-concurrency/P03f
+{"stage": 1, "answers": ["a = ⟨1,5,7,7,2⟩"], "raw": "main.bindings = {'a': (1, 5, 7, 7, 2)}\nmain.pending[answers not yet generated] = <generator object unrev at 0xADDR>", "states": [["finished"]], "errors": [[]]}
+
+### P03f-2/extended/P03f
+{"stage": 1, "answers": ["a = ⟨1,5,7,7,2⟩"], "raw": "main.bindings = {'a': (h, (h, (h, (h, (h, (h, (h, (h, (h, (h, (h, (h, (h, (h, (h, (h, (h, ())))))))))))))))))}\nmain.pending[choice points of the search] = [(<tuple_iterator object at 0xADDR>, 0), (<generator object children at 0xADDR>, 0), (<generator object children at 0xADDR>, 1), (<generator object children at 0xADDR>, 2), (<generator object children at 0xADDR>, 3), (<generator object children at 0xADDR>, 4), (<generator object children at 0xADDR>, 5), (<generator object children at 0xADDR>, 6), (<generator object children at 0xADDR>, 7), (<generator o ... [3520 chars]", "states": [["budget"]], "errors": [[]]}

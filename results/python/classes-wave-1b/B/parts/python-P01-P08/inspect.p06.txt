@@ -1,0 +1,96 @@
+
+### P06a-1/core/P06a
+{"stage": 1, "answers": [], "raw": "main.bindings = {}\nmain.suspended[relations waiting for values] = [('not =', (x, -3))]\nmain.held[relations found not to hold] = []\n", "states": [["suspended"]], "errors": [[]]}
+{"stage": 2, "answers": [], "raw": "main.bindings = {'x': -3}\nmain.suspended[relations waiting for values] = []\nmain.held[relations found not to hold] = [('not =', (x, -3))]\n", "states": [["finished"]], "errors": [[]]}
+
+### P06a-1/stdlib-concurrency/P06a
+{"stage": 1, "answers": [], "raw": "main.bindings = {}\nmain.suspended[relations waiting in their threads] = [('not =', (x, -3))]\nmain.held[relations found not to hold] = []\n", "states": [["suspended"]], "errors": [[]]}
+{"stage": 2, "answers": [], "raw": "main.bindings = {'x': -3}\nmain.suspended[relations waiting in their threads] = []\nmain.held[relations found not to hold] = [('not =', (x, -3))]\n", "states": [["finished"]], "errors": [[]]}
+
+### P06a-1/extended/P06a
+{"stage": 1, "answers": [], "raw": "main.bindings = {'x': x}\nmain.suspended[goals waiting for a binding] = {1: not =(x, -3)}\nmain.held[relations found not to hold] = []\n", "states": [["suspended"]], "errors": [[]]}
+{"stage": 2, "answers": [], "raw": "main.bindings = {'x': -3}\nmain.suspended[goals waiting for a binding] = {}\nmain.held[relations found not to hold] = [not =(-3, -3)]\n", "states": [["finished"]], "errors": [[]]}
+
+### P06a-2/core/P06a
+{"stage": 1, "answers": [], "raw": "main.bindings = {}\nmain.suspended[relations waiting for values] = [('not =', (x, 0))]\nmain.held[relations found not to hold] = []\n", "states": [["suspended"]], "errors": [[]]}
+{"stage": 2, "answers": ["x = 5"], "raw": "main.bindings = {'x': 5}\nmain.suspended[relations waiting for values] = []\nmain.held[relations found not to hold] = []\n", "states": [["finished"]], "errors": [[]]}
+
+### P06a-2/stdlib-concurrency/P06a
+{"stage": 1, "answers": [], "raw": "main.bindings = {}\nmain.suspended[relations waiting in their threads] = [('not =', (x, 0))]\nmain.held[relations found not to hold] = []\n", "states": [["suspended"]], "errors": [[]]}
+{"stage": 2, "answers": ["x = 5"], "raw": "main.bindings = {'x': 5}\nmain.suspended[relations waiting in their threads] = []\nmain.held[relations found not to hold] = []\n", "states": [["finished"]], "errors": [[]]}
+
+### P06a-2/extended/P06a
+{"stage": 1, "answers": [], "raw": "main.bindings = {'x': x}\nmain.suspended[goals waiting for a binding] = {1: not =(x, 0)}\nmain.held[relations found not to hold] = []\n", "states": [["suspended"]], "errors": [[]]}
+{"stage": 2, "answers": ["x = 5"], "raw": "main.bindings = {'x': 5}\nmain.suspended[goals waiting for a binding] = {}\nmain.held[relations found not to hold] = []\n", "states": [["finished"]], "errors": [[]]}
+
+### P06b-1/core/P06b
+{"stage": 1, "answers": ["x = 4"], "raw": "main.bindings = {'x': 4}\nmain.suspended[relations waiting for values] = []\nmain.held[relations found not to hold] = []\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 2, "answers": [], "raw": "main.bindings = {'x': 4}\nmain.suspended[relations waiting for values] = []\nmain.held[relations found not to hold] = [('not =', (x, 4))]\n", "states": [["finished"]], "errors": [[]]}
+
+### P06b-1/stdlib-concurrency/P06b
+{"stage": 1, "answers": ["x = 4"], "raw": "main.bindings = {'x': 4}\nmain.suspended[relations waiting in their threads] = []\nmain.held[relations found not to hold] = []\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 2, "answers": [], "raw": "main.bindings = {'x': 4}\nmain.suspended[relations waiting in their threads] = []\nmain.held[relations found not to hold] = [('not =', (x, 4))]\n", "states": [["finished"]], "errors": [[]]}
+
+### P06b-1/extended/P06b
+{"stage": 1, "answers": ["x = 4"], "raw": "main.bindings = {'x': 4}\nmain.suspended[goals waiting for a binding] = {}\nmain.held[relations found not to hold] = []\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 2, "answers": [], "raw": "main.bindings = {'x': 4}\nmain.suspended[goals waiting for a binding] = {}\nmain.held[relations found not to hold] = [not =(4, 4)]\n", "states": [["finished"]], "errors": [[]]}
+
+### P06b-2/core/P06b
+{"stage": 1, "answers": ["x = -1"], "raw": "main.bindings = {'x': -1}\nmain.suspended[relations waiting for values] = []\nmain.held[relations found not to hold] = []\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 2, "answers": ["x = -1"], "raw": "main.bindings = {'x': -1}\nmain.suspended[relations waiting for values] = []\nmain.held[relations found not to hold] = []\n", "states": [["finished"]], "errors": [[]]}
+
+### P06b-2/stdlib-concurrency/P06b
+{"stage": 1, "answers": ["x = -1"], "raw": "main.bindings = {'x': -1}\nmain.suspended[relations waiting in their threads] = []\nmain.held[relations found not to hold] = []\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 2, "answers": ["x = -1"], "raw": "main.bindings = {'x': -1}\nmain.suspended[relations waiting in their threads] = []\nmain.held[relations found not to hold] = []\n", "states": [["finished"]], "errors": [[]]}
+
+### P06b-2/extended/P06b
+{"stage": 1, "answers": ["x = -1"], "raw": "main.bindings = {'x': -1}\nmain.suspended[goals waiting for a binding] = {}\nmain.held[relations found not to hold] = []\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 2, "answers": ["x = -1"], "raw": "main.bindings = {'x': -1}\nmain.suspended[goals waiting for a binding] = {}\nmain.held[relations found not to hold] = []\n", "states": [["finished"]], "errors": [[]]}
+
+### P06c-1/core/P06c
+{"stage": 1, "answers": [], "raw": "main.bindings = {}\nmain.suspended[relations waiting for values] = [('not =', (x, 8))]\nmain.held[relations found not to hold] = []\n", "states": [["suspended"]], "errors": [[]]}
+{"stage": 2, "answers": ["x = 3"], "raw": "main.bindings = {'x': 3}\nmain.suspended[relations waiting for values] = []\nmain.held[relations found not to hold] = []\n", "states": [["finished"]], "errors": [[]]}
+
+### P06c-1/stdlib-concurrency/P06c
+{"stage": 1, "answers": [], "raw": "main.bindings = {}\nmain.suspended[relations waiting in their threads] = [('not =', (x, 8))]\nmain.held[relations found not to hold] = []\n", "states": [["suspended"]], "errors": [[]]}
+{"stage": 2, "answers": ["x = 3"], "raw": "main.bindings = {'x': 3}\nmain.suspended[relations waiting in their threads] = []\nmain.held[relations found not to hold] = []\n", "states": [["finished"]], "errors": [[]]}
+
+### P06c-1/extended/P06c
+{"stage": 1, "answers": [], "raw": "main.bindings = {'x': x}\nmain.suspended[goals waiting for a binding] = {1: not =(x, 8)}\nmain.held[relations found not to hold] = []\n", "states": [["suspended"]], "errors": [[]]}
+{"stage": 2, "answers": ["x = 3"], "raw": "main.bindings = {'x': 3}\nmain.suspended[goals waiting for a binding] = {}\nmain.held[relations found not to hold] = []\n", "states": [["finished"]], "errors": [[]]}
+
+### P06c-2/core/P06c
+{"stage": 1, "answers": [], "raw": "main.bindings = {}\nmain.suspended[relations waiting for values] = [('not =', (x, -2))]\nmain.held[relations found not to hold] = []\n", "states": [["suspended"]], "errors": [[]]}
+{"stage": 2, "answers": [], "raw": "main.bindings = {'x': -2}\nmain.suspended[relations waiting for values] = []\nmain.held[relations found not to hold] = [('not =', (x, -2))]\n", "states": [["finished"]], "errors": [[]]}
+
+### P06c-2/stdlib-concurrency/P06c
+{"stage": 1, "answers": [], "raw": "main.bindings = {}\nmain.suspended[relations waiting in their threads] = [('not =', (x, -2))]\nmain.held[relations found not to hold] = []\n", "states": [["suspended"]], "errors": [[]]}
+{"stage": 2, "answers": [], "raw": "main.bindings = {'x': -2}\nmain.suspended[relations waiting in their threads] = []\nmain.held[relations found not to hold] = [('not =', (x, -2))]\n", "states": [["finished"]], "errors": [[]]}
+
+### P06c-2/extended/P06c
+{"stage": 1, "answers": [], "raw": "main.bindings = {'x': x}\nmain.suspended[goals waiting for a binding] = {1: not =(x, -2)}\nmain.held[relations found not to hold] = []\n", "states": [["suspended"]], "errors": [[]]}
+{"stage": 2, "answers": [], "raw": "main.bindings = {'x': -2}\nmain.suspended[goals waiting for a binding] = {}\nmain.held[relations found not to hold] = [not =(-2, -2)]\n", "states": [["finished"]], "errors": [[]]}
+
+### P06d-1/core/P06d, P06d-1/stdlib-concurrency/P06d
+{"stage": 1, "answers": ["d = ⟨3,8⟩"], "raw": "main.bindings = {'d': (3, 8)}\n", "states": [["finished"]], "errors": [[]]}
+
+### P06d-1/extended/P06d
+{"stage": 1, "answers": ["d = ⟨3,8⟩"], "raw": "main.bindings = {'d': d}\nmain.pending[choice points of the search] = []\n", "states": [["finished"]], "errors": [[]]}
+
+### P06d-2/core/P06d, P06d-2/stdlib-concurrency/P06d
+{"stage": 1, "answers": ["d = ⟨⟩"], "raw": "main.bindings = {'d': ()}\n", "states": [["finished"]], "errors": [[]]}
+
+### P06d-2/extended/P06d
+{"stage": 1, "answers": ["d = ⟨⟩"], "raw": "main.bindings = {'d': d}\nmain.pending[choice points of the search] = []\n", "states": [["finished"]], "errors": [[]]}
+
+### P06e1-1/core/P06e1, P06e1-1/stdlib-concurrency/P06e1, P06e1-2/core/P06e1, P06e1-2/stdlib-concurrency/P06e1, P06e2-2/core/P06e2, P06e2-2/stdlib-concurrency/P06e2
+{"stage": 1, "answers": [], "raw": "main.pending[the query, not yet exhausted] = <generator object nonmajor at 0xADDR>\nmain.held[the closed world] = {'student': ('brown', 'smith'), 'maths': ('c101', 'c301'), 'takes': (('brown', 'c101'), ('smith', 'c101'), ('smith', 'c301'))}\n", "states": [["finished"]], "errors": [[]]}
+
+### P06e1-1/extended/P06e1, P06e1-2/extended/P06e1, P06e2-2/extended/P06e2
+{"stage": 1, "answers": [], "raw": "main.pending[choice points of the search] = []\nmain.held[the closed world] = {'student': ('brown', 'smith'), 'maths': ('c101', 'c301'), 'takes': (('brown', 'c101'), ('smith', 'c101'), ('smith', 'c301'))}\n", "states": [["finished"]], "errors": [[]]}
+
+### P06e2-1/core/P06e2, P06e2-1/stdlib-concurrency/P06e2
+{"stage": 1, "answers": ["true"], "raw": "main.pending[the query, not yet exhausted] = <generator object nonmajor at 0xADDR>\nmain.held[the closed world] = {'student': ('brown', 'smith'), 'maths': ('c101', 'c301'), 'takes': (('brown', 'c101'), ('smith', 'c101'), ('smith', 'c301'))}\n", "states": [["finished"]], "errors": [[]]}
+
+### P06e2-1/extended/P06e2
+{"stage": 1, "answers": ["true"], "raw": "main.pending[choice points of the search] = []\nmain.held[the closed world] = {'student': ('brown', 'smith'), 'maths': ('c101', 'c301'), 'takes': (('brown', 'c101'), ('smith', 'c101'), ('smith', 'c301'))}\n", "states": [["finished"]], "errors": [[]]}

@@ -1,0 +1,1166 @@
+======================================================================
+P05a-1 absys P05a absys/absys/P05/raw-variants/P05a-1/P05a.behaviour.20261129T002105Z.INVALID.json
+posing incremental complete True None
+HARNESS_FAULTS ["stage 3 attempt 1: no restart cost: the separate run of stages 1 to 2 (/usr/local/bin/absys-measure json) was stopped after 600 s"]
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 3 susp 0
+   raw: 3 derivations:
+          derivation #1 (hibernating)
+            procedures  pick, gt, pos, ne
+            x = 1
+          derivation #2 (hibernating)
+            procedures  pick, gt, pos, ne
+            x = 2
+          derivation #3 (hibernating)
+            procedures  pick, gt, pos, ne
+            x = 3
+        #1: x = 1
+        #2: x = 2
+        #3: x = 3
+        
+-- stage 2 attempts 2 posed reposed safety-rerun
+   comp main states ['timeout'] err None budget_exh False alts None susp None
+   raw: 
+   SAFETY {'hit': True, 'action': 'final-timeout', 'how_stopped': 'SIGKILL to the absys-measure repl process (pid 35) after 600 s'}
+-- stage 3 attempts 2 posed reposed safety-rerun
+   comp main states ['timeout'] err None budget_exh False alts None susp None
+   raw: 
+   SAFETY {'hit': True, 'action': 'final-timeout', 'how_stopped': 'SIGKILL to the absys-measure repl process (pid 45) after 600 s'}
+notes []
+======================================================================
+P05a-1 absys-depth-first P05a absys/absys-depth-first/P05/raw-variants/P05a-1/P05a.behaviour.20261129T005747Z.INVALID.json
+posing incremental complete True None
+HARNESS_FAULTS ["stage 3 attempt 1: no restart cost: the separate run of stages 1 to 2 (/usr/local/bin/absys-measure json) was stopped after 600 s"]
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 3 susp 0
+   raw: 3 derivations:
+          derivation #1 (hibernating)
+            procedures  pick, gt, pos, ne
+            x = 1
+          derivation #2 (hibernating)
+            procedures  pick, gt, pos, ne
+            x = 2
+          derivation #3 (hibernating)
+            procedures  pick, gt, pos, ne
+            x = 3
+        #1: x = 1
+        #2: x = 2
+        #3: x = 3
+        
+-- stage 2 attempts 2 posed reposed safety-rerun
+   comp main states ['timeout'] err None budget_exh False alts None susp None
+   raw: 
+   SAFETY {'hit': True, 'action': 'final-timeout', 'how_stopped': 'SIGKILL to the absys-measure repl process (pid 35) after 600 s'}
+-- stage 3 attempts 2 posed reposed safety-rerun
+   comp main states ['timeout'] err None budget_exh False alts None susp None
+   raw: 
+   SAFETY {'hit': True, 'action': 'final-timeout', 'how_stopped': 'SIGKILL to the absys-measure repl process (pid 45) after 600 s'}
+notes []
+======================================================================
+P05a-1 absys-wake-back P05a absys/absys-wake-back/P05/raw-variants/P05a-1/P05a.behaviour.20261129T022704Z.INVALID.json
+posing incremental complete True None
+HARNESS_FAULTS ["stage 3 attempt 1: no restart cost: the separate run of stages 1 to 2 (/usr/local/bin/absys-measure json) was stopped after 600 s"]
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 3 susp 0
+   raw: 3 derivations:
+          derivation #1 (hibernating)
+            procedures  pick, gt, pos, ne
+            x = 1
+          derivation #2 (hibernating)
+            procedures  pick, gt, pos, ne
+            x = 2
+          derivation #3 (hibernating)
+            procedures  pick, gt, pos, ne
+            x = 3
+        #1: x = 1
+        #2: x = 2
+        #3: x = 3
+        
+-- stage 2 attempts 2 posed reposed safety-rerun
+   comp main states ['timeout'] err None budget_exh False alts None susp None
+   raw: 
+   SAFETY {'hit': True, 'action': 'final-timeout', 'how_stopped': 'SIGKILL to the absys-measure repl process (pid 35) after 600 s'}
+-- stage 3 attempts 2 posed reposed safety-rerun
+   comp main states ['timeout'] err None budget_exh False alts None susp None
+   raw: 
+   SAFETY {'hit': True, 'action': 'final-timeout', 'how_stopped': 'SIGKILL to the absys-measure repl process (pid 45) after 600 s'}
+notes []
+======================================================================
+P05a-2 absys P05a absys/absys/P05/raw-variants/P05a-2/P05a.behaviour.20261129T012002Z.INVALID.json
+posing incremental complete True None
+HARNESS_FAULTS ["stage 3 attempt 1: no restart cost: the separate run of stages 1 to 2 (/usr/local/bin/absys-measure json) was stopped after 600 s"]
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 3 susp 0
+   raw: 3 derivations:
+          derivation #1 (hibernating)
+            procedures  pick, gt, pos, ne
+            x = 1
+          derivation #2 (hibernating)
+            procedures  pick, gt, pos, ne
+            x = 2
+          derivation #3 (hibernating)
+            procedures  pick, gt, pos, ne
+            x = 3
+        #1: x = 1
+        #2: x = 2
+        #3: x = 3
+        
+-- stage 2 attempts 2 posed reposed safety-rerun
+   comp main states ['timeout'] err None budget_exh False alts None susp None
+   raw: 
+   SAFETY {'hit': True, 'action': 'final-timeout', 'how_stopped': 'SIGKILL to the absys-measure repl process (pid 83) after 600 s'}
+-- stage 3 attempts 2 posed reposed safety-rerun
+   comp main states ['timeout'] err None budget_exh False alts None susp None
+   raw: 
+   SAFETY {'hit': True, 'action': 'final-timeout', 'how_stopped': 'SIGKILL to the absys-measure repl process (pid 93) after 600 s'}
+notes []
+======================================================================
+P05a-2 absys-depth-first P05a absys/absys-depth-first/P05/raw-variants/P05a-2/P05a.behaviour.20261129T030227Z.INVALID.json
+posing incremental complete True None
+HARNESS_FAULTS ["stage 3 attempt 1: no restart cost: the separate run of stages 1 to 2 (/usr/local/bin/absys-measure json) was stopped after 600 s"]
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 3 susp 0
+   raw: 3 derivations:
+          derivation #1 (hibernating)
+            procedures  pick, gt, pos, ne
+            x = 1
+          derivation #2 (hibernating)
+            procedures  pick, gt, pos, ne
+            x = 2
+          derivation #3 (hibernating)
+            procedures  pick, gt, pos, ne
+            x = 3
+        #1: x = 1
+        #2: x = 2
+        #3: x = 3
+        
+-- stage 2 attempts 2 posed reposed safety-rerun
+   comp main states ['timeout'] err None budget_exh False alts None susp None
+   raw: 
+   SAFETY {'hit': True, 'action': 'final-timeout', 'how_stopped': 'SIGKILL to the absys-measure repl process (pid 83) after 600 s'}
+-- stage 3 attempts 2 posed reposed safety-rerun
+   comp main states ['timeout'] err None budget_exh False alts None susp None
+   raw: 
+   SAFETY {'hit': True, 'action': 'final-timeout', 'how_stopped': 'SIGKILL to the absys-measure repl process (pid 93) after 600 s'}
+notes []
+======================================================================
+P05a-2 absys-wake-back P05a absys/absys-wake-back/P05/raw-variants/P05a-2/P05a.behaviour.20261129T032129Z.INVALID.json
+posing incremental complete True None
+HARNESS_FAULTS ["stage 3 attempt 1: no restart cost: the separate run of stages 1 to 2 (/usr/local/bin/absys-measure json) was stopped after 600 s"]
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 3 susp 0
+   raw: 3 derivations:
+          derivation #1 (hibernating)
+            procedures  pick, gt, pos, ne
+            x = 1
+          derivation #2 (hibernating)
+            procedures  pick, gt, pos, ne
+            x = 2
+          derivation #3 (hibernating)
+            procedures  pick, gt, pos, ne
+            x = 3
+        #1: x = 1
+        #2: x = 2
+        #3: x = 3
+        
+-- stage 2 attempts 2 posed reposed safety-rerun
+   comp main states ['timeout'] err None budget_exh False alts None susp None
+   raw: 
+   SAFETY {'hit': True, 'action': 'final-timeout', 'how_stopped': 'SIGKILL to the absys-measure repl process (pid 83) after 600 s'}
+-- stage 3 attempts 2 posed reposed safety-rerun
+   comp main states ['timeout'] err None budget_exh False alts None susp None
+   raw: 
+   SAFETY {'hit': True, 'action': 'final-timeout', 'how_stopped': 'SIGKILL to the absys-measure repl process (pid 93) after 600 s'}
+notes []
+======================================================================
+P05b-1 absys P05b absys/absys/P05/raw-variants/P05b-1/P05b.behaviour.20261129T022418Z.json.gz
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['budget', 'suspended'] err None budget_exh True alts 1288 susp 208914
+   raw: 1288 derivations (516 still elaborating when the budget ran out):
+          derivation #1 (hibernating)
+            procedures  pick, gt, pos
+            x = 3
+          derivation #3 (hibernating)
+            procedures  pick, gt, pos
+            x = 4
+          derivation #5 (hibernating)
+            procedures  pick, gt, pos
+            x = 5
+          derivation #7 (hibernating)
+            procedures  pick, gt, pos
+            x = 6
+          derivation #9 (hibernating)
+            procedures  pick, gt, pos
+            x = 7
+          derivation #11 (hibernating)
+            procedures  pick, gt, pos
+            x = 8
+          derivation #13 (hibernating)
+            procedures  pick, gt, pos
+            x = 9
+          derivation #15 (hibernating)
+            procedures  pick, gt, pos
+            x = 10
+          derivation #17 (hibernating)
+            procedures  pick, gt, pos
+            x = 11
+          derivation #19 (hibernating)
+            procedures  pick, gt, pos
+            x = 12
+          derivation #21 (hibernating)
+            procedures  pick, gt, pos
+            x = 13
+          derivation #23 (hibernating)
+            procedures  pick, gt, pos
+            x = 14
+          derivation #25 (hibernating)
+            procedures  pick, gt, pos
+            x = 15
+          derivation #27 (hibernating)
+            procedures  pick, gt, pos
+            x = 16
+          derivation #29 (hibernating)
+            procedures  pick, gt, pos
+            x = 17
+          derivation #31 (hibernating)
+            procedures  pick, gt, pos
+            x = 18
+          derivation #33 (hibernating)
+            procedures  pick, gt, pos
+            x = 19
+          derivation #35 (hibernating)
+            procedures  pick, gt, pos
+            x = 20
+          derivation #37 (hibernating)
+            procedures  pick, gt, pos
+            x = 21
+          derivation #39 (hibernating)
+            procedures  pick, gt, pos
+            x = 22
+          derivation #41 (hibernating)
+            procedures  pick, gt, pos
+            x = 23
+          derivation #43 (hibernating)
+            procedures  pick, gt, pos
+            x = 24
+          derivation #45 (hibernating)
+            procedures  pick, gt, pos
+            x = 25
+          derivation #47 (hibernating)
+            procedures  pick, gt, pos
+            x = 26
+          derivation #49 (hibernating)
+            procedures  pick, gt, pos
+            x = 27
+          derivation #51 (hibernating)
+            procedures  pick, gt, pos
+            x = 28
+          derivation #53 (hibernating)
+            procedures  pick, gt, pos
+            x = 29
+          derivation #55 (hibernating)
+            procedures  pick, gt, pos
+            x = 30
+          derivation #57 (hibernating)
+            procedures  pick, gt, pos
+            x = 31
+          derivation #59 (hibernating)
+            procedures  pick, gt, pos
+            x = 32
+          derivation #61 (hibernating)
+            procedures  pic
+-- stage 2 attempts 2 posed reposed safety-rerun
+   comp main states ['budget', 'suspended'] err None budget_exh True alts 730 susp 415634
+   raw: 730 derivations (729 still elaborating when the budget ran out):
+          derivation #2579 (hibernating)
+            procedures  pick, gt, pos
+            x = 3
+          derivation #2183 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1094
+            to do       1 + 1 = 2;  pick(1094)
+          derivation #2185 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1095
+            to do       6 + 1 = 7;  5 + 1 = 6;  4 + 1 = 5;  3 + 1 = 4;  2 + 1 = 3;  1 + 1 = 2;  … 1 more
+          derivation #2187 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1096
+            to do       11 + 1 = 12;  10 + 1 = 11;  9 + 1 = 10;  8 + 1 = 9;  7 + 1 = 8;  6 + 1 = 7;  … 6 more
+          derivation #2189 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1097
+            to do       16 + 1 = 17;  15 + 1 = 16;  14 + 1 = 15;  13 + 1 = 14;  12 + 1 = 13;  11 + 1 = 12;  … 11 more
+          derivation #2191 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1098
+            to do       21 + 1 = 22;  20 + 1 = 21;  19 + 1 = 20;  18 + 1 = 19;  17 + 1 = 18;  16 + 1 = 17;  … 16 more
+          derivation #2193 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1099
+            to do       26 + 1 = 27;  25 + 1 = 26;  24 + 1 = 25;  23 + 1 = 24;  22 + 1 = 23;  21 + 1 = 22;  … 21 more
+          derivation #2195 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1100
+            to do       31 + 1 = 32;  30 + 1 = 31;  29 + 1 = 30;  28 + 1 = 29;  27 + 1 = 28;  26 + 1 = 27;  … 26 more
+          derivation #2197 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1101
+            to do       36 + 1 = 37;  35 + 1 = 36;  34 + 1 = 35;  33 + 1 = 34;  32 + 1 = 33;  31 + 1 = 32;  … 31 more
+          derivation #2199 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1102
+            to do       41 + 1 = 42;  40 + 1 = 41;  39 + 1 = 40;  38 + 1 = 39;  37 + 1 = 38;  36 + 1 = 37;  … 36 more
+          derivation #2201 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1103
+            to do       46 + 1 = 47;  45 + 1 = 46;  44 + 1 = 45;  43 + 1 = 44;  42 + 1 = 43;  41 + 1 = 42;  … 41 more
+          derivation #2203 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1104
+            to do       51 + 1 = 52;  50 + 1 = 51;  49 + 1 = 50;  48 + 1 = 49;  47 + 1 = 48;  46 + 1 = 47;  … 46 more
+          derivation #2205 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1105
+            to do       56 + 1 = 57;  55 + 1 = 56;  54 + 1 = 55;  53 + 1 = 54;  52 + 1 = 53;  51 + 1 = 52;  … 51 more
+          derivation #2207 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1106
+            to do       61 + 1 = 62;  60 + 1 = 61;  59 + 1 = 60;  58 + 1 = 59;  57 + 1 = 58;  56 + 1 = 57;  … 56 more
+          derivati
+notes []
+======================================================================
+P05b-1 absys-depth-first P05b absys/absys-depth-first/P05/raw-variants/P05b-1/P05b.behaviour.20261129T042218Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['budget', 'suspended'] err None budget_exh True alts 999 susp 1992
+   raw: 999 derivations (2 still elaborating when the budget ran out):
+          derivation #1 (hibernating)
+            procedures  pick, gt, pos
+            x = 3
+          derivation #3 (hibernating)
+            procedures  pick, gt, pos
+            x = 4
+          derivation #5 (hibernating)
+            procedures  pick, gt, pos
+            x = 5
+          derivation #7 (hibernating)
+            procedures  pick, gt, pos
+            x = 6
+          derivation #9 (hibernating)
+            procedures  pick, gt, pos
+            x = 7
+          derivation #11 (hibernating)
+            procedures  pick, gt, pos
+            x = 8
+          derivation #13 (hibernating)
+            procedures  pick, gt, pos
+            x = 9
+          derivation #15 (hibernating)
+            procedures  pick, gt, pos
+            x = 10
+          derivation #17 (hibernating)
+            procedures  pick, gt, pos
+            x = 11
+          derivation #19 (hibernating)
+            procedures  pick, gt, pos
+            x = 12
+          derivation #21 (hibernating)
+            procedures  pick, gt, pos
+            x = 13
+          derivation #23 (hibernating)
+            procedures  pick, gt, pos
+            x = 14
+          derivation #25 (hibernating)
+            procedures  pick, gt, pos
+            x = 15
+          derivation #27 (hibernating)
+            procedures  pick, gt, pos
+            x = 16
+          derivation #29 (hibernating)
+            procedures  pick, gt, pos
+            x = 17
+          derivation #31 (hibernating)
+            procedures  pick, gt, pos
+            x = 18
+          derivation #33 (hibernating)
+            procedures  pick, gt, pos
+            x = 19
+          derivation #35 (hibernating)
+            procedures  pick, gt, pos
+            x = 20
+          derivation #37 (hibernating)
+            procedures  pick, gt, pos
+            x = 21
+          derivation #39 (hibernating)
+            procedures  pick, gt, pos
+            x = 22
+          derivation #41 (hibernating)
+            procedures  pick, gt, pos
+            x = 23
+          derivation #43 (hibernating)
+            procedures  pick, gt, pos
+            x = 24
+          derivation #45 (hibernating)
+            procedures  pick, gt, pos
+            x = 25
+          derivation #47 (hibernating)
+            procedures  pick, gt, pos
+            x = 26
+          derivation #49 (hibernating)
+            procedures  pick, gt, pos
+            x = 27
+          derivation #51 (hibernating)
+            procedures  pick, gt, pos
+            x = 28
+          derivation #53 (hibernating)
+            procedures  pick, gt, pos
+            x = 29
+          derivation #55 (hibernating)
+            procedures  pick, gt, pos
+            x = 30
+          derivation #57 (hibernating)
+            procedures  pick, gt, pos
+            x = 31
+          derivation #59 (hibernating)
+            procedures  pick, gt, pos
+            x = 32
+          derivation #61 (hibernating)
+            procedures  pick, 
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['budget', 'suspended'] err None budget_exh True alts 3 susp 1409
+   raw: 3 derivations (2 still elaborating when the budget ran out):
+          derivation #1999 (hibernating)
+            procedures  pick, gt, pos
+            x = 3
+          derivation #7041 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1411
+            to do       365 + 1 = 366;  364 + 1 = 365;  363 + 1 = 364;  362 + 1 = 363;  361 + 1 = 362;  360 + 1 = 361;  … 360 more
+          derivation #7042 (still elaborating)
+            procedures  pick, gt, pos
+            x  uninstantiated
+            suspended   2 + d₁ = x  (waits for two of its numbers: d₁, x);  e₂ + 1 = d₁  (waits for two of its numbers: e₂, d₁);  e₃ + 1 = e₂  (waits for two of its numbers: e₃, e₂);  e₄ + 1 = e₃  (waits for two of its numbers: e₄, e₃);  e₅ + 1 = e₄  (waits for two of its numbers: e₅, e₄);  e₆ + 1 = e₅  (waits for two of its numbers: e₆, e₅);  e₇ + 1 = e₆  (waits for two of its numbers: e₇, e₆);  e₈ + 1 = e₇  (waits for two of its numbers: e₈, e₇);  e₉ + 1 = e₈  (waits for two of its numbers: e₉, e₈);  e₁₀ + 1 = e₉  (waits for two of its numbers: e₁₀, e₉);  e₁₁ + 1 = e₁₀  (waits for two of its numbers: e₁₁, e₁₀);  e₁₂ + 1 = e₁₁  (waits for two of its numbers: e₁₂, e₁₁);  e₁₃ + 1 = e₁₂  (waits for two of its numbers: e₁₃, e₁₂);  e₁₄ + 1 = e₁₃  (waits for two of its numbers: e₁₄, e₁₃);  e₁₅ + 1 = e₁₄  (waits for two of its numbers: e₁₅, e₁₄);  e₁₆ + 1 = e₁₅  (waits for two of its numbers: e₁₆, e₁₅);  e₁₇ + 1 = e₁₆  (waits for two of its numbers: e₁₇, e₁₆);  e₁₈ + 1 = e₁₇  (waits for two of its numbers: e₁₈, e₁₇);  e₁₉ + 1 = e₁₈  (waits for two of its numbers: e₁₉, e₁₈);  e₂₀ + 1 = e₁₉  (waits for two of its numbers: e₂₀, e₁₉);  e₂₁ + 1 = e₂₀  (waits for two of its numbers: e₂₁, e₂₀);  e₂₂ + 1 = e₂₁  (waits for two of its numbers: e₂₂, e₂₁);  e₂₃ + 1 = e₂₂  (waits for two of its numbers: e₂₃, e₂₂);  e₂₄ + 1 = e₂₃  (waits for two of its numbers: e₂₄, e₂₃);  e₂₅ + 1 = e₂₄  (waits for two of its numbers: e₂₅, e₂₄);  e₂₆ + 1 = e₂₅  (waits for two of its numbers: e₂₆, e₂₅);  e₂₇ + 1 = e₂₆  (waits for two of its numbers: e₂₇, e₂₆);  e₂₈ + 1 = e₂₇  (waits for two of its numbers: e₂₈, e₂₇);  e₂₉ + 1 = e₂₈  (waits for two of its numbers: e₂₉, e₂₈);  e₃₀ + 1 = e₂₉  (waits for two of its numbers: e₃₀, e₂₉);  e₃₁ + 1 = e₃₀  (waits for two of its numbers: e₃₁, e₃₀);  e₃₂ + 1 = e₃₁  (waits for two of its numbers: e₃₂, e₃₁);  e₃₃ + 1 = e₃₂  (waits for two of its numbers: e₃₃, e₃₂);  e₃₄ + 1 = e₃₃  (waits for two of its numbers: e₃₄, e₃₃);  e₃₅ + 1 = e₃₄  (waits for two of its numbers: e₃₅, e₃₄);  e₃₆ + 1 = e₃₅  (waits for two of its numbers: e₃₆, e₃₅);  e₃₇ + 1 = e₃₆  (waits for two of its numbers: e₃₇, e₃₆);  e₃₈ + 1 = e₃₇  (waits for two of its numbers: e₃₈, e₃₇);  e₃₉ + 1 = e₃₈  (waits for two of its numbers: e₃₉, e₃₈);  e₄₀ + 1 = e₃₉  (waits for two of its numbers: e₄₀, e₃₉);  e₄₁ + 1 = e₄₀  (waits for two of its numbers: e₄₁, e₄₀);  e₄₂ + 1 = e₄₁  (waits for two of its numbers: e₄₂, e₄₁);  e₄₃ + 1 = e₄₂  (waits for two of its numbers: e₄₃, e₄₂);  e₄₄ + 1 = e₄
+notes []
+======================================================================
+P05b-1 absys-wake-back P05b absys/absys-wake-back/P05/raw-variants/P05b-1/P05b.behaviour.20261129T040917Z.json.gz
+posing incremental complete True None
+HARNESS_FAULTS ["stage 2 attempt 1 stdout was not valid UTF-8; invalid bytes are written as U+FFFD"]
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['budget', 'suspended'] err None budget_exh True alts 1288 susp 332692
+   raw: 1288 derivations (516 still elaborating when the budget ran out):
+          derivation #1 (hibernating)
+            procedures  pick, gt, pos
+            x = 3
+          derivation #3 (hibernating)
+            procedures  pick, gt, pos
+            x = 4
+          derivation #5 (hibernating)
+            procedures  pick, gt, pos
+            x = 5
+          derivation #7 (hibernating)
+            procedures  pick, gt, pos
+            x = 6
+          derivation #9 (hibernating)
+            procedures  pick, gt, pos
+            x = 7
+          derivation #11 (hibernating)
+            procedures  pick, gt, pos
+            x = 8
+          derivation #13 (hibernating)
+            procedures  pick, gt, pos
+            x = 9
+          derivation #15 (hibernating)
+            procedures  pick, gt, pos
+            x = 10
+          derivation #17 (hibernating)
+            procedures  pick, gt, pos
+            x = 11
+          derivation #19 (hibernating)
+            procedures  pick, gt, pos
+            x = 12
+          derivation #21 (hibernating)
+            procedures  pick, gt, pos
+            x = 13
+          derivation #23 (hibernating)
+            procedures  pick, gt, pos
+            x = 14
+          derivation #25 (hibernating)
+            procedures  pick, gt, pos
+            x = 15
+          derivation #27 (hibernating)
+            procedures  pick, gt, pos
+            x = 16
+          derivation #29 (hibernating)
+            procedures  pick, gt, pos
+            x = 17
+          derivation #31 (hibernating)
+            procedures  pick, gt, pos
+            x = 18
+          derivation #33 (hibernating)
+            procedures  pick, gt, pos
+            x = 19
+          derivation #35 (hibernating)
+            procedures  pick, gt, pos
+            x = 20
+          derivation #37 (hibernating)
+            procedures  pick, gt, pos
+            x = 21
+          derivation #39 (hibernating)
+            procedures  pick, gt, pos
+            x = 22
+          derivation #41 (hibernating)
+            procedures  pick, gt, pos
+            x = 23
+          derivation #43 (hibernating)
+            procedures  pick, gt, pos
+            x = 24
+          derivation #45 (hibernating)
+            procedures  pick, gt, pos
+            x = 25
+          derivation #47 (hibernating)
+            procedures  pick, gt, pos
+            x = 26
+          derivation #49 (hibernating)
+            procedures  pick, gt, pos
+            x = 27
+          derivation #51 (hibernating)
+            procedures  pick, gt, pos
+            x = 28
+          derivation #53 (hibernating)
+            procedures  pick, gt, pos
+            x = 29
+          derivation #55 (hibernating)
+            procedures  pick, gt, pos
+            x = 30
+          derivation #57 (hibernating)
+            procedures  pick, gt, pos
+            x = 31
+          derivation #59 (hibernating)
+            procedures  pick, gt, pos
+            x = 32
+          derivation #61 (hibernating)
+            procedures  pic
+-- stage 2 attempts 2 posed reposed safety-rerun
+   comp main states ['budget', 'suspended'] err None budget_exh True alts 730 susp 663318
+   raw: 730 derivations (729 still elaborating when the budget ran out):
+          derivation #2579 (hibernating)
+            procedures  pick, gt, pos
+            x = 3
+          derivation #2183 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1094
+            to do       2 + 1092 = 1094;  pick(1094)
+          derivation #2185 (still elaborating)
+            procedures  pick, gt, pos
+            x  uninstantiated
+            suspended   2 + d₁ = x  (waits for two of its numbers: d₁, x);  1092 + 1 = d₁  (waits for two of its numbers: d₁)
+            to do       1090 + 1 = 1091;  1092 + 1 = d₁;  1091 + 1 = 1092;  pick(x)
+          derivation #2187 (still elaborating)
+            procedures  pick, gt, pos
+            x  uninstantiated
+            suspended   2 + d₁ = x  (waits for two of its numbers: d₁, x);  e₂ + 1 = d₁  (waits for two of its numbers: e₂, d₁);  e₃ + 1 = e₂  (waits for two of its numbers: e₃, e₂);  e₄ + 1 = e₃  (waits for two of its numbers: e₄, e₃);  1090 + 1 = e₄  (waits for two of its numbers: e₄)
+            to do       1090 + 1 = e₄;  1089 + 1 = 1090;  pick(x)
+          derivation #2189 (still elaborating)
+            procedures  pick, gt, pos
+            x  uninstantiated
+            suspended   2 + d₁ = x  (waits for two of its numbers: d₁, x);  e₂ + 1 = d₁  (waits for two of its numbers: e₂, d₁);  e₃ + 1 = e₂  (waits for two of its numbers: e₃, e₂);  e₄ + 1 = e₃  (waits for two of its numbers: e₄, e₃);  e₅ + 1 = e₄  (waits for two of its numbers: e₅, e₄);  e₆ + 1 = e₅  (waits for two of its numbers: e₆, e₅);  1089 + 1 = e₆  (waits for two of its numbers: e₆)
+            to do       1087 + 1 = 1088;  1089 + 1 = e₆;  1088 + 1 = 1089;  pick(x)
+          derivation #2191 (still elaborating)
+            procedures  pick, gt, pos
+            x  uninstantiated
+            suspended   2 + d₁ = x  (waits for two of its numbers: d₁, x);  e₂ + 1 = d₁  (waits for two of its numbers: e₂, d₁);  e₃ + 1 = e₂  (waits for two of its numbers: e₃, e₂);  e₄ + 1 = e₃  (waits for two of its numbers: e₄, e₃);  e₅ + 1 = e₄  (waits for two of its numbers: e₅, e₄);  e₆ + 1 = e₅  (waits for two of its numbers: e₆, e₅);  e₇ + 1 = e₆  (waits for two of its numbers: e₇, e₆);  e₈ + 1 = e₇  (waits for two of its numbers: e₈, e₇);  e₉ + 1 = e₈  (waits for two of its numbers: e₉, e₈);  1087 + 1 = e₉  (waits for two of its numbers: e₉)
+            to do       1087 + 1 = e₉;  1086 + 1 = 1087;  pick(x)
+          derivation #2193 (still elaborating)
+            procedures  pick, gt, pos
+            x  uninstantiated
+            suspended   2 + d₁ = x  (waits for two of its numbers: d₁, x);  e₂ + 1 = d₁  (waits for two of its numbers: e₂, d₁);  e₃ + 1 = e₂  (waits for two of its numbers: e₃, e₂);  e₄ + 1 = e₃  (waits for two of its numbers: e₄, e₃);  e₅ + 1 = e₄  (waits for two of its numbers: e₅, e₄);  e₆ + 1 = e₅  (waits for two of its numbers: e₆, e₅);  e₇ + 1 = e₆  (waits for two of its numbers: e₇, e₆);  e₈ + 1 = e₇  (waits for two of its n
+notes []
+======================================================================
+P05b-2 absys P05b absys/absys/P05/raw-variants/P05b-2/P05b.behaviour.20261129T022748Z.json.gz
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['budget', 'suspended'] err None budget_exh True alts 1288 susp 208914
+   raw: 1288 derivations (516 still elaborating when the budget ran out):
+          derivation #1 (hibernating)
+            procedures  pick, gt, pos
+            x = 4
+          derivation #3 (hibernating)
+            procedures  pick, gt, pos
+            x = 5
+          derivation #5 (hibernating)
+            procedures  pick, gt, pos
+            x = 6
+          derivation #7 (hibernating)
+            procedures  pick, gt, pos
+            x = 7
+          derivation #9 (hibernating)
+            procedures  pick, gt, pos
+            x = 8
+          derivation #11 (hibernating)
+            procedures  pick, gt, pos
+            x = 9
+          derivation #13 (hibernating)
+            procedures  pick, gt, pos
+            x = 10
+          derivation #15 (hibernating)
+            procedures  pick, gt, pos
+            x = 11
+          derivation #17 (hibernating)
+            procedures  pick, gt, pos
+            x = 12
+          derivation #19 (hibernating)
+            procedures  pick, gt, pos
+            x = 13
+          derivation #21 (hibernating)
+            procedures  pick, gt, pos
+            x = 14
+          derivation #23 (hibernating)
+            procedures  pick, gt, pos
+            x = 15
+          derivation #25 (hibernating)
+            procedures  pick, gt, pos
+            x = 16
+          derivation #27 (hibernating)
+            procedures  pick, gt, pos
+            x = 17
+          derivation #29 (hibernating)
+            procedures  pick, gt, pos
+            x = 18
+          derivation #31 (hibernating)
+            procedures  pick, gt, pos
+            x = 19
+          derivation #33 (hibernating)
+            procedures  pick, gt, pos
+            x = 20
+          derivation #35 (hibernating)
+            procedures  pick, gt, pos
+            x = 21
+          derivation #37 (hibernating)
+            procedures  pick, gt, pos
+            x = 22
+          derivation #39 (hibernating)
+            procedures  pick, gt, pos
+            x = 23
+          derivation #41 (hibernating)
+            procedures  pick, gt, pos
+            x = 24
+          derivation #43 (hibernating)
+            procedures  pick, gt, pos
+            x = 25
+          derivation #45 (hibernating)
+            procedures  pick, gt, pos
+            x = 26
+          derivation #47 (hibernating)
+            procedures  pick, gt, pos
+            x = 27
+          derivation #49 (hibernating)
+            procedures  pick, gt, pos
+            x = 28
+          derivation #51 (hibernating)
+            procedures  pick, gt, pos
+            x = 29
+          derivation #53 (hibernating)
+            procedures  pick, gt, pos
+            x = 30
+          derivation #55 (hibernating)
+            procedures  pick, gt, pos
+            x = 31
+          derivation #57 (hibernating)
+            procedures  pick, gt, pos
+            x = 32
+          derivation #59 (hibernating)
+            procedures  pick, gt, pos
+            x = 33
+          derivation #61 (hibernating)
+            procedures  pi
+-- stage 2 attempts 2 posed reposed safety-rerun
+   comp main states ['budget', 'suspended'] err None budget_exh True alts 729 susp 415633
+   raw: 729 derivations (729 still elaborating when the budget ran out):
+          derivation #2183 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1095
+            to do       1 + 1 = 2;  pick(1095)
+          derivation #2185 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1096
+            to do       6 + 1 = 7;  5 + 1 = 6;  4 + 1 = 5;  3 + 1 = 4;  2 + 1 = 3;  1 + 1 = 2;  … 1 more
+          derivation #2187 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1097
+            to do       11 + 1 = 12;  10 + 1 = 11;  9 + 1 = 10;  8 + 1 = 9;  7 + 1 = 8;  6 + 1 = 7;  … 6 more
+          derivation #2189 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1098
+            to do       16 + 1 = 17;  15 + 1 = 16;  14 + 1 = 15;  13 + 1 = 14;  12 + 1 = 13;  11 + 1 = 12;  … 11 more
+          derivation #2191 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1099
+            to do       21 + 1 = 22;  20 + 1 = 21;  19 + 1 = 20;  18 + 1 = 19;  17 + 1 = 18;  16 + 1 = 17;  … 16 more
+          derivation #2193 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1100
+            to do       26 + 1 = 27;  25 + 1 = 26;  24 + 1 = 25;  23 + 1 = 24;  22 + 1 = 23;  21 + 1 = 22;  … 21 more
+          derivation #2195 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1101
+            to do       31 + 1 = 32;  30 + 1 = 31;  29 + 1 = 30;  28 + 1 = 29;  27 + 1 = 28;  26 + 1 = 27;  … 26 more
+          derivation #2197 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1102
+            to do       36 + 1 = 37;  35 + 1 = 36;  34 + 1 = 35;  33 + 1 = 34;  32 + 1 = 33;  31 + 1 = 32;  … 31 more
+          derivation #2199 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1103
+            to do       41 + 1 = 42;  40 + 1 = 41;  39 + 1 = 40;  38 + 1 = 39;  37 + 1 = 38;  36 + 1 = 37;  … 36 more
+          derivation #2201 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1104
+            to do       46 + 1 = 47;  45 + 1 = 46;  44 + 1 = 45;  43 + 1 = 44;  42 + 1 = 43;  41 + 1 = 42;  … 41 more
+          derivation #2203 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1105
+            to do       51 + 1 = 52;  50 + 1 = 51;  49 + 1 = 50;  48 + 1 = 49;  47 + 1 = 48;  46 + 1 = 47;  … 46 more
+          derivation #2205 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1106
+            to do       56 + 1 = 57;  55 + 1 = 56;  54 + 1 = 55;  53 + 1 = 54;  52 + 1 = 53;  51 + 1 = 52;  … 51 more
+          derivation #2207 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1107
+            to do       61 + 1 = 62;  60 + 1 = 61;  59 + 1 = 60;  58 + 1 = 59;  57 + 1 = 58;  56 + 1 = 57;  … 56 more
+          derivation #2209 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1108
+         
+notes []
+======================================================================
+P05b-2 absys-depth-first P05b absys/absys-depth-first/P05/raw-variants/P05b-2/P05b.behaviour.20261129T042224Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['budget', 'suspended'] err None budget_exh True alts 999 susp 1992
+   raw: 999 derivations (2 still elaborating when the budget ran out):
+          derivation #1 (hibernating)
+            procedures  pick, gt, pos
+            x = 4
+          derivation #3 (hibernating)
+            procedures  pick, gt, pos
+            x = 5
+          derivation #5 (hibernating)
+            procedures  pick, gt, pos
+            x = 6
+          derivation #7 (hibernating)
+            procedures  pick, gt, pos
+            x = 7
+          derivation #9 (hibernating)
+            procedures  pick, gt, pos
+            x = 8
+          derivation #11 (hibernating)
+            procedures  pick, gt, pos
+            x = 9
+          derivation #13 (hibernating)
+            procedures  pick, gt, pos
+            x = 10
+          derivation #15 (hibernating)
+            procedures  pick, gt, pos
+            x = 11
+          derivation #17 (hibernating)
+            procedures  pick, gt, pos
+            x = 12
+          derivation #19 (hibernating)
+            procedures  pick, gt, pos
+            x = 13
+          derivation #21 (hibernating)
+            procedures  pick, gt, pos
+            x = 14
+          derivation #23 (hibernating)
+            procedures  pick, gt, pos
+            x = 15
+          derivation #25 (hibernating)
+            procedures  pick, gt, pos
+            x = 16
+          derivation #27 (hibernating)
+            procedures  pick, gt, pos
+            x = 17
+          derivation #29 (hibernating)
+            procedures  pick, gt, pos
+            x = 18
+          derivation #31 (hibernating)
+            procedures  pick, gt, pos
+            x = 19
+          derivation #33 (hibernating)
+            procedures  pick, gt, pos
+            x = 20
+          derivation #35 (hibernating)
+            procedures  pick, gt, pos
+            x = 21
+          derivation #37 (hibernating)
+            procedures  pick, gt, pos
+            x = 22
+          derivation #39 (hibernating)
+            procedures  pick, gt, pos
+            x = 23
+          derivation #41 (hibernating)
+            procedures  pick, gt, pos
+            x = 24
+          derivation #43 (hibernating)
+            procedures  pick, gt, pos
+            x = 25
+          derivation #45 (hibernating)
+            procedures  pick, gt, pos
+            x = 26
+          derivation #47 (hibernating)
+            procedures  pick, gt, pos
+            x = 27
+          derivation #49 (hibernating)
+            procedures  pick, gt, pos
+            x = 28
+          derivation #51 (hibernating)
+            procedures  pick, gt, pos
+            x = 29
+          derivation #53 (hibernating)
+            procedures  pick, gt, pos
+            x = 30
+          derivation #55 (hibernating)
+            procedures  pick, gt, pos
+            x = 31
+          derivation #57 (hibernating)
+            procedures  pick, gt, pos
+            x = 32
+          derivation #59 (hibernating)
+            procedures  pick, gt, pos
+            x = 33
+          derivation #61 (hibernating)
+            procedures  pick,
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['budget', 'suspended'] err None budget_exh True alts 2 susp 1409
+   raw: 2 derivations (2 still elaborating when the budget ran out):
+          derivation #7041 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1412
+            to do       364 + 1 = 365;  363 + 1 = 364;  362 + 1 = 363;  361 + 1 = 362;  360 + 1 = 361;  359 + 1 = 360;  … 359 more
+          derivation #7042 (still elaborating)
+            procedures  pick, gt, pos
+            x  uninstantiated
+            suspended   3 + d₁ = x  (waits for two of its numbers: d₁, x);  e₂ + 1 = d₁  (waits for two of its numbers: e₂, d₁);  e₃ + 1 = e₂  (waits for two of its numbers: e₃, e₂);  e₄ + 1 = e₃  (waits for two of its numbers: e₄, e₃);  e₅ + 1 = e₄  (waits for two of its numbers: e₅, e₄);  e₆ + 1 = e₅  (waits for two of its numbers: e₆, e₅);  e₇ + 1 = e₆  (waits for two of its numbers: e₇, e₆);  e₈ + 1 = e₇  (waits for two of its numbers: e₈, e₇);  e₉ + 1 = e₈  (waits for two of its numbers: e₉, e₈);  e₁₀ + 1 = e₉  (waits for two of its numbers: e₁₀, e₉);  e₁₁ + 1 = e₁₀  (waits for two of its numbers: e₁₁, e₁₀);  e₁₂ + 1 = e₁₁  (waits for two of its numbers: e₁₂, e₁₁);  e₁₃ + 1 = e₁₂  (waits for two of its numbers: e₁₃, e₁₂);  e₁₄ + 1 = e₁₃  (waits for two of its numbers: e₁₄, e₁₃);  e₁₅ + 1 = e₁₄  (waits for two of its numbers: e₁₅, e₁₄);  e₁₆ + 1 = e₁₅  (waits for two of its numbers: e₁₆, e₁₅);  e₁₇ + 1 = e₁₆  (waits for two of its numbers: e₁₇, e₁₆);  e₁₈ + 1 = e₁₇  (waits for two of its numbers: e₁₈, e₁₇);  e₁₉ + 1 = e₁₈  (waits for two of its numbers: e₁₉, e₁₈);  e₂₀ + 1 = e₁₉  (waits for two of its numbers: e₂₀, e₁₉);  e₂₁ + 1 = e₂₀  (waits for two of its numbers: e₂₁, e₂₀);  e₂₂ + 1 = e₂₁  (waits for two of its numbers: e₂₂, e₂₁);  e₂₃ + 1 = e₂₂  (waits for two of its numbers: e₂₃, e₂₂);  e₂₄ + 1 = e₂₃  (waits for two of its numbers: e₂₄, e₂₃);  e₂₅ + 1 = e₂₄  (waits for two of its numbers: e₂₅, e₂₄);  e₂₆ + 1 = e₂₅  (waits for two of its numbers: e₂₆, e₂₅);  e₂₇ + 1 = e₂₆  (waits for two of its numbers: e₂₇, e₂₆);  e₂₈ + 1 = e₂₇  (waits for two of its numbers: e₂₈, e₂₇);  e₂₉ + 1 = e₂₈  (waits for two of its numbers: e₂₉, e₂₈);  e₃₀ + 1 = e₂₉  (waits for two of its numbers: e₃₀, e₂₉);  e₃₁ + 1 = e₃₀  (waits for two of its numbers: e₃₁, e₃₀);  e₃₂ + 1 = e₃₁  (waits for two of its numbers: e₃₂, e₃₁);  e₃₃ + 1 = e₃₂  (waits for two of its numbers: e₃₃, e₃₂);  e₃₄ + 1 = e₃₃  (waits for two of its numbers: e₃₄, e₃₃);  e₃₅ + 1 = e₃₄  (waits for two of its numbers: e₃₅, e₃₄);  e₃₆ + 1 = e₃₅  (waits for two of its numbers: e₃₆, e₃₅);  e₃₇ + 1 = e₃₆  (waits for two of its numbers: e₃₇, e₃₆);  e₃₈ + 1 = e₃₇  (waits for two of its numbers: e₃₈, e₃₇);  e₃₉ + 1 = e₃₈  (waits for two of its numbers: e₃₉, e₃₈);  e₄₀ + 1 = e₃₉  (waits for two of its numbers: e₄₀, e₃₉);  e₄₁ + 1 = e₄₀  (waits for two of its numbers: e₄₁, e₄₀);  e₄₂ + 1 = e₄₁  (waits for two of its numbers: e₄₂, e₄₁);  e₄₃ + 1 = e₄₂  (waits for two of its numbers: e₄₃, e₄₂);  e₄₄ + 1 = e₄₃  (waits for two of its numbers: e₄₄, e₄₃);  e₄₅ + 1 = e₄₄  (waits for two of its numbers: e₄₅, 
+notes []
+======================================================================
+P05b-2 absys-wake-back P05b absys/absys-wake-back/P05/raw-variants/P05b-2/P05b.behaviour.20261129T041428Z.json.gz
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['budget', 'suspended'] err None budget_exh True alts 1288 susp 332692
+   raw: 1288 derivations (516 still elaborating when the budget ran out):
+          derivation #1 (hibernating)
+            procedures  pick, gt, pos
+            x = 4
+          derivation #3 (hibernating)
+            procedures  pick, gt, pos
+            x = 5
+          derivation #5 (hibernating)
+            procedures  pick, gt, pos
+            x = 6
+          derivation #7 (hibernating)
+            procedures  pick, gt, pos
+            x = 7
+          derivation #9 (hibernating)
+            procedures  pick, gt, pos
+            x = 8
+          derivation #11 (hibernating)
+            procedures  pick, gt, pos
+            x = 9
+          derivation #13 (hibernating)
+            procedures  pick, gt, pos
+            x = 10
+          derivation #15 (hibernating)
+            procedures  pick, gt, pos
+            x = 11
+          derivation #17 (hibernating)
+            procedures  pick, gt, pos
+            x = 12
+          derivation #19 (hibernating)
+            procedures  pick, gt, pos
+            x = 13
+          derivation #21 (hibernating)
+            procedures  pick, gt, pos
+            x = 14
+          derivation #23 (hibernating)
+            procedures  pick, gt, pos
+            x = 15
+          derivation #25 (hibernating)
+            procedures  pick, gt, pos
+            x = 16
+          derivation #27 (hibernating)
+            procedures  pick, gt, pos
+            x = 17
+          derivation #29 (hibernating)
+            procedures  pick, gt, pos
+            x = 18
+          derivation #31 (hibernating)
+            procedures  pick, gt, pos
+            x = 19
+          derivation #33 (hibernating)
+            procedures  pick, gt, pos
+            x = 20
+          derivation #35 (hibernating)
+            procedures  pick, gt, pos
+            x = 21
+          derivation #37 (hibernating)
+            procedures  pick, gt, pos
+            x = 22
+          derivation #39 (hibernating)
+            procedures  pick, gt, pos
+            x = 23
+          derivation #41 (hibernating)
+            procedures  pick, gt, pos
+            x = 24
+          derivation #43 (hibernating)
+            procedures  pick, gt, pos
+            x = 25
+          derivation #45 (hibernating)
+            procedures  pick, gt, pos
+            x = 26
+          derivation #47 (hibernating)
+            procedures  pick, gt, pos
+            x = 27
+          derivation #49 (hibernating)
+            procedures  pick, gt, pos
+            x = 28
+          derivation #51 (hibernating)
+            procedures  pick, gt, pos
+            x = 29
+          derivation #53 (hibernating)
+            procedures  pick, gt, pos
+            x = 30
+          derivation #55 (hibernating)
+            procedures  pick, gt, pos
+            x = 31
+          derivation #57 (hibernating)
+            procedures  pick, gt, pos
+            x = 32
+          derivation #59 (hibernating)
+            procedures  pick, gt, pos
+            x = 33
+          derivation #61 (hibernating)
+            procedures  pi
+-- stage 2 attempts 2 posed reposed safety-rerun
+   comp main states ['budget', 'suspended'] err None budget_exh True alts 729 susp 663317
+   raw: 729 derivations (729 still elaborating when the budget ran out):
+          derivation #2183 (still elaborating)
+            procedures  pick, gt, pos
+            x = 1095
+            to do       3 + 1092 = 1095;  pick(1095)
+          derivation #2185 (still elaborating)
+            procedures  pick, gt, pos
+            x  uninstantiated
+            suspended   3 + d₁ = x  (waits for two of its numbers: d₁, x);  1092 + 1 = d₁  (waits for two of its numbers: d₁)
+            to do       1090 + 1 = 1091;  1092 + 1 = d₁;  1091 + 1 = 1092;  pick(x)
+          derivation #2187 (still elaborating)
+            procedures  pick, gt, pos
+            x  uninstantiated
+            suspended   3 + d₁ = x  (waits for two of its numbers: d₁, x);  e₂ + 1 = d₁  (waits for two of its numbers: e₂, d₁);  e₃ + 1 = e₂  (waits for two of its numbers: e₃, e₂);  e₄ + 1 = e₃  (waits for two of its numbers: e₄, e₃);  1090 + 1 = e₄  (waits for two of its numbers: e₄)
+            to do       1090 + 1 = e₄;  1089 + 1 = 1090;  pick(x)
+          derivation #2189 (still elaborating)
+            procedures  pick, gt, pos
+            x  uninstantiated
+            suspended   3 + d₁ = x  (waits for two of its numbers: d₁, x);  e₂ + 1 = d₁  (waits for two of its numbers: e₂, d₁);  e₃ + 1 = e₂  (waits for two of its numbers: e₃, e₂);  e₄ + 1 = e₃  (waits for two of its numbers: e₄, e₃);  e₅ + 1 = e₄  (waits for two of its numbers: e₅, e₄);  e₆ + 1 = e₅  (waits for two of its numbers: e₆, e₅);  1089 + 1 = e₆  (waits for two of its numbers: e₆)
+            to do       1087 + 1 = 1088;  1089 + 1 = e₆;  1088 + 1 = 1089;  pick(x)
+          derivation #2191 (still elaborating)
+            procedures  pick, gt, pos
+            x  uninstantiated
+            suspended   3 + d₁ = x  (waits for two of its numbers: d₁, x);  e₂ + 1 = d₁  (waits for two of its numbers: e₂, d₁);  e₃ + 1 = e₂  (waits for two of its numbers: e₃, e₂);  e₄ + 1 = e₃  (waits for two of its numbers: e₄, e₃);  e₅ + 1 = e₄  (waits for two of its numbers: e₅, e₄);  e₆ + 1 = e₅  (waits for two of its numbers: e₆, e₅);  e₇ + 1 = e₆  (waits for two of its numbers: e₇, e₆);  e₈ + 1 = e₇  (waits for two of its numbers: e₈, e₇);  e₉ + 1 = e₈  (waits for two of its numbers: e₉, e₈);  1087 + 1 = e₉  (waits for two of its numbers: e₉)
+            to do       1087 + 1 = e₉;  1086 + 1 = 1087;  pick(x)
+          derivation #2193 (still elaborating)
+            procedures  pick, gt, pos
+            x  uninstantiated
+            suspended   3 + d₁ = x  (waits for two of its numbers: d₁, x);  e₂ + 1 = d₁  (waits for two of its numbers: e₂, d₁);  e₃ + 1 = e₂  (waits for two of its numbers: e₃, e₂);  e₄ + 1 = e₃  (waits for two of its numbers: e₄, e₃);  e₅ + 1 = e₄  (waits for two of its numbers: e₅, e₄);  e₆ + 1 = e₅  (waits for two of its numbers: e₆, e₅);  e₇ + 1 = e₆  (waits for two of its numbers: e₇, e₆);  e₈ + 1 = e₇  (waits for two of its numbers: e₈, e₇);  e₉ + 1 = e₈  (waits for two of its numbers: e₉, e₈);  e₁₀ + 1 = e₉  (waits for 
+notes []
+======================================================================
+P05c-1 absys P05c absys/absys/P05/raw-variants/P05c-1/P05c.behaviour.20261129T023119Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 3 susp 0
+   raw: 3 derivations:
+          derivation #1 (hibernating)
+            procedures  pick
+            x = 1
+          derivation #2 (hibernating)
+            procedures  pick
+            x = 2
+          derivation #3 (hibernating)
+            procedures  pick
+            x = 3
+        #1: x = 1
+        #2: x = 2
+        #3: x = 3
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #2 (hibernating)
+            procedures  pick
+            x = 2
+        #2: x = 2
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P05c-1 absys-depth-first P05c absys/absys-depth-first/P05/raw-variants/P05c-1/P05c.behaviour.20261129T042231Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 3 susp 0
+   raw: 3 derivations:
+          derivation #1 (hibernating)
+            procedures  pick
+            x = 1
+          derivation #2 (hibernating)
+            procedures  pick
+            x = 2
+          derivation #3 (hibernating)
+            procedures  pick
+            x = 3
+        #1: x = 1
+        #2: x = 2
+        #3: x = 3
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #2 (hibernating)
+            procedures  pick
+            x = 2
+        #2: x = 2
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P05c-1 absys-wake-back P05c absys/absys-wake-back/P05/raw-variants/P05c-1/P05c.behaviour.20261129T041920Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 3 susp 0
+   raw: 3 derivations:
+          derivation #1 (hibernating)
+            procedures  pick
+            x = 1
+          derivation #2 (hibernating)
+            procedures  pick
+            x = 2
+          derivation #3 (hibernating)
+            procedures  pick
+            x = 3
+        #1: x = 1
+        #2: x = 2
+        #3: x = 3
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #2 (hibernating)
+            procedures  pick
+            x = 2
+        #2: x = 2
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P05c-2 absys P05c absys/absys/P05/raw-variants/P05c-2/P05c.behaviour.20261129T023119Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 3 susp 0
+   raw: 3 derivations:
+          derivation #1 (hibernating)
+            procedures  pick
+            x = 1
+          derivation #2 (hibernating)
+            procedures  pick
+            x = 2
+          derivation #3 (hibernating)
+            procedures  pick
+            x = 3
+        #1: x = 1
+        #2: x = 2
+        #3: x = 3
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P05c-2 absys-depth-first P05c absys/absys-depth-first/P05/raw-variants/P05c-2/P05c.behaviour.20261129T042231Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 3 susp 0
+   raw: 3 derivations:
+          derivation #1 (hibernating)
+            procedures  pick
+            x = 1
+          derivation #2 (hibernating)
+            procedures  pick
+            x = 2
+          derivation #3 (hibernating)
+            procedures  pick
+            x = 3
+        #1: x = 1
+        #2: x = 2
+        #3: x = 3
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P05c-2 absys-wake-back P05c absys/absys-wake-back/P05/raw-variants/P05c-2/P05c.behaviour.20261129T041920Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 3 susp 0
+   raw: 3 derivations:
+          derivation #1 (hibernating)
+            procedures  pick
+            x = 1
+          derivation #2 (hibernating)
+            procedures  pick
+            x = 2
+          derivation #3 (hibernating)
+            procedures  pick
+            x = 3
+        #1: x = 1
+        #2: x = 2
+        #3: x = 3
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []

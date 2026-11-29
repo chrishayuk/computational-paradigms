@@ -1,0 +1,1050 @@
+======================================================================
+P08a-1 absys P08a absys/absys/P08/raw-variants/P08a-1/P08a.behaviour.20261129T002201Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            a = [x;y;z]
+            x  uninstantiated
+            y  uninstantiated
+            z  uninstantiated
+        #0: a = [x;y;z]
+        #0: b does not occur
+        #0: c does not occur
+        #0: x = x
+        #0: y = y
+        #0: z = z
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            a = [x;y;z]
+            x  uninstantiated
+            y  uninstantiated
+            z  uninstantiated
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([x;y;z], b)  (waits for a definition: rev)
+        #0: a = [x;y;z]
+        #0: b = b
+        #0: c does not occur
+        #0: x = x
+        #0: y = y
+        #0: z = z
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            a = [x;y;z]
+            x = y   (suspended: x = y)
+            y = x   (suspended: x = y)
+            z  uninstantiated
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([x;y;z], b)  (waits for a definition: rev);  x = y
+        #0: a = [x;y;z]
+        #0: b = b
+        #0: c does not occur
+        #0: x = y   (suspended: x = y)
+        #0: y = x   (suspended: x = y)
+        #0: z = z
+        
+-- stage 4 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 7
+   raw: 1 derivation:
+          derivation #19 (hibernating)
+            procedures  rev, conc
+            a = [x;y;z]
+            x = y   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+            y = x   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+            z = h₃   (suspended: z = h₃, h₃ = h₄, h₄ = h₅)
+            b = [h₅;h₆;h₁]
+            suspended   x = y;  x = h₁;  y = h₂;  z = h₃;  h₃ = h₄;  h₄ = h₅;  h₂ = h₆
+        #19: a = [x;y;z]
+        #19: b = [h₅;h₆;h₁]
+        #19: c does not occur
+        #19: x = y   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+        #19: y = x   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+        #19: z = h₃   (suspended: z = h₃, h₃ = h₄, h₄ = h₅)
+        
+-- stage 5 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 8
+   raw: 1 derivation:
+          derivation #19 (hibernating)
+            procedures  rev, conc
+            a = [x;y;z]
+            x = y = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+            y = x = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+            z = y = x   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+            b = [h₅;h₆;h₁]
+            suspended   x = y;  x = h₁;  y = h₂;  z = h₃;  h₃ = h₄;  h₄ = h₅;  h₂ = h₆;  y = z
+        #19: a = [x;y;z]
+        #19: b = [h₅;h₆;h₁]
+        #19: c does not occur
+        #19: x = y = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+        #19: y = x = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+        #19: z = y = x   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+        
+-- stage 6 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #19 (hibernating)
+            procedures  rev, conc
+            a = [-8;-8;-8]
+            x = -8
+            y = -8
+            z = -8
+            b = [-8;-8;-8]
+            c = [-8;-8]
+        #19: a = [-8;-8;-8]
+        #19: b = [-8;-8;-8]
+        #19: c = [-8;-8]
+        #19: x = -8
+        #19: y = -8
+        #19: z = -8
+        
+notes []
+======================================================================
+P08a-1 absys-depth-first P08a absys/absys-depth-first/P08/raw-variants/P08a-1/P08a.behaviour.20261129T011405Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            a = [x;y;z]
+            x  uninstantiated
+            y  uninstantiated
+            z  uninstantiated
+        #0: a = [x;y;z]
+        #0: b does not occur
+        #0: c does not occur
+        #0: x = x
+        #0: y = y
+        #0: z = z
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            a = [x;y;z]
+            x  uninstantiated
+            y  uninstantiated
+            z  uninstantiated
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([x;y;z], b)  (waits for a definition: rev)
+        #0: a = [x;y;z]
+        #0: b = b
+        #0: c does not occur
+        #0: x = x
+        #0: y = y
+        #0: z = z
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            a = [x;y;z]
+            x = y   (suspended: x = y)
+            y = x   (suspended: x = y)
+            z  uninstantiated
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([x;y;z], b)  (waits for a definition: rev);  x = y
+        #0: a = [x;y;z]
+        #0: b = b
+        #0: c does not occur
+        #0: x = y   (suspended: x = y)
+        #0: y = x   (suspended: x = y)
+        #0: z = z
+        
+-- stage 4 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 7
+   raw: 1 derivation:
+          derivation #19 (hibernating)
+            procedures  rev, conc
+            a = [x;y;z]
+            x = y   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+            y = x   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+            z = h₃   (suspended: z = h₃, h₃ = h₄, h₄ = h₅)
+            b = [h₅;h₆;h₁]
+            suspended   x = y;  x = h₁;  y = h₂;  z = h₃;  h₃ = h₄;  h₄ = h₅;  h₂ = h₆
+        #19: a = [x;y;z]
+        #19: b = [h₅;h₆;h₁]
+        #19: c does not occur
+        #19: x = y   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+        #19: y = x   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+        #19: z = h₃   (suspended: z = h₃, h₃ = h₄, h₄ = h₅)
+        
+-- stage 5 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 8
+   raw: 1 derivation:
+          derivation #19 (hibernating)
+            procedures  rev, conc
+            a = [x;y;z]
+            x = y = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+            y = x = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+            z = y = x   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+            b = [h₅;h₆;h₁]
+            suspended   x = y;  x = h₁;  y = h₂;  z = h₃;  h₃ = h₄;  h₄ = h₅;  h₂ = h₆;  y = z
+        #19: a = [x;y;z]
+        #19: b = [h₅;h₆;h₁]
+        #19: c does not occur
+        #19: x = y = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+        #19: y = x = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+        #19: z = y = x   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+        
+-- stage 6 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #19 (hibernating)
+            procedures  rev, conc
+            a = [-8;-8;-8]
+            x = -8
+            y = -8
+            z = -8
+            b = [-8;-8;-8]
+            c = [-8;-8]
+        #19: a = [-8;-8;-8]
+        #19: b = [-8;-8;-8]
+        #19: c = [-8;-8]
+        #19: x = -8
+        #19: y = -8
+        #19: z = -8
+        
+notes []
+======================================================================
+P08a-1 absys-wake-back P08a absys/absys-wake-back/P08/raw-variants/P08a-1/P08a.behaviour.20261129T023128Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            a = [x;y;z]
+            x  uninstantiated
+            y  uninstantiated
+            z  uninstantiated
+        #0: a = [x;y;z]
+        #0: b does not occur
+        #0: c does not occur
+        #0: x = x
+        #0: y = y
+        #0: z = z
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            a = [x;y;z]
+            x  uninstantiated
+            y  uninstantiated
+            z  uninstantiated
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([x;y;z], b)  (waits for a definition: rev)
+        #0: a = [x;y;z]
+        #0: b = b
+        #0: c does not occur
+        #0: x = x
+        #0: y = y
+        #0: z = z
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            a = [x;y;z]
+            x = y   (suspended: x = y)
+            y = x   (suspended: x = y)
+            z  uninstantiated
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([x;y;z], b)  (waits for a definition: rev);  x = y
+        #0: a = [x;y;z]
+        #0: b = b
+        #0: c does not occur
+        #0: x = y   (suspended: x = y)
+        #0: y = x   (suspended: x = y)
+        #0: z = z
+        
+-- stage 4 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 7
+   raw: 1 derivation:
+          derivation #19 (hibernating)
+            procedures  rev, conc
+            a = [x;y;z]
+            x = y   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+            y = x   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+            z = h₃   (suspended: z = h₃, h₃ = h₄, h₄ = h₅)
+            b = [h₅;h₆;h₁]
+            suspended   x = y;  x = h₁;  y = h₂;  z = h₃;  h₃ = h₄;  h₄ = h₅;  h₂ = h₆
+        #19: a = [x;y;z]
+        #19: b = [h₅;h₆;h₁]
+        #19: c does not occur
+        #19: x = y   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+        #19: y = x   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+        #19: z = h₃   (suspended: z = h₃, h₃ = h₄, h₄ = h₅)
+        
+-- stage 5 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 8
+   raw: 1 derivation:
+          derivation #19 (hibernating)
+            procedures  rev, conc
+            a = [x;y;z]
+            x = y = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+            y = x = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+            z = y = x   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+            b = [h₅;h₆;h₁]
+            suspended   x = y;  x = h₁;  y = h₂;  z = h₃;  h₃ = h₄;  h₄ = h₅;  h₂ = h₆;  y = z
+        #19: a = [x;y;z]
+        #19: b = [h₅;h₆;h₁]
+        #19: c does not occur
+        #19: x = y = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+        #19: y = x = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+        #19: z = y = x   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+        
+-- stage 6 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #19 (hibernating)
+            procedures  rev, conc
+            a = [-8;-8;-8]
+            x = -8
+            y = -8
+            z = -8
+            b = [-8;-8;-8]
+            c = [-8;-8]
+        #19: a = [-8;-8;-8]
+        #19: b = [-8;-8;-8]
+        #19: c = [-8;-8]
+        #19: x = -8
+        #19: y = -8
+        #19: z = -8
+        
+notes []
+======================================================================
+P08a-2 absys P08a absys/absys/P08/raw-variants/P08a-2/P08a.behaviour.20261129T002203Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            a = [x;y;z]
+            x  uninstantiated
+            y  uninstantiated
+            z  uninstantiated
+        #0: a = [x;y;z]
+        #0: b does not occur
+        #0: c does not occur
+        #0: x = x
+        #0: y = y
+        #0: z = z
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            a = [x;y;z]
+            x  uninstantiated
+            y  uninstantiated
+            z  uninstantiated
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([x;y;z], b)  (waits for a definition: rev)
+        #0: a = [x;y;z]
+        #0: b = b
+        #0: c does not occur
+        #0: x = x
+        #0: y = y
+        #0: z = z
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            a = [x;y;z]
+            x = y   (suspended: x = y)
+            y = x   (suspended: x = y)
+            z  uninstantiated
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([x;y;z], b)  (waits for a definition: rev);  x = y
+        #0: a = [x;y;z]
+        #0: b = b
+        #0: c does not occur
+        #0: x = y   (suspended: x = y)
+        #0: y = x   (suspended: x = y)
+        #0: z = z
+        
+-- stage 4 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 7
+   raw: 1 derivation:
+          derivation #19 (hibernating)
+            procedures  rev, conc
+            a = [x;y;z]
+            x = y   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+            y = x   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+            z = h₃   (suspended: z = h₃, h₃ = h₄, h₄ = h₅)
+            b = [h₅;h₆;h₁]
+            suspended   x = y;  x = h₁;  y = h₂;  z = h₃;  h₃ = h₄;  h₄ = h₅;  h₂ = h₆
+        #19: a = [x;y;z]
+        #19: b = [h₅;h₆;h₁]
+        #19: c does not occur
+        #19: x = y   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+        #19: y = x   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+        #19: z = h₃   (suspended: z = h₃, h₃ = h₄, h₄ = h₅)
+        
+-- stage 5 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 8
+   raw: 1 derivation:
+          derivation #19 (hibernating)
+            procedures  rev, conc
+            a = [x;y;z]
+            x = y = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+            y = x = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+            z = y = x   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+            b = [h₅;h₆;h₁]
+            suspended   x = y;  x = h₁;  y = h₂;  z = h₃;  h₃ = h₄;  h₄ = h₅;  h₂ = h₆;  y = z
+        #19: a = [x;y;z]
+        #19: b = [h₅;h₆;h₁]
+        #19: c does not occur
+        #19: x = y = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+        #19: y = x = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+        #19: z = y = x   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+        
+-- stage 6 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P08a-2 absys-depth-first P08a absys/absys-depth-first/P08/raw-variants/P08a-2/P08a.behaviour.20261129T011407Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            a = [x;y;z]
+            x  uninstantiated
+            y  uninstantiated
+            z  uninstantiated
+        #0: a = [x;y;z]
+        #0: b does not occur
+        #0: c does not occur
+        #0: x = x
+        #0: y = y
+        #0: z = z
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            a = [x;y;z]
+            x  uninstantiated
+            y  uninstantiated
+            z  uninstantiated
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([x;y;z], b)  (waits for a definition: rev)
+        #0: a = [x;y;z]
+        #0: b = b
+        #0: c does not occur
+        #0: x = x
+        #0: y = y
+        #0: z = z
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            a = [x;y;z]
+            x = y   (suspended: x = y)
+            y = x   (suspended: x = y)
+            z  uninstantiated
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([x;y;z], b)  (waits for a definition: rev);  x = y
+        #0: a = [x;y;z]
+        #0: b = b
+        #0: c does not occur
+        #0: x = y   (suspended: x = y)
+        #0: y = x   (suspended: x = y)
+        #0: z = z
+        
+-- stage 4 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 7
+   raw: 1 derivation:
+          derivation #19 (hibernating)
+            procedures  rev, conc
+            a = [x;y;z]
+            x = y   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+            y = x   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+            z = h₃   (suspended: z = h₃, h₃ = h₄, h₄ = h₅)
+            b = [h₅;h₆;h₁]
+            suspended   x = y;  x = h₁;  y = h₂;  z = h₃;  h₃ = h₄;  h₄ = h₅;  h₂ = h₆
+        #19: a = [x;y;z]
+        #19: b = [h₅;h₆;h₁]
+        #19: c does not occur
+        #19: x = y   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+        #19: y = x   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+        #19: z = h₃   (suspended: z = h₃, h₃ = h₄, h₄ = h₅)
+        
+-- stage 5 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 8
+   raw: 1 derivation:
+          derivation #19 (hibernating)
+            procedures  rev, conc
+            a = [x;y;z]
+            x = y = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+            y = x = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+            z = y = x   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+            b = [h₅;h₆;h₁]
+            suspended   x = y;  x = h₁;  y = h₂;  z = h₃;  h₃ = h₄;  h₄ = h₅;  h₂ = h₆;  y = z
+        #19: a = [x;y;z]
+        #19: b = [h₅;h₆;h₁]
+        #19: c does not occur
+        #19: x = y = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+        #19: y = x = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+        #19: z = y = x   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+        
+-- stage 6 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P08a-2 absys-wake-back P08a absys/absys-wake-back/P08/raw-variants/P08a-2/P08a.behaviour.20261129T023129Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            a = [x;y;z]
+            x  uninstantiated
+            y  uninstantiated
+            z  uninstantiated
+        #0: a = [x;y;z]
+        #0: b does not occur
+        #0: c does not occur
+        #0: x = x
+        #0: y = y
+        #0: z = z
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            a = [x;y;z]
+            x  uninstantiated
+            y  uninstantiated
+            z  uninstantiated
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([x;y;z], b)  (waits for a definition: rev)
+        #0: a = [x;y;z]
+        #0: b = b
+        #0: c does not occur
+        #0: x = x
+        #0: y = y
+        #0: z = z
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 2
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            a = [x;y;z]
+            x = y   (suspended: x = y)
+            y = x   (suspended: x = y)
+            z  uninstantiated
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([x;y;z], b)  (waits for a definition: rev);  x = y
+        #0: a = [x;y;z]
+        #0: b = b
+        #0: c does not occur
+        #0: x = y   (suspended: x = y)
+        #0: y = x   (suspended: x = y)
+        #0: z = z
+        
+-- stage 4 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 7
+   raw: 1 derivation:
+          derivation #19 (hibernating)
+            procedures  rev, conc
+            a = [x;y;z]
+            x = y   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+            y = x   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+            z = h₃   (suspended: z = h₃, h₃ = h₄, h₄ = h₅)
+            b = [h₅;h₆;h₁]
+            suspended   x = y;  x = h₁;  y = h₂;  z = h₃;  h₃ = h₄;  h₄ = h₅;  h₂ = h₆
+        #19: a = [x;y;z]
+        #19: b = [h₅;h₆;h₁]
+        #19: c does not occur
+        #19: x = y   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+        #19: y = x   (suspended: x = y, x = h₁, y = h₂, h₂ = h₆)
+        #19: z = h₃   (suspended: z = h₃, h₃ = h₄, h₄ = h₅)
+        
+-- stage 5 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 8
+   raw: 1 derivation:
+          derivation #19 (hibernating)
+            procedures  rev, conc
+            a = [x;y;z]
+            x = y = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+            y = x = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+            z = y = x   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+            b = [h₅;h₆;h₁]
+            suspended   x = y;  x = h₁;  y = h₂;  z = h₃;  h₃ = h₄;  h₄ = h₅;  h₂ = h₆;  y = z
+        #19: a = [x;y;z]
+        #19: b = [h₅;h₆;h₁]
+        #19: c does not occur
+        #19: x = y = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+        #19: y = x = z   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+        #19: z = y = x   (suspended: x = y, x = h₁, y = h₂, z = h₃, h₃ = h₄, h₄ = h₅, h₂ = h₆, y = z)
+        
+-- stage 6 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        no derivation survives
+        
+notes []
+======================================================================
+P08c-1 absys P08c absys/absys/P08/raw-variants/P08c-1/P08c.behaviour.20261129T002204Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+        #0: b does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([7;-3;7], b)  (waits for a definition: rev)
+        #0: b = b
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #2 (hibernating)
+            procedures  conc, rev
+            b  uninstantiated
+            revmore  uninstantiated
+            suspended   revmore([7;-3;7], b)  (waits for a definition: revmore)
+        #2: b = b
+        
+-- stage 4 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #19 (hibernating)
+            procedures  conc, rev, revmore
+            b = [7;-3;7]
+        #19: b = [7;-3;7]
+        
+notes []
+======================================================================
+P08c-1 absys-depth-first P08c absys/absys-depth-first/P08/raw-variants/P08c-1/P08c.behaviour.20261129T011408Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+        #0: b does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([7;-3;7], b)  (waits for a definition: rev)
+        #0: b = b
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #2 (hibernating)
+            procedures  conc, rev
+            b  uninstantiated
+            revmore  uninstantiated
+            suspended   revmore([7;-3;7], b)  (waits for a definition: revmore)
+        #2: b = b
+        
+-- stage 4 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #19 (hibernating)
+            procedures  conc, rev, revmore
+            b = [7;-3;7]
+        #19: b = [7;-3;7]
+        
+notes []
+======================================================================
+P08c-1 absys-wake-back P08c absys/absys-wake-back/P08/raw-variants/P08c-1/P08c.behaviour.20261129T023129Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+        #0: b does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([7;-3;7], b)  (waits for a definition: rev)
+        #0: b = b
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #2 (hibernating)
+            procedures  conc, rev
+            b  uninstantiated
+            revmore  uninstantiated
+            suspended   revmore([7;-3;7], b)  (waits for a definition: revmore)
+        #2: b = b
+        
+-- stage 4 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #19 (hibernating)
+            procedures  conc, rev, revmore
+            b = [7;-3;7]
+        #19: b = [7;-3;7]
+        
+notes []
+======================================================================
+P08c-1 absys P08c absys/absys/P08/raw-variants/P08c-1/P08c.behaviour.20261129T002206Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+        #0: b does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([7;-3;7], b)  (waits for a definition: rev)
+        #0: b = b
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+-- stage 4 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P08c-1 absys-depth-first P08c absys/absys-depth-first/P08/raw-variants/P08c-1/P08c.behaviour.20261129T011409Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+        #0: b does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([7;-3;7], b)  (waits for a definition: rev)
+        #0: b = b
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+-- stage 4 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P08c-1 absys-wake-back P08c absys/absys-wake-back/P08/raw-variants/P08c-1/P08c.behaviour.20261129T023130Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+        #0: b does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([7;-3;7], b)  (waits for a definition: rev)
+        #0: b = b
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+-- stage 4 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P08c-2 absys P08c absys/absys/P08/raw-variants/P08c-2/P08c.behaviour.20261129T002208Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+        #0: b does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([5], b)  (waits for a definition: rev)
+        #0: b = b
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #2 (hibernating)
+            procedures  conc, rev
+            b  uninstantiated
+            revmore  uninstantiated
+            suspended   revmore([5], b)  (waits for a definition: revmore)
+        #2: b = b
+        
+-- stage 4 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #5 (hibernating)
+            procedures  conc, rev, revmore
+            b = [5]
+        #5: b = [5]
+        
+notes []
+======================================================================
+P08c-2 absys-depth-first P08c absys/absys-depth-first/P08/raw-variants/P08c-2/P08c.behaviour.20261129T011410Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+        #0: b does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([5], b)  (waits for a definition: rev)
+        #0: b = b
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #2 (hibernating)
+            procedures  conc, rev
+            b  uninstantiated
+            revmore  uninstantiated
+            suspended   revmore([5], b)  (waits for a definition: revmore)
+        #2: b = b
+        
+-- stage 4 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #5 (hibernating)
+            procedures  conc, rev, revmore
+            b = [5]
+        #5: b = [5]
+        
+notes []
+======================================================================
+P08c-2 absys-wake-back P08c absys/absys-wake-back/P08/raw-variants/P08c-2/P08c.behaviour.20261129T023131Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+        #0: b does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([5], b)  (waits for a definition: rev)
+        #0: b = b
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #2 (hibernating)
+            procedures  conc, rev
+            b  uninstantiated
+            revmore  uninstantiated
+            suspended   revmore([5], b)  (waits for a definition: revmore)
+        #2: b = b
+        
+-- stage 4 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #5 (hibernating)
+            procedures  conc, rev, revmore
+            b = [5]
+        #5: b = [5]
+        
+notes []
+======================================================================
+P08c-2 absys P08c absys/absys/P08/raw-variants/P08c-2/P08c.behaviour.20261129T002209Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+        #0: b does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([5], b)  (waits for a definition: rev)
+        #0: b = b
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+-- stage 4 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P08c-2 absys-depth-first P08c absys/absys-depth-first/P08/raw-variants/P08c-2/P08c.behaviour.20261129T011412Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+        #0: b does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([5], b)  (waits for a definition: rev)
+        #0: b = b
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+-- stage 4 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []
+======================================================================
+P08c-2 absys-wake-back P08c absys/absys-wake-back/P08/raw-variants/P08c-2/P08c.behaviour.20261129T023132Z.json
+posing incremental complete True None
+-- stage 1 attempts 1 posed fresh first-stage
+   comp main states ['finished'] err None budget_exh False alts 1 susp 0
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+        #0: b does not occur
+        
+-- stage 2 attempts 1 posed incremental configuration
+   comp main states ['suspended'] err None budget_exh False alts 1 susp 1
+   raw: 1 derivation:
+          derivation #0 (hibernating)
+            procedures  conc
+            rev  uninstantiated
+            b  uninstantiated
+            suspended   rev([5], b)  (waits for a definition: rev)
+        #0: b = b
+        
+-- stage 3 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+-- stage 4 attempts 1 posed incremental configuration
+   comp main states ['finished'] err None budget_exh False alts 0 susp 0
+   raw: No derivation survives: the assertions are unsatisfiable.
+        no derivation survives
+        
+notes []

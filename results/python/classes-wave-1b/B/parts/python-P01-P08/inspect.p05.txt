@@ -1,0 +1,84 @@
+
+### P05a-1/core/P05a
+{"stage": 1, "answers": ["x = 1", "x = 2", "x = 3"], "raw": "main.suspended[comparisons waiting for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 2, "answers": ["x = 1", "x = 2", "x = 3"], "raw": "main.suspended[comparisons waiting for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 3, "answers": ["x = 1", "x = 2"], "raw": "main.suspended[comparisons waiting for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = [1, 2]\n", "states": [["finished"]], "errors": [[]]}
+
+### P05a-1/stdlib-concurrency/P05a
+{"stage": 1, "answers": ["x = 1", "x = 2", "x = 3"], "raw": "main.suspended[comparisons waiting in their threads for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 2, "answers": ["x = 1", "x = 2", "x = 3"], "raw": "main.suspended[comparisons waiting in their threads for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 3, "answers": ["x = 1", "x = 2"], "raw": "main.suspended[comparisons waiting in their threads for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = [1, 2]\n", "states": [["finished"]], "errors": [[]]}
+
+### P05a-1/extended/P05a
+{"stage": 1, "answers": ["x = 1", "x = 2", "x = 3"], "raw": "main.suspended[comparisons waiting for x to have a domain] = []\nmain.held[domains] = {'x': {1, 2, 3}}\nmain.held[constraints posted] = [pick('x',)]\nmain.held[constraints that emptied a domain] = []\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 2, "answers": ["x = 1", "x = 2", "x = 3"], "raw": "main.suspended[comparisons waiting for x to have a domain] = []\nmain.held[domains] = {'x': {1, 2, 3}}\nmain.held[constraints posted] = [pick('x',), x > 0('x',)]\nmain.held[constraints that emptied a domain] = []\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 3, "answers": ["x = 1", "x = 2"], "raw": "main.suspended[comparisons waiting for x to have a domain] = []\nmain.held[domains] = {'x': {1, 2}}\nmain.held[constraints posted] = [pick('x',), x > 0('x',), x != 3('x',)]\nmain.held[constraints that emptied a domain] = []\nmain.problem_alternatives[values of x still held] = [1, 2]\n", "states": [["finished"]], "errors": [[]]}
+
+### P05a-2/core/P05a
+{"stage": 1, "answers": ["x = 1", "x = 2", "x = 3"], "raw": "main.suspended[comparisons waiting for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 2, "answers": ["x = 3"], "raw": "main.suspended[comparisons waiting for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = [3]\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 3, "answers": ["x = 3"], "raw": "main.suspended[comparisons waiting for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = [3]\n", "states": [["finished"]], "errors": [[]]}
+
+### P05a-2/stdlib-concurrency/P05a
+{"stage": 1, "answers": ["x = 1", "x = 2", "x = 3"], "raw": "main.suspended[comparisons waiting in their threads for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 2, "answers": ["x = 3"], "raw": "main.suspended[comparisons waiting in their threads for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = [3]\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 3, "answers": ["x = 3"], "raw": "main.suspended[comparisons waiting in their threads for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = [3]\n", "states": [["finished"]], "errors": [[]]}
+
+### P05a-2/extended/P05a
+{"stage": 1, "answers": ["x = 1", "x = 2", "x = 3"], "raw": "main.suspended[comparisons waiting for x to have a domain] = []\nmain.held[domains] = {'x': {1, 2, 3}}\nmain.held[constraints posted] = [pick('x',)]\nmain.held[constraints that emptied a domain] = []\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 2, "answers": ["x = 3"], "raw": "main.suspended[comparisons waiting for x to have a domain] = []\nmain.held[domains] = {'x': {3}}\nmain.held[constraints posted] = [pick('x',), x > 2('x',)]\nmain.held[constraints that emptied a domain] = []\nmain.problem_alternatives[values of x still held] = [3]\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 3, "answers": ["x = 3"], "raw": "main.suspended[comparisons waiting for x to have a domain] = []\nmain.held[domains] = {'x': {3}}\nmain.held[constraints posted] = [pick('x',), x > 2('x',), x != 1('x',)]\nmain.held[constraints that emptied a domain] = []\nmain.problem_alternatives[values of x still held] = [3]\n", "states": [["finished"]], "errors": [[]]}
+
+### P05b-1/core/P05b
+{"stage": 1, "answers": [], "raw": "main.suspended[comparisons waiting for x to have values] = [('>', 2)]\nmain.held[x has been given values] = []\nmain.problem_alternatives[values of x still held] = []\n", "states": [["suspended"]], "errors": [[]]}
+{"stage": 2, "answers": ["x = 3"], "raw": "main.suspended[comparisons waiting for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = [3]\n", "states": [["finished"]], "errors": [[]]}
+
+### P05b-1/stdlib-concurrency/P05b
+{"stage": 1, "answers": [], "raw": "main.suspended[comparisons waiting in their threads for x to have values] = [('>', 2)]\nmain.held[x has been given values] = []\nmain.problem_alternatives[values of x still held] = []\n", "states": [["suspended"]], "errors": [[]]}
+{"stage": 2, "answers": ["x = 3"], "raw": "main.suspended[comparisons waiting in their threads for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = [3]\n", "states": [["finished"]], "errors": [[]]}
+
+### P05b-1/extended/P05b
+{"stage": 1, "answers": [], "raw": "main.suspended[comparisons waiting for x to have a domain] = [('>', 2)]\nmain.held[domains] = {}\nmain.held[constraints posted] = []\nmain.held[constraints that emptied a domain] = []\nmain.problem_alternatives[values of x still held] = []\n", "states": [["suspended"]], "errors": [[]]}
+{"stage": 2, "answers": ["x = 3"], "raw": "main.suspended[comparisons waiting for x to have a domain] = []\nmain.held[domains] = {'x': {3}}\nmain.held[constraints posted] = [x > 2('x',), pick('x',)]\nmain.held[constraints that emptied a domain] = []\nmain.problem_alternatives[values of x still held] = [3]\n", "states": [["finished"]], "errors": [[]]}
+
+### P05b-2/core/P05b
+{"stage": 1, "answers": [], "raw": "main.suspended[comparisons waiting for x to have values] = [('>', 3)]\nmain.held[x has been given values] = []\nmain.problem_alternatives[values of x still held] = []\n", "states": [["suspended"]], "errors": [[]]}
+{"stage": 2, "answers": [], "raw": "main.suspended[comparisons waiting for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = []\n", "states": [["finished"]], "errors": [[]]}
+
+### P05b-2/stdlib-concurrency/P05b
+{"stage": 1, "answers": [], "raw": "main.suspended[comparisons waiting in their threads for x to have values] = [('>', 3)]\nmain.held[x has been given values] = []\nmain.problem_alternatives[values of x still held] = []\n", "states": [["suspended"]], "errors": [[]]}
+{"stage": 2, "answers": [], "raw": "main.suspended[comparisons waiting in their threads for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = []\n", "states": [["finished"]], "errors": [[]]}
+
+### P05b-2/extended/P05b
+{"stage": 1, "answers": [], "raw": "main.suspended[comparisons waiting for x to have a domain] = [('>', 3)]\nmain.held[domains] = {}\nmain.held[constraints posted] = []\nmain.held[constraints that emptied a domain] = []\nmain.problem_alternatives[values of x still held] = []\n", "states": [["suspended"]], "errors": [[]]}
+{"stage": 2, "answers": [], "raw": "main.suspended[comparisons waiting for x to have a domain] = []\nmain.held[domains] = {'x': set()}\nmain.held[constraints posted] = [x > 3('x',), pick('x',)]\nmain.held[constraints that emptied a domain] = ['x > 3']\nmain.problem_alternatives[values of x still held] = []\n", "states": [["finished"]], "errors": [[]]}
+
+### P05c-1/core/P05c
+{"stage": 1, "answers": ["x = 1", "x = 2", "x = 3"], "raw": "main.suspended[comparisons waiting for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 2, "answers": ["x = 2"], "raw": "main.suspended[comparisons waiting for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = [2]\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 3, "answers": [], "raw": "main.suspended[comparisons waiting for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = []\n", "states": [["finished"]], "errors": [[]]}
+
+### P05c-1/stdlib-concurrency/P05c
+{"stage": 1, "answers": ["x = 1", "x = 2", "x = 3"], "raw": "main.suspended[comparisons waiting in their threads for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 2, "answers": ["x = 2"], "raw": "main.suspended[comparisons waiting in their threads for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = [2]\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 3, "answers": [], "raw": "main.suspended[comparisons waiting in their threads for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = []\n", "states": [["finished"]], "errors": [[]]}
+
+### P05c-1/extended/P05c
+{"stage": 1, "answers": ["x = 1", "x = 2", "x = 3"], "raw": "main.suspended[comparisons waiting for x to have a domain] = []\nmain.held[domains] = {'x': {1, 2, 3}}\nmain.held[constraints posted] = [pick('x',)]\nmain.held[constraints that emptied a domain] = []\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 2, "answers": ["x = 2"], "raw": "main.suspended[comparisons waiting for x to have a domain] = []\nmain.held[domains] = {'x': {2}}\nmain.held[constraints posted] = [pick('x',), x = 2('x',)]\nmain.held[constraints that emptied a domain] = []\nmain.problem_alternatives[values of x still held] = [2]\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 3, "answers": [], "raw": "main.suspended[comparisons waiting for x to have a domain] = []\nmain.held[domains] = {'x': set()}\nmain.held[constraints posted] = [pick('x',), x = 2('x',), x = 3('x',)]\nmain.held[constraints that emptied a domain] = ['x = 3']\nmain.problem_alternatives[values of x still held] = []\n", "states": [["finished"]], "errors": [[]]}
+
+### P05c-2/core/P05c
+{"stage": 1, "answers": ["x = 1", "x = 2", "x = 3"], "raw": "main.suspended[comparisons waiting for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 2, "answers": [], "raw": "main.suspended[comparisons waiting for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = []\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 3, "answers": [], "raw": "main.suspended[comparisons waiting for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = []\n", "states": [["finished"]], "errors": [[]]}
+
+### P05c-2/stdlib-concurrency/P05c
+{"stage": 1, "answers": ["x = 1", "x = 2", "x = 3"], "raw": "main.suspended[comparisons waiting in their threads for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 2, "answers": [], "raw": "main.suspended[comparisons waiting in their threads for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = []\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 3, "answers": [], "raw": "main.suspended[comparisons waiting in their threads for x to have values] = []\nmain.held[x has been given values] = [True]\nmain.problem_alternatives[values of x still held] = []\n", "states": [["finished"]], "errors": [[]]}
+
+### P05c-2/extended/P05c
+{"stage": 1, "answers": ["x = 1", "x = 2", "x = 3"], "raw": "main.suspended[comparisons waiting for x to have a domain] = []\nmain.held[domains] = {'x': {1, 2, 3}}\nmain.held[constraints posted] = [pick('x',)]\nmain.held[constraints that emptied a domain] = []\nmain.problem_alternatives[values of x still held] = [1, 2, 3]\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 2, "answers": [], "raw": "main.suspended[comparisons waiting for x to have a domain] = []\nmain.held[domains] = {'x': set()}\nmain.held[constraints posted] = [pick('x',), x = 0('x',)]\nmain.held[constraints that emptied a domain] = ['x = 0']\nmain.problem_alternatives[values of x still held] = []\n", "states": [["finished"]], "errors": [[]]}
+{"stage": 3, "answers": [], "raw": "main.suspended[comparisons waiting for x to have a domain] = []\nmain.held[domains] = {'x': set()}\nmain.held[constraints posted] = [pick('x',), x = 0('x',), x = 1('x',)]\nmain.held[constraints that emptied a domain] = ['x = 0']\nmain.problem_alternatives[values of x still held] = []\n", "states": [["finished"]], "errors": [[]]}

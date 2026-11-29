@@ -1,0 +1,110 @@
+[
+  {
+    "variant": "P05b-1",
+    "configuration": "absys",
+    "stage": 1,
+    "branches": 1288,
+    "singleton_branches": 1287,
+    "tail_branches": 1,
+    "union": "all integers >= 3"
+  },
+  {
+    "variant": "P05b-1",
+    "configuration": "absys",
+    "stage": 2,
+    "branches": 730,
+    "singleton_branches": 729,
+    "tail_branches": 1,
+    "union": "[3]"
+  },
+  {
+    "variant": "P05b-1",
+    "configuration": "absys-depth-first",
+    "stage": 1,
+    "branches": 999,
+    "singleton_branches": 998,
+    "tail_branches": 1,
+    "union": "all integers >= 3"
+  },
+  {
+    "variant": "P05b-1",
+    "configuration": "absys-depth-first",
+    "stage": 2,
+    "branches": 3,
+    "singleton_branches": 2,
+    "tail_branches": 1,
+    "union": "[3]"
+  },
+  {
+    "variant": "P05b-1",
+    "configuration": "absys-wake-back",
+    "stage": 1,
+    "branches": 1288,
+    "singleton_branches": 1287,
+    "tail_branches": 1,
+    "union": "all integers >= 3"
+  },
+  {
+    "variant": "P05b-1",
+    "configuration": "absys-wake-back",
+    "stage": 2,
+    "branches": 730,
+    "singleton_branches": 729,
+    "tail_branches": 1,
+    "union": "[3]"
+  },
+  {
+    "variant": "P05b-2",
+    "configuration": "absys",
+    "stage": 1,
+    "branches": 1288,
+    "singleton_branches": 1287,
+    "tail_branches": 1,
+    "union": "all integers >= 4"
+  },
+  {
+    "variant": "P05b-2",
+    "configuration": "absys",
+    "stage": 2,
+    "branches": 729,
+    "singleton_branches": 728,
+    "tail_branches": 1,
+    "union": "[]"
+  },
+  {
+    "variant": "P05b-2",
+    "configuration": "absys-depth-first",
+    "stage": 1,
+    "branches": 999,
+    "singleton_branches": 998,
+    "tail_branches": 1,
+    "union": "all integers >= 4"
+  },
+  {
+    "variant": "P05b-2",
+    "configuration": "absys-depth-first",
+    "stage": 2,
+    "branches": 2,
+    "singleton_branches": 1,
+    "tail_branches": 1,
+    "union": "[]"
+  },
+  {
+    "variant": "P05b-2",
+    "configuration": "absys-wake-back",
+    "stage": 1,
+    "branches": 1288,
+    "singleton_branches": 1287,
+    "tail_branches": 1,
+    "union": "all integers >= 4"
+  },
+  {
+    "variant": "P05b-2",
+    "configuration": "absys-wake-back",
+    "stage": 2,
+    "branches": 729,
+    "singleton_branches": 728,
+    "tail_branches": 1,
+    "union": "[]"
+  }
+]
