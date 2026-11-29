@@ -1,0 +1,12 @@
+2026-11-29T00:28:57Z	absys	P15a-1	P15a1	programs/absys/absys/P15a1.abs	behaviour	exit 0	2.6s
+2026-11-29T00:28:59Z	absys	P15a-1	P15a2	programs/absys/absys/P15a2.abs	behaviour	exit 0	2.4s
+2026-11-29T00:29:02Z	absys	P15a-2	P15a1	programs/absys/absys/P15a1.abs	behaviour	exit 0	2.3s
+2026-11-29T00:29:04Z	absys	P15a-2	P15a2	programs/absys/absys/P15a2.abs	behaviour	exit 0	2.4s
+2026-11-29T00:40:06Z	absys	P15b-1	P15b	programs/absys/absys/P15b.ab1	behaviour	exit 0	662.4s
+2026-11-29T00:51:08Z	absys	P15b-1	P15b2	programs/absys/absys/P15b2.ab1	behaviour	exit 0	661.5s
+2026-11-29T01:02:09Z	absys	P15b-2	P15b	programs/absys/absys/P15b.ab1	behaviour	exit 0	661.4s
+2026-11-29T01:13:11Z	absys	P15b-2	P15b2	programs/absys/absys/P15b2.ab1	behaviour	exit 0	661.4s
+2026-11-29T01:13:12Z	absys	P15c-1	P15c	programs/absys/absys/P15c.ab1	behaviour	exit 0	1.4s
+2026-11-29T01:13:14Z	absys	P15c-2	P15c	programs/absys/absys/P15c.ab1	behaviour	exit 0	1.7s
+2026-11-29T01:13:14Z	absys	P15d-1	P15d	programs/absys/absys/P15d.abs	behaviour	cannot substitute: the variant's stages are a requests, a releases, b requests; the program's stages are request, request, release, the kind of each written in the stage text (request(rq1, ...), request(rq2, ...), release(rl3, ...)); the block holds only the atoms, so it cannot change a stage's kind
+2026-11-29T01:13:14Z	absys	P15d-2	P15d	programs/absys/absys/P15d.abs	behaviour	cannot substitute: the variant's stages are c requests, b requests, a requests; the program's stages are request, request, release, the kind of each written in the stage text (request(rq1, ...), request(rq2, ...), release(rl3, ...)); the block holds only the atoms, so it cannot change a stage's kind

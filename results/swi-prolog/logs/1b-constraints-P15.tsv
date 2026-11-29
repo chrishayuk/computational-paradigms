@@ -1,0 +1,14 @@
+2026-11-29T03:50:44Z	constraints	P15a-1	P15a1	programs/swi-prolog/constraints/P15a1.pl	behaviour	exit 0	1.0s
+2026-11-29T03:50:45Z	constraints	P15a-1	P15a2	programs/swi-prolog/constraints/P15a2.pl	behaviour	exit 0	0.9s
+2026-11-29T03:50:46Z	constraints	P15a-2	P15a1	programs/swi-prolog/constraints/P15a1.pl	behaviour	exit 0	0.9s
+2026-11-29T03:50:47Z	constraints	P15a-2	P15a2	programs/swi-prolog/constraints/P15a2.pl	behaviour	exit 0	0.9s
+2026-11-29T03:50:48Z	constraints	P15b-1	P15b	programs/swi-prolog/constraints/P15b.pl	behaviour	exit 0	1.2s
+2026-11-29T03:50:49Z	constraints	P15b-1	P15b2	programs/swi-prolog/constraints/P15b2.pl	behaviour	exit 0	0.9s
+2026-11-29T03:50:51Z	constraints	P15b-2	P15b	programs/swi-prolog/constraints/P15b.pl	behaviour	exit 0	1.2s
+2026-11-29T03:50:52Z	constraints	P15b-2	P15b2	programs/swi-prolog/constraints/P15b2.pl	behaviour	exit 0	0.9s
+2026-11-29T03:50:52Z	constraints	P15c-1	P15c	programs/swi-prolog/constraints/P15c-once.pl	behaviour	exit 0	0.9s
+2026-11-29T03:50:53Z	constraints	P15c-1	P15c	programs/swi-prolog/constraints/P15c.pl	behaviour	exit 0	0.9s
+2026-11-29T03:50:54Z	constraints	P15c-2	P15c	programs/swi-prolog/constraints/P15c-once.pl	behaviour	exit 0	0.9s
+2026-11-29T03:50:56Z	constraints	P15c-2	P15c	programs/swi-prolog/constraints/P15c.pl	behaviour	exit 0	1.9s
+2026-11-29T03:50:56Z	constraints	P15d-1	P15d	programs/swi-prolog/constraints/P15d.pl	behaviour	cannot substitute: the kind of each stage is in the code (stage 1 request, stage 2 request, stage 3 release); the block holds only who requests or releases. The variant has stage 2 a release (A releases) and stage 3 a request (B requests)
+2026-11-29T03:50:56Z	constraints	P15d-2	P15d	programs/swi-prolog/constraints/P15d.pl	behaviour	cannot substitute: the kind of each stage is in the code (stage 3 is release/1 of releases(3, P)); the variant's stage 3 is a request (A requests)

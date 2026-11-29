@@ -1,0 +1,14 @@
+2026-11-29T03:55:31Z	tabling	P15a-1	P15a1	programs/swi-prolog/tabling/P15a1.pl	behaviour	exit 0	1.0s
+2026-11-29T03:55:32Z	tabling	P15a-1	P15a2	programs/swi-prolog/tabling/P15a2.pl	behaviour	exit 0	0.9s
+2026-11-29T03:55:33Z	tabling	P15a-2	P15a1	programs/swi-prolog/tabling/P15a1.pl	behaviour	exit 0	0.9s
+2026-11-29T03:55:34Z	tabling	P15a-2	P15a2	programs/swi-prolog/tabling/P15a2.pl	behaviour	exit 0	0.9s
+2026-11-29T03:55:35Z	tabling	P15b-1	P15b	programs/swi-prolog/tabling/P15b.pl	behaviour	exit 0	0.9s
+2026-11-29T03:55:36Z	tabling	P15b-1	P15b2	programs/swi-prolog/tabling/P15b2.pl	behaviour	exit 0	0.9s
+2026-11-29T03:55:37Z	tabling	P15b-2	P15b	programs/swi-prolog/tabling/P15b.pl	behaviour	exit 0	0.9s
+2026-11-29T03:55:38Z	tabling	P15b-2	P15b2	programs/swi-prolog/tabling/P15b2.pl	behaviour	exit 0	0.9s
+2026-11-29T03:55:38Z	tabling	P15c-1	P15c	programs/swi-prolog/tabling/P15c-once.pl	behaviour	exit 0	0.9s
+2026-11-29T03:55:39Z	tabling	P15c-1	P15c	programs/swi-prolog/tabling/P15c.pl	behaviour	exit 0	0.9s
+2026-11-29T03:55:40Z	tabling	P15c-2	P15c	programs/swi-prolog/tabling/P15c-once.pl	behaviour	exit 0	0.9s
+2026-11-29T03:55:42Z	tabling	P15c-2	P15c	programs/swi-prolog/tabling/P15c.pl	behaviour	exit 0	1.9s
+2026-11-29T03:55:42Z	tabling	P15d-1	P15d	programs/swi-prolog/tabling/P15d.pl	behaviour	cannot substitute: the kind of each stage is in the code (stage 1 request, stage 2 request, stage 3 release); the block holds only who requests or releases. The variant has stage 2 a release (A releases) and stage 3 a request (B requests)
+2026-11-29T03:55:42Z	tabling	P15d-2	P15d	programs/swi-prolog/tabling/P15d.pl	behaviour	cannot substitute: the kind of each stage is in the code (stage 3 is release/1 of releases(3, P)); the variant's stage 3 is a request (A requests)

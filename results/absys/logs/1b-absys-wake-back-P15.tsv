@@ -1,0 +1,12 @@
+2026-11-29T02:55:37Z	absys-wake-back	P15a-1	P15a1	programs/absys/absys-wake-back/P15a1.abs	behaviour	exit 0	0.7s
+2026-11-29T02:55:38Z	absys-wake-back	P15a-1	P15a2	programs/absys/absys-wake-back/P15a2.abs	behaviour	exit 0	0.7s
+2026-11-29T02:55:39Z	absys-wake-back	P15a-2	P15a1	programs/absys/absys-wake-back/P15a1.abs	behaviour	exit 0	0.7s
+2026-11-29T02:55:39Z	absys-wake-back	P15a-2	P15a2	programs/absys/absys-wake-back/P15a2.abs	behaviour	exit 0	0.7s
+2026-11-29T03:02:12Z	absys-wake-back	P15b-1	P15b	programs/absys/absys-wake-back/P15b.ab1	behaviour	exit 0	392.3s
+2026-11-29T03:08:54Z	absys-wake-back	P15b-1	P15b2	programs/absys/absys-wake-back/P15b2.ab1	behaviour	exit 0	402.5s
+2026-11-29T03:15:35Z	absys-wake-back	P15b-2	P15b	programs/absys/absys-wake-back/P15b.ab1	behaviour	exit 0	401.1s
+2026-11-29T03:22:12Z	absys-wake-back	P15b-2	P15b2	programs/absys/absys-wake-back/P15b2.ab1	behaviour	exit 0	397.1s
+2026-11-29T03:22:13Z	absys-wake-back	P15c-1	P15c	programs/absys/absys-wake-back/P15c.ab1	behaviour	exit 0	0.8s
+2026-11-29T03:22:14Z	absys-wake-back	P15c-2	P15c	programs/absys/absys-wake-back/P15c.ab1	behaviour	exit 0	0.8s
+2026-11-29T03:22:14Z	absys-wake-back	P15d-1	P15d	programs/absys/absys-wake-back/P15d.abs	behaviour	cannot substitute: the variant's stages are a requests, a releases, b requests; the program's stages are request, request, release, the kind of each written in the stage text (request(rq1, ...), request(rq2, ...), release(rl3, ...)); the block holds only the atoms, so it cannot change a stage's kind
+2026-11-29T03:22:14Z	absys-wake-back	P15d-2	P15d	programs/absys/absys-wake-back/P15d.abs	behaviour	cannot substitute: the variant's stages are c requests, b requests, a requests; the program's stages are request, request, release, the kind of each written in the stage text (request(rq1, ...), request(rq2, ...), release(rl3, ...)); the block holds only the atoms, so it cannot change a stage's kind

@@ -1,0 +1,14 @@
+2026-11-29T03:28:27Z	report	P15a-1	P15a1	programs/algol-60/report/P15a1.alg	behaviour	exit 0	0.8s
+2026-11-29T03:28:28Z	report	P15a-1	P15a2	programs/algol-60/report/P15a2.alg	behaviour	exit 0	0.7s
+2026-11-29T03:28:29Z	report	P15a-2	P15a1	programs/algol-60/report/P15a1.alg	behaviour	exit 0	0.7s
+2026-11-29T03:28:30Z	report	P15a-2	P15a2	programs/algol-60/report/P15a2.alg	behaviour	exit 0	0.7s
+2026-11-29T03:28:31Z	report	P15b-1	P15b	programs/algol-60/report/P15b.alg	behaviour	exit 0	1.0s
+2026-11-29T03:28:32Z	report	P15b-1	P15b2	programs/algol-60/report/P15b2.alg	behaviour	exit 0	1.0s
+2026-11-29T03:28:33Z	report	P15b-2	P15b	programs/algol-60/report/P15b.alg	behaviour	exit 0	1.0s
+2026-11-29T03:28:34Z	report	P15b-2	P15b2	programs/algol-60/report/P15b2.alg	behaviour	exit 0	1.0s
+2026-11-29T03:28:34Z	report	P15c-1	P15c	programs/algol-60/report/P15c.alg	behaviour	cannot substitute: grant(B, C, g): the atom C has no code in the program's encoding (CONSTANTS: A being 1 and B being 2; its observe block prints 'atoms as codes: A is 1, B is 2')
+2026-11-29T03:28:34Z	report	P15c-1	P15c	programs/algol-60/report/P15c.alg	behaviour	exit 0	0.7s
+2026-11-29T03:28:35Z	report	P15c-2	P15c	programs/algol-60/report/P15c.alg	behaviour	exit 0	0.7s
+2026-11-29T03:28:38Z	report	P15d-1	P15d	programs/algol-60/report/P15d.alg	behaviour	exit 0	2.8s
+2026-11-29T03:28:38Z	report	P15d-2	P15d	programs/algol-60/report/P15d.alg	behaviour	cannot substitute: stage 1 is a request by the atom C, which has no code in the program's encoding (CONSTANTS: A being 1 and B being 2; its observe block prints 'atoms as codes: A is 1, B is 2, and none is 0')
+2026-11-29T03:28:41Z	report	P15d-2	P15d	programs/algol-60/report/P15d.alg	behaviour	exit 0	2.9s

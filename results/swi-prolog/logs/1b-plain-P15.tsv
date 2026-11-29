@@ -1,0 +1,14 @@
+2026-11-29T03:52:54Z	plain	P15a-1	P15a1	programs/swi-prolog/plain/P15a1.pl	behaviour	exit 0	1.0s
+2026-11-29T03:52:55Z	plain	P15a-1	P15a2	programs/swi-prolog/plain/P15a2.pl	behaviour	exit 0	0.9s
+2026-11-29T03:52:56Z	plain	P15a-2	P15a1	programs/swi-prolog/plain/P15a1.pl	behaviour	exit 0	0.9s
+2026-11-29T03:52:57Z	plain	P15a-2	P15a2	programs/swi-prolog/plain/P15a2.pl	behaviour	exit 0	0.9s
+2026-11-29T03:53:00Z	plain	P15b-1	P15b	programs/swi-prolog/plain/P15b.pl	behaviour	exit 0	3.1s
+2026-11-29T03:53:03Z	plain	P15b-1	P15b2	programs/swi-prolog/plain/P15b2.pl	behaviour	exit 0	3.0s
+2026-11-29T03:53:06Z	plain	P15b-2	P15b	programs/swi-prolog/plain/P15b.pl	behaviour	exit 0	3.1s
+2026-11-29T03:53:09Z	plain	P15b-2	P15b2	programs/swi-prolog/plain/P15b2.pl	behaviour	exit 0	3.1s
+2026-11-29T03:53:10Z	plain	P15c-1	P15c	programs/swi-prolog/plain/P15c-once.pl	behaviour	exit 0	0.9s
+2026-11-29T03:53:12Z	plain	P15c-1	P15c	programs/swi-prolog/plain/P15c.pl	behaviour	exit 0	1.9s
+2026-11-29T03:53:13Z	plain	P15c-2	P15c	programs/swi-prolog/plain/P15c-once.pl	behaviour	exit 0	0.9s
+2026-11-29T03:53:14Z	plain	P15c-2	P15c	programs/swi-prolog/plain/P15c.pl	behaviour	exit 0	0.9s
+2026-11-29T03:53:14Z	plain	P15d-1	P15d	programs/swi-prolog/plain/P15d.pl	behaviour	cannot substitute: the kind of each stage is in the code (stage 1 request, stage 2 request, stage 3 release); the block holds only who requests or releases. The variant has stage 2 a release (A releases) and stage 3 a request (B requests)
+2026-11-29T03:53:14Z	plain	P15d-2	P15d	programs/swi-prolog/plain/P15d.pl	behaviour	cannot substitute: the kind of each stage is in the code (stage 3 is release/1 of releases(3, P)); the variant's stage 3 is a request (A requests)

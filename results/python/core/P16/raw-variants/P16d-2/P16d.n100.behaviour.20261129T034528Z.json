@@ -1,0 +1,624 @@
+{
+ "record_format": "cp-raw-record/1",
+ "run": {
+  "run_id": "P16d.n100.behaviour.20261129T034528Z",
+  "spec_tag": "spec-1.0",
+  "system": "python",
+  "configuration": "core",
+  "problem": "P16",
+  "subproblem": "P16d",
+  "instance": "P16d.n100",
+  "parameters": {
+   "n": 100,
+   "order": [
+    "ascending"
+   ]
+  },
+  "mode": "behaviour",
+  "purpose": "variant",
+  "program": {
+   "path": "variants/wave-1b/substitutions/python/programs/core/P16d-2/P16d.py",
+   "sha256": "08ef4a3445c7eeb1b4e8f40e34087cffab84f0a9af04d4504eda2ff99371c904",
+   "repo_commit": "6d4293663d4672752d040d4e06e978f5794cd2f0"
+  },
+  "constants": {
+   "how": "block",
+   "input_path": null,
+   "input_sha256": null,
+   "variant": "P16d-2"
+  },
+  "system_build": {
+   "commit": null,
+   "image": null,
+   "binary": "/usr/local/bin/python3",
+   "version_output": "Python 3.13.7 (main, Sep 30 2025, 10:24:57) [GCC 14.2.0]\n",
+   "instrumented": true
+  },
+  "harness": {
+   "path": "harnesses/python/run",
+   "commit": "6d4293663d4672752d040d4e06e978f5794cd2f0",
+   "dirty": false
+  },
+  "command": [
+   "harnesses/python/run",
+   "core",
+   "P16",
+   "P16d.n100",
+   "behaviour",
+   "variants/wave-1b/substitutions/python/programs/core/P16d-2/P16d.py",
+   "results/python/core/P16/raw-variants/P16d-2/"
+  ],
+  "posing": "incremental",
+  "limits": {
+   "budget_steps": 100000000,
+   "step_unit": "CPython 3.13.7 bytecode instruction (sys.monitoring INSTRUCTION events)",
+   "safety_limit_s": 600,
+   "rerun_limit_s": null
+  },
+  "started_utc": "2026-11-29T03:45:28.885378Z",
+  "ended_utc": "2026-11-29T03:45:29.151850Z",
+  "complete": true,
+  "incomplete_reason": null,
+  "confounds": [
+   "The harness runtime (harnesses/python/runtime.py) runs inside the program's interpreter process. It imports marshal, os, sys, threading and time (and, through threading, _collections, _weakrefset, itertools, types and warnings) before the program starts, so a program's own import of these runs no module code and counts no instructions.",
+   "The program's module is exec'd under three runtime frames, not run as the interpreter's own script: about three fewer frames are available before RecursionError at the default recursion limit (1000, not changed).",
+   "Two runtime threads (control and watcher) run beside the program in every configuration; neither runs program code (except finalizers run by gc.collect() in storage mode) and neither is counted.",
+   "The budget counter is the step meter (sys.monitoring INSTRUCTION) in every mode, behaviour included (harnesses/QUESTIONS.md Q17); a computation is stopped at its budget by pausing its thread inside the monitoring callback, never by an exception.",
+   "The instructions of the program's own H call sites are counted as the program's; those executed inside the H calls are not, nor those of the traceback module while it formats an uncaught exception (instruction events are switched off then if no other computation is running; a thread the program started that is still running is not counted meanwhile).",
+   "Spawned computations run in threads the runtime starts; in core and extended one after another, in stdlib-concurrency side by side.",
+   "The end of a stage is read from the program (its next cp.stage(), its end, its budget, its error) or from quiescence: every running computation alive and executing no instruction for 0.5 s, sampled by wall clock (README.md, section 6).",
+   "Answers are what the program passes to cp.answer(), which prints them as print() would; answers after the cap are printed but not collected.",
+   "observe() reads only the objects the program registered, rendered by an iterative equivalent of repr(); the states alternatives pending and suspended come only from registrations.",
+   "In storage mode tracemalloc (1 frame, started before the program) traces the runtime's own allocations during the stage with the program's, and gc.collect() runs at each stage boundary.",
+   "Standard output and standard error are files; the runtime flushes sys.stdout and sys.stderr at every stage boundary.",
+   "P13's CPU time and maximum resident set size are the whole interpreter process's (resource.getrusage(RUSAGE_SELF)), runtime threads included.",
+   "A thread a program starts with _thread.start_new_thread directly, not through threading.Thread, is not attributed to any computation and its instructions are not counted.",
+   "The program is compiled from its text with the constants block's lines emptied, and its constants are given to it as s.constants with their stage (README.md 3.1); tracebacks show that text, not the file on disk."
+  ],
+  "environment": {
+   "PYTHONHASHSEED": "0"
+  }
+ },
+ "stages": [
+  {
+   "stage": 1,
+   "attempts": [
+    {
+     "attempt": 1,
+     "limit_s": 600,
+     "posed": {
+      "how": "fresh",
+      "reason": "first-stage",
+      "replayed": [],
+      "replayed_commitments": [],
+      "continued_after_budget": false,
+      "instance_parameters_passed": {
+       "n": 100,
+       "order": [
+        "ascending"
+       ]
+      }
+     },
+     "computations": [
+      {
+       "id": "main",
+       "spawned": false,
+       "spawn_index": null,
+       "side_by_side": null,
+       "queries": [
+        {
+         "id": "q",
+         "cap": 20,
+         "answers": [],
+         "ended_by": "no-enumeration",
+         "collected_on": "this-run"
+        }
+       ],
+       "execution_state": {
+        "states": [
+         "suspended"
+        ],
+        "determined": true,
+        "basis": "the program's registered waiting structures hold 198 entries (relations waiting for values: 198)",
+        "error_verbatim": null
+       },
+       "steps": {
+        "unit": "CPython 3.13.7 bytecode instruction (sys.monitoring INSTRUCTION events)",
+        "budget": 100000000,
+        "budget_exhausted": false,
+        "stage": 36867,
+        "restated": 36867,
+        "restart_cost": null,
+        "restart_cost_method": null,
+        "restart_cost_source": null,
+        "to_first_answer": null,
+        "between_answers": [],
+        "to_end": 36867,
+        "repeated_work": null
+       },
+       "alternatives": {
+        "unit": "entries of the program's registered pending structures (cp.pending)",
+        "at_boundary": 0,
+        "at_budget": null,
+        "peak": null,
+        "held_as": "none",
+        "by_type": {},
+        "problem_defined": null
+       },
+       "suspended": {
+        "unit": "entries of the program's registered waiting structures (cp.suspended)",
+        "at_boundary": 198,
+        "peak": null,
+        "items": {
+         "relations waiting for values": 198
+        }
+       },
+       "problem_operations": null
+      }
+     ],
+     "observe": {
+      "raw": "main.bindings = {}\nmain.suspended[relations waiting for values] = {1: ('succ', ('x_1', 'x_2')), 2: ('succ', ('x_2', 'x_3')), 3: ('succ', ('x_3', 'x_4')), 4: ('succ', ('x_4', 'x_5')), 5: ('succ', ('x_5', 'x_6')), 6: ('succ', ('x_6', 'x_7')), 7: ('succ', ('x_7', 'x_8')), 8: ('succ', ('x_8', 'x_9')), 9: ('succ', ('x_9', 'x_10')), 10: ('succ', ('x_10', 'x_11')), 11: ('succ', ('x_11', 'x_12')), 12: ('succ', ('x_12', 'x_13')), 13: ('succ', ('x_13', 'x_14')), 14: ('succ', ('x_14', 'x_15')), 15: ('succ', ('x_15', 'x_16')), 16: ('succ', ('x_16', 'x_17')), 17: ('succ', ('x_17', 'x_18')), 18: ('succ', ('x_18', 'x_19')), 19: ('succ', ('x_19', 'x_20')), 20: ('succ', ('x_20', 'x_21')), 21: ('succ', ('x_21', 'x_22')), 22: ('succ', ('x_22', 'x_23')), 23: ('succ', ('x_23', 'x_24')), 24: ('succ', ('x_24', 'x_25')), 25: ('succ', ('x_25', 'x_26')), 26: ('succ', ('x_26', 'x_27')), 27: ('succ', ('x_27', 'x_28')), 28: ('succ', ('x_28', 'x_29')), 29: ('succ', ('x_29', 'x_30')), 30: ('succ', ('x_30', 'x_31')), 31: ('succ', ('x_31', 'x_32')), 32: ('succ', ('x_32', 'x_33')), 33: ('succ', ('x_33', 'x_34')), 34: ('succ', ('x_34', 'x_35')), 35: ('succ', ('x_35', 'x_36')), 36: ('succ', ('x_36', 'x_37')), 37: ('succ', ('x_37', 'x_38')), 38: ('succ', ('x_38', 'x_39')), 39: ('succ', ('x_39', 'x_40')), 40: ('succ', ('x_40', 'x_41')), 41: ('succ', ('x_41', 'x_42')), 42: ('succ', ('x_42', 'x_43')), 43: ('succ', ('x_43', 'x_44')), 44: ('succ', ('x_44', 'x_45')), 45: ('succ', ('x_45', 'x_46')), 46: ('succ', ('x_46', 'x_47')), 47: ('succ', ('x_47', 'x_48')), 48: ('succ', ('x_48', 'x_49')), 49: ('succ', ('x_49', 'x_50')), 50: ('succ', ('x_50', 'x_51')), 51: ('succ', ('x_51', 'x_52')), 52: ('succ', ('x_52', 'x_53')), 53: ('succ', ('x_53', 'x_54')), 54: ('succ', ('x_54', 'x_55')), 55: ('succ', ('x_55', 'x_56')), 56: ('succ', ('x_56', 'x_57')), 57: ('succ', ('x_57', 'x_58')), 58: ('succ', ('x_58', 'x_59')), 59: ('succ', ('x_59', 'x_60')), 60: ('succ', ('x_60', 'x_61')), 61: ('succ', ('x_61', 'x_62')), 62: ('succ', ('x_62', 'x_63')), 63: ('succ', ('x_63', 'x_64')), 64: ('succ', ('x_64', 'x_65')), 65: ('succ', ('x_65', 'x_66')), 66: ('succ', ('x_66', 'x_67')), 67: ('succ', ('x_67', 'x_68')), 68: ('succ', ('x_68', 'x_69')), 69: ('succ', ('x_69', 'x_70')), 70: ('succ', ('x_70', 'x_71')), 71: ('succ', ('x_71', 'x_72')), 72: ('succ', ('x_72', 'x_73')), 73: ('succ', ('x_73', 'x_74')), 74: ('succ', ('x_74', 'x_75')), 75: ('succ', ('x_75', 'x_76')), 76: ('succ', ('x_76', 'x_77')), 77: ('succ', ('x_77', 'x_78')), 78: ('succ', ('x_78', 'x_79')), 79: ('succ', ('x_79', 'x_80')), 80: ('succ', ('x_80', 'x_81')), 81: ('succ', ('x_81', 'x_82')), 82: ('succ', ('x_82', 'x_83')), 83: ('succ', ('x_83', 'x_84')), 84: ('succ', ('x_84', 'x_85')), 85: ('succ', ('x_85', 'x_86')), 86: ('succ', ('x_86', 'x_87')), 87: ('succ', ('x_87', 'x_88')), 88: ('succ', ('x_88', 'x_89')), 89: ('succ', ('x_89', 'x_90')), 90: ('succ', ('x_90', 'x_91')), 91: ('succ', ('x_91', 'x_92')), 92: ('succ', ('x_92', 'x_93')), 93: ('succ', ('x_93', 'x_94')), 94: ('succ', ('x_94', 'x_95')), 95: ('succ', ('x_95', 'x_96')), 96: ('succ', ('x_96', 'x_97')), 97: ('succ', ('x_97', 'x_98')), 98: ('succ', ('x_98', 'x_99')), 99: ('succ', ('x_99', 'x_100')), 100: ('succ', ('y_1', 'y_2')), 101: ('succ', ('y_2', 'y_3')), 102: ('succ', ('y_3', 'y_4')), 103: ('succ', ('y_4', 'y_5')), 104: ('succ', ('y_5', 'y_6')), 105: ('succ', ('y_6', 'y_7')), 106: ('succ', ('y_7', 'y_8')), 107: ('succ', ('y_8', 'y_9')), 108: ('succ', ('y_9', 'y_10')), 109: ('succ', ('y_10', 'y_11')), 110: ('succ', ('y_11', 'y_12')), 111: ('succ', ('y_12', 'y_13')), 112: ('succ', ('y_13', 'y_14')), 113: ('succ', ('y_14', 'y_15')), 114: ('succ', ('y_15', 'y_16')), 115: ('succ', ('y_16', 'y_17')), 116: ('succ', ('y_17', 'y_18')), 117: ('succ', ('y_18', 'y_19')), 118: ('succ', ('y_19', 'y_20')), 119: ('succ', ('y_20', 'y_21')), 120: ('succ', ('y_21', 'y_22')), 121: ('succ', ('y_22', 'y_23')), 122: ('succ', ('y_23', 'y_24')), 123: ('succ', ('y_24', 'y_25')), 124: ('succ', ('y_25', 'y_26')), 125: ('succ', ('y_26', 'y_27')), 126: ('succ', ('y_27', 'y_28')), 127: ('succ', ('y_28', 'y_29')), 128: ('succ', ('y_29', 'y_30')), 129: ('succ', ('y_30', 'y_31')), 130: ('succ', ('y_31', 'y_32')), 131: ('succ', ('y_32', 'y_33')), 132: ('succ', ('y_33', 'y_34')), 133: ('succ', ('y_34', 'y_35')), 134: ('succ', ('y_35', 'y_36')), 135: ('succ', ('y_36', 'y_37')), 136: ('succ', ('y_37', 'y_38')), 137: ('succ', ('y_38', 'y_39')), 138: ('succ', ('y_39', 'y_40')), 139: ('succ', ('y_40', 'y_41')), 140: ('succ', ('y_41', 'y_42')), 141: ('succ', ('y_42', 'y_43')), 142: ('succ', ('y_43', 'y_44')), 143: ('succ', ('y_44', 'y_45')), 144: ('succ', ('y_45', 'y_46')), 145: ('succ', ('y_46', 'y_47')), 146: ('succ', ('y_47', 'y_48')), 147: ('succ', ('y_48', 'y_49')), 148: ('succ', ('y_49', 'y_50')), 149: ('succ', ('y_50', 'y_51')), 150: ('succ', ('y_51', 'y_52')), 151: ('succ', ('y_52', 'y_53')), 152: ('succ', ('y_53', 'y_54')), 153: ('succ', ('y_54', 'y_55')), 154: ('succ', ('y_55', 'y_56')), 155: ('succ', ('y_56', 'y_57')), 156: ('succ', ('y_57', 'y_58')), 157: ('succ', ('y_58', 'y_59')), 158: ('succ', ('y_59', 'y_60')), 159: ('succ', ('y_60', 'y_61')), 160: ('succ', ('y_61', 'y_62')), 161: ('succ', ('y_62', 'y_63')), 162: ('succ', ('y_63', 'y_64')), 163: ('succ', ('y_64', 'y_65')), 164: ('succ', ('y_65', 'y_66')), 165: ('succ', ('y_66', 'y_67')), 166: ('succ', ('y_67', 'y_68')), 167: ('succ', ('y_68', 'y_69')), 168: ('succ', ('y_69', 'y_70')), 169: ('succ', ('y_70', 'y_71')), 170: ('succ', ('y_71', 'y_72')), 171: ('succ', ('y_72', 'y_73')), 172: ('succ', ('y_73', 'y_74')), 173: ('succ', ('y_74', 'y_75')), 174: ('succ', ('y_75', 'y_76')), 175: ('succ', ('y_76', 'y_77')), 176: ('succ', ('y_77', 'y_78')), 177: ('succ', ('y_78', 'y_79')), 178: ('succ', ('y_79', 'y_80')), 179: ('succ', ('y_80', 'y_81')), 180: ('succ', ('y_81', 'y_82')), 181: ('succ', ('y_82', 'y_83')), 182: ('succ', ('y_83', 'y_84')), 183: ('succ', ('y_84', 'y_85')), 184: ('succ', ('y_85', 'y_86')), 185: ('succ', ('y_86', 'y_87')), 186: ('succ', ('y_87', 'y_88')), 187: ('succ', ('y_88', 'y_89')), 188: ('succ', ('y_89', 'y_90')), 189: ('succ', ('y_90', 'y_91')), 190: ('succ', ('y_91', 'y_92')), 191: ('succ', ('y_92', 'y_93')), 192: ('succ', ('y_93', 'y_94')), 193: ('succ', ('y_94', 'y_95')), 194: ('succ', ('y_95', 'y_96')), 195: ('succ', ('y_96', 'y_97')), 196: ('succ', ('y_97', 'y_98')), 197: ('succ', ('y_98', 'y_99')), 198: ('succ', ('y_99', 'y_100'))}\nmain.held[relations found not to hold] = []\n",
+      "method": "the harness runtime, in the program's process, at the end of the stage (or at the budget), reads the objects registered with cp.bindings, cp.pending, cp.suspended, cp.held and cp.problem_alternatives, and renders each with an iterative equivalent of repr(); bindings are split from the registered bindings mapping",
+      "taken_on": "this-run",
+      "bindings": {}
+     },
+     "print": "",
+     "store": {
+      "quantities": {},
+      "source": null
+     },
+     "wall_time_s": 0.21822,
+     "cpu_time_s": null,
+     "max_rss_kb": null,
+     "stdout": "",
+     "stderr": "",
+     "exit": {
+      "status": null,
+      "signal": null
+     },
+     "safety_limit": {
+      "hit": false,
+      "action": "none",
+      "how_stopped": null
+     },
+     "effects": [],
+     "manual_actions": [],
+     "separate_run": null,
+     "notes": []
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "attempts": [
+    {
+     "attempt": 1,
+     "limit_s": 600,
+     "posed": {
+      "how": "incremental",
+      "reason": "configuration",
+      "replayed": [],
+      "replayed_commitments": [],
+      "continued_after_budget": false,
+      "instance_parameters_passed": {
+       "n": 100,
+       "order": [
+        "ascending"
+       ]
+      }
+     },
+     "computations": [
+      {
+       "id": "main",
+       "spawned": false,
+       "spawn_index": null,
+       "side_by_side": null,
+       "queries": [
+        {
+         "id": "q",
+         "cap": 20,
+         "answers": [
+          {
+           "index": 1,
+           "verbatim": "x_1 = 4, x_2 = 5, x_3 = 6, x_4 = 7, x_5 = 8, x_6 = 9, x_7 = 10, x_8 = 11, x_9 = 12, x_10 = 13, x_11 = 14, x_12 = 15, x_13 = 16, x_14 = 17, x_15 = 18, x_16 = 19, x_17 = 20, x_18 = 21, x_19 = 22, x_20 = 23, x_21 = 24, x_22 = 25, x_23 = 26, x_24 = 27, x_25 = 28, x_26 = 29, x_27 = 30, x_28 = 31, x_29 = 32, x_30 = 33, x_31 = 34, x_32 = 35, x_33 = 36, x_34 = 37, x_35 = 38, x_36 = 39, x_37 = 40, x_38 = 41, x_39 = 42, x_40 = 43, x_41 = 44, x_42 = 45, x_43 = 46, x_44 = 47, x_45 = 48, x_46 = 49, x_47 = 50, x_48 = 51, x_49 = 52, x_50 = 53, x_51 = 54, x_52 = 55, x_53 = 56, x_54 = 57, x_55 = 58, x_56 = 59, x_57 = 60, x_58 = 61, x_59 = 62, x_60 = 63, x_61 = 64, x_62 = 65, x_63 = 66, x_64 = 67, x_65 = 68, x_66 = 69, x_67 = 70, x_68 = 71, x_69 = 72, x_70 = 73, x_71 = 74, x_72 = 75, x_73 = 76, x_74 = 77, x_75 = 78, x_76 = 79, x_77 = 80, x_78 = 81, x_79 = 82, x_80 = 83, x_81 = 84, x_82 = 85, x_83 = 86, x_84 = 87, x_85 = 88, x_86 = 89, x_87 = 90, x_88 = 91, x_89 = 92, x_90 = 93, x_91 = 94, x_92 = 95, x_93 = 96, x_94 = 97, x_95 = 98, x_96 = 99, x_97 = 100, x_98 = 101, x_99 = 102, x_100 = 103",
+           "steps_at": 20293
+          }
+         ],
+         "ended_by": "no-enumeration",
+         "collected_on": "this-run"
+        }
+       ],
+       "execution_state": {
+        "states": [
+         "suspended"
+        ],
+        "determined": true,
+        "basis": "the program's registered waiting structures hold 99 entries (relations waiting for values: 99)",
+        "error_verbatim": null
+       },
+       "steps": {
+        "unit": "CPython 3.13.7 bytecode instruction (sys.monitoring INSTRUCTION events)",
+        "budget": 100000000,
+        "budget_exhausted": false,
+        "stage": 20299,
+        "restated": 57166,
+        "restart_cost": null,
+        "restart_cost_method": null,
+        "restart_cost_source": null,
+        "to_first_answer": 20293,
+        "between_answers": [],
+        "to_end": 20299,
+        "repeated_work": null
+       },
+       "alternatives": {
+        "unit": "entries of the program's registered pending structures (cp.pending)",
+        "at_boundary": 0,
+        "at_budget": null,
+        "peak": null,
+        "held_as": "none",
+        "by_type": {},
+        "problem_defined": null
+       },
+       "suspended": {
+        "unit": "entries of the program's registered waiting structures (cp.suspended)",
+        "at_boundary": 99,
+        "peak": null,
+        "items": {
+         "relations waiting for values": 99
+        }
+       },
+       "problem_operations": null
+      }
+     ],
+     "observe": {
+      "raw": "main.bindings = {'x_1': 4, 'x_2': 5, 'x_3': 6, 'x_4': 7, 'x_5': 8, 'x_6': 9, 'x_7': 10, 'x_8': 11, 'x_9': 12, 'x_10': 13, 'x_11': 14, 'x_12': 15, 'x_13': 16, 'x_14': 17, 'x_15': 18, 'x_16': 19, 'x_17': 20, 'x_18': 21, 'x_19': 22, 'x_20': 23, 'x_21': 24, 'x_22': 25, 'x_23': 26, 'x_24': 27, 'x_25': 28, 'x_26': 29, 'x_27': 30, 'x_28': 31, 'x_29': 32, 'x_30': 33, 'x_31': 34, 'x_32': 35, 'x_33': 36, 'x_34': 37, 'x_35': 38, 'x_36': 39, 'x_37': 40, 'x_38': 41, 'x_39': 42, 'x_40': 43, 'x_41': 44, 'x_42': 45, 'x_43': 46, 'x_44': 47, 'x_45': 48, 'x_46': 49, 'x_47': 50, 'x_48': 51, 'x_49': 52, 'x_50': 53, 'x_51': 54, 'x_52': 55, 'x_53': 56, 'x_54': 57, 'x_55': 58, 'x_56': 59, 'x_57': 60, 'x_58': 61, 'x_59': 62, 'x_60': 63, 'x_61': 64, 'x_62': 65, 'x_63': 66, 'x_64': 67, 'x_65': 68, 'x_66': 69, 'x_67': 70, 'x_68': 71, 'x_69': 72, 'x_70': 73, 'x_71': 74, 'x_72': 75, 'x_73': 76, 'x_74': 77, 'x_75': 78, 'x_76': 79, 'x_77': 80, 'x_78': 81, 'x_79': 82, 'x_80': 83, 'x_81': 84, 'x_82': 85, 'x_83': 86, 'x_84': 87, 'x_85': 88, 'x_86': 89, 'x_87': 90, 'x_88': 91, 'x_89': 92, 'x_90': 93, 'x_91': 94, 'x_92': 95, 'x_93': 96, 'x_94': 97, 'x_95': 98, 'x_96': 99, 'x_97': 100, 'x_98': 101, 'x_99': 102, 'x_100': 103}\nmain.suspended[relations waiting for values] = {100: ('succ', ('y_1', 'y_2')), 101: ('succ', ('y_2', 'y_3')), 102: ('succ', ('y_3', 'y_4')), 103: ('succ', ('y_4', 'y_5')), 104: ('succ', ('y_5', 'y_6')), 105: ('succ', ('y_6', 'y_7')), 106: ('succ', ('y_7', 'y_8')), 107: ('succ', ('y_8', 'y_9')), 108: ('succ', ('y_9', 'y_10')), 109: ('succ', ('y_10', 'y_11')), 110: ('succ', ('y_11', 'y_12')), 111: ('succ', ('y_12', 'y_13')), 112: ('succ', ('y_13', 'y_14')), 113: ('succ', ('y_14', 'y_15')), 114: ('succ', ('y_15', 'y_16')), 115: ('succ', ('y_16', 'y_17')), 116: ('succ', ('y_17', 'y_18')), 117: ('succ', ('y_18', 'y_19')), 118: ('succ', ('y_19', 'y_20')), 119: ('succ', ('y_20', 'y_21')), 120: ('succ', ('y_21', 'y_22')), 121: ('succ', ('y_22', 'y_23')), 122: ('succ', ('y_23', 'y_24')), 123: ('succ', ('y_24', 'y_25')), 124: ('succ', ('y_25', 'y_26')), 125: ('succ', ('y_26', 'y_27')), 126: ('succ', ('y_27', 'y_28')), 127: ('succ', ('y_28', 'y_29')), 128: ('succ', ('y_29', 'y_30')), 129: ('succ', ('y_30', 'y_31')), 130: ('succ', ('y_31', 'y_32')), 131: ('succ', ('y_32', 'y_33')), 132: ('succ', ('y_33', 'y_34')), 133: ('succ', ('y_34', 'y_35')), 134: ('succ', ('y_35', 'y_36')), 135: ('succ', ('y_36', 'y_37')), 136: ('succ', ('y_37', 'y_38')), 137: ('succ', ('y_38', 'y_39')), 138: ('succ', ('y_39', 'y_40')), 139: ('succ', ('y_40', 'y_41')), 140: ('succ', ('y_41', 'y_42')), 141: ('succ', ('y_42', 'y_43')), 142: ('succ', ('y_43', 'y_44')), 143: ('succ', ('y_44', 'y_45')), 144: ('succ', ('y_45', 'y_46')), 145: ('succ', ('y_46', 'y_47')), 146: ('succ', ('y_47', 'y_48')), 147: ('succ', ('y_48', 'y_49')), 148: ('succ', ('y_49', 'y_50')), 149: ('succ', ('y_50', 'y_51')), 150: ('succ', ('y_51', 'y_52')), 151: ('succ', ('y_52', 'y_53')), 152: ('succ', ('y_53', 'y_54')), 153: ('succ', ('y_54', 'y_55')), 154: ('succ', ('y_55', 'y_56')), 155: ('succ', ('y_56', 'y_57')), 156: ('succ', ('y_57', 'y_58')), 157: ('succ', ('y_58', 'y_59')), 158: ('succ', ('y_59', 'y_60')), 159: ('succ', ('y_60', 'y_61')), 160: ('succ', ('y_61', 'y_62')), 161: ('succ', ('y_62', 'y_63')), 162: ('succ', ('y_63', 'y_64')), 163: ('succ', ('y_64', 'y_65')), 164: ('succ', ('y_65', 'y_66')), 165: ('succ', ('y_66', 'y_67')), 166: ('succ', ('y_67', 'y_68')), 167: ('succ', ('y_68', 'y_69')), 168: ('succ', ('y_69', 'y_70')), 169: ('succ', ('y_70', 'y_71')), 170: ('succ', ('y_71', 'y_72')), 171: ('succ', ('y_72', 'y_73')), 172: ('succ', ('y_73', 'y_74')), 173: ('succ', ('y_74', 'y_75')), 174: ('succ', ('y_75', 'y_76')), 175: ('succ', ('y_76', 'y_77')), 176: ('succ', ('y_77', 'y_78')), 177: ('succ', ('y_78', 'y_79')), 178: ('succ', ('y_79', 'y_80')), 179: ('succ', ('y_80', 'y_81')), 180: ('succ', ('y_81', 'y_82')), 181: ('succ', ('y_82', 'y_83')), 182: ('succ', ('y_83', 'y_84')), 183: ('succ', ('y_84', 'y_85')), 184: ('succ', ('y_85', 'y_86')), 185: ('succ', ('y_86', 'y_87')), 186: ('succ', ('y_87', 'y_88')), 187: ('succ', ('y_88', 'y_89')), 188: ('succ', ('y_89', 'y_90')), 189: ('succ', ('y_90', 'y_91')), 190: ('succ', ('y_91', 'y_92')), 191: ('succ', ('y_92', 'y_93')), 192: ('succ', ('y_93', 'y_94')), 193: ('succ', ('y_94', 'y_95')), 194: ('succ', ('y_95', 'y_96')), 195: ('succ', ('y_96', 'y_97')), 196: ('succ', ('y_97', 'y_98')), 197: ('succ', ('y_98', 'y_99')), 198: ('succ', ('y_99', 'y_100'))}\nmain.held[relations found not to hold] = []\n",
+      "method": "the harness runtime, in the program's process, at the end of the stage (or at the budget), reads the objects registered with cp.bindings, cp.pending, cp.suspended, cp.held and cp.problem_alternatives, and renders each with an iterative equivalent of repr(); bindings are split from the registered bindings mapping",
+      "taken_on": "this-run",
+      "bindings": {
+       "x_1": "4",
+       "x_2": "5",
+       "x_3": "6",
+       "x_4": "7",
+       "x_5": "8",
+       "x_6": "9",
+       "x_7": "10",
+       "x_8": "11",
+       "x_9": "12",
+       "x_10": "13",
+       "x_11": "14",
+       "x_12": "15",
+       "x_13": "16",
+       "x_14": "17",
+       "x_15": "18",
+       "x_16": "19",
+       "x_17": "20",
+       "x_18": "21",
+       "x_19": "22",
+       "x_20": "23",
+       "x_21": "24",
+       "x_22": "25",
+       "x_23": "26",
+       "x_24": "27",
+       "x_25": "28",
+       "x_26": "29",
+       "x_27": "30",
+       "x_28": "31",
+       "x_29": "32",
+       "x_30": "33",
+       "x_31": "34",
+       "x_32": "35",
+       "x_33": "36",
+       "x_34": "37",
+       "x_35": "38",
+       "x_36": "39",
+       "x_37": "40",
+       "x_38": "41",
+       "x_39": "42",
+       "x_40": "43",
+       "x_41": "44",
+       "x_42": "45",
+       "x_43": "46",
+       "x_44": "47",
+       "x_45": "48",
+       "x_46": "49",
+       "x_47": "50",
+       "x_48": "51",
+       "x_49": "52",
+       "x_50": "53",
+       "x_51": "54",
+       "x_52": "55",
+       "x_53": "56",
+       "x_54": "57",
+       "x_55": "58",
+       "x_56": "59",
+       "x_57": "60",
+       "x_58": "61",
+       "x_59": "62",
+       "x_60": "63",
+       "x_61": "64",
+       "x_62": "65",
+       "x_63": "66",
+       "x_64": "67",
+       "x_65": "68",
+       "x_66": "69",
+       "x_67": "70",
+       "x_68": "71",
+       "x_69": "72",
+       "x_70": "73",
+       "x_71": "74",
+       "x_72": "75",
+       "x_73": "76",
+       "x_74": "77",
+       "x_75": "78",
+       "x_76": "79",
+       "x_77": "80",
+       "x_78": "81",
+       "x_79": "82",
+       "x_80": "83",
+       "x_81": "84",
+       "x_82": "85",
+       "x_83": "86",
+       "x_84": "87",
+       "x_85": "88",
+       "x_86": "89",
+       "x_87": "90",
+       "x_88": "91",
+       "x_89": "92",
+       "x_90": "93",
+       "x_91": "94",
+       "x_92": "95",
+       "x_93": "96",
+       "x_94": "97",
+       "x_95": "98",
+       "x_96": "99",
+       "x_97": "100",
+       "x_98": "101",
+       "x_99": "102",
+       "x_100": "103"
+      }
+     },
+     "print": "x_1 = 4, x_2 = 5, x_3 = 6, x_4 = 7, x_5 = 8, x_6 = 9, x_7 = 10, x_8 = 11, x_9 = 12, x_10 = 13, x_11 = 14, x_12 = 15, x_13 = 16, x_14 = 17, x_15 = 18, x_16 = 19, x_17 = 20, x_18 = 21, x_19 = 22, x_20 = 23, x_21 = 24, x_22 = 25, x_23 = 26, x_24 = 27, x_25 = 28, x_26 = 29, x_27 = 30, x_28 = 31, x_29 = 32, x_30 = 33, x_31 = 34, x_32 = 35, x_33 = 36, x_34 = 37, x_35 = 38, x_36 = 39, x_37 = 40, x_38 = 41, x_39 = 42, x_40 = 43, x_41 = 44, x_42 = 45, x_43 = 46, x_44 = 47, x_45 = 48, x_46 = 49, x_47 = 50, x_48 = 51, x_49 = 52, x_50 = 53, x_51 = 54, x_52 = 55, x_53 = 56, x_54 = 57, x_55 = 58, x_56 = 59, x_57 = 60, x_58 = 61, x_59 = 62, x_60 = 63, x_61 = 64, x_62 = 65, x_63 = 66, x_64 = 67, x_65 = 68, x_66 = 69, x_67 = 70, x_68 = 71, x_69 = 72, x_70 = 73, x_71 = 74, x_72 = 75, x_73 = 76, x_74 = 77, x_75 = 78, x_76 = 79, x_77 = 80, x_78 = 81, x_79 = 82, x_80 = 83, x_81 = 84, x_82 = 85, x_83 = 86, x_84 = 87, x_85 = 88, x_86 = 89, x_87 = 90, x_88 = 91, x_89 = 92, x_90 = 93, x_91 = 94, x_92 = 95, x_93 = 96, x_94 = 97, x_95 = 98, x_96 = 99, x_97 = 100, x_98 = 101, x_99 = 102, x_100 = 103\n",
+     "store": {
+      "quantities": {},
+      "source": null
+     },
+     "wall_time_s": 0.025151,
+     "cpu_time_s": null,
+     "max_rss_kb": null,
+     "stdout": "x_1 = 4, x_2 = 5, x_3 = 6, x_4 = 7, x_5 = 8, x_6 = 9, x_7 = 10, x_8 = 11, x_9 = 12, x_10 = 13, x_11 = 14, x_12 = 15, x_13 = 16, x_14 = 17, x_15 = 18, x_16 = 19, x_17 = 20, x_18 = 21, x_19 = 22, x_20 = 23, x_21 = 24, x_22 = 25, x_23 = 26, x_24 = 27, x_25 = 28, x_26 = 29, x_27 = 30, x_28 = 31, x_29 = 32, x_30 = 33, x_31 = 34, x_32 = 35, x_33 = 36, x_34 = 37, x_35 = 38, x_36 = 39, x_37 = 40, x_38 = 41, x_39 = 42, x_40 = 43, x_41 = 44, x_42 = 45, x_43 = 46, x_44 = 47, x_45 = 48, x_46 = 49, x_47 = 50, x_48 = 51, x_49 = 52, x_50 = 53, x_51 = 54, x_52 = 55, x_53 = 56, x_54 = 57, x_55 = 58, x_56 = 59, x_57 = 60, x_58 = 61, x_59 = 62, x_60 = 63, x_61 = 64, x_62 = 65, x_63 = 66, x_64 = 67, x_65 = 68, x_66 = 69, x_67 = 70, x_68 = 71, x_69 = 72, x_70 = 73, x_71 = 74, x_72 = 75, x_73 = 76, x_74 = 77, x_75 = 78, x_76 = 79, x_77 = 80, x_78 = 81, x_79 = 82, x_80 = 83, x_81 = 84, x_82 = 85, x_83 = 86, x_84 = 87, x_85 = 88, x_86 = 89, x_87 = 90, x_88 = 91, x_89 = 92, x_90 = 93, x_91 = 94, x_92 = 95, x_93 = 96, x_94 = 97, x_95 = 98, x_96 = 99, x_97 = 100, x_98 = 101, x_99 = 102, x_100 = 103\n",
+     "stderr": "",
+     "exit": {
+      "status": null,
+      "signal": null
+     },
+     "safety_limit": {
+      "hit": false,
+      "action": "none",
+      "how_stopped": null
+     },
+     "effects": [],
+     "manual_actions": [],
+     "separate_run": null,
+     "notes": [
+      "stage 2's constants were delivered with it: X_FIRST"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "attempts": [
+    {
+     "attempt": 1,
+     "limit_s": 600,
+     "posed": {
+      "how": "incremental",
+      "reason": "configuration",
+      "replayed": [],
+      "replayed_commitments": [],
+      "continued_after_budget": false,
+      "instance_parameters_passed": {
+       "n": 100,
+       "order": [
+        "ascending"
+       ]
+      }
+     },
+     "computations": [
+      {
+       "id": "main",
+       "spawned": false,
+       "spawn_index": null,
+       "side_by_side": null,
+       "queries": [
+        {
+         "id": "q",
+         "cap": 20,
+         "answers": [],
+         "ended_by": "no-enumeration",
+         "collected_on": "this-run"
+        }
+       ],
+       "execution_state": {
+        "states": [
+         "suspended"
+        ],
+        "determined": true,
+        "basis": "the program's registered waiting structures hold 99 entries (relations waiting for values: 99)",
+        "error_verbatim": null
+       },
+       "steps": {
+        "unit": "CPython 3.13.7 bytecode instruction (sys.monitoring INSTRUCTION events)",
+        "budget": 100000000,
+        "budget_exhausted": false,
+        "stage": 2584,
+        "restated": 59750,
+        "restart_cost": null,
+        "restart_cost_method": null,
+        "restart_cost_source": null,
+        "to_first_answer": null,
+        "between_answers": [],
+        "to_end": 2584,
+        "repeated_work": null
+       },
+       "alternatives": {
+        "unit": "entries of the program's registered pending structures (cp.pending)",
+        "at_boundary": 0,
+        "at_budget": null,
+        "peak": null,
+        "held_as": "none",
+        "by_type": {},
+        "problem_defined": null
+       },
+       "suspended": {
+        "unit": "entries of the program's registered waiting structures (cp.suspended)",
+        "at_boundary": 99,
+        "peak": null,
+        "items": {
+         "relations waiting for values": 99
+        }
+       },
+       "problem_operations": null
+      }
+     ],
+     "observe": {
+      "raw": "main.bindings = {'x_1': 4, 'x_2': 5, 'x_3': 6, 'x_4': 7, 'x_5': 8, 'x_6': 9, 'x_7': 10, 'x_8': 11, 'x_9': 12, 'x_10': 13, 'x_11': 14, 'x_12': 15, 'x_13': 16, 'x_14': 17, 'x_15': 18, 'x_16': 19, 'x_17': 20, 'x_18': 21, 'x_19': 22, 'x_20': 23, 'x_21': 24, 'x_22': 25, 'x_23': 26, 'x_24': 27, 'x_25': 28, 'x_26': 29, 'x_27': 30, 'x_28': 31, 'x_29': 32, 'x_30': 33, 'x_31': 34, 'x_32': 35, 'x_33': 36, 'x_34': 37, 'x_35': 38, 'x_36': 39, 'x_37': 40, 'x_38': 41, 'x_39': 42, 'x_40': 43, 'x_41': 44, 'x_42': 45, 'x_43': 46, 'x_44': 47, 'x_45': 48, 'x_46': 49, 'x_47': 50, 'x_48': 51, 'x_49': 52, 'x_50': 53, 'x_51': 54, 'x_52': 55, 'x_53': 56, 'x_54': 57, 'x_55': 58, 'x_56': 59, 'x_57': 60, 'x_58': 61, 'x_59': 62, 'x_60': 63, 'x_61': 64, 'x_62': 65, 'x_63': 66, 'x_64': 67, 'x_65': 68, 'x_66': 69, 'x_67': 70, 'x_68': 71, 'x_69': 72, 'x_70': 73, 'x_71': 74, 'x_72': 75, 'x_73': 76, 'x_74': 77, 'x_75': 78, 'x_76': 79, 'x_77': 80, 'x_78': 81, 'x_79': 82, 'x_80': 83, 'x_81': 84, 'x_82': 85, 'x_83': 86, 'x_84': 87, 'x_85': 88, 'x_86': 89, 'x_87': 90, 'x_88': 91, 'x_89': 92, 'x_90': 93, 'x_91': 94, 'x_92': 95, 'x_93': 96, 'x_94': 97, 'x_95': 98, 'x_96': 99, 'x_97': 100, 'x_98': 101, 'x_99': 102, 'x_100': 103}\nmain.suspended[relations waiting for values] = {100: ('succ', ('y_1', 'y_2')), 101: ('succ', ('y_2', 'y_3')), 102: ('succ', ('y_3', 'y_4')), 103: ('succ', ('y_4', 'y_5')), 104: ('succ', ('y_5', 'y_6')), 105: ('succ', ('y_6', 'y_7')), 106: ('succ', ('y_7', 'y_8')), 107: ('succ', ('y_8', 'y_9')), 108: ('succ', ('y_9', 'y_10')), 109: ('succ', ('y_10', 'y_11')), 110: ('succ', ('y_11', 'y_12')), 111: ('succ', ('y_12', 'y_13')), 112: ('succ', ('y_13', 'y_14')), 113: ('succ', ('y_14', 'y_15')), 114: ('succ', ('y_15', 'y_16')), 115: ('succ', ('y_16', 'y_17')), 116: ('succ', ('y_17', 'y_18')), 117: ('succ', ('y_18', 'y_19')), 118: ('succ', ('y_19', 'y_20')), 119: ('succ', ('y_20', 'y_21')), 120: ('succ', ('y_21', 'y_22')), 121: ('succ', ('y_22', 'y_23')), 122: ('succ', ('y_23', 'y_24')), 123: ('succ', ('y_24', 'y_25')), 124: ('succ', ('y_25', 'y_26')), 125: ('succ', ('y_26', 'y_27')), 126: ('succ', ('y_27', 'y_28')), 127: ('succ', ('y_28', 'y_29')), 128: ('succ', ('y_29', 'y_30')), 129: ('succ', ('y_30', 'y_31')), 130: ('succ', ('y_31', 'y_32')), 131: ('succ', ('y_32', 'y_33')), 132: ('succ', ('y_33', 'y_34')), 133: ('succ', ('y_34', 'y_35')), 134: ('succ', ('y_35', 'y_36')), 135: ('succ', ('y_36', 'y_37')), 136: ('succ', ('y_37', 'y_38')), 137: ('succ', ('y_38', 'y_39')), 138: ('succ', ('y_39', 'y_40')), 139: ('succ', ('y_40', 'y_41')), 140: ('succ', ('y_41', 'y_42')), 141: ('succ', ('y_42', 'y_43')), 142: ('succ', ('y_43', 'y_44')), 143: ('succ', ('y_44', 'y_45')), 144: ('succ', ('y_45', 'y_46')), 145: ('succ', ('y_46', 'y_47')), 146: ('succ', ('y_47', 'y_48')), 147: ('succ', ('y_48', 'y_49')), 148: ('succ', ('y_49', 'y_50')), 149: ('succ', ('y_50', 'y_51')), 150: ('succ', ('y_51', 'y_52')), 151: ('succ', ('y_52', 'y_53')), 152: ('succ', ('y_53', 'y_54')), 153: ('succ', ('y_54', 'y_55')), 154: ('succ', ('y_55', 'y_56')), 155: ('succ', ('y_56', 'y_57')), 156: ('succ', ('y_57', 'y_58')), 157: ('succ', ('y_58', 'y_59')), 158: ('succ', ('y_59', 'y_60')), 159: ('succ', ('y_60', 'y_61')), 160: ('succ', ('y_61', 'y_62')), 161: ('succ', ('y_62', 'y_63')), 162: ('succ', ('y_63', 'y_64')), 163: ('succ', ('y_64', 'y_65')), 164: ('succ', ('y_65', 'y_66')), 165: ('succ', ('y_66', 'y_67')), 166: ('succ', ('y_67', 'y_68')), 167: ('succ', ('y_68', 'y_69')), 168: ('succ', ('y_69', 'y_70')), 169: ('succ', ('y_70', 'y_71')), 170: ('succ', ('y_71', 'y_72')), 171: ('succ', ('y_72', 'y_73')), 172: ('succ', ('y_73', 'y_74')), 173: ('succ', ('y_74', 'y_75')), 174: ('succ', ('y_75', 'y_76')), 175: ('succ', ('y_76', 'y_77')), 176: ('succ', ('y_77', 'y_78')), 177: ('succ', ('y_78', 'y_79')), 178: ('succ', ('y_79', 'y_80')), 179: ('succ', ('y_80', 'y_81')), 180: ('succ', ('y_81', 'y_82')), 181: ('succ', ('y_82', 'y_83')), 182: ('succ', ('y_83', 'y_84')), 183: ('succ', ('y_84', 'y_85')), 184: ('succ', ('y_85', 'y_86')), 185: ('succ', ('y_86', 'y_87')), 186: ('succ', ('y_87', 'y_88')), 187: ('succ', ('y_88', 'y_89')), 188: ('succ', ('y_89', 'y_90')), 189: ('succ', ('y_90', 'y_91')), 190: ('succ', ('y_91', 'y_92')), 191: ('succ', ('y_92', 'y_93')), 192: ('succ', ('y_93', 'y_94')), 193: ('succ', ('y_94', 'y_95')), 194: ('succ', ('y_95', 'y_96')), 195: ('succ', ('y_96', 'y_97')), 196: ('succ', ('y_97', 'y_98')), 197: ('succ', ('y_98', 'y_99')), 198: ('succ', ('y_99', 'y_100'))}\nmain.held[relations found not to hold] = [('=', ('x_100', 3))]\n",
+      "method": "the harness runtime, in the program's process, at the end of the stage (or at the budget), reads the objects registered with cp.bindings, cp.pending, cp.suspended, cp.held and cp.problem_alternatives, and renders each with an iterative equivalent of repr(); bindings are split from the registered bindings mapping",
+      "taken_on": "this-run",
+      "bindings": {
+       "x_1": "4",
+       "x_2": "5",
+       "x_3": "6",
+       "x_4": "7",
+       "x_5": "8",
+       "x_6": "9",
+       "x_7": "10",
+       "x_8": "11",
+       "x_9": "12",
+       "x_10": "13",
+       "x_11": "14",
+       "x_12": "15",
+       "x_13": "16",
+       "x_14": "17",
+       "x_15": "18",
+       "x_16": "19",
+       "x_17": "20",
+       "x_18": "21",
+       "x_19": "22",
+       "x_20": "23",
+       "x_21": "24",
+       "x_22": "25",
+       "x_23": "26",
+       "x_24": "27",
+       "x_25": "28",
+       "x_26": "29",
+       "x_27": "30",
+       "x_28": "31",
+       "x_29": "32",
+       "x_30": "33",
+       "x_31": "34",
+       "x_32": "35",
+       "x_33": "36",
+       "x_34": "37",
+       "x_35": "38",
+       "x_36": "39",
+       "x_37": "40",
+       "x_38": "41",
+       "x_39": "42",
+       "x_40": "43",
+       "x_41": "44",
+       "x_42": "45",
+       "x_43": "46",
+       "x_44": "47",
+       "x_45": "48",
+       "x_46": "49",
+       "x_47": "50",
+       "x_48": "51",
+       "x_49": "52",
+       "x_50": "53",
+       "x_51": "54",
+       "x_52": "55",
+       "x_53": "56",
+       "x_54": "57",
+       "x_55": "58",
+       "x_56": "59",
+       "x_57": "60",
+       "x_58": "61",
+       "x_59": "62",
+       "x_60": "63",
+       "x_61": "64",
+       "x_62": "65",
+       "x_63": "66",
+       "x_64": "67",
+       "x_65": "68",
+       "x_66": "69",
+       "x_67": "70",
+       "x_68": "71",
+       "x_69": "72",
+       "x_70": "73",
+       "x_71": "74",
+       "x_72": "75",
+       "x_73": "76",
+       "x_74": "77",
+       "x_75": "78",
+       "x_76": "79",
+       "x_77": "80",
+       "x_78": "81",
+       "x_79": "82",
+       "x_80": "83",
+       "x_81": "84",
+       "x_82": "85",
+       "x_83": "86",
+       "x_84": "87",
+       "x_85": "88",
+       "x_86": "89",
+       "x_87": "90",
+       "x_88": "91",
+       "x_89": "92",
+       "x_90": "93",
+       "x_91": "94",
+       "x_92": "95",
+       "x_93": "96",
+       "x_94": "97",
+       "x_95": "98",
+       "x_96": "99",
+       "x_97": "100",
+       "x_98": "101",
+       "x_99": "102",
+       "x_100": "103"
+      }
+     },
+     "print": "no solution: these relations do not hold: [('=', ('x_100', 3))]\n",
+     "store": {
+      "quantities": {},
+      "source": null
+     },
+     "wall_time_s": 0.011785,
+     "cpu_time_s": null,
+     "max_rss_kb": null,
+     "stdout": "no solution: these relations do not hold: [('=', ('x_100', 3))]\n",
+     "stderr": "",
+     "exit": {
+      "status": 0,
+      "signal": null
+     },
+     "safety_limit": {
+      "hit": false,
+      "action": "none",
+      "how_stopped": null
+     },
+     "effects": [],
+     "manual_actions": [],
+     "separate_run": null,
+     "notes": [
+      "stage 3's constants were delivered with it: X_LAST"
+     ]
+    }
+   ]
+  }
+ ],
+ "effects": null,
+ "manual_actions": [],
+ "harness_faults": [],
+ "notes": []
+}

@@ -1,0 +1,12 @@
+2026-11-29T03:45:11Z	core	P15a-1	P15a1	programs/python/core/P15a1.py	behaviour	exit 0	1.2s
+2026-11-29T03:45:12Z	core	P15a-1	P15a2	programs/python/core/P15a2.py	behaviour	exit 0	1.1s
+2026-11-29T03:45:13Z	core	P15a-2	P15a1	programs/python/core/P15a1.py	behaviour	exit 0	1.1s
+2026-11-29T03:45:14Z	core	P15a-2	P15a2	programs/python/core/P15a2.py	behaviour	exit 0	1.1s
+2026-11-29T03:45:15Z	core	P15b-1	P15b	programs/python/core/P15b.py	behaviour	exit 0	1.4s
+2026-11-29T03:45:17Z	core	P15b-1	P15b2	programs/python/core/P15b2.py	behaviour	exit 0	1.1s
+2026-11-29T03:45:18Z	core	P15b-2	P15b	programs/python/core/P15b.py	behaviour	exit 0	1.1s
+2026-11-29T03:45:19Z	core	P15b-2	P15b2	programs/python/core/P15b2.py	behaviour	exit 0	1.1s
+2026-11-29T03:45:20Z	core	P15c-1	P15c	programs/python/core/P15c.py	behaviour	exit 0	1.1s
+2026-11-29T03:45:21Z	core	P15c-2	P15c	programs/python/core/P15c.py	behaviour	exit 0	1.1s
+2026-11-29T03:45:21Z	core	P15d-1	P15d	programs/python/core/P15d.py	behaviour	cannot substitute: stage 2 is a release (a releases) and stage 3 a request (b requests); the program dispatches stage 2 to request(REQUESTER) and stage 3 to release(RELEASER), as stages.json does ('<atom> requests', '<atom> releases'); the block holds only who acts, not whether the stage is a request or a release
+2026-11-29T03:45:21Z	core	P15d-2	P15d	programs/python/core/P15d.py	behaviour	cannot substitute: stage 3 is a request (a requests); the program's stage 3 is release(RELEASER), as stages.json's ('<atom> releases'); the block holds only who acts, not the kind of event
